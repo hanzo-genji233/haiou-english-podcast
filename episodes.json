@@ -54,5 +54,19 @@
     "audio": "audio/ep04.mp3",
     "srt": "subtitles/ep04.srt",
     "notes": "notes/ep04.md"
+  },
+  {
+    "number": 5,
+    "slug": "ep05",
+    "guid": "haiou-ep05",
+    "title": "EP05｜韩国 7 亿美元「世纪离婚案」落幕，财阀怎么分家产？",
+    "summary": "比韩剧还离谱的真实商战：横跨 9 年、前总统女儿、1991 年秘密政治献金、7.06 亿美元（约 9440 亿韩元）天价分割。从 SK 集团如何从纺织厂变成 Nvidia 的 AI 芯片巨头 SK 海力士，聊透家族财阀股份在婚姻分割中的法律博弈。",
+    "phrases": ["marital assets", "corporate ownership", "legal saga"],
+    "source_label": "BBC News: South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+    "pub_date": "2026-12-25T04:30:00+08:00",
+    "audio": "audio/ep05.mp3",
+    "srt": "subtitles/ep05.srt",
+    "notes": "notes/ep05.md"
   }
 ]

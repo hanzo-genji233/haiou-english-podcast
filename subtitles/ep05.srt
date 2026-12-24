@@ -1,0 +1,1247 @@
+1
+00:00:01,400 --> 00:00:10,297
+欢迎来到海鸥英语，把你本来就想看的热点，换成英文对谈再听一遍。话不多说，直接开聊。
+
+2
+00:00:10,947 --> 00:00:23,767
+You know, usually when you flip on a television show, specifically one of those incredibly high-budget, beautifully shot Korean dramas, you sort of expect a certain level of constructed suspense.
+
+3
+00:00:24,427 --> 00:00:26,807
+Oh, absolutely. It's totally engineered for drama.
+
+4
+00:00:27,147 --> 00:00:34,167
+Right. You sit on your couch, you watch the screen, and you think, well, okay, this is entertaining, but nobody actually lives like this.
+
+5
+00:00:34,227 --> 00:00:36,287
+Right. Because you expect all the wild tropes.
+
+6
+00:00:36,867 --> 00:00:44,707
+Exactly. The untouchable tech billionaire, the secretive daughter of a former head of state, a decades old secret slush fund.
+
+7
+00:00:44,827 --> 00:00:46,307
+Don't forget the scandalous love child.
+
+8
+00:00:46,507 --> 00:00:51,307
+Right. A love child. And then a jaw dropping nine figure settlement to top it all off.
+
+9
+00:00:51,367 --> 00:00:53,407
+I mean, it is just built for maximum drama.
+
+10
+00:00:53,867 --> 00:00:56,007
+It's well, it's designed to be larger than life.
+
+11
+00:00:56,007 --> 00:00:59,747
+You know, you watch it to escape reality, not to actually reflect it.
+
+12
+00:01:00,107 --> 00:01:00,907
+Yeah, totally.
+
+13
+00:01:00,907 --> 00:01:09,927
+But the story we're looking at today really proves that truth is often far stranger and significantly more expensive than fiction.
+
+14
+00:01:10,327 --> 00:01:20,327
+We are pulling back the curtain on a story that has every single one of those dramatic elements, except it isn't playing out on a soundstage in Sol. It is entirely 100% real.
+
+15
+00:01:20,627 --> 00:01:21,747
+Yeah, it's pretty unbelievable.
+
+16
+00:01:21,747 --> 00:01:36,127
+And we're so glad you're joining us for this deep dive today because our mission here is to untangle a real life family drama that, well, it sounds like a scripted thriller, but it actually has massive real world implications for global technology.
+
+17
+00:01:36,427 --> 00:01:40,407
+Right. And specifically for one of the world's most critical artificial intelligence supply chains.
+
+18
+00:01:40,907 --> 00:01:47,007
+The intersection here between deeply personal family dynamics and global macroeconomics is just stunning.
+
+19
+00:01:47,007 --> 00:01:53,367
+It really is. I mean, what happened in a single household is currently sending ripples through international markets.
+
+20
+00:01:53,587 --> 00:01:57,087
+Yeah, and raising huge questions about the stability of the tech industry itself.
+
+21
+00:01:57,287 --> 00:01:59,687
+And we are talking about a massive household here.
+
+22
+00:01:59,847 --> 00:02:05,867
+Oh, definitely. We're looking at the conclusion of a nine-year courtroom battle at South Korea's Supreme Court.
+
+23
+00:02:06,007 --> 00:02:06,807
+Nine years.
+
+24
+00:02:06,907 --> 00:02:10,567
+Yeah, nine years. The local media over there has dubbed it the divorce of the century.
+
+25
+00:02:10,807 --> 00:02:11,447
+I can see why.
+
+26
+00:02:11,447 --> 00:02:16,787
+So the key players here are SK Group Chairman Chae Tae-won and his ex-wife, Rose Soyoung.
+
+27
+00:02:17,467 --> 00:02:25,747
+And the staggering final number that just came down from the highest court is that Chae must pay 944 billion won to his ex-wife.
+
+28
+00:02:25,967 --> 00:02:26,087
+Wow.
+
+29
+00:02:26,407 --> 00:02:26,587
+Yeah.
+
+30
+00:02:26,747 --> 00:02:31,827
+For those of us doing the currency conversion, that is roughly 706 million U.S. dollars.
+
+31
+00:02:32,027 --> 00:02:32,647
+That's huge.
+
+32
+00:02:32,807 --> 00:02:35,447
+Or about 554 million British pounds.
+
+33
+00:02:35,647 --> 00:02:39,127
+And that represents exactly one-third of their marital assets.
+
+34
+00:02:39,127 --> 00:02:46,467
+And when you see a settlement approaching a billion U.S. dollars, you are no longer just like dividing up vacation homes and joint checking accounts.
+
+35
+00:02:46,607 --> 00:02:47,407
+Right. Definitely not.
+
+36
+00:02:47,647 --> 00:02:51,227
+You are fundamentally restructuring a massive concentration of capital.
+
+37
+00:02:51,847 --> 00:02:55,167
+And in this case, that capital is the absolute bedrock of a corporate empire.
+
+38
+00:02:55,587 --> 00:02:56,767
+OK, let's unpack this.
+
+39
+00:02:57,067 --> 00:03:02,587
+Because before we can even begin to understand how a $706 million payout is calculated.
+
+40
+00:03:02,927 --> 00:03:06,007
+Or how a 35-year marriage unravels to this point.
+
+41
+00:03:06,167 --> 00:03:06,907
+Right. Exactly.
+
+42
+00:03:06,907 --> 00:03:13,167
+You really need to understand the sheer scale of the empire that is actually being fought over here.
+
+43
+00:03:13,387 --> 00:03:13,807
+It's massive.
+
+44
+00:03:14,007 --> 00:03:17,767
+What blows my mind is that this AI memory titan wasn't bred in Silicon Valley.
+
+45
+00:03:17,987 --> 00:03:21,907
+I mean, if you look at SK Group's origins back in 1953, they were making textiles.
+
+46
+00:03:22,847 --> 00:03:23,647
+Textiles. Yeah.
+
+47
+00:03:23,947 --> 00:03:31,667
+I'm trying to connect the dots here between post-war fabric manufacturing and, you know, the chips powering artificial intelligence today.
+
+48
+00:03:32,087 --> 00:03:34,747
+How did this family orchestrate that massive pivot?
+
+49
+00:03:34,747 --> 00:03:41,527
+Well, to understand that pivot and what's really at stake in this divorce, you have to understand the mechanism of a chaeble.
+
+50
+00:03:42,227 --> 00:03:43,187
+Okay, a chaeble.
+
+51
+00:03:43,587 --> 00:03:46,287
+Yeah. In South Korea, a chaeble isn't just a big company.
+
+52
+00:03:46,627 --> 00:03:53,687
+It's a sprawling, family-controlled conglomerate that operates across multiple, often completely unrelated industries.
+
+53
+00:03:54,327 --> 00:03:54,927
+Oh, okay.
+
+54
+00:03:55,307 --> 00:04:02,727
+After the Korean War in the 1950s, the government actively supported these specific families to rapidly rebuild the nation's economy.
+
+55
+00:04:03,687 --> 00:04:05,947
+So SK Group started in textiles, sure.
+
+56
+00:04:06,327 --> 00:04:11,307
+But because they had that government backing and massive capital, they could aggressively diversify.
+
+57
+00:04:12,167 --> 00:04:13,687
+So they just started branching out.
+
+58
+00:04:14,187 --> 00:04:17,507
+Exactly. They moved into telecommunications. They moved into energy.
+
+59
+00:04:18,067 --> 00:04:22,067
+And eventually, they acquired a semiconductor company that would become SK Hynix.
+
+60
+00:04:22,527 --> 00:04:24,907
+That structural setup makes a lot of sense.
+
+61
+00:04:24,907 --> 00:04:29,207
+They aren't staying in one lane. They are basically buying the highway.
+
+62
+00:04:30,047 --> 00:04:31,147
+That's a good way to put it, yeah.
+
+63
+00:04:31,147 --> 00:04:37,307
+And SK Hynix is the absolute crown jewel of that highway right now, especially with the AI boom.
+
+64
+00:04:37,687 --> 00:04:38,747
+Oh, 100%.
+
+65
+00:04:38,747 --> 00:04:41,587
+SK Hynix is a semiconductor giant.
+
+66
+00:04:42,247 --> 00:04:47,927
+And their specific dominance comes down to a technology called high bandwidth memory or HBM.
+
+67
+00:04:48,267 --> 00:04:48,447
+Right.
+
+68
+00:04:48,767 --> 00:05:01,047
+If you think about the processors made by NVIDIA, the chips that are literally acting as the brains for chat GPT and every other advanced AI model, those processors are incredibly fast.
+
+69
+00:05:01,147 --> 00:05:02,527
+Right, they're super powerful.
+
+70
+00:05:03,267 --> 00:05:07,727
+But they're so fast that standard memory chips can't feed them data quickly enough.
+
+71
+00:05:08,287 --> 00:05:09,807
+It creates a massive bottleneck.
+
+72
+00:05:10,127 --> 00:05:10,987
+Oh, I see.
+
+73
+00:05:11,567 --> 00:05:14,107
+Imagine building the world's fastest race car engine,
+
+74
+00:05:14,767 --> 00:05:18,207
+but equipping it with a fuel line the size of a drinking straw.
+
+75
+00:05:18,687 --> 00:05:24,087
+Okay, so SK Hynix essentially invented a bigger fuel line for NVIDIA's race car.
+
+76
+00:05:24,727 --> 00:05:25,327
+Precisely.
+
+77
+00:05:26,307 --> 00:05:30,307
+SK Hynix figured out how to vertically stack memory chips on top of each other,
+
+78
+00:05:30,307 --> 00:05:33,507
+creating this massive high-speed data pipeline.
+
+79
+00:05:34,567 --> 00:05:37,947
+And they cornered the market on this specific HBM technology early on.
+
+80
+00:05:38,647 --> 00:05:41,507
+Because NVIDIA desperately needs these stacked memory chips
+
+81
+00:05:41,507 --> 00:05:44,087
+to make their AI processors function at top speed,
+
+82
+00:05:44,867 --> 00:05:48,227
+SK Group is just completely riding the current AI boom.
+
+83
+00:05:48,707 --> 00:05:52,607
+I mean, SK Hynix even made a record-setting debut on the U.S. stock market in July.
+
+84
+00:05:52,847 --> 00:05:53,147
+Right.
+
+85
+00:05:53,407 --> 00:05:57,167
+So we have Che Taewon sitting at the top of this sprawling table.
+
+86
+00:05:57,687 --> 00:05:59,947
+He inherited the leadership of SK Group from his father.
+
+87
+00:05:59,947 --> 00:06:08,487
+And he currently boasts an estimated net worth of over $5 billion, largely tied to his stakes in the conglomerate's holding firm, SK Inc.
+
+88
+00:06:08,787 --> 00:06:09,967
+That's a lot of tied up wealth.
+
+89
+00:06:10,367 --> 00:06:13,827
+Right. Inheriting a chable is almost like inheriting a small kingdom.
+
+90
+00:06:14,367 --> 00:06:19,287
+The monarch's personal family dynamics don't just affect them, they directly control the national economy.
+
+91
+00:06:19,527 --> 00:06:19,887
+Exactly.
+
+92
+00:06:20,467 --> 00:06:29,027
+But a kingdom isn't exactly a liquid asset, so I'm trying to figure out how inheriting such complex, intertwined wealth complicates a divorce.
+
+93
+00:06:29,027 --> 00:06:35,827
+If we connect this to the bigger picture, that kingdom analogy is actually the perfect way to look at the vulnerability here.
+
+94
+00:06:36,007 --> 00:06:36,087
+Okay.
+
+95
+00:06:36,467 --> 00:06:38,727
+In a chable, wealth isn't liquid cash.
+
+96
+00:06:39,127 --> 00:06:43,127
+It's about holding corporate control through something called cross-shareholding.
+
+97
+00:06:43,227 --> 00:06:44,027
+Cross-shareholding.
+
+98
+00:06:44,747 --> 00:06:45,107
+Got it.
+
+99
+00:06:45,367 --> 00:06:45,527
+Yeah.
+
+100
+00:06:45,567 --> 00:06:53,447
+It's a really complex web where company A owns part of company B, company B owns part of company C, and company C owns part of company A.
+
+101
+00:06:53,507 --> 00:06:53,887
+Oh, wow.
+
+102
+00:06:54,147 --> 00:06:54,367
+Right.
+
+103
+00:06:55,007 --> 00:07:01,267
+The founding family maintains control over the entire empire by holding a crucial percentage of shares in the central holding company.
+
+104
+00:07:01,707 --> 00:07:02,747
+In this case, SK Inc.
+
+105
+00:07:02,967 --> 00:07:05,887
+Wait, so inheriting a table isn't just getting a massive check.
+
+106
+00:07:05,967 --> 00:07:10,687
+It's like holding the one specific Jenga piece at the bottom of a massive tower.
+
+107
+00:07:11,127 --> 00:07:14,087
+Yes. And the pressure on that Jenga piece is immense.
+
+108
+00:07:14,287 --> 00:07:14,927
+I can imagine.
+
+109
+00:07:14,967 --> 00:07:24,187
+If a judge orders the chairman to hand over $706 million in cash, he might be forced to sell off millions of his own shares in SK Inc. to generate that money.
+
+110
+00:07:24,187 --> 00:07:25,667
+Ah, and that changes everything.
+
+111
+00:07:26,227 --> 00:07:29,687
+Exactly. The moment he sells those shares, his voting power drops.
+
+112
+00:07:30,467 --> 00:07:33,867
+Suddenly, the complex web of cross-shareholding is weakened,
+
+113
+00:07:34,307 --> 00:07:39,867
+and the entire conglomerate becomes vulnerable to hostile takeovers by activist investors or rival firms.
+
+114
+00:07:40,047 --> 00:07:41,387
+That is terrifying for them.
+
+115
+00:07:41,807 --> 00:07:48,507
+Right. And when that specific company is responsible for supplying the memory chips that the global AI industry relies on,
+
+116
+00:07:48,507 --> 00:07:53,827
+a personal divorce settlement suddenly becomes a matter of international supply chain security.
+
+117
+00:07:54,187 --> 00:07:56,067
+Which is absolutely wild to think about.
+
+118
+00:07:56,227 --> 00:08:00,047
+I mean, a server farm in California training the next generation of AI
+
+119
+00:08:00,047 --> 00:08:03,847
+might theoretically be impacted by the dilution of voting rights
+
+120
+00:08:03,847 --> 00:08:06,507
+caused by a judge in Seoul splitting up a marriage.
+
+121
+00:08:06,887 --> 00:08:07,447
+It's all connected.
+
+122
+00:08:07,847 --> 00:08:11,187
+But if the stakes for global tech dominance are this high,
+
+123
+00:08:11,187 --> 00:08:14,627
+how did the keys to the kingdom end up on trial in the first place?
+
+124
+00:08:15,307 --> 00:08:18,167
+Well, the personal history goes back quite a long way.
+
+125
+00:08:18,427 --> 00:08:19,627
+Yeah, they were married a long time.
+
+126
+00:08:19,867 --> 00:08:20,007
+Right.
+
+127
+00:08:20,007 --> 00:08:26,267
+Che Taewon and Ro So-young met while they were both studying in the United States at the University of Chicago.
+
+128
+00:08:26,567 --> 00:08:28,107
+They got married in 1988.
+
+129
+00:08:28,807 --> 00:08:31,487
+And over the course of their marriage, they had three children together.
+
+130
+00:08:32,487 --> 00:08:36,747
+For decades, they were viewed as the ultimate power couple in South Korean high society.
+
+131
+00:08:37,047 --> 00:08:39,087
+But the partnership eventually shattered.
+
+132
+00:08:39,407 --> 00:08:40,227
+Yeah, it did.
+
+133
+00:08:40,607 --> 00:08:45,587
+The catalyst for this entire legal saga was the discovery that Che had fathered a child with another woman.
+
+134
+00:08:45,787 --> 00:08:47,047
+Right, which was a huge scandal.
+
+135
+00:08:47,047 --> 00:08:49,647
+The legal dispute officially dates back to 2017.
+
+136
+00:08:50,007 --> 00:08:53,927
+and it didn't center on child custody or alimony in the traditional sense.
+
+137
+00:08:54,507 --> 00:08:56,767
+It centered entirely on the corporate kingdom.
+
+138
+00:08:57,147 --> 00:08:58,327
+Because that's where the real power is.
+
+139
+00:08:58,427 --> 00:09:02,487
+Right. Specifically, Roe's legal team argued that Che's company shares
+
+140
+00:09:02,487 --> 00:09:05,507
+should be legally considered joint marital property.
+
+141
+00:09:05,807 --> 00:09:08,307
+And that argument was an incredibly steep uphill battle.
+
+142
+00:09:08,447 --> 00:09:08,827
+I bet.
+
+143
+00:09:09,047 --> 00:09:11,887
+In South Korea, just like in many global jurisdictions,
+
+144
+00:09:12,387 --> 00:09:15,967
+the baseline legal assumption is that inherited wealth is walled off.
+
+145
+00:09:16,087 --> 00:09:16,347
+Right.
+
+146
+00:09:16,347 --> 00:09:20,487
+assets passed down from a family rather than earned during the course of the marriage
+
+147
+00:09:20,487 --> 00:09:22,847
+are generally considered separate property.
+
+148
+00:09:23,427 --> 00:09:24,567
+Right. That makes sense.
+
+149
+00:09:24,807 --> 00:09:27,327
+Since Che inherited control of S.K. Group from his father,
+
+150
+00:09:27,887 --> 00:09:31,147
+his primary defense was that these corporate shares were his alone,
+
+151
+00:09:31,587 --> 00:09:33,667
+completely insulated from the marital estate.
+
+152
+00:09:34,227 --> 00:09:35,907
+Here's where it gets really interesting.
+
+153
+00:09:36,407 --> 00:09:40,687
+Because inherited corporate shares usually have an ironclad legal wall around them.
+
+154
+00:09:40,727 --> 00:09:41,007
+They're true.
+
+155
+00:09:41,007 --> 00:09:44,967
+They're deliberately structured by estate lawyers to avoid this exact scenario.
+
+156
+00:09:44,967 --> 00:09:51,387
+So I have to push back a little here. How in the world did Roe's legal team successfully pierce that corporate veil?
+
+157
+00:09:51,887 --> 00:09:52,487
+It's a great question.
+
+158
+00:09:52,687 --> 00:09:59,307
+I mean, how did they manage to legally prove she was entitled to a piece of a pie that was baked by his father before she was even in the picture?
+
+159
+00:09:59,567 --> 00:10:05,507
+Well, they executed a brilliant legal strategy that hinged on the strict legal definition of contribution.
+
+160
+00:10:06,207 --> 00:10:06,607
+Contribution.
+
+161
+00:10:06,607 --> 00:10:21,427
+Yeah. In South Korean family law, to pierce the veil of inherited wealth, you have to prove that the spouse or the spouse's family significantly contributed to the growth, preservation or expansion of that inherited asset during the marriage.
+
+162
+00:10:21,867 --> 00:10:24,127
+Ah, so she couldn't just say she was his wife.
+
+163
+00:10:24,367 --> 00:10:30,987
+Exactly. If you can prove the asset wouldn't have grown to its current size without your family's help, it becomes joint property.
+
+164
+00:10:31,347 --> 00:10:31,647
+OK.
+
+165
+00:10:32,187 --> 00:10:36,587
+Rose's team didn't just argue that she was a supportive spouse at home managing the household.
+
+166
+00:10:36,987 --> 00:10:41,807
+They argued something much bigger, bridging directly into an astonishing historical connection.
+
+167
+00:10:42,287 --> 00:10:44,667
+And this is where the plot goes full political thriller.
+
+168
+00:10:44,927 --> 00:10:45,487
+Oh, absolutely.
+
+169
+00:10:45,807 --> 00:10:49,427
+We mentioned earlier that Ro So-young is the daughter of a former head of state.
+
+170
+00:10:49,927 --> 00:10:55,427
+Her father is Ro Tae-woo, who served as the president of South Korea from 1988 to 1993.
+
+171
+00:10:55,827 --> 00:10:56,267
+That's right.
+
+172
+00:10:56,567 --> 00:11:02,427
+And note that the marriage took place in 1988, the exact same year her father took the highest office in the land.
+
+173
+00:11:02,647 --> 00:11:03,387
+That timing is everything.
+
+174
+00:11:03,627 --> 00:11:04,207
+It really is.
+
+175
+00:11:04,207 --> 00:11:12,767
+In an earlier part of the trial, Roe's legal team successfully argued that Che Taewon didn't just build the modern SK group on his own inherited genius.
+
+176
+00:11:13,047 --> 00:11:13,147
+Right.
+
+177
+00:11:13,487 --> 00:11:21,507
+They presented evidence that he received massive, tangible financial and political help from his father-in-law, who was, you know, the sitting president.
+
+178
+00:11:21,667 --> 00:11:26,507
+And we aren't talking about a small family loan to get a business off the ground.
+
+179
+00:11:26,507 --> 00:11:35,507
+The court actually found that former president Rote Wu gave Che 30 billion won from a secret slush fund in 1991.
+
+180
+00:11:36,147 --> 00:11:36,567
+Just unbelievable.
+
+181
+00:11:36,927 --> 00:11:46,047
+Let me just repeat that. A sitting president used a secret 1991 slush fund to inject 30 billion won into his son-in-law's business.
+
+182
+00:11:46,167 --> 00:11:46,947
+It's wild.
+
+183
+00:11:46,947 --> 00:12:00,087
+And because of this massive hidden contribution that helped skyrocket the company's value over the decades, an earlier lower court actually ordered Che to pay a jaw-dropping 1.38 trillion won to his ex-wife.
+
+184
+00:12:00,347 --> 00:12:01,767
+Over a trillion won.
+
+185
+00:12:02,107 --> 00:12:12,307
+Yeah. The lower court judge essentially looked at the math and said, well, your empire was supercharged by her father's secret money, so she meets the threshold of contribution and she gets a massive cut.
+
+186
+00:12:12,307 --> 00:12:21,827
+Yeah. I mean, in the end, the high court did the math and said, yes, your father-in-law's political influence and secret funds clearly made a massive contribution and you need to pay up.
+
+187
+00:12:22,147 --> 00:12:26,907
+It was a bombshell ruling that completely validated her claim to the corporate shares at the time.
+
+188
+00:12:27,387 --> 00:12:27,487
+Huge.
+
+189
+00:12:28,087 --> 00:12:31,307
+But the legal pendulum swung back fiercely.
+
+190
+00:12:31,567 --> 00:12:31,767
+Oh.
+
+191
+00:12:31,887 --> 00:12:39,027
+Last year, the Supreme Court stepped in and entirely overturned that specific verdict regarding the $1.38 trillion payout.
+
+192
+00:12:39,087 --> 00:12:39,907
+Wow. Okay.
+
+193
+00:12:39,907 --> 00:12:41,787
+And this raises an important question.
+
+194
+00:12:41,787 --> 00:12:48,407
+Their reasoning really forces us to look closely at how the justice system balances historical facts against legal principles.
+
+195
+00:12:48,987 --> 00:12:51,507
+Because they had to look at the fundamental nature of that slush fund.
+
+196
+00:12:51,767 --> 00:12:51,987
+Yes.
+
+197
+00:12:52,967 --> 00:12:57,647
+The Supreme Court ruled that a slush fund is, by definition, illegally obtained money.
+
+198
+00:12:57,807 --> 00:12:57,987
+Right.
+
+199
+00:12:58,527 --> 00:12:59,247
+Think of it like this.
+
+200
+00:12:59,587 --> 00:13:04,787
+If a couple robs a bank, uses the stolen cash to buy a legitimate restaurant, and then gets divorced 10 years later,
+
+201
+00:13:05,247 --> 00:13:08,627
+the family court judge isn't going to help them split the profits of the restaurant.
+
+202
+00:13:08,987 --> 00:13:09,887
+That makes total sense.
+
+203
+00:13:09,887 --> 00:13:13,947
+Doing so would essentially make the court an accessory to laundering stolen money.
+
+204
+00:13:14,307 --> 00:13:15,247
+Right. They can't do that.
+
+205
+00:13:15,507 --> 00:13:20,987
+So the South Korean Supreme Court applied that exact same logic to the president's secret 1991 slush fund.
+
+206
+00:13:21,307 --> 00:13:28,367
+The court is basically saying, yes, it might be historically factual that this 30 billion won slush fund helped grow SK Group.
+
+207
+00:13:28,667 --> 00:13:29,947
+The money was physically there.
+
+208
+00:13:30,127 --> 00:13:36,987
+Right. It was there. But the law cannot recognize stolen or illicit money as a legally divisible marital asset.
+
+209
+00:13:36,987 --> 00:13:42,027
+But by ruling on that, they avoid legitimizing illegal funds within the framework of family law.
+
+210
+00:13:42,587 --> 00:13:44,947
+It's a remarkably complex tightrope to walk.
+
+211
+00:13:45,107 --> 00:13:45,407
+Definitely.
+
+212
+00:13:46,087 --> 00:13:49,287
+The court had to acknowledge the spouse's family contribution to the business
+
+213
+00:13:49,287 --> 00:13:53,507
+while simultaneously refusing to give legal weight to the proceeds of a crime.
+
+214
+00:13:54,027 --> 00:13:59,527
+So if the Supreme Court draws a hard line and says illegal slush funds vanish from the marital math,
+
+215
+00:13:59,527 --> 00:14:03,527
+the $1.38 trillion won payout suddenly evaporates.
+
+216
+00:14:03,907 --> 00:14:04,147
+It does.
+
+217
+00:14:04,647 --> 00:14:05,967
+But Che isn't off the hook.
+
+218
+00:14:05,967 --> 00:14:13,407
+The justice system still has to figure out how to divide the remaining legally legitimate assets they built over their 35-year marriage.
+
+219
+00:14:14,207 --> 00:14:17,527
+Which is how we arrive at the final settlement that came down this week.
+
+220
+00:14:17,867 --> 00:14:24,087
+Right, because even without the slush fund multiplier, you still have a highly complex multi-billion dollar estate.
+
+221
+00:14:24,167 --> 00:14:25,287
+Yeah, a massive one.
+
+222
+00:14:25,747 --> 00:14:30,047
+On Thursday, the Supreme Court finally brought this nine-year legal saga to a close.
+
+223
+00:14:30,587 --> 00:14:35,127
+They upheld the lower court's July ruling, which completely dismissed Che's final appeal.
+
+224
+00:14:35,127 --> 00:14:43,907
+And that is the mechanism behind the final legally binding number, 944 billion won, or about $706 million.
+
+225
+00:14:44,467 --> 00:14:45,827
+Still a staggering amount.
+
+226
+00:14:45,947 --> 00:14:53,507
+It is. The court determined that this figure represents a fair one-third of the couple's legally recognized legitimate marital assets.
+
+227
+00:14:53,827 --> 00:14:56,907
+And you know, the aftermath in the corporate world has been incredibly swift.
+
+228
+00:14:57,047 --> 00:14:57,647
+I can imagine.
+
+229
+00:14:57,647 --> 00:15:07,227
+S.K. Group itself stated they didn't have an official corporate statement, which is a deliberate move to distance the publicly traded entity from the chairman's personal matters.
+
+230
+00:15:07,627 --> 00:15:08,287
+Smart PR move.
+
+231
+00:15:08,367 --> 00:15:11,907
+Very. But they did forward a statement from Che's personal lawyers.
+
+232
+00:15:11,907 --> 00:15:25,047
+And the tone of that statement is fascinating. His lawyer said that Che respects the Supreme Court's judgment and that he will faithfully fulfill his obligation to divide the marital assets in accordance with the final ruling.
+
+233
+00:15:25,047 --> 00:15:33,027
+They also emphasize that he will devote his full efforts to the company's competitiveness and to creating new engines of growth for the South Korean economy.
+
+234
+00:15:33,167 --> 00:15:36,147
+I mean, it's a very forward-looking, let's get back to business message.
+
+235
+00:15:36,467 --> 00:15:39,307
+That statement is heavily engineered to calm the markets.
+
+236
+00:15:39,607 --> 00:15:40,187
+Oh, for sure.
+
+237
+00:15:40,387 --> 00:15:47,707
+Investors, as we discussed with the Jenga Tower analogy earlier, they get very nervous when the chairman of a chable owes nearly a billion dollars.
+
+238
+00:15:47,887 --> 00:15:48,127
+Right.
+
+239
+00:15:48,807 --> 00:15:51,767
+The statement is essentially telling shareholders, I accept the ruling.
+
+240
+00:15:52,407 --> 00:15:55,527
+I have the means to pay it without liquidating my core voting shares.
+
+241
+00:15:55,927 --> 00:15:59,747
+And my focus remains entirely on keeping SK Group strong.
+
+242
+00:15:59,987 --> 00:16:00,847
+Reassuring the base.
+
+243
+00:16:01,307 --> 00:16:01,607
+Exactly.
+
+244
+00:16:01,947 --> 00:16:10,207
+It's also worth adding that Che had previously gone on record saying he was deeply sorry for the concern the legal proceedings had caused to the public and his employees.
+
+245
+00:16:10,387 --> 00:16:16,667
+The conclusion of this case really sparks an intense debate about the tension inherent in these mega divorces.
+
+246
+00:16:16,987 --> 00:16:17,547
+It really does.
+
+247
+00:16:17,547 --> 00:16:30,767
+You have two massively competing interests here. On one side, you have the fundamental principles of family law and fairness. If a spouse is legally entitled to a third of the assets based on their contribution over 35 years, they should absolutely get it.
+
+248
+00:16:31,047 --> 00:16:32,187
+Right. That's just fair.
+
+249
+00:16:32,187 --> 00:16:45,507
+But on the other side, you have the stability of an entire nation's economy. Should family court judges be forced to figure out how to split family-controlled corporate shares fairly without inadvertently destabilizing a global supply chain?
+
+250
+00:16:46,167 --> 00:16:49,227
+It acts as the ultimate stress test for the entire Chable system.
+
+251
+00:16:49,407 --> 00:16:49,507
+Yeah.
+
+252
+00:16:49,987 --> 00:16:53,287
+These conglomerates were built on the idea of centralized family control
+
+253
+00:16:53,287 --> 00:16:56,487
+to allow for rapid, decisive, long-term investments.
+
+254
+00:16:56,707 --> 00:16:58,087
+Which worked really well for them.
+
+255
+00:16:58,247 --> 00:16:58,587
+It did.
+
+256
+00:16:58,747 --> 00:17:04,047
+That structure is exactly why SK Group could bet big on AI memory chips decades ago when others wouldn't.
+
+257
+00:17:04,567 --> 00:17:10,707
+But that exact same centralization means a personal domestic dispute can easily become a systemic economic risk.
+
+258
+00:17:10,707 --> 00:17:14,527
+Some financial analysts argue that courts must strictly apply family law,
+
+259
+00:17:14,527 --> 00:17:16,567
+regardless of the economic shockwaves.
+
+260
+00:17:17,127 --> 00:17:21,527
+While others argue that when a company is so critical to national security and global tech,
+
+261
+00:17:21,927 --> 00:17:24,927
+the mechanisms for wealth division need to be modernized
+
+262
+00:17:24,927 --> 00:17:29,747
+so that a single divorce payout doesn't trigger a corporate governance crisis.
+
+263
+00:17:29,927 --> 00:17:31,887
+That debate isn't going away anytime soon,
+
+264
+00:17:31,887 --> 00:17:35,907
+especially as the founders of these massive tech empires continue to age
+
+265
+00:17:35,907 --> 00:17:38,287
+and pass control to the next generation.
+
+266
+00:17:38,887 --> 00:17:39,767
+So what does this all mean?
+
+267
+00:17:40,147 --> 00:17:42,427
+We started this deep dive talking about K-dramas,
+
+268
+00:17:42,427 --> 00:17:44,547
+but the reality is far more impactful.
+
+269
+00:17:45,567 --> 00:17:48,607
+It highlights the sheer absurdity and the stark reality
+
+270
+00:17:48,607 --> 00:17:54,107
+that a deeply personal failing, an infidelity inside one single family
+
+271
+00:17:54,107 --> 00:17:58,347
+could hypothetically ripple out to affect the supply of AI chips globally.
+
+272
+00:17:58,727 --> 00:18:00,347
+Because behind every corporate monolith,
+
+273
+00:18:01,087 --> 00:18:02,827
+there are human beings making decisions,
+
+274
+00:18:03,547 --> 00:18:06,887
+making mistakes, and navigating messy relationships.
+
+275
+00:18:07,167 --> 00:18:10,647
+And that is exactly why you, the listener, should care about this.
+
+276
+00:18:10,707 --> 00:18:11,107
+Absolutely.
+
+277
+00:18:11,107 --> 00:18:22,147
+It's so easy to look at the financial news to see the sterile, highly technical world of AI booms, NVIDIA partnerships and global stock markets, and think it operates like a perfectly tuned machine.
+
+278
+00:18:22,427 --> 00:18:23,007
+But it doesn't.
+
+279
+00:18:23,087 --> 00:18:23,927
+Nope, it doesn't.
+
+280
+00:18:24,207 --> 00:18:29,587
+This deep dive proves that behind all that sterile technology, there are deeply human dramas driving the wheel.
+
+281
+00:18:30,047 --> 00:18:36,087
+And, you know, to really lock in the key concepts we've explored today, let's take a quick moment to pause the narrative.
+
+282
+00:18:36,487 --> 00:18:37,367
+We love doing this.
+
+283
+00:18:37,627 --> 00:18:40,447
+We invite you to practice your active recall right now.
+
+284
+00:18:40,447 --> 00:18:41,227
+Just takes a second.
+
+285
+00:18:41,647 --> 00:18:47,107
+I'm going to say three short phrases from today's discussion, and I want you to echo them out loud wherever you are listening.
+
+286
+00:18:47,447 --> 00:18:47,627
+Ready?
+
+287
+00:18:48,207 --> 00:18:48,687
+Go for it.
+
+288
+00:18:49,187 --> 00:18:50,367
+Marital assets.
+
+289
+00:18:50,667 --> 00:18:50,967
+Great.
+
+290
+00:18:51,487 --> 00:18:52,547
+Corporate ownership.
+
+291
+00:18:53,567 --> 00:18:54,707
+Legal saga.
+
+292
+00:18:55,467 --> 00:18:55,707
+Perfect.
+
+293
+00:18:56,247 --> 00:18:56,587
+Excellent.
+
+294
+00:18:57,407 --> 00:19:02,427
+Taking just a second to verbalize those concepts really helps cement the entire landscape of the story in your memory.
+
+295
+00:19:02,847 --> 00:19:07,467
+And before we wrap up, there is one final thought that perfectly encapsulates the tension of the story.
+
+296
+00:19:08,087 --> 00:19:10,787
+Something for you to mull over as you go about your day.
+
+297
+00:19:10,867 --> 00:19:11,267
+What's that?
+
+298
+00:19:11,747 --> 00:19:17,227
+Well, we've spent time breaking down just how critical SK Hynix is to the global AI supply chain
+
+299
+00:19:17,227 --> 00:19:20,747
+and how vulnerable that chain is to cross-shareholding structures.
+
+300
+00:19:20,987 --> 00:19:27,427
+If a single marriage's dissolution can threaten the balance of a $5 billion holding company
+
+301
+00:19:27,427 --> 00:19:30,267
+that powers the global technological revolution,
+
+302
+00:19:30,787 --> 00:19:35,687
+are we placing too much of our collective future in the hands of hereditary family dynasties?
+
+303
+00:19:35,687 --> 00:19:38,127
+Wow. That is the question, isn't it?
+
+304
+00:19:38,247 --> 00:19:38,787
+It really is.
+
+305
+00:19:38,947 --> 00:19:40,427
+It brings us right back to the beginning.
+
+306
+00:19:41,227 --> 00:19:48,067
+We like to think that the architecture of the modern global economy is built on logic and bulletproof corporate governance.
+
+307
+00:19:48,227 --> 00:19:48,767
+But it's fragile.
+
+308
+00:19:49,167 --> 00:19:49,827
+Very fragile.
+
+309
+00:19:50,307 --> 00:19:56,387
+When you look at the families that hold the keys to it, the walls of these corporate kingdoms aren't as impenetrable as we thought.
+
+310
+00:19:56,947 --> 00:20:03,187
+The waters aren't just muddy. They are a complex, turbulent storm of personal drama and international stakes.
+
+311
+00:20:03,467 --> 00:20:03,967
+Well said.
+
+312
+00:20:03,967 --> 00:20:06,387
+Thank you for taking this deep dive with us today.
