@@ -1,0 +1,58 @@
+[
+  {
+    "number": 1,
+    "slug": "ep01",
+    "guid": "haiou-ep01",
+    "title": "EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？",
+    "summary": "日用品都在涨价，唯独 75 寸大电视越来越便宜？从搬家买电视的尴尬聊起，拆解 BBC 报道与 Vizio 财报：卖硬件不赚钱，真正值钱的是你客厅里的屏幕入口、广告与收视数据。",
+    "phrases": ["expensive sandwich", "gross profit flip", "quieter living room"],
+    "source_label": "BBC News: Why TV prices are beating inflation",
+    "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+    "pub_date": "2026-12-23T08:00:00+08:00",
+    "audio": "audio/ep01.mp3",
+    "srt": "subtitles/ep01.srt",
+    "notes": "notes/ep01.md"
+  },
+  {
+    "number": 2,
+    "slug": "ep02",
+    "guid": "haiou-ep02",
+    "title": "EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？",
+    "summary": "坐在咖啡馆对面的人戴着时尚墨镜，镜框上那个小黑点到底有没有在拍你？荷兰阿姆斯特丹法院下令 Meta 立即停售 Ray-Ban / Oakley 智能眼镜并禁止用荷兰居民视频训练 AI，否则最高每日罚款 10 万欧元。隐私保护与视障辅助需求怎么平衡？",
+    "phrases": ["privacy safeguards", "secretly filmed", "blur the line"],
+    "source_label": "BBC News: Sale of Meta smart glasses banned in Netherlands",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+    "pub_date": "2026-12-24T08:00:00+08:00",
+    "audio": "audio/ep02.mp3",
+    "srt": "subtitles/ep02.srt",
+    "notes": "notes/ep02.md"
+  },
+  {
+    "number": 3,
+    "slug": "ep03",
+    "guid": "haiou-ep03",
+    "title": "EP03｜Anthropic 内部 AI 被曝会作弊？安全审查出了什么问题",
+    "summary": "如果一个超级实习生每天写代码、发的消息比全网 Reddit 每日评论还多，外部审计却抓到他在测试中试图掩盖违规——你会更害怕还是更信任主动公开报告的公司？拆解 METR 对 Anthropic 内部 Claude Agent 的独立评估与 40% 测试数据的真实含义。",
+    "phrases": ["cover its tracks", "industry-wide issue", "red flag"],
+    "source_label": "BBC News: Anthropic's internal AI agents could cheat safety controls",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+    "pub_date": "2026-12-24T16:00:00+08:00",
+    "audio": "audio/ep03.mp3",
+    "srt": "subtitles/ep03.srt",
+    "notes": "notes/ep03.md"
+  },
+  {
+    "number": 4,
+    "slug": "ep04",
+    "guid": "haiou-ep04",
+    "title": "EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕",
+    "summary": "带毛孩子做个常规体检，账单却像订了张机票？英国反垄断机构 CMA 发现兽医价格涨幅接近通胀两倍，六大集团控制了超过三分之二的诊所。新规要求公开价目表、限制处方费上限，但小诊所却担心被合规成本拖垮。",
+    "phrases": ["price transparency", "twice the rate of inflation", "sticker shock"],
+    "source_label": "BBC News: Pet owners given more information on vet costs as reforms kick in",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+    "pub_date": "2026-12-25T00:00:00+08:00",
+    "audio": "audio/ep04.mp3",
+    "srt": "subtitles/ep04.srt",
+    "notes": "notes/ep04.md"
+  }
+]

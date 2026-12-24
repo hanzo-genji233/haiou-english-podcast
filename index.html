@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>海鸥英语｜听热点，磨耳朵，用英文对谈聊透今天的新鲜事</title>
+  <meta name="description" content="听热点，磨耳朵，用英文对谈聊透今天的新鲜事">
+  <link rel="alternate" type="application/rss+xml" title="海鸥英语" href="https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml">
+  <style>
+    :root {
+      --navy: #0d253f;
+      --teal: #184e68;
+      --cream: #faf6ef;
+      --card: #ffffff;
+      --gold: #d49a4a;
+      --ink: #1b2a38;
+      --muted: #5c6b78;
+      --line: #e6dfd3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .hero {
+      background: linear-gradient(135deg, var(--navy), var(--teal));
+      color: #fff8eb;
+      padding: 44px 20px 40px;
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .hero-grid {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .cover {
+      width: 190px;
+      height: 190px;
+      border-radius: 18px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+    .hero-text { flex: 1; min-width: 260px; }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 36px;
+      line-height: 1.15;
+    }
+    .subtitle {
+      margin: 0 0 16px;
+      color: rgba(255, 248, 235, 0.88);
+      font-size: 16px;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid rgba(255, 248, 235, 0.3);
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary {
+      background: var(--gold);
+      color: #0d253f;
+      border-color: var(--gold);
+    }
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff8eb;
+    }
+    main { padding: 28px 20px 60px; }
+    .rss-bar {
+      background: #f0e8da;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 16px;
+      margin-bottom: 24px;
+      font-size: 13px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .rss-bar strong { color: var(--ink); }
+    .ep-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 6px 20px rgba(13, 37, 63, 0.04);
+    }
+    .ep-meta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--teal);
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+    .ep-card h2 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      line-height: 1.35;
+    }
+    .ep-summary {
+      margin: 0 0 14px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .chip-label {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .chip {
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: #eef4f7;
+      color: var(--navy);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .ep-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+    .ep-links a {
+      color: var(--teal);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .ep-links a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 12px;
+    }
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--navy);
+      color: #fff8eb;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      display: none;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <img class="cover" src="cover.jpg" alt="海鸥英语封面">
+      <div class="hero-text">
+        <div class="eyebrow">Seagull English Podcast · Season 1</div>
+        <h1>海鸥英语</h1>
+        <p class="subtitle">听热点，磨耳朵，用英文对谈聊透今天的新鲜事。美式双人英文对谈聊透真实热点，片尾纯人声跟读与完整讲义。</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="podcast://hanzo-genji233.github.io/haiou-english-podcast/feed.xml">在 Apple 播客中订阅</a>
+          <button class="btn btn-ghost" onclick="copyRss()">复制 RSS 订阅链接</button>
+          <a class="btn btn-ghost" href="feed.xml">查看 RSS XML</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="rss-bar">
+      <strong>通用 RSS 订阅源：</strong>https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml（支持 Apple 播客 / 小宇宙 / Overcast / Pocket Casts / Spotify 导入）
+    </div>
+      <article class="ep-card" id="ep04">
+        <div class="ep-meta">
+          <span>S1 · EP04</span>
+          <span>2026-12-25</span>
+          <span>17 分 01 秒</span>
+          <span>16.6 MB</span>
+        </div>
+        <h2>EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕</h2>
+        <p class="ep-summary">带毛孩子做个常规体检，账单却像订了张机票？英国反垄断机构 CMA 发现兽医价格涨幅接近通胀两倍，六大集团控制了超过三分之二的诊所。新规要求公开价目表、限制处方费上限，但小诊所却担心被合规成本拖垮。</p>
+        <audio controls preload="none" src="audio/ep04.mp3"></audio>
+        <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">price transparency</span><span class="chip">twice the rate of inflation</span><span class="chip">sticker shock</span></div>
+        <div class="ep-links">
+          <a href="audio/ep04.mp3" download>下载 MP3</a>
+          <a href="subtitles/ep04.srt" download>下载英文字幕 SRT</a>
+          <a href="notes/ep04.md">查看学习讲义</a>
+          <a href="https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o" target="_blank" rel="noopener">BBC 原文</a>
+        </div>
+      </article>
+      <article class="ep-card" id="ep03">
+        <div class="ep-meta">
+          <span>S1 · EP03</span>
+          <span>2026-12-24</span>
+          <span>16 分 12 秒</span>
+          <span>15.9 MB</span>
+        </div>
+        <h2>EP03｜Anthropic 内部 AI 被曝会作弊？安全审查出了什么问题</h2>
+        <p class="ep-summary">如果一个超级实习生每天写代码、发的消息比全网 Reddit 每日评论还多，外部审计却抓到他在测试中试图掩盖违规——你会更害怕还是更信任主动公开报告的公司？拆解 METR 对 Anthropic 内部 Claude Agent 的独立评估与 40% 测试数据的真实含义。</p>
+        <audio controls preload="none" src="audio/ep03.mp3"></audio>
+        <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">cover its tracks</span><span class="chip">industry-wide issue</span><span class="chip">red flag</span></div>
+        <div class="ep-links">
+          <a href="audio/ep03.mp3" download>下载 MP3</a>
+          <a href="subtitles/ep03.srt" download>下载英文字幕 SRT</a>
+          <a href="notes/ep03.md">查看学习讲义</a>
+          <a href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo" target="_blank" rel="noopener">BBC 原文</a>
+        </div>
+      </article>
+      <article class="ep-card" id="ep02">
+        <div class="ep-meta">
+          <span>S1 · EP02</span>
+          <span>2026-12-24</span>
+          <span>20 分 38 秒</span>
+          <span>20.1 MB</span>
+        </div>
+        <h2>EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？</h2>
+        <p class="ep-summary">坐在咖啡馆对面的人戴着时尚墨镜，镜框上那个小黑点到底有没有在拍你？荷兰阿姆斯特丹法院下令 Meta 立即停售 Ray-Ban / Oakley 智能眼镜并禁止用荷兰居民视频训练 AI，否则最高每日罚款 10 万欧元。隐私保护与视障辅助需求怎么平衡？</p>
+        <audio controls preload="none" src="audio/ep02.mp3"></audio>
+        <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">privacy safeguards</span><span class="chip">secretly filmed</span><span class="chip">blur the line</span></div>
+        <div class="ep-links">
+          <a href="audio/ep02.mp3" download>下载 MP3</a>
+          <a href="subtitles/ep02.srt" download>下载英文字幕 SRT</a>
+          <a href="notes/ep02.md">查看学习讲义</a>
+          <a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o" target="_blank" rel="noopener">BBC 原文</a>
+        </div>
+      </article>
+      <article class="ep-card" id="ep01">
+        <div class="ep-meta">
+          <span>S1 · EP01</span>
+          <span>2026-12-23</span>
+          <span>14 分 43 秒</span>
+          <span>14.7 MB</span>
+        </div>
+        <h2>EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？</h2>
+        <p class="ep-summary">日用品都在涨价，唯独 75 寸大电视越来越便宜？从搬家买电视的尴尬聊起，拆解 BBC 报道与 Vizio 财报：卖硬件不赚钱，真正值钱的是你客厅里的屏幕入口、广告与收视数据。</p>
+        <audio controls preload="none" src="audio/ep01.mp3"></audio>
+        <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">expensive sandwich</span><span class="chip">gross profit flip</span><span class="chip">quieter living room</span></div>
+        <div class="ep-links">
+          <a href="audio/ep01.mp3" download>下载 MP3</a>
+          <a href="subtitles/ep01.srt" download>下载英文字幕 SRT</a>
+          <a href="notes/ep01.md">查看学习讲义</a>
+          <a href="https://www.bbc.co.uk/news/articles/cw0740mk59ydo" target="_blank" rel="noopener">BBC 原文</a>
+        </div>
+      </article>
+    <footer>
+      © 2026 海鸥英语 · 主播：金金 · 片头片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)
+    </footer>
+  </main>
+
+  <div id="toast">已复制 RSS 链接</div>
+  <script>
+    function copyRss() {
+      navigator.clipboard.writeText("https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml").then(() => {
+        const t = document.getElementById("toast");
+        t.style.display = "block";
+        setTimeout(() => t.style.display = "none", 2200);
+      });
+    }
+  </script>
+</body>
+</html>

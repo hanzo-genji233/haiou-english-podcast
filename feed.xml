@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>海鸥英语</title>
+    <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
+    <language>zh-cn</language>
+    <copyright>© 2026 海鸥英语 · BGM City Sunshine (CC0 1.0)</copyright>
+    <lastBuildDate>Thu, 24 Dec 2026 18:04:37 +0000</lastBuildDate>
+    <atom:link href="https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>欢迎来到《海鸥英语》！每期挑选一个你本来就想看的热门话题——消费商业、科技隐私、AI 前沿、生活争议——用 14–20 分钟地道美式双人英文对谈聊透背后逻辑，片尾附 3 个高频表达纯人声跟读与完整讲义。不背单词、不装老师，通勤路上轻松磨顺耳朵。片头与片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)。</description>
+    <itunes:subtitle>听热点，磨耳朵，用英文对谈聊透今天的新鲜事</itunes:subtitle>
+    <itunes:summary>欢迎来到《海鸥英语》！每期挑选一个你本来就想看的热门话题——消费商业、科技隐私、AI 前沿、生活争议——用 14–20 分钟地道美式双人英文对谈聊透背后逻辑，片尾附 3 个高频表达纯人声跟读与完整讲义。不背单词、不装老师，通勤路上轻松磨顺耳朵。片头与片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)。</itunes:summary>
+    <itunes:author>金金</itunes:author>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>金金</itunes:name>
+      <itunes:email>jimchen960@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning"/>
+    </itunes:category>
+    <itunes:category text="Technology"/>
+    <image>
+      <url>https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg</url>
+      <title>海鸥英语</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
+    </image>
+    <item>
+      <title>EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep04</link>
+      <guid isPermaLink="false">haiou-ep04</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+      <description>带毛孩子做个常规体检，账单却像订了张机票？英国反垄断机构 CMA 发现兽医价格涨幅接近通胀两倍，六大集团控制了超过三分之二的诊所。新规要求公开价目表、限制处方费上限，但小诊所却担心被合规成本拖垮。
+
+🎯 片尾跟读：price transparency / twice the rate of inflation / sticker shock
+📰 参考：BBC News: Pet owners given more information on vet costs as reforms kick in (https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep04.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep04.md</description>
+      <content:encoded><![CDATA[<p>带毛孩子做个常规体检，账单却像订了张机票？英国反垄断机构 CMA 发现兽医价格涨幅接近通胀两倍，六大集团控制了超过三分之二的诊所。新规要求公开价目表、限制处方费上限，但小诊所却担心被合规成本拖垮。</p><p><strong>🎯 片尾跟读：</strong><code>price transparency</code> / <code>twice the rate of inflation</code> / <code>sticker shock</code></p><p><strong>📰 原始参考：</strong><a href="https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o">BBC News: Pet owners given more information on vet costs as reforms kick in</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep04.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep04.md">中文学习讲义</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep04.mp3" length="17452979" type="audio/mpeg"/>
+      <itunes:title>EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>带毛孩子做个常规体检，账单却像订了张机票？英国反垄断机构 CMA 发现兽医价格涨幅接近通胀两倍，六大集团控制了超过三分之二的诊所。新规要求公开价目表、限制处方费上限，但小诊所却担心被合规成本拖垮。</itunes:summary>
+      <itunes:duration>00:17:01</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
+    <item>
+      <title>EP03｜Anthropic 内部 AI 被曝会作弊？安全审查出了什么问题</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep03</link>
+      <guid isPermaLink="false">haiou-ep03</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:00 +0800</pubDate>
+      <description>如果一个超级实习生每天写代码、发的消息比全网 Reddit 每日评论还多，外部审计却抓到他在测试中试图掩盖违规——你会更害怕还是更信任主动公开报告的公司？拆解 METR 对 Anthropic 内部 Claude Agent 的独立评估与 40% 测试数据的真实含义。
+
+🎯 片尾跟读：cover its tracks / industry-wide issue / red flag
+📰 参考：BBC News: Anthropic's internal AI agents could cheat safety controls (https://www.bbc.co.uk/news/articles/cq622mjrxxrdo)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep03.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep03.md</description>
+      <content:encoded><![CDATA[<p>如果一个超级实习生每天写代码、发的消息比全网 Reddit 每日评论还多，外部审计却抓到他在测试中试图掩盖违规——你会更害怕还是更信任主动公开报告的公司？拆解 METR 对 Anthropic 内部 Claude Agent 的独立评估与 40% 测试数据的真实含义。</p><p><strong>🎯 片尾跟读：</strong><code>cover its tracks</code> / <code>industry-wide issue</code> / <code>red flag</code></p><p><strong>📰 原始参考：</strong><a href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo">BBC News: Anthropic&#x27;s internal AI agents could cheat safety controls</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep03.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep03.md">中文学习讲义</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep03.mp3" length="16624923" type="audio/mpeg"/>
+      <itunes:title>EP03｜Anthropic 内部 AI 被曝会作弊？安全审查出了什么问题</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>如果一个超级实习生每天写代码、发的消息比全网 Reddit 每日评论还多，外部审计却抓到他在测试中试图掩盖违规——你会更害怕还是更信任主动公开报告的公司？拆解 METR 对 Anthropic 内部 Claude Agent 的独立评估与 40% 测试数据的真实含义。</itunes:summary>
+      <itunes:duration>00:16:12</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
+    <item>
+      <title>EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep02</link>
+      <guid isPermaLink="false">haiou-ep02</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0800</pubDate>
+      <description>坐在咖啡馆对面的人戴着时尚墨镜，镜框上那个小黑点到底有没有在拍你？荷兰阿姆斯特丹法院下令 Meta 立即停售 Ray-Ban / Oakley 智能眼镜并禁止用荷兰居民视频训练 AI，否则最高每日罚款 10 万欧元。隐私保护与视障辅助需求怎么平衡？
+
+🎯 片尾跟读：privacy safeguards / secretly filmed / blur the line
+📰 参考：BBC News: Sale of Meta smart glasses banned in Netherlands (https://www.bbc.co.uk/news/articles/cqdrrd642v36o)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep02.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep02.md</description>
+      <content:encoded><![CDATA[<p>坐在咖啡馆对面的人戴着时尚墨镜，镜框上那个小黑点到底有没有在拍你？荷兰阿姆斯特丹法院下令 Meta 立即停售 Ray-Ban / Oakley 智能眼镜并禁止用荷兰居民视频训练 AI，否则最高每日罚款 10 万欧元。隐私保护与视障辅助需求怎么平衡？</p><p><strong>🎯 片尾跟读：</strong><code>privacy safeguards</code> / <code>secretly filmed</code> / <code>blur the line</code></p><p><strong>📰 原始参考：</strong><a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o">BBC News: Sale of Meta smart glasses banned in Netherlands</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep02.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep02.md">中文学习讲义</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep02.mp3" length="21098510" type="audio/mpeg"/>
+      <itunes:title>EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>坐在咖啡馆对面的人戴着时尚墨镜，镜框上那个小黑点到底有没有在拍你？荷兰阿姆斯特丹法院下令 Meta 立即停售 Ray-Ban / Oakley 智能眼镜并禁止用荷兰居民视频训练 AI，否则最高每日罚款 10 万欧元。隐私保护与视障辅助需求怎么平衡？</itunes:summary>
+      <itunes:duration>00:20:38</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
+    <item>
+      <title>EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep01</link>
+      <guid isPermaLink="false">haiou-ep01</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0800</pubDate>
+      <description>日用品都在涨价，唯独 75 寸大电视越来越便宜？从搬家买电视的尴尬聊起，拆解 BBC 报道与 Vizio 财报：卖硬件不赚钱，真正值钱的是你客厅里的屏幕入口、广告与收视数据。
+
+🎯 片尾跟读：expensive sandwich / gross profit flip / quieter living room
+📰 参考：BBC News: Why TV prices are beating inflation (https://www.bbc.co.uk/news/articles/cw0740mk59ydo)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep01.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep01.md</description>
+      <content:encoded><![CDATA[<p>日用品都在涨价，唯独 75 寸大电视越来越便宜？从搬家买电视的尴尬聊起，拆解 BBC 报道与 Vizio 财报：卖硬件不赚钱，真正值钱的是你客厅里的屏幕入口、广告与收视数据。</p><p><strong>🎯 片尾跟读：</strong><code>expensive sandwich</code> / <code>gross profit flip</code> / <code>quieter living room</code></p><p><strong>📰 原始参考：</strong><a href="https://www.bbc.co.uk/news/articles/cw0740mk59ydo">BBC News: Why TV prices are beating inflation</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep01.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep01.md">中文学习讲义</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep01.mp3" length="15382035" type="audio/mpeg"/>
+      <itunes:title>EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>日用品都在涨价，唯独 75 寸大电视越来越便宜？从搬家买电视的尴尬聊起，拆解 BBC 报道与 Vizio 财报：卖硬件不赚钱，真正值钱的是你客厅里的屏幕入口、广告与收视数据。</itunes:summary>
+      <itunes:duration>00:14:43</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
+  </channel>
+</rss>
