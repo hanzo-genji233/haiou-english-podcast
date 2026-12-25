@@ -4,6 +4,8 @@ import datetime as dt
 import email.utils
 import html
 import json
+import re
+import shutil
 import subprocess
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -25,21 +27,48 @@ AUTHOR = "金金"
 OWNER_EMAIL = "jimchen960@gmail.com"
 
 
-def ffprobe_duration(path: Path) -> float:
-    out = subprocess.check_output(
-        [
-            "ffprobe",
-            "-v",
-            "error",
-            "-show_entries",
-            "format=duration",
-            "-of",
-            "default=nw=1:nk=1",
-            str(path),
-        ],
+def audio_duration(path: Path) -> float:
+    # 1. Zero-subprocess path (works on 226 Mac mini arm64 without ffprobe)
+    try:
+        from mutagen.mp3 import MP3
+
+        return float(MP3(str(path)).info.length)
+    except Exception:
+        pass
+
+    # 2. Fallback to ffprobe if available
+    ffprobe = shutil.which("ffprobe")
+    if ffprobe:
+        out = subprocess.check_output(
+            [
+                ffprobe,
+                "-v",
+                "error",
+                "-show_entries",
+                "format=duration",
+                "-of",
+                "default=nw=1:nk=1",
+                str(path),
+            ],
+            text=True,
+        ).strip()
+        return float(out)
+
+    # 3. Fallback to parsing ffmpeg stderr
+    ffmpeg = shutil.which("ffmpeg") or str(Path.home() / ".local" / "bin" / "ffmpeg")
+    proc = subprocess.run(
+        [ffmpeg, "-i", str(path)],
+        capture_output=True,
         text=True,
-    ).strip()
-    return float(out)
+    )
+    m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", proc.stderr or "")
+    if m:
+        h, mn, s = int(m.group(1)), int(m.group(2)), float(m.group(3))
+        return h * 3600 + mn * 60 + s
+    raise RuntimeError(f"Could not determine duration for {path}")
+
+
+ffprobe_duration = audio_duration
 
 
 def fmt_hms(sec: float) -> str:
@@ -150,6 +179,7 @@ def build_html(items: list[dict]) -> str:
         )
         date_short = ep["pub_date"][:10]
         mb = ep["bytes"] / (1024 * 1024)
+        source_link_label = html.escape(ep.get("source_label") or "原文参考")
         cards.append(
             f"""      <article class="ep-card" id="{ep['slug']}">
         <div class="ep-meta">
@@ -166,7 +196,7 @@ def build_html(items: list[dict]) -> str:
           <a href="{ep['audio']}" download>下载 MP3</a>
           <a href="{ep['srt']}" download>下载英文字幕 SRT</a>
           <a href="{ep['notes']}">查看学习讲义</a>
-          <a href="{html.escape(ep['source_url'])}" target="_blank" rel="noopener">BBC 原文</a>
+          <a href="{html.escape(ep['source_url'])}" target="_blank" rel="noopener">{source_link_label}</a>
         </div>
       </article>"""
         )
@@ -411,7 +441,7 @@ def main() -> None:
     enriched = []
     for ep in raw_eps:
         audio_path = ROOT / ep["audio"]
-        dur = ffprobe_duration(audio_path)
+        dur = audio_duration(audio_path)
         size = audio_path.stat().st_size
         enriched.append(
             {
