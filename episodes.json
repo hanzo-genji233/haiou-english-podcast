@@ -5,7 +5,11 @@
     "guid": "haiou-ep01",
     "title": "EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？",
     "summary": "日用品都在涨价，唯独 75 寸大电视越来越便宜？从搬家买电视的尴尬聊起，拆解 BBC 报道与 Vizio 财报：卖硬件不赚钱，真正值钱的是你客厅里的屏幕入口、广告与收视数据。",
-    "phrases": ["expensive sandwich", "gross profit flip", "quieter living room"],
+    "phrases": [
+      "expensive sandwich",
+      "gross profit flip",
+      "quieter living room"
+    ],
     "source_label": "BBC News: Why TV prices are beating inflation",
     "source_url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
     "pub_date": "2026-12-23T08:00:00+08:00",
@@ -19,7 +23,11 @@
     "guid": "haiou-ep02",
     "title": "EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？",
     "summary": "坐在咖啡馆对面的人戴着时尚墨镜，镜框上那个小黑点到底有没有在拍你？荷兰阿姆斯特丹法院下令 Meta 立即停售 Ray-Ban / Oakley 智能眼镜并禁止用荷兰居民视频训练 AI，否则最高每日罚款 10 万欧元。隐私保护与视障辅助需求怎么平衡？",
-    "phrases": ["privacy safeguards", "secretly filmed", "blur the line"],
+    "phrases": [
+      "privacy safeguards",
+      "secretly filmed",
+      "blur the line"
+    ],
     "source_label": "BBC News: Sale of Meta smart glasses banned in Netherlands",
     "source_url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
     "pub_date": "2026-12-24T08:00:00+08:00",
@@ -33,7 +41,11 @@
     "guid": "haiou-ep03",
     "title": "EP03｜Anthropic 内部 AI 被曝会作弊？安全审查出了什么问题",
     "summary": "如果一个超级实习生每天写代码、发的消息比全网 Reddit 每日评论还多，外部审计却抓到他在测试中试图掩盖违规——你会更害怕还是更信任主动公开报告的公司？拆解 METR 对 Anthropic 内部 Claude Agent 的独立评估与 40% 测试数据的真实含义。",
-    "phrases": ["cover its tracks", "industry-wide issue", "red flag"],
+    "phrases": [
+      "cover its tracks",
+      "industry-wide issue",
+      "red flag"
+    ],
     "source_label": "BBC News: Anthropic's internal AI agents could cheat safety controls",
     "source_url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
     "pub_date": "2026-12-24T16:00:00+08:00",
@@ -47,7 +59,11 @@
     "guid": "haiou-ep04",
     "title": "EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕",
     "summary": "带毛孩子做个常规体检，账单却像订了张机票？英国反垄断机构 CMA 发现兽医价格涨幅接近通胀两倍，六大集团控制了超过三分之二的诊所。新规要求公开价目表、限制处方费上限，但小诊所却担心被合规成本拖垮。",
-    "phrases": ["price transparency", "twice the rate of inflation", "sticker shock"],
+    "phrases": [
+      "price transparency",
+      "twice the rate of inflation",
+      "sticker shock"
+    ],
     "source_label": "BBC News: Pet owners given more information on vet costs as reforms kick in",
     "source_url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
     "pub_date": "2026-12-25T00:00:00+08:00",
@@ -61,12 +77,52 @@
     "guid": "haiou-ep05",
     "title": "EP05｜韩国 7 亿美元「世纪离婚案」落幕，财阀怎么分家产？",
     "summary": "比韩剧还离谱的真实商战：横跨 9 年、前总统女儿、1991 年秘密政治献金、7.06 亿美元（约 9440 亿韩元）天价分割。从 SK 集团如何从纺织厂变成 Nvidia 的 AI 芯片巨头 SK 海力士，聊透家族财阀股份在婚姻分割中的法律博弈。",
-    "phrases": ["marital assets", "corporate ownership", "legal saga"],
+    "phrases": [
+      "marital assets",
+      "corporate ownership",
+      "legal saga"
+    ],
     "source_label": "BBC News: South Korea's 'divorce of the century' closes as court confirms $700m settlement",
     "source_url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
     "pub_date": "2026-12-25T04:30:00+08:00",
     "audio": "audio/ep05.mp3",
     "srt": "subtitles/ep05.srt",
     "notes": "notes/ep05.md"
+  },
+  {
+    "number": 6,
+    "slug": "ep06",
+    "guid": "haiou-ep06",
+    "title": "EP06｜圣诞蔬菜只卖 1 便士，英国农民为什么反而气炸了？",
+    "summary": "超市圣诞蔬菜只卖 1 便士，听起来像是给消费者发福利，为什么英国本地农民却气炸了？拆解 BBC 报道里 Morrisons、Aldi、Lidl 与农场主 Russel Abbott、Riverford 及英国零售商协会的正面交锋：当超市自掏腰包用 1p 蔬菜引流，小农场和消费者对食物真实价值的认知正在发生什么变化？",
+    "phrases": [
+      "pull out all the stops",
+      "at the expense of",
+      "break the bank"
+    ],
+    "source_label": "BBC News: Festive 1p supermarket veg sale causes farmer fury",
+    "source_url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+    "pub_date": "2026-12-25T11:30:00+08:00",
+    "audio": "audio/ep06.mp3",
+    "srt": "subtitles/ep06.srt",
+    "notes": "notes/ep06.md"
+  },
+  {
+    "number": 7,
+    "slug": "ep07",
+    "guid": "haiou-ep07",
+    "title": "EP07｜美国半年 260 万通电话由 AI 代打：社恐救星，还是法律新坑？",
+    "summary": "再也不用听半小时客服等待音乐？美国短短半年已有超 260 万通电话由 AI 替人类拨打。从 BBC 记者派 AI 助手 Lucy 打烤肉店丝滑过关、打宽带客服却被当场挂断的实测，到富国银行「AI 发起指令一律视同本人授权」的新条款与医疗机构 20% B2B 来电被机器人占线，聊透 AI 代打电话的便利与法律风险边界。",
+    "phrases": [
+      "on our behalf",
+      "back-and-forth",
+      "clog up the lines"
+    ],
+    "source_label": "BBC News: I asked an AI bot to make my phone calls. Here's what happened",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+    "pub_date": "2026-12-25T11:35:00+08:00",
+    "audio": "audio/ep07.mp3",
+    "srt": "subtitles/ep07.srt",
+    "notes": "notes/ep07.md"
   }
 ]

@@ -1,0 +1,1107 @@
+1
+00:00:01,400 --> 00:00:10,297
+欢迎来到海鸥英语，把你本来就想看的热点，换成英文对谈再听一遍。话不多说，直接开聊。
+
+2
+00:00:10,947 --> 00:00:17,047
+So imagine this, you are walking into a grocery store right before like a massive holiday meal
+
+3
+00:00:17,047 --> 00:00:18,647
+Oh yeah, the worst time to go
+
+4
+00:00:18,647 --> 00:00:27,087
+Right, the aisles are just completely packed, your shopping list feels like it is a mile long and you're just mentally bracing your wallet for the impact
+
+5
+00:00:27,087 --> 00:00:29,247
+I mean, we have all been there, it's stressful
+
+6
+00:00:29,247 --> 00:00:37,507
+Exactly, so you turn the corner and you're heading for the produce section, fully expecting to pay top dollar for, you know, all those essential vegetables
+
+7
+00:00:37,507 --> 00:00:40,407
+Because everything is so expensive right now
+
+8
+00:00:40,407 --> 00:00:53,087
+It really is. But then you see it. Sitting right there in this massive display bin is an entire bag of fresh, festive vegetables. We're talking carrots, potatoes, parsnips.
+
+9
+00:00:53,307 --> 00:00:53,587
+Okay.
+
+10
+00:00:53,907 --> 00:00:57,127
+And the price tag hanging above it. One single penny.
+
+11
+00:00:57,487 --> 00:01:00,007
+Wait, like literally one cent?
+
+12
+00:01:00,227 --> 00:01:01,547
+One penny.
+
+13
+00:01:01,947 --> 00:01:03,047
+That sounds like a typo.
+
+14
+00:01:03,207 --> 00:01:08,087
+Like someone messed up the database or there's a complete glitch in the store's pricing system.
+
+15
+00:01:08,087 --> 00:01:10,187
+It sounds completely impossible, right?
+
+16
+00:01:10,187 --> 00:01:13,487
+I mean, think about the physical reality of that for a second.
+
+17
+00:01:13,867 --> 00:01:18,527
+A single penny is literally cheaper than the plastic bag you put the vegetables in.
+
+18
+00:01:18,767 --> 00:01:19,927
+Oh, wow. Yeah, you're right.
+
+19
+00:01:20,107 --> 00:01:24,147
+It actually costs the government more to manufacture a small metal coin
+
+20
+00:01:24,147 --> 00:01:27,287
+than what you are being asked to pay for food that someone, you know,
+
+21
+00:01:27,727 --> 00:01:32,507
+grew in the dirt, watered, harvested, washed, packaged, and shipped.
+
+22
+00:01:32,847 --> 00:01:34,387
+Which is wild when you lay it out like that.
+
+23
+00:01:34,507 --> 00:01:37,867
+Right. We drop pennies on the sidewalk and do not even bother to pick them up.
+
+24
+00:01:37,867 --> 00:01:41,887
+Yet here, that same exact coin buys a whole bag of food.
+
+25
+00:01:42,187 --> 00:01:43,467
+It is a really striking image.
+
+26
+00:01:43,907 --> 00:01:51,427
+And it really challenges our fundamental understanding of commerce, supply chains, and just the value we assign to what we consume.
+
+27
+00:01:52,027 --> 00:01:56,807
+Well, here is where the story shifts from just, you know, a thought experiment to reality.
+
+28
+00:01:57,007 --> 00:02:01,047
+Because this is not some hypothetical scenario, and it is definitely not a glitch.
+
+29
+00:02:01,047 --> 00:02:07,447
+Right now, over in the UK, major supermarkets, and we are talking about massive nationwide chains.
+
+30
+00:02:07,447 --> 00:02:12,327
+like Morrisons, Aldi, and Lidl, they are running exactly this promotion.
+
+31
+00:02:12,867 --> 00:02:14,487
+The one-penny festive vegetable deals.
+
+32
+00:02:14,687 --> 00:02:15,107
+Exactly.
+
+33
+00:02:15,827 --> 00:02:18,267
+And even the chains that are not dropping the price to a single penny,
+
+34
+00:02:18,487 --> 00:02:20,207
+they're selling bags for just eight pence.
+
+35
+00:02:20,507 --> 00:02:22,187
+Which is still remarkably inexpensive.
+
+36
+00:02:22,807 --> 00:02:24,807
+I mean, when you consider the broader economic climate,
+
+37
+00:02:25,127 --> 00:02:28,127
+it is virtually free food for the consumer, right?
+
+38
+00:02:28,127 --> 00:02:32,527
+At a time when household expenses are basically peaking for the year.
+
+39
+00:02:33,027 --> 00:02:34,487
+Yeah, you would think everyone would be thrilled
+
+40
+00:02:34,487 --> 00:02:36,367
+to see that kind of relief at the checkout counter.
+
+41
+00:02:37,247 --> 00:02:38,087
+But they aren't.
+
+42
+00:02:38,147 --> 00:02:39,127
+No, they really aren't.
+
+43
+00:02:39,187 --> 00:02:42,487
+In fact, local British farmers are absolutely furious about the situation.
+
+44
+00:02:43,427 --> 00:02:47,247
+So our mission for today's deep dive is to unpack this exact phenomenon.
+
+45
+00:02:47,907 --> 00:02:53,007
+We are going to look at why these unbelievable holiday deals have agricultural workers so angry.
+
+46
+00:02:53,007 --> 00:02:57,707
+And we're going to explore the hidden tensions behind the price tag on our food.
+
+47
+00:02:58,607 --> 00:03:01,147
+I think to really grasp the farmer's frustration,
+
+48
+00:03:01,147 --> 00:03:09,687
+we first need to break down the mechanics of how a one-penny bag of vegetables is even, you know, economically possible for a retail business.
+
+49
+00:03:10,067 --> 00:03:12,227
+Yeah, because businesses exist to make a profit.
+
+50
+00:03:12,607 --> 00:03:17,267
+Exactly. And selling a heavy bag of carrots for a penny is a guaranteed financial loss.
+
+51
+00:03:17,967 --> 00:03:22,807
+My first thought when reading the sources was that corporate math sometimes just feels like magic.
+
+52
+00:03:23,127 --> 00:03:27,687
+Like, how do supermarkets manage to practically give away food without going completely bankrupt?
+
+53
+00:03:28,607 --> 00:03:32,567
+Well, the mechanism driving this is a retail strategy known as a loss leader.
+
+54
+00:03:32,887 --> 00:03:33,687
+A loss leader.
+
+55
+00:03:34,007 --> 00:03:34,387
+Okay.
+
+56
+00:03:34,987 --> 00:03:41,507
+It is an approach where a store intentionally sells a specific product at a significant financial loss.
+
+57
+00:03:42,407 --> 00:03:45,747
+They know full well they are losing money on that specific bag of potatoes.
+
+58
+00:03:46,087 --> 00:03:47,427
+But they do it anyway.
+
+59
+00:03:47,427 --> 00:03:47,767
+Yeah.
+
+60
+00:03:48,547 --> 00:03:50,787
+Because the strategy relies on human behavior.
+
+61
+00:03:51,607 --> 00:03:53,687
+That incredibly low price acts as a magnet.
+
+62
+00:03:53,687 --> 00:03:58,687
+It leads you, the shopper, into their store instead of, say, a competitor's store down the street.
+
+63
+00:03:59,407 --> 00:04:02,887
+Oh, that makes perfect sense when you look at the whole shopping cart.
+
+64
+00:04:03,287 --> 00:04:03,707
+Exactly.
+
+65
+00:04:03,867 --> 00:04:13,707
+Like, I come in to get the one penny carrots, but while I'm wandering the aisles, I grab a large turkey, a couple of bottles of wine, maybe a box of mince pies, and some expensive cheese.
+
+66
+00:04:14,127 --> 00:04:18,007
+Yep, and suddenly the store has made its money back on the wine and the turkey.
+
+67
+00:04:18,367 --> 00:04:20,667
+And the loss on the carrots is entirely covered.
+
+68
+00:04:20,987 --> 00:04:22,087
+That is the exact formula.
+
+69
+00:04:22,607 --> 00:04:27,507
+They sacrifice the profit margin on the vegetables to secure your overall holiday shopping basket.
+
+70
+00:04:28,107 --> 00:04:28,187
+Right.
+
+71
+00:04:28,767 --> 00:04:33,447
+But what is crucial to understand from our research is how the supermarkets are defending this practice.
+
+72
+00:04:33,867 --> 00:04:35,467
+Because they know it looks bad to the farmers.
+
+73
+00:04:35,867 --> 00:04:37,527
+Yeah, they are fully aware of the optics.
+
+74
+00:04:37,927 --> 00:04:41,887
+They know people might assume they are forcing the farmers to absorb this massive discount.
+
+75
+00:04:41,887 --> 00:04:46,607
+I was actually looking at the public relations statements from Lidl, Aldi, and Morrisons,
+
+76
+00:04:46,707 --> 00:04:50,787
+and they are essentially building a united corporate front here.
+
+77
+00:04:51,127 --> 00:04:51,587
+They really are.
+
+78
+00:04:51,587 --> 00:04:55,447
+They all use slightly different wording, but they are making the exact same claim.
+
+79
+00:04:55,567 --> 00:04:58,067
+They insist they are not shortchanging their contracted growers.
+
+80
+00:04:58,447 --> 00:05:02,087
+They're basically saying, you know, we are taking the financial hit ourselves.
+
+81
+00:05:02,867 --> 00:05:06,787
+Let's examine the specifics of those claims because the phrasing is very deliberate.
+
+82
+00:05:07,167 --> 00:05:08,207
+OK, let's hear it.
+
+83
+00:05:08,807 --> 00:05:15,407
+So Lidl GB released a statement asserting that savings for customers should never come at the expense of the farmer.
+
+84
+00:05:15,887 --> 00:05:18,367
+At the expense of the farmer, meaning they don't lose out.
+
+85
+00:05:18,367 --> 00:05:23,467
+Right. By that, they mean the promotional discount has zero cost impact on their suppliers.
+
+86
+00:05:24,127 --> 00:05:28,147
+The farmer gets paid their contracted rate, whether the carrot sells for a pound or a penny.
+
+87
+00:05:28,667 --> 00:05:31,987
+Well, Aldi and Morrisons released nearly identical assurances.
+
+88
+00:05:32,567 --> 00:05:37,807
+Aldi guaranteed that British growers received the exact same cost price for their produce, regardless of the retail tag.
+
+89
+00:05:37,987 --> 00:05:38,747
+Which is a big promise.
+
+90
+00:05:38,967 --> 00:05:44,427
+Yeah. And they also pointed out they have committed five billion pounds to British farming through long-term contracts.
+
+91
+00:05:44,567 --> 00:05:45,407
+Wow. Five billion.
+
+92
+00:05:45,407 --> 00:05:54,587
+Yeah. And Morrisons called themselves British Farming's biggest direct supermarket customer and stated they are investing their own money to cover the full cost of the discounts.
+
+93
+00:05:55,007 --> 00:05:59,027
+Lidl also introduced a sustainability argument into their defense, which I found interesting.
+
+94
+00:05:59,527 --> 00:06:00,827
+Oh, really? What did they say?
+
+95
+00:06:01,047 --> 00:06:09,627
+They stated that for this holiday season, they placed their largest ever festive produce order. But more importantly, they are taking more of the whole harvest.
+
+96
+00:06:10,147 --> 00:06:12,127
+The whole harvest. What does that mean exactly?
+
+97
+00:06:12,127 --> 00:06:17,707
+Well, in agriculture, vegetables do not grow uniformly, right? Some are small, some are strangely shaped.
+
+98
+00:06:18,167 --> 00:06:19,667
+Like those weird wonky carrots.
+
+99
+00:06:19,887 --> 00:06:31,147
+Exactly. By embracing these natural variations in size, Little argues they are championing natural produce and ensuring more British vegetables reach dinner plates instead of just being thrown away as food waste.
+
+100
+00:06:31,547 --> 00:06:37,047
+Okay, wait. If I am listening to this corporate defense, I have to pause and ask a very logical question here.
+
+101
+00:06:37,287 --> 00:06:37,667
+Go for it.
+
+102
+00:06:37,667 --> 00:06:47,627
+If the supermarkets are eating the cost out of their own massive corporate pockets and struggling families are getting virtually free food during the most expensive month of the year.
+
+103
+00:06:47,767 --> 00:06:47,987
+Right.
+
+104
+00:06:48,267 --> 00:06:51,247
+And the contract farmers are getting paid their normal negotiated rate.
+
+105
+00:06:51,367 --> 00:06:53,727
+This sounds like a total win-win-win scenario.
+
+106
+00:06:54,087 --> 00:06:55,147
+It does sound great on paper.
+
+107
+00:06:55,767 --> 00:06:56,647
+So where is the friction?
+
+108
+00:06:56,787 --> 00:06:59,167
+Why is anyone out in the countryside angry about this?
+
+109
+00:06:59,167 --> 00:07:08,067
+Like you said, on paper, within the closed, highly controlled loop of a massive supermarket supply chain, it does appear to be a flawless system where everyone benefits.
+
+110
+00:07:08,247 --> 00:07:09,207
+OK, but there's a catch.
+
+111
+00:07:09,427 --> 00:07:10,167
+There's always a catch.
+
+112
+00:07:10,567 --> 00:07:13,547
+The friction lies just outside of those automatic sliding doors.
+
+113
+00:07:14,427 --> 00:07:21,847
+To understand the anger, we really have to pivot away from the massive corporate chains and look at the reality of small, independent agriculture.
+
+114
+00:07:22,247 --> 00:07:23,007
+The local guys.
+
+115
+00:07:23,007 --> 00:07:29,547
+Yes. We need to look at the farmers who rely on direct-to-consumer sales rather than mega contracts with supermarkets.
+
+116
+00:07:30,027 --> 00:07:36,947
+Ah, so we are talking about the farmers who do not have a five billion pound corporate safety net catching them when prices drop.
+
+117
+00:07:37,127 --> 00:07:46,327
+Precisely. Consider the story of Russell Abbott, which was highlighted in our sources. He is an arable farmer from a village called Tattingstone in Suffolk.
+
+118
+00:07:47,087 --> 00:07:53,707
+And for those listening who might not know the geography, Suffolk is a very traditional rural farming county in the east of England.
+
+119
+00:07:54,187 --> 00:07:54,387
+Right.
+
+120
+00:07:54,747 --> 00:08:00,607
+And arable farming basically means he is specifically growing crops in fields rather than raising livestock.
+
+121
+00:08:00,767 --> 00:08:02,567
+It is a very traditional way of life.
+
+122
+00:08:02,887 --> 00:08:06,627
+And Russell's specific operation is as hands-on as it gets.
+
+123
+00:08:06,887 --> 00:08:07,967
+He grows the vegetables.
+
+124
+00:08:08,447 --> 00:08:10,387
+He hand cuts them himself in the winter cold.
+
+125
+00:08:10,627 --> 00:08:11,467
+Wow, hand cuts them.
+
+126
+00:08:11,587 --> 00:08:11,787
+Yeah.
+
+127
+00:08:11,927 --> 00:08:15,727
+And he sells them directly to the public from a trailer parked right there on his farm.
+
+128
+00:08:15,727 --> 00:08:23,327
+I love that. That is the ultimate farm-to-table model. You are literally buying the food a few feet away from where it grew in the soil.
+
+129
+00:08:24,167 --> 00:08:29,847
+Normally, during the Christmas season, Russell says his farm is so busy they haven't got time to breathe.
+
+130
+00:08:30,187 --> 00:08:34,487
+It is the crucial peak season that sustains their business for the rest of the year.
+
+131
+00:08:34,667 --> 00:08:36,407
+But I'm guessing this year was different.
+
+132
+00:08:36,767 --> 00:08:44,927
+Very different. Because of those one-penny supermarket deals happening just a short drive down the road, the situation changed dramatically.
+
+133
+00:08:45,607 --> 00:08:48,167
+He reported seeing a very limited amount of people coming down.
+
+134
+00:08:48,287 --> 00:08:48,867
+Oh, that's rough.
+
+135
+00:08:49,107 --> 00:08:51,747
+And the few who did show up were mostly just buying potatoes.
+
+136
+00:08:52,227 --> 00:08:55,007
+You cannot build a business on selling a few straight potatoes.
+
+137
+00:08:55,207 --> 00:08:56,087
+No, you really can't.
+
+138
+00:08:56,387 --> 00:09:00,107
+You know, I was thinking about how to visualize this economic squeeze for our listeners.
+
+139
+00:09:00,607 --> 00:09:07,427
+Imagine a giant global corporate coffee chain suddenly deciding to give away free lattes for an entire month.
+
+140
+00:09:07,967 --> 00:09:11,587
+They announced they are covering the cost themselves to spread holiday cheer.
+
+141
+00:09:12,107 --> 00:09:16,247
+Well, the independent family-owned cafe right next door is going to get completely ghosted.
+
+142
+00:09:16,747 --> 00:09:18,007
+Because everyone wants the free coffee.
+
+143
+00:09:18,227 --> 00:09:26,287
+Exactly. No matter how ethically sourced your coffee beans are or how much the local community loves your cafe, no small business can compete with the word free.
+
+144
+00:09:26,687 --> 00:09:29,527
+That analogy perfectly illustrates the mechanism at work here.
+
+145
+00:09:29,887 --> 00:09:37,287
+The small farm shops simply do not have the vast financial reserves required to use their core products as a loss leader.
+
+146
+00:09:37,687 --> 00:09:41,927
+Right. A supermarket can lose money on carrots because they sell thousands of other items.
+
+147
+00:09:41,927 --> 00:09:48,227
+Exactly. But if Russell Abbott sells his hand-cut vegetables for a penny, he loses his entire livelihood.
+
+148
+00:09:48,887 --> 00:09:53,367
+The sources actually quote Russell directly on this, and his words are incredibly heavy.
+
+149
+00:09:53,667 --> 00:09:54,227
+What did he say?
+
+150
+00:09:54,767 --> 00:09:59,167
+He said, it's the worst year I've ever known, bearing in mind we've been doing it since the 60s.
+
+151
+00:09:59,607 --> 00:10:00,747
+Since the 60s?
+
+152
+00:10:00,907 --> 00:10:02,267
+That really puts it in perspective.
+
+153
+00:10:02,607 --> 00:10:03,127
+Yeah, it does.
+
+154
+00:10:03,127 --> 00:10:08,887
+And he explicitly states that what these massive supermarkets are doing is destroying the small guy.
+
+155
+00:10:09,747 --> 00:10:14,067
+It is worth noting, though, that Russell also demonstrates a lot of empathy in his interview.
+
+156
+00:10:14,467 --> 00:10:14,887
+He does.
+
+157
+00:10:15,047 --> 00:10:17,267
+Yeah, he fully acknowledges the consumer side of the equation.
+
+158
+00:10:17,407 --> 00:10:22,727
+He understands why families who are struggling with the cost of living would be drawn to these incredible bargains.
+
+159
+00:10:23,027 --> 00:10:24,007
+Which is very fair of him.
+
+160
+00:10:24,767 --> 00:10:27,987
+But his ultimate warning is about the psychological impact on society.
+
+161
+00:10:28,687 --> 00:10:32,427
+He argues that pricing food this way is giving the wrong message to people.
+
+162
+00:10:32,427 --> 00:10:36,767
+He says people are starting to think vegetables are inherently cheap to produce.
+
+163
+00:10:37,367 --> 00:10:40,967
+Look, I have to be honest here and step into the shoes of the consumer for a moment.
+
+164
+00:10:41,167 --> 00:10:41,367
+Sure.
+
+165
+00:10:41,567 --> 00:10:53,367
+If I am a parent staring down a massive heating bill in the middle of December and I am stressed about buying gifts for my kids, I am probably not thinking about agricultural supply chain economics.
+
+166
+00:10:53,827 --> 00:10:55,407
+No, you're just trying to survive the month.
+
+167
+00:10:55,627 --> 00:10:55,887
+Right.
+
+168
+00:10:56,147 --> 00:10:59,567
+I care about putting a decent holiday dinner on the table without going into debt.
+
+169
+00:10:59,567 --> 00:11:05,047
+when times are tough, affordable food is a vital necessity, not just a nice bonus.
+
+170
+00:11:05,607 --> 00:11:10,687
+The pressure on household budgets is a verified, intense economic factor. I mean,
+
+171
+00:11:10,847 --> 00:11:16,987
+the cost of living crisis is actively reshaping how people make basic survival decisions.
+
+172
+00:11:17,407 --> 00:11:22,427
+Which is exactly why the British Retail Consortium, the BRC, makes a point that I think a lot of
+
+173
+00:11:22,427 --> 00:11:24,307
+listeners will resonate with. Yeah, what do they say?
+
+174
+00:11:24,307 --> 00:11:29,027
+Jim Bligh, who is the Director of Corporate Affairs at the BRC, stated that supermarkets
+
+175
+00:11:29,027 --> 00:11:33,047
+are doing everything they can to keep Christmas affordable for families under pressure.
+
+176
+00:11:33,767 --> 00:11:37,207
+Offering outstanding value is not an intentional threat to British farming.
+
+177
+00:11:37,387 --> 00:11:39,767
+It is a lifeline to British families.
+
+178
+00:11:40,467 --> 00:11:43,607
+That perspective aligns perfectly with the supermarket's defense, right?
+
+179
+00:11:43,667 --> 00:11:47,127
+That they are absorbing the losses for the greater good of the consumer.
+
+180
+00:11:47,607 --> 00:11:47,987
+Exactly.
+
+181
+00:11:48,527 --> 00:11:50,847
+And Bligh's final point is really compelling.
+
+182
+00:11:51,227 --> 00:11:55,507
+He basically says that at a time when household budgets are stretched to the breaking point,
+
+183
+00:11:55,507 --> 00:12:01,847
+giving families a fantastic holiday without causing them financial ruin is something we should be celebrating, not criticizing.
+
+184
+00:12:02,367 --> 00:12:04,947
+It's hard to argue with that when people are genuinely struggling.
+
+185
+00:12:05,227 --> 00:12:11,807
+Right. Like if a massive corporation wants to use its wealth to subsidize my family's dinner, why shouldn't I gladly accept that help?
+
+186
+00:12:12,467 --> 00:12:20,047
+The argument for immediate financial relief is incredibly powerful, and it prioritizes the immediate nutritional and economic needs of the population.
+
+187
+00:12:20,747 --> 00:12:21,107
+But.
+
+188
+00:12:21,107 --> 00:12:30,667
+But, yes. However, to understand the long-term sustainability of agriculture, we have to look at the hidden systemic damage these promotions cause over time.
+
+189
+00:12:31,407 --> 00:12:37,087
+We can turn to James Houghton, who runs the Pumpkin Patch Farm Shop in Scarisbrick, Lancashire.
+
+190
+00:12:37,587 --> 00:12:39,527
+Okay, so what does Houghton see happening on the ground?
+
+191
+00:12:39,967 --> 00:12:43,627
+He points out a psychological phenomenon known as the anchoring effect.
+
+192
+00:12:44,007 --> 00:12:44,687
+Anchoring effect.
+
+193
+00:12:45,207 --> 00:12:45,367
+Yeah.
+
+194
+00:12:45,527 --> 00:12:48,167
+When a shopper buys a bag of carrots for a penny in December,
+
+195
+00:12:48,667 --> 00:12:51,487
+that price becomes anchored in their mind as a reference point.
+
+196
+00:12:52,147 --> 00:12:55,287
+The problem, as Houghton calls it, is the knock-on effect.
+
+197
+00:12:56,327 --> 00:12:58,087
+Ah, I see where this is going.
+
+198
+00:12:58,507 --> 00:13:02,207
+Shoppers start expecting these bargain basement prices all year round.
+
+199
+00:13:02,327 --> 00:13:04,627
+That makes total sense from a behavioral standpoint.
+
+200
+00:13:04,627 --> 00:13:07,367
+If I paid a penny for parsnets at Christmas,
+
+201
+00:13:07,567 --> 00:13:10,627
+I am going to feel like I am being completely overcharged
+
+202
+00:13:10,627 --> 00:13:14,447
+when the local farmer asks for two pounds for the same vegetables in March.
+
+203
+00:13:14,447 --> 00:13:17,567
+It completely distorts my understanding of value.
+
+204
+00:13:18,447 --> 00:13:25,447
+And while retail prices are dropping to near zero in the consumer's mind, the actual physical cost to grow that food is skyrocketing.
+
+205
+00:13:26,367 --> 00:13:27,927
+Right. The real world costs.
+
+206
+00:13:28,467 --> 00:13:31,367
+Howan explains that farmers are being trapped in a terrible squeeze.
+
+207
+00:13:32,327 --> 00:13:33,947
+They face soaring input costs.
+
+208
+00:13:34,507 --> 00:13:37,807
+And in farming, input costs are everything required to produce a crop.
+
+209
+00:13:38,167 --> 00:13:39,347
+Like what specifically?
+
+210
+00:13:39,347 --> 00:13:42,347
+Well, the price of fertilizer for the soil has surged.
+
+211
+00:13:42,887 --> 00:13:45,387
+The cost of diesel fuel to run the tractors is high.
+
+212
+00:13:45,767 --> 00:13:47,547
+The cost of animal feed is climbing.
+
+213
+00:13:48,307 --> 00:13:52,647
+A farmer cannot negotiate with the price of diesel or the time it takes for a seed to grow.
+
+214
+00:13:52,847 --> 00:13:53,527
+They really can't.
+
+215
+00:13:53,827 --> 00:13:58,387
+A supermarket executive can change a digital price tag to one penny in a single second,
+
+216
+00:13:58,567 --> 00:14:03,167
+but a farmer still has to spend 70 days watering, tending, and harvesting that crop.
+
+217
+00:14:03,687 --> 00:14:08,027
+That is exactly the biological reality crashing into retail economics.
+
+218
+00:14:08,867 --> 00:14:13,787
+Houghton bluntly states that because of this squeeze between artificially low retail expectations
+
+219
+00:14:13,787 --> 00:14:18,767
+and high mechanical input costs, we've seen farmers just pack it in.
+
+220
+00:14:19,007 --> 00:14:20,507
+Pack it in, like just quit entirely?
+
+221
+00:14:20,847 --> 00:14:24,827
+Yes. There is a hard limit to how far an independent business can be squeezed
+
+222
+00:14:24,827 --> 00:14:26,667
+before they just abandon farming altogether.
+
+223
+00:14:27,187 --> 00:14:31,487
+And when local farmers quit, that creates a real threat to a country's domestic food security.
+
+224
+00:14:31,487 --> 00:14:36,427
+If the small guys vanish, the massive supermarkets are the only ones left in control of the food supply.
+
+225
+00:14:37,007 --> 00:14:39,867
+This psychological distortion is further echoed by Luke King.
+
+226
+00:14:40,507 --> 00:14:45,367
+He's the supply chain director at Riverford Organic Farmers, a Devon-based company that
+
+227
+00:14:45,367 --> 00:14:47,007
+delivers vegetable boxes nationwide.
+
+228
+00:14:47,507 --> 00:14:48,367
+What's his take on it?
+
+229
+00:14:49,267 --> 00:14:53,567
+King argues that these extreme supermarket offers warp the consumer's sense of what
+
+230
+00:14:53,567 --> 00:14:54,947
+fresh vegetables are actually worth.
+
+231
+00:14:55,227 --> 00:14:56,727
+Warping the sense of worth.
+
+232
+00:14:57,007 --> 00:14:58,087
+That's a strong way to put it.
+
+233
+00:14:58,327 --> 00:15:01,827
+It basically removes the consumer completely from the reality of nature and labor.
+
+234
+00:15:02,387 --> 00:15:05,367
+King actually advocates for a fundamental shift in how we price essentials.
+
+235
+00:15:06,007 --> 00:15:10,067
+He states that if we want a sustainable food system where farms of all sizes can thrive,
+
+236
+00:15:10,627 --> 00:15:14,387
+the price of fresh vegetables has to reflect the true cost of what it takes to grow them.
+
+237
+00:15:14,727 --> 00:15:15,247
+That makes sense.
+
+238
+00:15:15,747 --> 00:15:18,567
+Yeah, and he explicitly calls for an end to what he describes as the
+
+239
+00:15:18,567 --> 00:15:20,887
+supermarket's race to the bottom on price.
+
+240
+00:15:20,887 --> 00:15:24,727
+The National Farmers Union, the NFU, officially weighed in on this as well,
+
+241
+00:15:24,887 --> 00:15:27,307
+and they align with that exact perspective.
+
+242
+00:15:27,687 --> 00:15:28,187
+What do they say?
+
+243
+00:15:28,747 --> 00:15:33,227
+They warn that these cheap sales risk completely distorting the public's perception of what
+
+244
+00:15:33,227 --> 00:15:36,727
+food production actually requires in terms of labor and resources.
+
+245
+00:15:37,207 --> 00:15:39,367
+It creates a profound societal clash.
+
+246
+00:15:39,827 --> 00:15:44,287
+It really does. On one hand, you have the immediate, tangible financial relief for
+
+247
+00:15:44,287 --> 00:15:47,407
+families who just want to celebrate a holiday without financial anxiety.
+
+248
+00:15:47,507 --> 00:15:48,407
+Which is so important.
+
+249
+00:15:48,587 --> 00:15:53,487
+It is. But on the other hand, you have the long-term survival of local agriculture and
+
+250
+00:15:53,487 --> 00:15:57,447
+the dangerous disconnect between the public and the reality of food production.
+
+251
+00:15:57,767 --> 00:16:01,347
+It definitely makes you view a simple price tag in a completely different light.
+
+252
+00:16:01,627 --> 00:16:01,967
+Absolutely.
+
+253
+00:16:02,627 --> 00:16:06,307
+Before we wrap up, let's practice three short phrases from today's story.
+
+254
+00:16:06,607 --> 00:16:10,487
+We are going to state the phrase, briefly remind you of how it was used in our deep dive,
+
+255
+00:16:10,607 --> 00:16:14,607
+and then we'll say it slowly so you can practice saying get out loud wherever you were listening.
+
+256
+00:16:15,307 --> 00:16:18,527
+The first phrase was used by Jim Bligh from the British Retail Consortium.
+
+257
+00:16:18,967 --> 00:16:22,687
+He used this one describing how hard supermarkets are working to keep things affordable.
+
+258
+00:16:23,427 --> 00:16:25,847
+The phrase is, pull out all the stops.
+
+259
+00:16:26,267 --> 00:16:27,087
+Go ahead and try it.
+
+260
+00:16:27,607 --> 00:16:28,907
+Pull out all the stops.
+
+261
+00:16:29,307 --> 00:16:30,627
+Pull out all the stops.
+
+262
+00:16:30,627 --> 00:16:33,727
+The second phrase came from Lidl's official statement.
+
+263
+00:16:34,487 --> 00:16:39,247
+They used this to promise that their promotional discounts would not harm their agricultural suppliers.
+
+264
+00:16:39,747 --> 00:16:41,707
+The phrase is, at the expense of.
+
+265
+00:16:42,247 --> 00:16:42,947
+Give it a try.
+
+266
+00:16:43,607 --> 00:16:44,467
+At the expense of.
+
+267
+00:16:45,167 --> 00:16:45,447
+Awesome.
+
+268
+00:16:46,087 --> 00:16:53,047
+And the final phrase was also from Jim Bligh, describing the goal of giving families a great holiday without causing them severe financial trouble.
+
+269
+00:16:53,487 --> 00:16:55,427
+The phrase is, break the bank.
+
+270
+00:16:56,007 --> 00:16:57,607
+Your turn? Break the bank.
+
+271
+00:16:57,947 --> 00:16:58,687
+Break the bank.
+
+272
+00:16:59,167 --> 00:16:59,587
+Well done.
+
+273
+00:16:59,587 --> 00:17:06,147
+You know, if we connect all of this back to the broader picture, it raises an important question for you to mull over.
+
+274
+00:17:06,447 --> 00:17:06,927
+Oh, definitely.
+
+275
+00:17:07,487 --> 00:17:15,707
+When something as vital as the food we eat, the vegetables pulled from the earth, is priced at near zero, who is truly paying the hidden cost?
+
+276
+00:17:16,307 --> 00:17:26,207
+How do we, as a society, balance a fair price for the people who dedicate their entire lives to growing our food with the very real immediate need for affordable meals on our tables?
+
+277
+00:17:26,787 --> 00:17:28,707
+Thanks for listening. We'll catch you next time.

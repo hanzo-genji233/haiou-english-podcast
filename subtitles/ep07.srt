@@ -1,0 +1,1147 @@
+1
+00:00:01,400 --> 00:00:10,297
+欢迎来到海鸥英语，把你本来就想看的热点，换成英文对谈再听一遍。话不多说，直接开聊。
+
+2
+00:00:10,947 --> 00:00:18,467
+Picture this. You're staring at your phone. You have a customer service number pulled up on the screen, and you are just dreading hitting that green call button.
+
+3
+00:00:18,707 --> 00:00:20,167
+Oh, I know that feeling all too well.
+
+4
+00:00:20,407 --> 00:00:27,807
+Right. You know exactly what is going to happen. You finally get through, and then that repetitive, soul-crushing hold music starts playing.
+
+5
+00:00:28,107 --> 00:00:30,347
+And then the classic robot voice chimes in.
+
+6
+00:00:30,587 --> 00:00:35,167
+Exactly. We are experiencing a high volume of calls at the moment.
+
+7
+00:00:35,907 --> 00:00:43,227
+And then, you know, after waiting for 20 minutes, you have to repeat your account details, your address, and like the spelling of your last name to three different people.
+
+8
+00:00:43,747 --> 00:00:44,847
+It is a modern nightmare.
+
+9
+00:00:45,287 --> 00:00:45,507
+Truly.
+
+10
+00:00:45,627 --> 00:00:46,447
+It really is.
+
+11
+00:00:47,127 --> 00:00:49,107
+But what if you never had to make that call again?
+
+12
+00:00:49,487 --> 00:00:53,607
+Like, what if you could just type what you wanted and an AI did the calling for you?
+
+13
+00:00:54,107 --> 00:00:56,247
+Well, that is exactly what we are getting into today.
+
+14
+00:00:56,247 --> 00:00:56,647
+Yeah.
+
+15
+00:00:56,867 --> 00:01:03,927
+We are taking a deep dive into a December 2026 BBC technology report by their cyber correspondent, Joe Tidy.
+
+16
+00:01:03,927 --> 00:01:07,467
+And it shows this isn't some sci-fi fantasy anymore.
+
+17
+00:01:07,927 --> 00:01:10,627
+No, it's happening right now. Millions of times a month, actually.
+
+18
+00:01:11,027 --> 00:01:17,747
+And it is quietly breaking the entire customer service infrastructure of the business world, which is just wild to think about.
+
+19
+00:01:17,907 --> 00:01:20,907
+It really is causing a massive systemic shock.
+
+20
+00:01:21,007 --> 00:01:28,027
+I mean, we are moving from a world where humans suffered through that friction to one where machines are just doing it for us.
+
+21
+00:01:28,307 --> 00:01:28,527
+Right.
+
+22
+00:01:28,667 --> 00:01:32,627
+But the infrastructure wasn't built for, you know, infinite machine patients.
+
+23
+00:01:32,627 --> 00:01:39,607
+Yeah, I was looking at the data from the security company Pindrop, and the scale of this is just hard to wrap your head around.
+
+24
+00:01:39,907 --> 00:01:40,827
+The numbers are staggering.
+
+25
+00:01:41,107 --> 00:01:48,707
+They really are. They reported more than 2.6 million calls made by AI instead of humans in the U.S. alone, and that's just since July.
+
+26
+00:01:48,987 --> 00:01:49,227
+Wow.
+
+27
+00:01:49,547 --> 00:01:54,067
+And Meta's AI agent Muse, it was linked to over a thousand calls a month all by itself.
+
+28
+00:01:54,427 --> 00:01:56,367
+Just one agent doing all that work?
+
+29
+00:01:56,587 --> 00:02:01,647
+Yeah. But before we get into the chaos this is causing, I really want to understand the mechanics here.
+
+30
+00:02:01,647 --> 00:02:08,787
+How does a piece of software actually make a phone call on our behalf that is convincing enough to keep a human on the line?
+
+31
+00:02:09,187 --> 00:02:13,287
+So it requires a pretty delicate real-time loop of several advanced technologies.
+
+32
+00:02:13,587 --> 00:02:16,347
+And they all have to work together in milliseconds.
+
+33
+00:02:16,787 --> 00:02:17,727
+Okay, walk me through it.
+
+34
+00:02:17,987 --> 00:02:19,987
+First, the human user types out their instructions.
+
+35
+00:02:20,527 --> 00:02:23,887
+So say you type, call my bank and dispute this fee.
+
+36
+00:02:24,127 --> 00:02:25,047
+Right, simple enough.
+
+37
+00:02:25,247 --> 00:02:26,987
+The AI then connects to the phone network.
+
+38
+00:02:26,987 --> 00:02:36,487
+When the human on the other end speaks, the AI uses automatic speech recognition, or ASR, to instantly transcribe that spoken audio into text.
+
+39
+00:02:36,947 --> 00:02:41,587
+Okay, so it's turning the customer service rep's voice into a text document on the fly.
+
+40
+00:02:41,887 --> 00:02:48,747
+Exactly. Then it feeds that text into a large language model, which formulates a response based on your initial instructions.
+
+41
+00:02:49,007 --> 00:02:51,827
+Got it. So the language model decides what to say next.
+
+42
+00:02:51,827 --> 00:03:02,887
+Right. And then finally, it pushes that text through a voice synthesizer to generate human sounding speech, complete with natural pauses and inflections and sends it back over the phone line.
+
+43
+00:03:03,547 --> 00:03:11,267
+So it is essentially doing live translation from audio to text, processing the logic and then translating back to audio.
+
+44
+00:03:11,467 --> 00:03:11,787
+Yes.
+
+45
+00:03:12,087 --> 00:03:15,507
+And all while the person on the other end is just sitting there waiting for a reply.
+
+46
+00:03:15,767 --> 00:03:17,047
+That is the mechanism. Yeah.
+
+47
+00:03:17,647 --> 00:03:19,947
+And to see how this actually plays out in the real world,
+
+48
+00:03:20,627 --> 00:03:23,707
+Joe Tidy from the BBC ran two very different experiments.
+
+49
+00:03:24,027 --> 00:03:25,687
+Oh, this is the part with OsmO, right?
+
+50
+00:03:25,847 --> 00:03:26,007
+Yeah.
+
+51
+00:03:26,367 --> 00:03:27,847
+Using a tool called OsmO.
+
+52
+00:03:28,407 --> 00:03:30,747
+It's essentially a plugin powered by ChatGPT,
+
+53
+00:03:30,867 --> 00:03:32,987
+but it's heavily personified for the user.
+
+54
+00:03:33,767 --> 00:03:35,067
+They gave it a name, didn't they?
+
+55
+00:03:35,207 --> 00:03:35,567
+They did.
+
+56
+00:03:36,327 --> 00:03:37,467
+It goes by the name Lucy,
+
+57
+00:03:37,467 --> 00:03:40,047
+complete with an AI-generated avatar on the app.
+
+58
+00:03:40,587 --> 00:03:42,347
+So when Lucy makes a call,
+
+59
+00:03:42,627 --> 00:03:45,647
+the user just watches a live transcription scroll by on their screen.
+
+60
+00:03:46,287 --> 00:03:47,887
+I honestly love that idea.
+
+61
+00:03:48,287 --> 00:03:53,307
+Just watching the transcript update like a text message thread while a bot does all the heavy lifting for you.
+
+62
+00:03:53,527 --> 00:03:54,447
+It is pretty convenient.
+
+63
+00:03:55,227 --> 00:03:58,367
+So Tidy ran his first test, which was a very low stakes scenario.
+
+64
+00:03:59,007 --> 00:03:59,927
+What did he have Lucy do?
+
+65
+00:04:00,227 --> 00:04:06,307
+He had the bot call a local barbecue restaurant, one that's famous for sticky ribs and sloppy burgers.
+
+66
+00:04:06,947 --> 00:04:09,647
+And he instructed the bot to ask about their vegan options.
+
+67
+00:04:10,167 --> 00:04:10,647
+Okay.
+
+68
+00:04:11,207 --> 00:04:13,127
+Asking a barbecue joint for vegan food.
+
+69
+00:04:13,227 --> 00:04:14,327
+That's a good test.
+
+70
+00:04:14,427 --> 00:04:14,567
+Right.
+
+71
+00:04:14,567 --> 00:04:22,167
+The goal was to see if the AI could handle conversational ping pong, you know, the natural back and forth of everyday human speech.
+
+72
+00:04:22,707 --> 00:04:28,127
+Because there is usually so much context in a conversation like that, like humans interrupt each other, they use slang.
+
+73
+00:04:28,287 --> 00:04:29,547
+How did the bot actually handle it?
+
+74
+00:04:30,067 --> 00:04:31,747
+Surprisingly smoothly, actually.
+
+75
+00:04:32,407 --> 00:04:40,627
+The bartender suggested the chicken burger and the AI, without breaking character or delaying, immediately asked to clarify if the chicken burger was actually a plant-based substitute.
+
+76
+00:04:40,747 --> 00:04:41,227
+Oh, smart.
+
+77
+00:04:41,447 --> 00:04:41,607
+Yeah.
+
+78
+00:04:41,767 --> 00:04:43,307
+And the bartender confirmed it was.
+
+79
+00:04:43,307 --> 00:04:48,087
+But the really crucial detail here is what happened after the experiment.
+
+80
+00:04:48,367 --> 00:04:49,007
+Did he call him back?
+
+81
+00:04:49,327 --> 00:04:49,987
+He did.
+
+82
+00:04:50,607 --> 00:04:54,487
+Joe Tidy called the restaurant back himself and asked the bartender about the interaction.
+
+83
+00:04:54,887 --> 00:04:56,987
+And did they know they were talking to a robot?
+
+84
+00:04:57,467 --> 00:04:57,907
+They did.
+
+85
+00:04:58,487 --> 00:05:01,847
+The bartender was busy, but they noted that they could tell it was an AI.
+
+86
+00:05:02,227 --> 00:05:07,567
+The latency, that tiny fraction of a second delay while the AI processes the audio, kind of gave it away.
+
+87
+00:05:07,907 --> 00:05:08,447
+Ah, right.
+
+88
+00:05:08,907 --> 00:05:11,867
+That audio to text to audio loop takes a beat.
+
+89
+00:05:12,227 --> 00:05:12,707
+Exactly.
+
+90
+00:05:13,407 --> 00:05:16,047
+But the funny thing is, the bartender didn't care at all.
+
+91
+00:05:16,307 --> 00:05:17,787
+Which makes perfect sense, honestly.
+
+92
+00:05:18,247 --> 00:05:20,467
+I mean, the stakes are virtually zero there.
+
+93
+00:05:20,627 --> 00:05:24,327
+The restaurant just wants to distribute information so you will come in and buy food.
+
+94
+00:05:24,507 --> 00:05:25,667
+Right. A customer's a customer.
+
+95
+00:05:26,267 --> 00:05:31,007
+It is essentially like sending a polite digital butler to run a quick errand at the market for you.
+
+96
+00:05:31,247 --> 00:05:33,667
+If the butler gets the menu, everybody wins.
+
+97
+00:05:33,987 --> 00:05:35,027
+That's a good way to look at it.
+
+98
+00:05:35,327 --> 00:05:41,627
+But I know he ran a second test, and I am guessing things get vastly more complicated when money and security are involved.
+
+99
+00:05:41,627 --> 00:05:45,047
+Oh, they definitely do. The second test was a high-stakes scenario.
+
+100
+00:05:45,827 --> 00:05:49,927
+Tidy instructed Lucy to call his broadband provider to ask about potential bill increases
+
+101
+00:05:49,927 --> 00:05:52,887
+in the new year. Okay, that requires way more personal info.
+
+102
+00:05:53,207 --> 00:05:59,747
+Yes. To make this work, he had to feed the AI his sensitive data, his customer ID, his full name,
+
+103
+00:05:59,967 --> 00:06:04,367
+and his home address, so Lucy could authenticate his identity with the human call handler.
+
+104
+00:06:04,607 --> 00:06:06,527
+I mean, that just feels incredibly risky.
+
+105
+00:06:06,927 --> 00:06:10,767
+Well, the human call handler felt the exact same way. They quickly realized they were
+
+106
+00:06:10,767 --> 00:06:15,267
+speaking to a machine, likely because of that cadence and the processing latency we just
+
+107
+00:06:15,267 --> 00:06:15,607
+mentioned.
+
+108
+00:06:16,007 --> 00:06:17,067
+So what did the handler do?
+
+109
+00:06:17,867 --> 00:06:20,427
+They asked the bot to put the actual human on the line.
+
+110
+00:06:20,907 --> 00:06:25,887
+But when the AI just continued its programmed response instead, the handler got really
+
+111
+00:06:25,887 --> 00:06:29,387
+uncomfortable with this delegation of security and just hung up the phone.
+
+112
+00:06:29,887 --> 00:06:30,207
+Wow.
+
+113
+00:06:30,427 --> 00:06:34,667
+You know, it's like we've spent decades building a world where your voice and your memory of
+
+114
+00:06:34,667 --> 00:06:36,767
+your zip code act as your fingerprint.
+
+115
+00:06:37,147 --> 00:06:37,287
+Right.
+
+116
+00:06:37,287 --> 00:06:42,327
+And using these bots is like handing out 3D printed copies of your thumb to strangers to run your errands.
+
+117
+00:06:42,367 --> 00:06:46,187
+It completely breaks the whole concept of voice as a form of authorization.
+
+118
+00:06:46,787 --> 00:06:47,867
+That is a really great analogy.
+
+119
+00:06:48,547 --> 00:06:55,167
+And that broken authorization is creating a massive legal and security panic across major corporations right now.
+
+120
+00:06:55,327 --> 00:06:55,847
+I can imagine.
+
+121
+00:06:56,407 --> 00:07:02,507
+That broadband handler hanging up is really just a micro example of what the entire banking and insurance sectors are wrestling with.
+
+122
+00:07:02,587 --> 00:07:03,707
+It's a huge liability.
+
+123
+00:07:04,367 --> 00:07:04,747
+It is.
+
+124
+00:07:05,267 --> 00:07:10,827
+Loretta Waders from the U.S. Insurance Information Institute calls it a crisis of identity authorization.
+
+125
+00:07:11,547 --> 00:07:20,207
+Because for 50 years, call centers have relied on the idea that if a caller knows the last four digits of a phone number and a billing zip code, they are the account holder.
+
+126
+00:07:20,207 --> 00:07:25,767
+But if my AI knows it and a hacker's AI knows it, verbal proof is totally meaningless now.
+
+127
+00:07:26,087 --> 00:07:26,607
+Exactly.
+
+128
+00:07:27,287 --> 00:07:30,707
+Which brings us to one of the most alarming things I found in the sources.
+
+129
+00:07:30,967 --> 00:07:33,047
+I was reading the Wired coverage of this.
+
+130
+00:07:33,047 --> 00:07:41,147
+And they reported that Wells Fargo has radically updated its terms and conditions specifically to address this technology.
+
+131
+00:07:41,627 --> 00:07:43,187
+Yes, the new terms are pretty aggressive.
+
+132
+00:07:43,527 --> 00:07:49,707
+They are. They explicitly state that customers are fully responsible for any actions taken by an AI agent on their behalf.
+
+133
+00:07:50,247 --> 00:07:56,807
+The exact wording says the bank has, quote, no obligation to investigate the validity or scope of the AI's authority.
+
+134
+00:07:57,127 --> 00:08:00,347
+They're basically building an absolute legal firewall around the bank.
+
+135
+00:08:00,787 --> 00:08:05,447
+But let me push back on this, because how is this legally or morally fair to the consumer?
+
+136
+00:08:05,687 --> 00:08:06,727
+Will the banks see it differently?
+
+137
+00:08:07,047 --> 00:08:08,567
+Let's talk about hallucination for a second.
+
+138
+00:08:08,567 --> 00:08:13,607
+We know large language models are essentially just predicting the next most likely word in a sentence.
+
+139
+00:08:13,747 --> 00:08:14,607
+They don't actually reason.
+
+140
+00:08:14,867 --> 00:08:16,407
+Right. They can definitely make mistakes.
+
+141
+00:08:16,607 --> 00:08:19,507
+So if I tell my AI to call the bank to check my balance,
+
+142
+00:08:19,627 --> 00:08:22,847
+and it hallucinates and accidentally authorizes a wire transfer
+
+143
+00:08:22,847 --> 00:08:25,767
+because it got confused by the human handler's phrasing,
+
+144
+00:08:25,887 --> 00:08:28,667
+am I legally on the hook for losing my own money?
+
+145
+00:08:28,667 --> 00:08:32,207
+According to those new terms. Yes, you absolutely are.
+
+146
+00:08:32,307 --> 00:08:33,587
+That is terrifying.
+
+147
+00:08:34,487 --> 00:08:38,927
+The legal philosophy the banks are adopting here is that your AI is your digital agent.
+
+148
+00:08:39,647 --> 00:08:46,247
+If you hand over your keys, so your passwords, your account numbers, to a machine, you own the consequences of its behavior.
+
+149
+00:08:46,567 --> 00:08:48,987
+So you bear the liability for its hallucinations?
+
+150
+00:08:49,347 --> 00:08:52,467
+Exactly. And this isn't just Wells Fargo doing this.
+
+151
+00:08:53,067 --> 00:08:57,847
+HSBC just issued a stark warning to users not to share login details with AI bots.
+
+152
+00:08:57,847 --> 00:08:59,787
+It's an industry-wide panic.
+
+153
+00:09:00,207 --> 00:09:00,747
+It really is.
+
+154
+00:09:01,507 --> 00:09:05,287
+The UK Association of British Insurers, the ABI, also stepped in.
+
+155
+00:09:05,867 --> 00:09:11,467
+They issued a warning that AI tech firms are not subject to the strict regulations that govern financial institutions.
+
+156
+00:09:11,907 --> 00:09:12,847
+Oh, that's a good point.
+
+157
+00:09:13,207 --> 00:09:14,267
+Tech startups aren't banks.
+
+158
+00:09:14,567 --> 00:09:14,767
+Right.
+
+159
+00:09:15,307 --> 00:09:24,027
+So if a tech startup's bot messes up your insurance policy, the ABI is basically saying, don't come crying to us, read your policy documents.
+
+160
+00:09:24,447 --> 00:09:24,727
+Wow.
+
+161
+00:09:24,727 --> 00:09:27,707
+It is the ultimate buyer beware situation.
+
+162
+00:09:28,307 --> 00:09:31,267
+But the banks aren't just worried about liability, are they?
+
+163
+00:09:31,367 --> 00:09:36,247
+Because the actual physical infrastructure of customer service seems to be collapsing too.
+
+164
+00:09:36,747 --> 00:09:38,247
+That is the other half of this crisis.
+
+165
+00:09:38,767 --> 00:09:42,027
+We are looking at a potential system failure of legacy call centers.
+
+166
+00:09:42,347 --> 00:09:44,607
+Which were already pretty fragile to begin with.
+
+167
+00:09:44,747 --> 00:09:45,067
+Definitely.
+
+168
+00:09:45,707 --> 00:09:51,867
+Milos Fulton, the chief operating officer of a company called Reality Defender, shared some really fascinating insights on this.
+
+169
+00:09:52,047 --> 00:09:53,547
+What does Reality Defender do?
+
+170
+00:09:53,547 --> 00:10:05,387
+They specialize in AI call detection. They look for micro anomalies that humans can't even hear. Things like unnatural audio frequencies, the complete lack of background breathing and highly specific latency patterns.
+
+171
+00:10:05,907 --> 00:10:08,147
+So they are like bot hunters.
+
+172
+00:10:08,487 --> 00:10:15,047
+Pretty much. And a major U.S. health care provider actually had to hire them because bot calls were completely clogging up their lines.
+
+173
+00:10:15,407 --> 00:10:20,447
+So the phone lines were just failing. How many bots are we actually talking about here?
+
+174
+00:10:20,947 --> 00:10:26,267
+Fulton noted that for this specific healthcare firm, bot calls grew to 3% of all their consumer calls.
+
+175
+00:10:26,467 --> 00:10:27,427
+That's a lot of calls.
+
+176
+00:10:27,567 --> 00:10:28,007
+It is.
+
+177
+00:10:28,467 --> 00:10:32,547
+But the truly staggering number is their business-to-business or B2B traffic.
+
+178
+00:10:33,447 --> 00:10:37,007
+AI bots accounted for 20% of all their B2B calls.
+
+179
+00:10:37,007 --> 00:10:43,667
+Wait, one in five calls from another business was just a robot talking to a human handler?
+
+180
+00:10:44,267 --> 00:10:44,487
+Yes.
+
+181
+00:10:44,927 --> 00:10:47,347
+The human handlers must have been losing their minds.
+
+182
+00:10:47,607 --> 00:10:49,307
+They were entirely confused by it.
+
+183
+00:10:49,307 --> 00:10:50,667
+They couldn't verify intent.
+
+184
+00:10:51,067 --> 00:10:53,167
+They didn't know if they were being recorded by a third party.
+
+185
+00:10:53,447 --> 00:10:56,147
+And it dragged out the average handle time for every single call.
+
+186
+00:10:56,627 --> 00:10:58,787
+Which just backs up the entire queue for everyone else.
+
+187
+00:10:58,887 --> 00:10:59,267
+Exactly.
+
+188
+00:10:59,947 --> 00:11:01,467
+It grinds the whole system to a halt.
+
+189
+00:11:01,907 --> 00:11:02,347
+Okay.
+
+190
+00:11:02,867 --> 00:11:07,367
+Looking at all of this, I want to take a side here and advocate for the user for a second.
+
+191
+00:11:07,547 --> 00:11:07,707
+Sure.
+
+192
+00:11:07,947 --> 00:11:08,267
+Go ahead.
+
+193
+00:11:08,787 --> 00:11:12,587
+Think about the mental health benefits and the incredible time savings of this tech.
+
+194
+00:11:13,067 --> 00:11:19,827
+For anyone with severe phone anxiety or cognitive disabilities, this technology is an absolute miracle.
+
+195
+00:11:20,387 --> 00:11:21,967
+It really is a game changer for accessibility.
+
+196
+00:11:22,367 --> 00:11:24,887
+It completely removes the friction of daily life.
+
+197
+00:11:25,467 --> 00:11:31,327
+Honestly, if I have to spend two hours on hold to dispute an unfair cable bill, why should I suffer through that?
+
+198
+00:11:31,547 --> 00:11:33,247
+Nobody wants to wait on hold for two hours.
+
+199
+00:11:33,247 --> 00:11:38,267
+Right. Legacy phone systems basically rely on human impatience to keep the queues moving.
+
+200
+00:11:38,367 --> 00:11:39,287
+They want you to hang up.
+
+201
+00:11:39,287 --> 00:11:49,327
+So if I can have a bot sit on hold for me with infinite patience and just send me the transcript when it's done, I am taking that deal every single time.
+
+202
+00:11:49,467 --> 00:11:51,527
+It democratizes customer service.
+
+203
+00:11:51,987 --> 00:11:52,327
+I hear you.
+
+204
+00:11:52,707 --> 00:11:54,007
+The convenience is undeniable.
+
+205
+00:11:54,887 --> 00:11:58,267
+And the accessibility angle is incredibly important to consider.
+
+206
+00:11:58,387 --> 00:12:05,227
+But we have to look at the systemic reality of what happens when millions of people adopt that exact same mindset.
+
+207
+00:12:05,547 --> 00:12:05,987
+What do you mean?
+
+208
+00:12:06,687 --> 00:12:15,967
+Well, Nicholas Holland from Pindrop points out that historically, the effort of dialing, listening to the menu and waiting in line acted as a natural bottleneck.
+
+209
+00:12:15,967 --> 00:12:18,707
+So the friction was a feature, not a bug.
+
+210
+00:12:18,967 --> 00:12:21,067
+Exactly. It kept the system functional.
+
+211
+00:12:21,847 --> 00:12:30,307
+Now, he says, we are seeing lines clogged with very thorough and chatty bots because a bot does not care if it waits on hold for five hours.
+
+212
+00:12:30,707 --> 00:12:33,147
+Right. Because it doesn't have anything better to do with its day.
+
+213
+00:12:33,407 --> 00:12:35,387
+And that leads to the tragedy of the commons.
+
+214
+00:12:35,387 --> 00:12:41,487
+If everyone uses a bot to save time, the hold times go from two hours to 24 hours for everybody.
+
+215
+00:12:41,967 --> 00:12:44,167
+Oh, wow. I didn't think about it like that.
+
+216
+00:12:44,787 --> 00:12:48,347
+And furthermore, the potential for malicious misuse is huge here.
+
+217
+00:12:49,107 --> 00:12:54,387
+Pindrop tracked one single bot that called 60 different financial institutions more than 350 times.
+
+218
+00:12:55,347 --> 00:12:56,747
+350 times?
+
+219
+00:12:56,867 --> 00:12:58,007
+For what possible reason?
+
+220
+00:12:58,607 --> 00:13:02,227
+Fraudsters are using these bots as automated probing tools.
+
+221
+00:13:02,727 --> 00:13:03,547
+Oh, that's dark.
+
+222
+00:13:03,547 --> 00:13:10,587
+Yeah. They program the AI to call dozens of banks, trying different combinations of stolen data to map out the verification systems.
+
+223
+00:13:11,047 --> 00:13:12,687
+Ah, so they are testing the defenses.
+
+224
+00:13:12,967 --> 00:13:24,127
+Exactly. They want to find out which banks ask for a zip code, which ask for mother's maiden name, and which ones have human handlers who can be manipulated by a convincing synthetic voice.
+
+225
+00:13:24,767 --> 00:13:30,407
+So handing over your sensitive data to an unregulated AI isn't just a privacy risk for you personally.
+
+226
+00:13:30,627 --> 00:13:37,807
+It actually fuels this whole ecosystem of bots that can essentially launch a denial of service attack on a bank's phone lines.
+
+227
+00:13:38,047 --> 00:13:39,667
+That is the harsh reality of it, yeah.
+
+228
+00:13:40,027 --> 00:13:42,047
+So what on earth is the solution here?
+
+229
+00:13:42,407 --> 00:13:44,667
+The businesses are in a terrible spot.
+
+230
+00:13:44,667 --> 00:13:47,827
+They can't let the bots crash the phone lines and expose their security.
+
+231
+00:13:48,407 --> 00:13:53,007
+But as Holland noted, they also can't just hang up on legitimate customers who are trying to use a helpful new tool.
+
+232
+00:13:53,387 --> 00:13:53,487
+Right.
+
+233
+00:13:53,487 --> 00:14:00,247
+And this is where we get a glimpse into the evolving 2027 corporate response, and it is pretty fascinating.
+
+234
+00:14:00,587 --> 00:14:01,227
+What are they doing?
+
+235
+00:14:01,907 --> 00:14:08,827
+Milos Fulton from Reality Defender explained that companies are realizing that just hanging up isn't viable anymore.
+
+236
+00:14:09,307 --> 00:14:13,147
+So instead, they are deploying detection software at the front end.
+
+237
+00:14:13,467 --> 00:14:15,927
+OK, so the system screens the call first.
+
+238
+00:14:16,487 --> 00:14:21,067
+Yes. When a call comes in, the software identifies it as an AI within seconds.
+
+239
+00:14:21,067 --> 00:14:25,527
+But rather than dropping the call, they route it to a low-priority queue.
+
+240
+00:14:26,207 --> 00:14:27,727
+So the bots go to the back of the line.
+
+241
+00:14:28,207 --> 00:14:28,567
+Exactly.
+
+242
+00:14:28,987 --> 00:14:35,347
+Or in some really cutting-edge cases, they route the customer's AI directly to an internal corporate AI agent.
+
+243
+00:14:35,727 --> 00:14:38,607
+Wait, let me make sure I am visualizing this correctly.
+
+244
+00:14:39,267 --> 00:14:48,067
+My personal AI assistant is going to sit on hold listening to elevator music just so it can eventually be connected to the bank's corporate AI assistant?
+
+245
+00:14:48,067 --> 00:14:51,007
+That is the reality we are entering, yes.
+
+246
+00:14:51,067 --> 00:14:54,347
+The bank's AI detects the digital signature of the incoming AI.
+
+247
+00:14:54,727 --> 00:14:58,687
+They establish that they are both machines, and then they negotiate the transaction.
+
+248
+00:14:59,447 --> 00:15:08,267
+We have essentially just recreated the internet, but we are forcing computers to awkwardly speak out loud to each other over telephone wires invented in the 19th century.
+
+249
+00:15:08,427 --> 00:15:09,687
+That is completely absurd.
+
+250
+00:15:10,127 --> 00:15:12,527
+I know, it sounds ridiculous when you say it like that.
+
+251
+00:15:12,907 --> 00:15:16,427
+But it highlights how transitional this moment in technology is.
+
+252
+00:15:16,427 --> 00:15:21,787
+We are applying incredibly advanced language models to deeply outdated infrastructure.
+
+253
+00:15:22,267 --> 00:15:28,507
+This has been such a revealing look at the friction between ultimate convenience and total system collapse.
+
+254
+00:15:28,827 --> 00:15:33,167
+We are literally watching human communication evolve in real time.
+
+255
+00:15:33,627 --> 00:15:37,367
+And sometimes that evolution is incredibly messy.
+
+256
+00:15:38,087 --> 00:15:40,087
+Messy is definitely the right word for it.
+
+257
+00:15:40,647 --> 00:15:45,827
+Well, since we've spent so much time exploring how language is being used and processed in these scenarios,
+
+258
+00:15:45,827 --> 00:15:49,367
+Before we wrap up, let's practice three short phrases from today's story.
+
+259
+00:15:49,667 --> 00:15:50,387
+Sounds like a plan.
+
+260
+00:15:51,027 --> 00:15:57,067
+I'll read the phrase, and I will leave a short pause after each one so you can practice saying it out loud wherever you are listening.
+
+261
+00:15:57,367 --> 00:15:58,947
+It's a great way to remember the key points.
+
+262
+00:15:59,267 --> 00:15:59,687
+Exactly.
+
+263
+00:16:00,247 --> 00:16:00,527
+All right.
+
+264
+00:16:00,947 --> 00:16:01,887
+Here's the first phrase.
+
+265
+00:16:02,487 --> 00:16:03,207
+Ready when you are.
+
+266
+00:16:03,667 --> 00:16:04,907
+On our behalf.
+
+267
+00:16:05,407 --> 00:16:07,227
+Take a second and try saying that one yourself.
+
+268
+00:16:07,867 --> 00:16:08,747
+Let's do the next one.
+
+269
+00:16:09,247 --> 00:16:10,347
+Here's the second phrase.
+
+270
+00:16:10,927 --> 00:16:11,847
+Back and forth.
+
+271
+00:16:12,327 --> 00:16:13,747
+Go ahead and repeat that one out loud.
+
+272
+00:16:14,387 --> 00:16:15,787
+And we have one more.
+
+273
+00:16:15,827 --> 00:16:19,267
+And the final phrase, clog up the lines.
+
+274
+00:16:20,467 --> 00:16:20,887
+Excellent job.
+
+275
+00:16:21,387 --> 00:16:27,867
+You know, if we connect everything we've discussed today, it leaves us with a really provocative question to think about.
+
+276
+00:16:28,147 --> 00:16:28,407
+Oh.
+
+277
+00:16:28,887 --> 00:16:29,427
+What's that?
+
+278
+00:16:29,667 --> 00:16:36,407
+Well, if the future really is just our personal customer AI bots exclusively talking to corporate AI bots,
+
+279
+00:16:36,887 --> 00:16:41,807
+why are we programming them to use synthetic human voices and conversational language at all?
+
+280
+00:16:42,207 --> 00:16:42,847
+Oh, wow.
+
+281
+00:16:43,267 --> 00:16:43,907
+Yeah.
+
+282
+00:16:43,907 --> 00:16:44,847
+Why are we doing that?
+
+283
+00:16:44,847 --> 00:16:49,047
+Right. Shouldn't they just instantly exchange lines of encrypted code in a fraction of a second?
+
+284
+00:16:49,427 --> 00:16:58,247
+I mean, if two machines are just negotiating a bill, doesn't simulating human speech render the entire concept of a phone call completely obsolete?
+
+285
+00:16:58,607 --> 00:17:03,207
+That is a brilliant point. Why are we making them pretend to be us?
+
+286
+00:17:03,747 --> 00:17:07,747
+That thought is definitely going to stick with me the next time I hear that awful hold music.
+
+287
+00:17:08,107 --> 00:17:09,807
+Thanks for listening. We'll catch you next time.

@@ -8,7 +8,7 @@
     <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     <language>zh-cn</language>
     <copyright>© 2026 海鸥英语 · BGM City Sunshine (CC0 1.0)</copyright>
-    <lastBuildDate>Fri, 25 Dec 2026 02:01:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:34:55 +0000</lastBuildDate>
     <atom:link href="https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>欢迎来到《海鸥英语》！每期挑选一个你本来就想看的热门话题——消费商业、科技隐私、AI 前沿、生活争议——用 14–20 分钟地道美式双人英文对谈聊透背后逻辑，片尾附 3 个高频表达纯人声跟读与完整讲义。不背单词、不装老师，通勤路上轻松磨顺耳朵。片头与片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)。</description>
     <itunes:subtitle>听热点，磨耳朵，用英文对谈聊透今天的新鲜事</itunes:subtitle>
@@ -30,6 +30,52 @@
       <title>海鸥英语</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     </image>
+    <item>
+      <title>EP07｜美国半年 260 万通电话由 AI 代打：社恐救星，还是法律新坑？</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep07</link>
+      <guid isPermaLink="false">haiou-ep07</guid>
+      <pubDate>Fri, 25 Dec 2026 11:35:00 +0800</pubDate>
+      <description>再也不用听半小时客服等待音乐？美国短短半年已有超 260 万通电话由 AI 替人类拨打。从 BBC 记者派 AI 助手 Lucy 打烤肉店丝滑过关、打宽带客服却被当场挂断的实测，到富国银行「AI 发起指令一律视同本人授权」的新条款与医疗机构 20% B2B 来电被机器人占线，聊透 AI 代打电话的便利与法律风险边界。
+
+🎯 片尾跟读：on our behalf / back-and-forth / clog up the lines
+📰 参考：BBC News: I asked an AI bot to make my phone calls. Here's what happened (https://www.bbc.co.uk/news/articles/cm0eve81dlxro)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep07.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep07.md</description>
+      <content:encoded><![CDATA[<p>再也不用听半小时客服等待音乐？美国短短半年已有超 260 万通电话由 AI 替人类拨打。从 BBC 记者派 AI 助手 Lucy 打烤肉店丝滑过关、打宽带客服却被当场挂断的实测，到富国银行「AI 发起指令一律视同本人授权」的新条款与医疗机构 20% B2B 来电被机器人占线，聊透 AI 代打电话的便利与法律风险边界。</p><p><strong>🎯 片尾跟读：</strong><code>on our behalf</code> / <code>back-and-forth</code> / <code>clog up the lines</code></p><p><strong>📰 原始参考：</strong><a href="https://www.bbc.co.uk/news/articles/cm0eve81dlxro">BBC News: I asked an AI bot to make my phone calls. Here&#x27;s what happened</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep07.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep07.md">中文学习讲义</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep07.mp3" length="17416151" type="audio/mpeg"/>
+      <itunes:title>EP07｜美国半年 260 万通电话由 AI 代打：社恐救星，还是法律新坑？</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>再也不用听半小时客服等待音乐？美国短短半年已有超 260 万通电话由 AI 替人类拨打。从 BBC 记者派 AI 助手 Lucy 打烤肉店丝滑过关、打宽带客服却被当场挂断的实测，到富国银行「AI 发起指令一律视同本人授权」的新条款与医疗机构 20% B2B 来电被机器人占线，聊透 AI 代打电话的便利与法律风险边界。</itunes:summary>
+      <itunes:duration>00:17:10</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
+    <item>
+      <title>EP06｜圣诞蔬菜只卖 1 便士，英国农民为什么反而气炸了？</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep06</link>
+      <guid isPermaLink="false">haiou-ep06</guid>
+      <pubDate>Fri, 25 Dec 2026 11:30:00 +0800</pubDate>
+      <description>超市圣诞蔬菜只卖 1 便士，听起来像是给消费者发福利，为什么英国本地农民却气炸了？拆解 BBC 报道里 Morrisons、Aldi、Lidl 与农场主 Russel Abbott、Riverford 及英国零售商协会的正面交锋：当超市自掏腰包用 1p 蔬菜引流，小农场和消费者对食物真实价值的认知正在发生什么变化？
+
+🎯 片尾跟读：pull out all the stops / at the expense of / break the bank
+📰 参考：BBC News: Festive 1p supermarket veg sale causes farmer fury (https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep06.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep06.md</description>
+      <content:encoded><![CDATA[<p>超市圣诞蔬菜只卖 1 便士，听起来像是给消费者发福利，为什么英国本地农民却气炸了？拆解 BBC 报道里 Morrisons、Aldi、Lidl 与农场主 Russel Abbott、Riverford 及英国零售商协会的正面交锋：当超市自掏腰包用 1p 蔬菜引流，小农场和消费者对食物真实价值的认知正在发生什么变化？</p><p><strong>🎯 片尾跟读：</strong><code>pull out all the stops</code> / <code>at the expense of</code> / <code>break the bank</code></p><p><strong>📰 原始参考：</strong><a href="https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo">BBC News: Festive 1p supermarket veg sale causes farmer fury</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep06.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep06.md">中文学习讲义</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep06.mp3" length="17557219" type="audio/mpeg"/>
+      <itunes:title>EP06｜圣诞蔬菜只卖 1 便士，英国农民为什么反而气炸了？</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>超市圣诞蔬菜只卖 1 便士，听起来像是给消费者发福利，为什么英国本地农民却气炸了？拆解 BBC 报道里 Morrisons、Aldi、Lidl 与农场主 Russel Abbott、Riverford 及英国零售商协会的正面交锋：当超市自掏腰包用 1p 蔬菜引流，小农场和消费者对食物真实价值的认知正在发生什么变化？</itunes:summary>
+      <itunes:duration>00:17:29</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
     <item>
       <title>EP05｜韩国 7 亿美元「世纪离婚案」落幕，财阀怎么分家产？</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep05</link>
