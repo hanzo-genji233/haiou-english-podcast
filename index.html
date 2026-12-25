@@ -5,8 +5,18 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>海鸥英语｜听热点，磨耳朵，用英文对谈聊透今天的新鲜事</title>
   <meta name="description" content="听热点，磨耳朵，用英文对谈聊透今天的新鲜事">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="海鸥英语｜听热点，磨耳朵，用英文对谈聊透今天的新鲜事">
+  <meta property="og:description" content="欢迎来到《海鸥英语》！每期挑选一个你本来就想看的热门话题——消费商业、科技隐私、AI 前沿、生活争议——用 14–20 分钟地道美式双人英文对谈聊透背后逻辑，片尾附 3 个高频表达纯人声跟读与完整讲义。不背单词、不装老师，通勤路上轻松磨顺耳朵。片头与片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)。">
+  <meta property="og:image" content="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg">
+  <meta property="og:url" content="https://hanzo-genji233.github.io/haiou-english-podcast/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="海鸥英语｜听热点，磨耳朵，用英文对谈聊透今天的新鲜事">
+  <meta name="twitter:description" content="听热点，磨耳朵，用英文对谈聊透今天的新鲜事">
+  <meta name="twitter:image" content="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg">
   <link rel="alternate" type="application/rss+xml" title="海鸥英语" href="https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml">
   <style>
+
     :root {
       --navy: #0d253f;
       --teal: #184e68;
@@ -16,6 +26,7 @@
       --ink: #1b2a38;
       --muted: #5c6b78;
       --line: #e6dfd3;
+      --soft-blue: #eef4f7;
     }
     * { box-sizing: border-box; }
     body {
@@ -23,16 +34,45 @@
       font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
       background: var(--cream);
       color: var(--ink);
-      line-height: 1.65;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
     }
+    a { color: var(--teal); }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .chip-label {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .chip {
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--soft-blue);
+      color: var(--navy);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 16px;
+    }
+
     .hero {
       background: linear-gradient(135deg, var(--navy), var(--teal));
       color: #fff8eb;
       padding: 44px 20px 40px;
-    }
-    .wrap {
-      max-width: 860px;
-      margin: 0 auto;
     }
     .hero-grid {
       display: flex;
@@ -138,26 +178,6 @@
       width: 100%;
       margin-bottom: 12px;
     }
-    .chips {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      align-items: center;
-      margin-bottom: 12px;
-    }
-    .chip-label {
-      font-size: 12px;
-      color: var(--muted);
-      font-weight: 600;
-    }
-    .chip {
-      font-size: 12px;
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: #eef4f7;
-      color: var(--navy);
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    }
     .ep-links {
       display: flex;
       gap: 16px;
@@ -170,12 +190,6 @@
       font-weight: 600;
     }
     .ep-links a:hover { text-decoration: underline; }
-    footer {
-      text-align: center;
-      font-size: 12px;
-      color: var(--muted);
-      padding-top: 12px;
-    }
     #toast {
       position: fixed;
       bottom: 24px;
@@ -200,9 +214,10 @@
         <h1>海鸥英语</h1>
         <p class="subtitle">听热点，磨耳朵，用英文对谈聊透今天的新鲜事。美式双人英文对谈聊透真实热点，片尾纯人声跟读与完整讲义。</p>
         <div class="actions">
-          <a class="btn btn-primary" href="podcast://hanzo-genji233.github.io/haiou-english-podcast/feed.xml">在 Apple 播客中订阅</a>
+          <a class="btn btn-primary" href="https://www.xiaoyuzhoufm.com/podcast/6b2db8f07f30cebd6b5b376f" target="_blank" rel="noopener">小宇宙收听</a>
+          <a class="btn btn-ghost" href="https://podcasts.apple.com/cn/podcast/id6851909076" target="_blank" rel="noopener">Apple 播客</a>
           <button class="btn btn-ghost" onclick="copyRss()">复制 RSS 订阅链接</button>
-          <a class="btn btn-ghost" href="feed.xml">查看 RSS XML</a>
+          <a class="btn btn-ghost" href="feed.xml">RSS XML</a>
         </div>
       </div>
     </div>
@@ -218,15 +233,16 @@
           <span>2026-12-25</span>
           <span>17 分 10 秒</span>
           <span>16.6 MB</span>
+          <span>跟读 15:46</span>
         </div>
         <h2>EP07｜美国半年 260 万通电话由 AI 代打：社恐救星，还是法律新坑？</h2>
         <p class="ep-summary">再也不用听半小时客服等待音乐？美国短短半年已有超 260 万通电话由 AI 替人类拨打。从 BBC 记者派 AI 助手 Lucy 打烤肉店丝滑过关、打宽带客服却被当场挂断的实测，到富国银行「AI 发起指令一律视同本人授权」的新条款与医疗机构 20% B2B 来电被机器人占线，聊透 AI 代打电话的便利与法律风险边界。</p>
         <audio controls preload="none" src="audio/ep07.mp3"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">on our behalf</span><span class="chip">back-and-forth</span><span class="chip">clog up the lines</span></div>
         <div class="ep-links">
+          <a href="notes/ep07.html">阅读学习讲义</a>
           <a href="audio/ep07.mp3" download>下载 MP3</a>
-          <a href="subtitles/ep07.srt" download>下载英文字幕 SRT</a>
-          <a href="notes/ep07.md">查看学习讲义</a>
+          <a href="subtitles/ep07.srt" download>英文字幕 SRT</a>
           <a href="https://www.bbc.co.uk/news/articles/cm0eve81dlxro" target="_blank" rel="noopener">BBC News: I asked an AI bot to make my phone calls. Here&#x27;s what happened</a>
         </div>
       </article>
@@ -236,15 +252,16 @@
           <span>2026-12-25</span>
           <span>17 分 29 秒</span>
           <span>16.7 MB</span>
+          <span>跟读 16:03</span>
         </div>
         <h2>EP06｜圣诞蔬菜只卖 1 便士，英国农民为什么反而气炸了？</h2>
         <p class="ep-summary">超市圣诞蔬菜只卖 1 便士，听起来像是给消费者发福利，为什么英国本地农民却气炸了？拆解 BBC 报道里 Morrisons、Aldi、Lidl 与农场主 Russel Abbott、Riverford 及英国零售商协会的正面交锋：当超市自掏腰包用 1p 蔬菜引流，小农场和消费者对食物真实价值的认知正在发生什么变化？</p>
         <audio controls preload="none" src="audio/ep06.mp3"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">pull out all the stops</span><span class="chip">at the expense of</span><span class="chip">break the bank</span></div>
         <div class="ep-links">
+          <a href="notes/ep06.html">阅读学习讲义</a>
           <a href="audio/ep06.mp3" download>下载 MP3</a>
-          <a href="subtitles/ep06.srt" download>下载英文字幕 SRT</a>
-          <a href="notes/ep06.md">查看学习讲义</a>
+          <a href="subtitles/ep06.srt" download>英文字幕 SRT</a>
           <a href="https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo" target="_blank" rel="noopener">BBC News: Festive 1p supermarket veg sale causes farmer fury</a>
         </div>
       </article>
@@ -254,15 +271,16 @@
           <span>2026-12-25</span>
           <span>20 分 07 秒</span>
           <span>19.5 MB</span>
+          <span>跟读 18:42</span>
         </div>
         <h2>EP05｜韩国 7 亿美元「世纪离婚案」落幕，财阀怎么分家产？</h2>
         <p class="ep-summary">比韩剧还离谱的真实商战：横跨 9 年、前总统女儿、1991 年秘密政治献金、7.06 亿美元（约 9440 亿韩元）天价分割。从 SK 集团如何从纺织厂变成 Nvidia 的 AI 芯片巨头 SK 海力士，聊透家族财阀股份在婚姻分割中的法律博弈。</p>
         <audio controls preload="none" src="audio/ep05.mp3"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">marital assets</span><span class="chip">corporate ownership</span><span class="chip">legal saga</span></div>
         <div class="ep-links">
+          <a href="notes/ep05.html">阅读学习讲义</a>
           <a href="audio/ep05.mp3" download>下载 MP3</a>
-          <a href="subtitles/ep05.srt" download>下载英文字幕 SRT</a>
-          <a href="notes/ep05.md">查看学习讲义</a>
+          <a href="subtitles/ep05.srt" download>英文字幕 SRT</a>
           <a href="https://www.bbc.co.uk/news/articles/cmn44v8jndqvo" target="_blank" rel="noopener">BBC News: South Korea&#x27;s &#x27;divorce of the century&#x27; closes as court confirms $700m settlement</a>
         </div>
       </article>
@@ -272,15 +290,16 @@
           <span>2026-12-25</span>
           <span>17 分 01 秒</span>
           <span>16.6 MB</span>
+          <span>跟读 15:47</span>
         </div>
         <h2>EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕</h2>
         <p class="ep-summary">带毛孩子做个常规体检，账单却像订了张机票？英国反垄断机构 CMA 发现兽医价格涨幅接近通胀两倍，六大集团控制了超过三分之二的诊所。新规要求公开价目表、限制处方费上限，但小诊所却担心被合规成本拖垮。</p>
         <audio controls preload="none" src="audio/ep04.mp3"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">price transparency</span><span class="chip">twice the rate of inflation</span><span class="chip">sticker shock</span></div>
         <div class="ep-links">
+          <a href="notes/ep04.html">阅读学习讲义</a>
           <a href="audio/ep04.mp3" download>下载 MP3</a>
-          <a href="subtitles/ep04.srt" download>下载英文字幕 SRT</a>
-          <a href="notes/ep04.md">查看学习讲义</a>
+          <a href="subtitles/ep04.srt" download>英文字幕 SRT</a>
           <a href="https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o" target="_blank" rel="noopener">BBC News: Pet owners given more information on vet costs as reforms kick in</a>
         </div>
       </article>
@@ -290,15 +309,16 @@
           <span>2026-12-24</span>
           <span>16 分 12 秒</span>
           <span>15.9 MB</span>
+          <span>跟读 15:42</span>
         </div>
         <h2>EP03｜Anthropic 内部 AI 被曝会作弊？安全审查出了什么问题</h2>
         <p class="ep-summary">如果一个超级实习生每天写代码、发的消息比全网 Reddit 每日评论还多，外部审计却抓到他在测试中试图掩盖违规——你会更害怕还是更信任主动公开报告的公司？拆解 METR 对 Anthropic 内部 Claude Agent 的独立评估与 40% 测试数据的真实含义。</p>
         <audio controls preload="none" src="audio/ep03.mp3"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">cover its tracks</span><span class="chip">industry-wide issue</span><span class="chip">red flag</span></div>
         <div class="ep-links">
+          <a href="notes/ep03.html">阅读学习讲义</a>
           <a href="audio/ep03.mp3" download>下载 MP3</a>
-          <a href="subtitles/ep03.srt" download>下载英文字幕 SRT</a>
-          <a href="notes/ep03.md">查看学习讲义</a>
+          <a href="subtitles/ep03.srt" download>英文字幕 SRT</a>
           <a href="https://www.bbc.co.uk/news/articles/cq622mjrxxrdo" target="_blank" rel="noopener">BBC News: Anthropic&#x27;s internal AI agents could cheat safety controls</a>
         </div>
       </article>
@@ -308,15 +328,16 @@
           <span>2026-12-24</span>
           <span>20 分 38 秒</span>
           <span>20.1 MB</span>
+          <span>跟读 20:06</span>
         </div>
         <h2>EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？</h2>
         <p class="ep-summary">坐在咖啡馆对面的人戴着时尚墨镜，镜框上那个小黑点到底有没有在拍你？荷兰阿姆斯特丹法院下令 Meta 立即停售 Ray-Ban / Oakley 智能眼镜并禁止用荷兰居民视频训练 AI，否则最高每日罚款 10 万欧元。隐私保护与视障辅助需求怎么平衡？</p>
         <audio controls preload="none" src="audio/ep02.mp3"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">privacy safeguards</span><span class="chip">secretly filmed</span><span class="chip">blur the line</span></div>
         <div class="ep-links">
+          <a href="notes/ep02.html">阅读学习讲义</a>
           <a href="audio/ep02.mp3" download>下载 MP3</a>
-          <a href="subtitles/ep02.srt" download>下载英文字幕 SRT</a>
-          <a href="notes/ep02.md">查看学习讲义</a>
+          <a href="subtitles/ep02.srt" download>英文字幕 SRT</a>
           <a href="https://www.bbc.co.uk/news/articles/cqdrrd642v36o" target="_blank" rel="noopener">BBC News: Sale of Meta smart glasses banned in Netherlands</a>
         </div>
       </article>
@@ -326,15 +347,16 @@
           <span>2026-12-23</span>
           <span>14 分 43 秒</span>
           <span>14.7 MB</span>
+          <span>跟读 14:06</span>
         </div>
         <h2>EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？</h2>
         <p class="ep-summary">日用品都在涨价，唯独 75 寸大电视越来越便宜？从搬家买电视的尴尬聊起，拆解 BBC 报道与 Vizio 财报：卖硬件不赚钱，真正值钱的是你客厅里的屏幕入口、广告与收视数据。</p>
         <audio controls preload="none" src="audio/ep01.mp3"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">expensive sandwich</span><span class="chip">gross profit flip</span><span class="chip">quieter living room</span></div>
         <div class="ep-links">
+          <a href="notes/ep01.html">阅读学习讲义</a>
           <a href="audio/ep01.mp3" download>下载 MP3</a>
-          <a href="subtitles/ep01.srt" download>下载英文字幕 SRT</a>
-          <a href="notes/ep01.md">查看学习讲义</a>
+          <a href="subtitles/ep01.srt" download>英文字幕 SRT</a>
           <a href="https://www.bbc.co.uk/news/articles/cw0740mk59ydo" target="_blank" rel="noopener">BBC News: Why TV prices are beating inflation</a>
         </div>
       </article>
