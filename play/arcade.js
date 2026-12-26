@@ -22,6 +22,19 @@ const ep = e => 'EP'+String(e.number).padStart(2,'0')
 const fresh = () => ({xp:0, streak:0, lastPlayDate:'', cleared:{}, vault:[], muted:false})
 let state = fresh(), episodes=[], selected, run, turn, generation=0, toastTimer
 try { Object.assign(state, JSON.parse(localStorage.getItem(key))) } catch {}
+const rankOrder={S:4,A:3,B:2,C:1}
+const phraseKey=({slug,phrase})=>slug+'::'+phrase.trim().toLowerCase()
+const seen=new Set()
+const unique=state.vault.filter(v=>{
+  const id=phraseKey(v)
+  if(seen.has(id)) return false
+  seen.add(id)
+  return true
+})
+if(unique.length!==state.vault.length) {
+  state.vault=unique
+  save()
+}
 function toast(message) {
   const el = vault.open ? $('#drawerNotice') : $('#toast')
   el.textContent = message
@@ -70,7 +83,7 @@ function stop() {
   clearTimeout(boundary)
   clearTimeout(deadline)
   audio.onloadedmetadata=audio.oncanplay=audio.onerror=audio.ontimeupdate=null
-  audio.onwaiting=audio.onplaying=audio.onended=null
+  audio.onseeked=audio.onwaiting=audio.onplaying=audio.onended=null
   audio.pause()
   audio.volume=1
   if ($('#status')) $('#status').textContent=''
@@ -84,10 +97,12 @@ function play(item, slow=false) {
   const progress = vault.open ? null : $('#progress')
   const url = new URL(item.audio,location.href).href
   let started=false
-  function fail() {
+  const rangeMessage='当前预览服务不支持音频精切（需 HTTP 206 Range）'
+  function fail(error) {
     if(token!==playToken) return
     stop()
-    status.textContent='没听到？请点原声重试'
+    status.textContent=error===rangeMessage ? rangeMessage :
+      error?.name==='NotAllowedError' ? '点 ▶ 播放原声（或按空格键）' : '没听到？请点原声重试'
   }
   function waiting() {
     status.textContent='缓冲中…'
@@ -96,6 +111,7 @@ function play(item, slow=false) {
   }
   function check() {
     if(token!==playToken || audio.seeking) return
+    if(audio.currentTime<start-.6) return fail(rangeMessage)
     const left=end-audio.currentTime
     if(progress) progress.value=1-left/(end-start)
     if(left<=.008) stop()
@@ -106,17 +122,28 @@ function play(item, slow=false) {
     check()
     if(token===playToken) boundary=setTimeout(scheduleEnd,Math.max(10,(end-audio.currentTime)*1000/audio.playbackRate))
   }
+  function verifiedPlay() {
+    if(token!==playToken || audio.seeking || !audio.onseeked) return
+    audio.onseeked=null
+    const ranges=audio.seekable
+    const stuckAtZero=start>0 && (audio.currentTime===0 || (ranges.length && ranges.end(ranges.length-1)===0))
+    if(stuckAtZero || Math.abs(audio.currentTime-start)>.6)
+      return fail(rangeMessage)
+    audio.playbackRate=slow ? .85 : 1
+    audio.ontimeupdate=check
+    timer=setInterval(check,60)
+    audio.play().catch(fail)
+  }
   function begin() {
     if(started || token!==playToken || audio.readyState<1) return
     started=true
     if (!(end>start && start>=0 && start<audio.duration)) return fail()
     try {
+      audio.onseeked=verifiedPlay
       audio.currentTime=start
-      audio.playbackRate=slow ? .85 : 1
-      audio.ontimeupdate=check
-      timer=setInterval(check,60)
-      audio.play().catch(fail)
-    } catch { fail() }
+      // A no-op seek (e.g. replay at the same position) may emit no event.
+      if(!audio.seeking) verifiedPlay()
+    } catch (error) { fail(error) }
   }
   waiting()
   audio.onerror=fail
@@ -237,8 +264,8 @@ function hub() {
   img.onload=()=>{img.hidden=false;$('#logo svg')?.remove()}
   img.src='play/assets/mascot-captain.png'
   $('#rush').onclick=()=>start('rush')
-  document.querySelectorAll('.strip button').forEach((b,i)=>b.onclick=()=>{selected=episodes[i];hub()})
-  $('.strip').scrollLeft=$('.strip [aria-pressed=true]').offsetLeft-10
+  document.querySelectorAll('.strip button').forEach((b,i)=>b.onclick=()=>{const offset=$('.strip').scrollLeft;selected=episodes[i];hub();$('.strip').scrollLeft=offset})
+  $('.strip').scrollLeft=0
   document.querySelectorAll('.mode').forEach((b,i)=>b.onclick=()=>start(modes[i]))
 }
 const cache=new Map()
@@ -257,13 +284,14 @@ async function start(mode) {
   const rush=mode==='rush'
   const data=await Promise.all((rush?episodes:[selected]).map(e=>load(e).catch(()=>null)))
   if(id!==generation) return
-  const queue=rush ? modes.flatMap(m=>shuffle(data.filter(Boolean).flatMap(e=>pool(e,m))).slice(0,m==='sniper'?2:1))
+  let queue=rush ? modes.flatMap(m=>shuffle(data.filter(Boolean).flatMap(e=>pool(e,m))).slice(0,m==='sniper'?2:1))
     : data[0] && pool(data[0],mode)
   if(!queue?.length) return errorPage(()=>start(mode))
+  if(mode==='sniper') queue=shuffle(queue)
   if(data.includes(null)) toast('部分集数暂时离线，已跳过')
   state.lastEpisode=selected.slug
   save()
-  run={mode,queue,index:0,xp:0,correct:0,combo:0,max:0,hp:100,enemy:100,slow:false}
+  run={mode,queue,index:0,lost:0,xp:0,correct:0,combo:0,max:0,hp:100,enemy:100,slow:false}
   render()
 }
 
@@ -278,7 +306,7 @@ function render() {
     <div class="row"><button id="home">← 大厅</button><b>${run.mode==='rush'?'盲盒 · ':''}${ep(e)} / ${names[i]}</b>
     <small>${run.index+1} / ${run.queue.length}</small></div>
     <section>
-    <div class="row"><b id="score"></b><button id="slow" ${m==='sniper'?'':'hidden'}>0.85× 子弹时间 · 加成 75%</button></div>
+    <div class="row"><b id="score"></b><button id="slow" ${m==='sniper'?'':'hidden'}></button></div>
     <div id="stage"></div>
     <div class="player">
     <button id="play">🔊 ${court?'播放原声证据':'重播原声'}</button>
@@ -290,10 +318,14 @@ function render() {
     <div class="row"><a href="${esc(e.notesHtml)}" target="_blank" rel="noopener">看完梗顺手读讲义 ↗</a><small class="keys">数字选牌 · 空格重播 ${i===0?'· S 慢放':''} · Esc 大厅</small></div>`
   $('#home').onclick=hub
   $('#play').onclick=replay
-  $('#slow').ariaPressed=String(run.slow)
+  function slowLabel() {
+    $('#slow').ariaPressed=String(run.slow)
+    $('#slow').textContent=run.slow?'0.85× 已开 · 得分 ×0.75':'0.85× 慢放（得分 ×0.75）'
+  }
+  slowLabel()
   $('#slow').onclick=()=>{
     run.slow=!run.slow
-    $('#slow').ariaPressed=String(run.slow)
+    slowLabel()
     replay()
   }
   score()
@@ -302,6 +334,17 @@ function render() {
   else {
     $('#stage').innerHTML='<h2 class="sentence">'+esc(q.sentence).replace('____','<mark>____</mark>')+'</h2>'
     cards(q.choices)
+    turn.deadline=performance.now()+15000
+    $('#stage').insertAdjacentHTML('beforeend','<small id="speedLabel">⚡ 15 秒抢答 · 最多 +60 XP</small><progress id="speed" max="15000" value="15000" aria-label="抢答奖励"></progress>')
+    const bar=$('#speed')
+    const interval=setInterval(()=>{
+      if(!bar.isConnected || turn.done) return clearInterval(interval)
+      bar.value=Math.max(0,turn.deadline-performance.now())
+      if(!bar.value) {
+        clearInterval(interval)
+        $('#speedLabel').textContent='奖励时间到 · 继续作答'
+      }
+    },32)
   }
   wave($('#wave'))
   if(!court && !vault.open && !document.hidden) replay()
@@ -328,6 +371,7 @@ function cards(list) {
     b.classList.add(win?'good':'bad')
     if(turn.m==='sniper') {
       const q=turn.q
+      if(!win) document.querySelectorAll('.option')[options.findIndex(c=>c.tag==='exact')]?.classList.add('good')
       $('.sentence').textContent=q.fullSentence
       const tag={misheard:'空耳陷阱',chinglish:'中式直译社死',context:'语境跑偏'}[o.tag]
       finish(win,win?'精准截胡！':tag, [o.roast,q.answer+' · '+q.meaningZh,q.tipZh],q.answer,q.meaningZh,q.tipZh,q.fullSentence)
@@ -340,7 +384,7 @@ function courtStage(c,q) {
   <div class="bench">
   <small>${esc(c.caseTitle)}　/　${esc(q.roundTitle)}</small>
   <div class="grid pair">${[[a.avatarEmoji+' '+a.name+' · '+a.role,'enemy'],['🧑‍⚖️ 我方辩手','hp']].map(([label,id])=>`
-    <div>${esc(label)} <b id="${id}Value">${run[id]}</b><progress max="100" value="${run[id]}" id="${id}"></progress></div>`).join('')}</div>
+    <div><div class="fighter"><span title="${esc(label)}">${esc(label)}</span><b id="${id}Value">${run[id]}</b></div><progress max="100" value="${run[id]}" id="${id}"></progress></div>`).join('')}</div>
   <p>${esc(q.sceneZh)}</p><h2>“${esc(q.opponentLineEn)}”</h2><div class="zh">${esc(q.opponentLineZh)}</div>
   <button id="hint">看中文</button>
   <details><summary>案情与开场白</summary>${esc(c.caseIntro)}<p>${esc(a.openingLine)}</p></details></div>`
@@ -369,12 +413,12 @@ function verdict(o) {
   stamp.textContent=label
   overlay.append(stamp)
   document.body.append(overlay)
-  setTimeout(()=>overlay.remove(),840)
+  setTimeout(()=>overlay.remove(),1150)
   finish(hit,label,[o.reactionEn,o.reactionZh,o.explanationZh],o.phrase,o.cardZh,o.explanationZh,o.cardEn)
 }
 function echoStage(q) {
   $('#stage').innerHTML=`<div class="tracks"><button id="finger">🎧 通勤指尖轨</button><button id="voice">🎤 真开口声波轨</button></div>
-    <h2>${esc(q.meaningZh)}</h2><p>${esc(q.phoneticTip)}</p>
+    <h2>${esc(q.meaningZh)}</h2><strong id="hearts" aria-live="polite">❤️❤️❤️</strong>
     <div id="slots"></div><div id="nudge" role="status"></div>`
   $('#finger').onclick=()=>fingers()
   $('#voice').onclick=voice
@@ -405,6 +449,10 @@ function fingers(message='') {
       const index=turn.words.length
       if(word!==turn.tiles[index]) {
         turn.attempts++
+        run.combo=0
+        score()
+        const lost=Math.min(3,turn.attempts)
+        $('#hearts').textContent='❤️'.repeat(3-lost)+'🖤'.repeat(lost)
         shake(b)
         sound.tick()
         $('#nudge').textContent='RETRY · 换个词，接着来！'
@@ -427,10 +475,11 @@ function sing(label) {
   const q=turn.q
   $('#finger').disabled=$('#voice').disabled=true
   turn.voice=false
-  finish(true,label,[q.phrase,q.exampleEn],q.phrase,q.meaningZh,q.phoneticTip,q.exampleEn)
+  finish(true,label,[q.phrase,q.phoneticTip,q.exampleEn],q.phrase,q.meaningZh,q.phoneticTip,q.exampleEn)
 }
-let micId=0, stream, recognizer
+let micId=0, stream, recognizer, micTimeout
 function stopMic() {
+  clearTimeout(micTimeout)
   micId++
   recognizer?.abort()
   recognizer=null
@@ -447,10 +496,14 @@ async function voice() {
   const words=turn.q.phrase.split(/\s+/)
   $('#slots').innerHTML=words.map(w=>'<span>'+esc(w)+'</span>').join('')
   $('#nudge').textContent='正在连接麦克风…'
+  micTimeout=setTimeout(()=>{
+    if(id===micId) fingers('连接超时，先切回指尖拼词轨。点「真开口声波轨」重试')
+  },8000)
   try {
     const ctx=sound.unlock()
     const input=await navigator.mediaDevices.getUserMedia({audio:true})
     if(id!==micId) return input.getTracks().forEach(t=>t.stop())
+    clearTimeout(micTimeout)
     stream=input
     const meter=ctx.createAnalyser()
     meter.fftSize=256
@@ -495,15 +548,20 @@ function finish(win,label,lines,phrase,meaningZh,tipZh,exampleEn) {
     state.streak=day(date)-day(state.lastPlayDate)===1?state.streak+1:1
     state.lastPlayDate=date
   }
-  run.combo=win?run.combo+1:0
+  const lost=Math.min(3,turn.attempts)
+  run.lost+=lost
+  run.combo=win && !lost ? run.combo+1 : 0
   run.max=Math.max(run.combo,run.max)
-  const points=win?Math.round((100+20*Math.min(5,run.combo)*(turn.slowUsed ? .75 : 1))*(run.combo>=3?2:1)):0
+  const speed=win && turn.deadline ? Math.max(0,Math.ceil((turn.deadline-performance.now())/250)) : 0
+  if(turn.deadline) $('#speedLabel').textContent='⚡ 抢答奖励 +'+speed+' XP'
+  const base=100+20*Math.min(5,run.combo)+speed-20*lost
+  const points=win?Math.round(base*(turn.slowUsed ? .75 : 1)*(run.combo>=3?2:1)):0
   run.xp+=points
   state.xp+=points
   if(win) {
     run.correct++
     const slug=turn.e.slug, id=slug+'-'+turn.m+'-'+turn.q.id
-    if(!state.vault.some(v=>v.id===id))
+    if(!state.vault.some(v=>phraseKey(v)===phraseKey({slug,phrase})))
       state.vault.unshift({...turn.item,slug,id,phrase,meaningZh,tipZh,exampleEn,savedAt:new Date().toISOString()})
     burst()
     if(turn.m!=='court') sound.hit(run.combo)
@@ -515,6 +573,10 @@ function finish(win,label,lines,phrase,meaningZh,tipZh,exampleEn) {
   }
   score()
   save()
+  if(run.mode==='court' && (!run.hp || !run.enemy)) {
+    run.finalReaction=lines
+    return summary()
+  }
   const last=run.index+1===run.queue.length
   $('#result').innerHTML=`<article class="${win?'good':'bad'}"><h2>${esc(label)}　+${points} XP</h2>
     ${lines.filter(Boolean).map(l=>'<p>'+esc(l)+'</p>').join('')}
@@ -530,24 +592,31 @@ function finish(win,label,lines,phrase,meaningZh,tipZh,exampleEn) {
 function summary() {
   leave()
   const {queue,correct,mode,xp,max}=run
-  const ratio=correct/queue.length
-  const rank=ratio===1?'S':ratio>=.75?'A':ratio>=.5?'B':'C'
   const court=mode==='court'
+  const defeated=court && !run.hp
+  const ko=court && !defeated && !run.enemy
+  const played=run.index+1
+  const ratio=(3*correct-run.lost)/(3*played)
+  const rank=defeated?'C':ko || ratio===1?'S':ratio>=.75?'A':ratio>=.5?'B':'C'
+  const outcome=defeated?'当庭社死败诉！DEFEATED':ko?'全胜 KO 绝杀！':''
   const verdict=court?queue[0].e.court.ranks[rank]:null
   const title=mode==='rush'?'今日盲盒':ep(selected)+' '+names[modes.indexOf(mode)]
   if(mode!=='rush') {
     const best=state.cleared[selected.slug]??={}
-    best[mode]=court?(best.court<rank?best.court:rank):Math.max(best[mode]||0,mode==='echo'?correct:xp)
+    best[mode]=court?(rankOrder[best.court]>rankOrder[rank]?best.court:rank):Math.max(best[mode]||0,mode==='echo'?correct:xp)
     save()
   }
+  app.getAnimations().forEach(animation=>animation.cancel())
+  $('#toast').textContent=''
   sound.rankReveal(rank)
-  burst()
+  if(!defeated) burst()
   const result=title+' · '+rank+' 级 · '+xp+' XP · 命中率 '+Math.round(ratio*100)+'%'
-  app.innerHTML=`<section class="summary"><small>${esc(title)}　/　FINAL SCORE</small><strong>${rank}</strong>
+  app.innerHTML=`<section class="summary"><small>${esc(title)}　/　FINAL SCORE</small>${outcome?'<h2 class="outcome">'+outcome+'</h2>':''}<strong>${rank}</strong>
     <h2>${esc(verdict?.title||'本局结算')}</h2>
     ${court?`<p>${esc(verdict.roast)}</p>我方 HP ${run.hp}　对手 HP ${run.enemy}`:''}
-    <h2>得分 ${xp}　🐟 +${xp} XP</h2><p>命中率 ${Math.round(ratio*100)}% · ${correct}/${queue.length}　最高连击 ×${max}</p>
-    <button id="retry">再来一把</button> <button class="primary" id="next">冲下一关 →</button>
+    ${(run.finalReaction||[]).map(line=>'<p>'+esc(line)+'</p>').join('')}
+    <h2>得分 ${xp}　🐟 +${xp} XP</h2><p>命中率 ${Math.round(ratio*100)}% · ${mode==='echo'?'❤️ '+(3*played-run.lost)+'/'+3*played:correct+'/'+played}　最高连击 ×${max}</p>
+    <button id="retry" class="${defeated?'appeal':''}">${defeated?'再上诉一把':'再来一把'}</button> <button class="primary" id="next">冲下一关 →</button>
     <button id="book">偷师本</button> <button id="share">复制战绩去吹牛</button> <button id="home">返回大厅</button></section>`
   $('#home').onclick=hub
   $('#book').onclick=openVault
