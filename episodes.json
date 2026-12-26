@@ -124,5 +124,25 @@
     "audio": "audio/ep07.mp3",
     "srt": "subtitles/ep07.srt",
     "notes": "notes/ep07.md"
+  },
+  {
+    "number": 8,
+    "slug": "ep08",
+    "guid": "haiou-ep08",
+    "title": "EP08｜AI 该不该有「法律人格」？数十位宗教领袖联名说不",
+    "summary": "数十位横跨宗教与政治光谱的宗教领袖联名发表公开信，反对赋予 AI 法律人格：当特拉华州考虑允许设立全由 AI 代理运营的公司，责任该由谁来负？",
+    "phrases": [
+      "open letter",
+      "at stake",
+      "hold companies accountable"
+    ],
+    "source_label": "NPR Technology",
+    "source_url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+    "pub_date": "2026-12-26T23:39:08+08:00",
+    "echo_start_s": 1150.2,
+    "outro_start_s": 1280.1,
+    "audio": "audio/ep08.mp3",
+    "srt": "subtitles/ep08.srt",
+    "notes": "notes/ep08.md"
   }
 ]
