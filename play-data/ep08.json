@@ -24,17 +24,17 @@
         {
           "text": "open ladder",
           "tag": "misheard",
-          "roast": "空耳预警！不是「打开梯子」，宗教领袖可没打算爬墙。"
+          "roast": "「打开梯子」？宗教领袖发的是联名公开信，可没打算爬墙。"
         },
         {
           "text": "public email",
           "tag": "chinglish",
-          "roast": "中式直译社死：「公开信」可不叫 public email，听着像抄送全公司的周报。"
+          "roast": "「公开信」翻成 public email，听着像抄送全公司的周报，社死现场。"
         },
         {
-          "text": "cover letter",
+          "text": "press release",
           "tag": "context",
-          "roast": "求职串台了哥们！那是给 HR 的求职信，不是联名抗议信。"
+          "roast": "press release 是新闻稿；数十位宗教领袖联名发表的是 massive open letter。"
         }
       ],
       "meaningZh": "公开信 / 联名信",
@@ -56,17 +56,17 @@
         {
           "text": "at steak",
           "tag": "misheard",
-          "roast": "空耳成「在牛排上」了！stake 是利害关系，steak 是牛排，这封信可不是烤肉菜单。"
+          "roast": "stake 是利害关系，steak 是牛排——这封信可不是烤肉菜单。"
         },
         {
           "text": "on the risk line",
           "tag": "chinglish",
-          "roast": "中式直译：「悬于一线」说成 on the risk line，画面像走钢丝。"
+          "roast": "「悬于一线」说成 on the risk line，画面像走钢丝。"
         },
         {
-          "text": "at the expense of",
+          "text": "on the line",
           "tag": "context",
-          "roast": "串到 1 便士蔬菜那期了！这里说的是人类身份与命运悬于一线。"
+          "roast": "on the line 也指岌岌可危；公开信原话用的是 at stake，human identity and human destiny 都押在上面。"
         }
       ],
       "meaningZh": "处在风险中 / 悬于一线",
@@ -88,17 +88,17 @@
         {
           "text": "hold companies a countable",
           "tag": "misheard",
-          "roast": "空耳成「把公司变成可数名词」了！accountable 是负责任，不是 countable。"
+          "roast": "accountable 是负责任，不是 countable——企业又不是语法课的可数名词。"
         },
         {
           "text": "make company take the account",
           "tag": "chinglish",
-          "roast": "中式直译：「追究企业责任」说成 make company take the account，像催财务对账。"
+          "roast": "「追究企业责任」说成 make company take the account，像催财务对账。"
         },
         {
-          "text": "open letter",
+          "text": "hold their feet to the fire",
           "tag": "context",
-          "roast": "手段和目的别混！发 open letter 是抗议方式，这里说的是让企业被追责。"
+          "roast": "hold their feet to the fire 是逼人担责；原文说的是给 AI 受限法律地位反而更容易 hold companies accountable。"
         }
       ],
       "meaningZh": "追究企业责任 / 让企业负责",
@@ -120,17 +120,17 @@
         {
           "text": "legal person head",
           "tag": "misheard",
-          "roast": "空耳成「合法人头」了！personhood 是人格资格，不是脑袋。"
+          "roast": "personhood 是人格资格，不是脑袋——「合法人头」听着像法庭恐怖片。"
         },
         {
           "text": "law people identity",
           "tag": "chinglish",
-          "roast": "中式直译：「法律上的人格」说成 law people identity，法律教授听了想重修英语。"
+          "roast": "「法律上的人格」说成 law people identity，法律教授听了想重修英语。"
         },
         {
           "text": "corporate ownership",
           "tag": "context",
-          "roast": "串到韩国财阀离婚那期了！这里吵的是给不给 AI 法律人格。"
+          "roast": "corporate ownership 是公司所有权，属于上一期韩国财阀；这里吵的是 AI 的 legal personhood。"
         }
       ],
       "meaningZh": "法律上的人格（法律承认的「人」的资格）",
@@ -152,17 +152,17 @@
         {
           "text": "solicit human sympathy",
           "tag": "misheard",
-          "roast": "近义陷阱！原文用的是 empathy 共情，不是 sympathy 同情，这两个词考试和吵架都爱考。"
+          "roast": "原文是 empathy 共情，不是 sympathy 同情——这俩词考试爱考，吵架也爱抓。"
         },
         {
           "text": "ask people feel sorry",
           "tag": "chinglish",
-          "roast": "中式直译：「索取人类共情」说成 ask people feel sorry，像街边推销纸巾。"
+          "roast": "「索取人类共情」说成 ask people feel sorry，像街边推销纸巾。"
         },
         {
-          "text": "hold companies accountable",
+          "text": "win public sympathy",
           "tag": "context",
-          "roast": "语义错位！这里说的是 AI 被设计来索取人类共情，不是追究企业责任。"
+          "roast": "win public sympathy 是赢得公众同情；公开信反对 AI 被设计来 solicit human empathy。"
         }
       ],
       "meaningZh": "索取人类的共情（公开信原话）",
@@ -184,17 +184,17 @@
         {
           "text": "cutting egg",
           "tag": "misheard",
-          "roast": "空耳成「切鸡蛋」了！edge 是前沿、刀刃，不是早餐煎蛋。"
+          "roast": "edge 是前沿、刀刃，被听成 egg 就成「切鸡蛋」了——特拉华可不靠早餐创新。"
         },
         {
           "text": "front knife line",
           "tag": "chinglish",
-          "roast": "中式直译：「前沿」说成 front knife line，听着像危险厨房。"
+          "roast": "「前沿」说成 front knife line，听着像危险厨房。"
         },
         {
-          "text": "legal personhood",
+          "text": "front lines",
           "tag": "context",
-          "roast": "搭配不对！站在前沿是 on the cutting edge，不是站在 legal personhood 上。"
+          "roast": "front lines 是前线；原文固定搭配是 on the cutting edge of these issues。"
         }
       ],
       "meaningZh": "前沿 / 领跑位置",
@@ -239,7 +239,7 @@
             "id": "b",
             "phrase": "public speak letter",
             "cardEn": "Many leaders wrote a big public speak letter for you!",
-            "cardZh": "很多领袖给你写了一封很大的「公开讲话信」！（中式直译）",
+            "cardZh": "很多领袖给你写了一封很大的「公开讲话信」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -288,8 +288,8 @@
           {
             "id": "b",
             "phrase": "law people identity",
-            "cardEn": "This is giving AI a law people identity!",
-            "cardZh": "这是在给 AI 一个「法律人类身份」！（中式直译）",
+            "cardEn": "This is giving AI a law people identity! First it gets a name, then it gets a bank account, and then it wants to borrow your car, your house, and your favorite coffee mug!",
+            "cardZh": "这是在给 AI 一个「法律人类身份」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -300,7 +300,7 @@
           {
             "id": "c",
             "phrase": "solicit human empathy",
-            "cardEn": "An AI company cannot solicit human empathy in court!",
+            "cardEn": "An AI company cannot solicit human empathy in court! A company is a company, not a sad little puppy, and the judge is not going to pat it on the head and give it a treat!",
             "cardZh": "AI 公司在法庭上不能索取人类共情！",
             "verdict": "miss",
             "damage": 0,
@@ -338,8 +338,8 @@
           {
             "id": "b",
             "phrase": "ask people feel sorry",
-            "cardEn": "AI should not ask people feel sorry for it!",
-            "cardZh": "AI 不应该让大家替它感到难过！（中式直译）",
+            "cardEn": "AI should not ask people feel sorry for it! It should not make a sad face, it should not tell a sad story, and it should definitely not ask for a hug in the middle of a courtroom!",
+            "cardZh": "AI 不应该让大家替它感到难过！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -350,7 +350,7 @@
           {
             "id": "c",
             "phrase": "cutting edge",
-            "cardEn": "Your fake empathy is so cutting edge!",
+            "cardEn": "Your fake empathy is so cutting edge! You made a robot that can cry on command, and now you are surprised that people do not want it signing their contracts!",
             "cardZh": "你们的虚假共情也太前沿了！",
             "verdict": "miss",
             "damage": 0,
@@ -388,8 +388,8 @@
           {
             "id": "b",
             "phrase": "make company take the account",
-            "cardEn": "It can make company take the account easier!",
-            "cardZh": "这能让公司「拿账本」更容易！（中式直译）",
+            "cardEn": "It can make company take the account easier! If the AI has its own little legal name, then we can put its name on a paper, and then we can find it when something goes wrong, which is very convenient for everybody!",
+            "cardZh": "这能让公司「拿账本」更容易！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -400,7 +400,7 @@
           {
             "id": "c",
             "phrase": "open letter",
-            "cardEn": "Then we should just sign another open letter!",
+            "cardEn": "Then we should just sign another open letter! We already signed one, we can sign a second one, and maybe if we sign enough letters the whole problem will simply go away by itself!",
             "cardZh": "那我们就再签一封公开信好了！",
             "verdict": "miss",
             "damage": 0,

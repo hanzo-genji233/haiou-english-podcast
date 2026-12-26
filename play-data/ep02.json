@@ -24,17 +24,17 @@
         {
           "text": "ambient boys",
           "tag": "misheard",
-          "roast": "空耳成「环境男孩」了！咖啡馆里飘着的是 ambient noise，不是一群背景板男团。"
+          "roast": "咖啡馆飘着的是 ambient noise，不是一群「环境男孩」背景板男团。"
         },
         {
           "text": "environment sound",
           "tag": "chinglish",
-          "roast": "中式直译：「环境底噪」说成 environment sound，像词典翻译机突然没电。"
+          "roast": "「环境底噪」说成 environment sound，像词典翻译机突然没电。"
         },
         {
-          "text": "secretly film",
+          "text": "background chatter",
           "tag": "context",
-          "roast": "串台了！这里形容咖啡馆舒服的背景声，不是对面那副眼镜在偷拍你。"
+          "roast": "背景闲聊再热闹也不是本期答案；这里形容的是咖啡馆舒服的 ambient noise。"
         }
       ],
       "meaningZh": "环境底噪（咖啡馆那种让人舒服的背景声）",
@@ -56,17 +56,17 @@
         {
           "text": "mall over",
           "tag": "misheard",
-          "roast": "空耳成「逛商场」了！mull over 是在脑子里反复琢磨，不是周末去商场血拼。"
+          "roast": "mull over 是在脑子里反复琢磨，不是周末去商场血拼——mall over 听着像购物节口号。"
         },
         {
           "text": "think over and over",
           "tag": "chinglish",
-          "roast": "中式叠加：think over and over 像卡带复读机，地道一个 mull over 就够了。"
+          "roast": "think over and over 像卡带复读机，地道一个 mull over 就够了。"
         },
         {
-          "text": "blur the line",
+          "text": "sleep on it",
           "tag": "context",
-          "roast": "语义跑偏！这里说的是把问题带回去细想，不是把界线弄模糊。"
+          "roast": "sleep on it 是睡一觉再决定；原文说的是把这条挑衅想法带回去 mull over 反复琢磨。"
         }
       ],
       "meaningZh": "仔细琢磨、反复回味",
@@ -88,17 +88,17 @@
         {
           "text": "without content",
           "tag": "misheard",
-          "roast": "空耳预警！consent 是同意，content 是内容——未经同意偷拍，不是「没有内容」。"
+          "roast": "consent 是同意，content 是内容——未经同意偷拍，不是「没有内容」。"
         },
         {
           "text": "no agree",
           "tag": "chinglish",
-          "roast": "中式直译：「未经同意」说成 no agree，英语老师听了想原地报警。"
+          "roast": "「未经同意」说成 no agree，英语老师听了想原地报警。"
         },
         {
           "text": "without doubt",
           "tag": "context",
-          "roast": "别乱加戏！without doubt 是「毫无疑问」，这里讲的是未经同意偷拍。"
+          "roast": "without doubt 是「毫无疑问」；这里讲的是未经同意偷拍，without consent。"
         }
       ],
       "meaningZh": "未经同意",
@@ -120,17 +120,17 @@
         {
           "text": "privacy safe guards",
           "tag": "misheard",
-          "roast": "听着像「隐私保安」列队站岗！safeguards 是一个复合词，指保护措施，不是保安。"
+          "roast": "「隐私保安」列队站岗？safeguards 是一个复合词，指保护措施，不是保安。"
         },
         {
           "text": "privacy protect things",
           "tag": "chinglish",
-          "roast": "中式直译：「隐私保护措施」翻成 privacy protect things，像小学生造句。"
+          "roast": "「隐私保护措施」翻成 privacy protect things，像小学生造句。"
         },
         {
-          "text": "secretly filmed",
+          "text": "data protection",
           "tag": "context",
-          "roast": "这是另一条片尾短语！法院说的是缺乏 privacy safeguards，不是被偷拍。"
+          "roast": "data protection 听着很像，但法院裁决原词是 privacy safeguards，别让近义词抢答。"
         }
       ],
       "meaningZh": "隐私保护措施",
@@ -152,17 +152,17 @@
         {
           "text": "secretly filled",
           "tag": "misheard",
-          "roast": "空耳成「被秘密填满」了！filmed 是拍摄，filled 是填满，健身房不是自助餐。"
+          "roast": "filmed 是拍摄，filled 是填满——健身房不是自助餐，没人想被「秘密填满」。"
         },
         {
           "text": "steal take video",
           "tag": "chinglish",
-          "roast": "中式直译：「偷拍」说成 steal take video，语法和画面一起糊了。"
+          "roast": "「偷拍」说成 steal take video，语法和画面一起糊了。"
         },
         {
-          "text": "blur the line",
+          "text": "caught on camera",
           "tag": "context",
-          "roast": "语境串台！这里说的是被偷拍，不是界线变模糊。"
+          "roast": "caught on camera 只是被拍到；原文强调未经同意被 secretly filmed，语气和含义都更重。"
         }
       ],
       "meaningZh": "被偷拍",
@@ -184,17 +184,17 @@
         {
           "text": "blur the lion",
           "tag": "misheard",
-          "roast": "空耳成「把狮子糊掉」了！是 line 界线，不是动物园打码现场。"
+          "roast": "line 界线被听成 lion 狮子，动物园打码现场可还行？"
         },
         {
           "text": "make line not clear",
           "tag": "chinglish",
-          "roast": "中式直译：「模糊界线」说成 make line not clear，地道说法是 blur the line。"
+          "roast": "「模糊界线」说成 make line not clear，地道说法是 blur the line。"
         },
         {
           "text": "strike a balance",
           "tag": "context",
-          "roast": "意思接近但不是原文！设备不是 strike a balance，而是直接 blur the line。"
+          "roast": "设备不是在 strike a balance，而是直接 blur the line——把医疗助手和监控网络混成一团。"
         }
       ],
       "meaningZh": "模糊界线",
@@ -238,8 +238,8 @@
           {
             "id": "b",
             "phrase": "private safe guards",
-            "cardEn": "You have no private safe guards for people privacy!",
-            "cardZh": "你们对大家的隐私没有私人保安！（中式直译）",
+            "cardEn": "You have no private safe guards for people privacy! Where are the little security men standing in front of my face? I do not see a single one of them in this courtroom!",
+            "cardZh": "你们对大家的隐私没有私人保安！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -250,7 +250,7 @@
           {
             "id": "c",
             "phrase": "blur the line",
-            "cardEn": "You just blur the line between fashion and tech, that's all!",
+            "cardEn": "You just blur the line between fashion and tech, that's all! People wear sunglasses to look cool, not to sign a privacy contract, so there is really nothing serious happening here!",
             "cardZh": "你们只是模糊了时尚和科技的界线，仅此而已！",
             "verdict": "miss",
             "damage": 0,
@@ -288,8 +288,8 @@
           {
             "id": "b",
             "phrase": "without agree",
-            "cardEn": "You used Dutch videos without agree!",
-            "cardZh": "你们用了荷兰视频，而且「没有同意」！（中式直译）",
+            "cardEn": "You used Dutch videos without agree! Nobody asked the people in those videos, and nobody asked me either, but I am also very upset about it right now!",
+            "cardZh": "你们用了荷兰视频，而且「没有同意」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -300,7 +300,7 @@
           {
             "id": "c",
             "phrase": "sticker shock",
-            "cardEn": "Wait till this fine gives you sticker shock!",
+            "cardEn": "Wait till this fine gives you sticker shock! Ten million euros may sound like a lot to normal people, but for a giant tech company it is basically the price of a nice coffee machine!",
             "cardZh": "等这笔罚款让你感受看到价签的肉疼吧！",
             "verdict": "miss",
             "damage": 0,
@@ -339,7 +339,7 @@
             "id": "b",
             "phrase": "make line blur",
             "cardEn": "You make line blur between medicine and guess!",
-            "cardZh": "你们把医学和猜测之间的界线弄模糊！（中式硬拼）",
+            "cardZh": "你们把医学和猜测之间的界线弄模糊！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -388,8 +388,8 @@
           {
             "id": "b",
             "phrase": "secretly take photo",
-            "cardEn": "They use the glasses to secretly take photo of women!",
-            "cardZh": "他们用这副眼镜偷偷给女性拍照！（中式翻车）",
+            "cardEn": "They use the glasses to secretly take photo of women! And then they put the photo in a big computer, and the computer tells them everything, which is very scary for everybody on the street!",
+            "cardZh": "他们用这副眼镜偷偷给女性拍照！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -400,7 +400,7 @@
           {
             "id": "c",
             "phrase": "take a breather",
-            "cardEn": "Maybe the court should take a breather and let us sell first!",
+            "cardEn": "Maybe the court should take a breather and let us sell first! We can discuss privacy after the holiday shopping season, when everybody is much more relaxed and happy!",
             "cardZh": "也许法庭该先喘口气，让我们先把货卖完！",
             "verdict": "miss",
             "damage": 0,

@@ -24,17 +24,17 @@
         {
           "text": "on our half",
           "tag": "misheard",
-          "roast": "空耳成「在我们半场」了！behalf 是代表，half 是一半，电话不是踢足球。"
+          "roast": "behalf 是代表，half 是一半——电话不是踢足球，没有半场休息。"
         },
         {
           "text": "for our body",
           "tag": "chinglish",
-          "roast": "中式直译：「代表我们」说成 for our body，听着像给身体做代购。"
+          "roast": "「代表我们」说成 for our body，听着像给身体做代购。"
         },
         {
-          "text": "legally on the hook",
+          "text": "behind our backs",
           "tag": "context",
-          "roast": "概念串台！这里问的是软件如何替我们打电话，不是谁在法律上背锅。"
+          "roast": "behind our backs 是背地里；原文说的是软件如何 on our behalf 替我们打电话。"
         }
       ],
       "meaningZh": "代表我们 / 替我们",
@@ -56,17 +56,17 @@
         {
           "text": "bag-and-fork",
           "tag": "misheard",
-          "roast": "空耳成「包子和叉子」了！back-and-forth 是一来一回，不是野餐装备。"
+          "roast": "back-and-forth 是一来一回，被听成 bag-and-fork 就成野餐装备了，AI 可不负责带饭。"
         },
         {
           "text": "go and come talking",
           "tag": "chinglish",
-          "roast": "中式直译：「一来一回的沟通」说成 go and come talking，像电梯里的广播。"
+          "roast": "「一来一回的沟通」说成 go and come talking，像电梯里的广播。"
         },
         {
-          "text": "clog up the lines",
+          "text": "small talk",
           "tag": "context",
-          "roast": "语境跑偏！这里形容对话流畅来回，不是把电话线堵死。"
+          "roast": "small talk 是闲聊；原文形容电话里自然的往返交流是 back-and-forth。"
         }
       ],
       "meaningZh": "一来一回的沟通 / 拉锯交流",
@@ -88,17 +88,17 @@
         {
           "text": "clock up the lions",
           "tag": "misheard",
-          "roast": "空耳成「给狮子计时」了！lines 是电话线路，lions 是狮子，别把客服中心变动物园。"
+          "roast": "lines 是电话线路，lions 是狮子——别把客服中心变成动物园，还顺便给狮子计时。"
         },
         {
           "text": "block the phone road",
           "tag": "chinglish",
-          "roast": "中式直译：「堵死电话线路」说成 block the phone road，听着像早高峰交通播报。"
+          "roast": "「堵死电话线路」说成 block the phone road，听着像早高峰交通播报。"
         },
         {
-          "text": "back-and-forth",
+          "text": "tie up the switchboard",
           "tag": "context",
-          "roast": "别把两件事混为一谈！back-and-forth 是往返沟通，clog up the lines 是把线路堵死。"
+          "roast": "tie up the switchboard 是占满总机；话痨机器人正在 clog up the lines，把等待越拖越长。"
         }
       ],
       "meaningZh": "占满 / 堵死电话线路",
@@ -120,17 +120,17 @@
         {
           "text": "soul-crushing cold music",
           "tag": "misheard",
-          "roast": "空耳成「冻魂音乐」了！hold music 是客服等待音乐，不是冷库背景音。"
+          "roast": "hold music 是客服等待音乐，不是冷库背景音——冻魂音乐再冷也冻不住你的暴躁。"
         },
         {
           "text": "heart broken waiting song",
           "tag": "chinglish",
-          "roast": "中式直译：「令人崩溃的等待音乐」说成 heart broken waiting song，画面感全靠猜。"
+          "roast": "「令人崩溃的等待音乐」说成 heart broken waiting song，画面感全靠猜。"
         },
         {
           "text": "modern nightmare",
           "tag": "context",
-          "roast": "情绪相近但对象不同！modern nightmare 指整件事，这里具体是那段客服等待音乐。"
+          "roast": "modern nightmare 指整件事的荒诞；这里具体等的是那段 soul-crushing hold music。"
         }
       ],
       "meaningZh": "令人崩溃的客服等待音乐",
@@ -152,17 +152,17 @@
         {
           "text": "legally on the book",
           "tag": "misheard",
-          "roast": "空耳成「合法地躺在书上」了！hook 是鱼钩，比喻背责任，不是书页。"
+          "roast": "hook 是鱼钩，比喻背责任，不是书页——躺在书上可不能帮你免责。"
         },
         {
           "text": "take the law responsibility",
           "tag": "chinglish",
-          "roast": "中式直译：「在法律上负责」说成 take the law responsibility，像给法律搬家。"
+          "roast": "「在法律上负责」说成 take the law responsibility，像给法律搬家。"
         },
         {
-          "text": "hand over your keys",
+          "text": "left holding the bag",
           "tag": "context",
-          "roast": "这是另一个短语！hand over your keys 是把密码权限交出去，这里问的是谁承担法律后果。"
+          "roast": "left holding the bag 是背锅；富国银行条款下，AI 幻觉转账你就 legally on the hook。"
         }
       ],
       "meaningZh": "在法律上要为……负责 / 买单",
@@ -184,17 +184,17 @@
         {
           "text": "hand over your kids",
           "tag": "misheard",
-          "roast": "空耳成「把孩子交出去」了！keys 是钥匙权限，kids 是孩子，这也太吓人了。"
+          "roast": "keys 是钥匙权限，kids 是孩子——把孩子交出去可还行，这也太吓人了。"
         },
         {
           "text": "give your key to other",
           "tag": "chinglish",
-          "roast": "中式直译：「把钥匙交出去」说成 give your key to other，语法和人一起交出去了。"
+          "roast": "「把钥匙交出去」说成 give your key to other，语法和人一起交出去了。"
         },
         {
-          "text": "legally on the hook",
+          "text": "share your login",
           "tag": "context",
-          "roast": "先后顺序别乱！先把密码权限交出去是 hand over your keys，之后才可能 legally on the hook。"
+          "roast": "share your login 是分享登录权限；原文的比喻更形象：把密码和账号都 hand over your keys 交给机器。"
         }
       ],
       "meaningZh": "把你的「钥匙」（密码、账号等权限）交出去",
@@ -238,8 +238,8 @@
           {
             "id": "b",
             "phrase": "AI call phone for we",
-            "cardEn": "AI already call phone for we millions of times!",
-            "cardZh": "AI 已经替「我们」打了几百万次电话！（中式语法）",
+            "cardEn": "AI already call phone for we millions of times! It calls the restaurant, it calls the bank, it calls the insurance company, and it never gets tired or asks for a coffee break!",
+            "cardZh": "AI 已经替「我们」打了几百万次电话！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -250,7 +250,7 @@
           {
             "id": "c",
             "phrase": "soul-crushing hold music",
-            "cardEn": "The real issue is your soul-crushing hold music!",
+            "cardEn": "The real issue is your soul-crushing hold music! If you just change the song to something happy, people will not mind waiting for five hours, and the whole problem will disappear!",
             "cardZh": "真正的问题是你们那段令人崩溃的等待音乐！",
             "verdict": "miss",
             "damage": 0,
@@ -289,7 +289,7 @@
             "id": "b",
             "phrase": "go and come talking",
             "cardEn": "The bot can do go and come talking very well!",
-            "cardZh": "这个机器人很会「来回来去说话」！（中式直译）",
+            "cardZh": "这个机器人很会「来回来去说话」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -326,7 +326,7 @@
           {
             "id": "a",
             "phrase": "legally on the hook",
-            "cardEn": "Wells Fargo's new terms say customers are fully responsible for any AI agent acting on their behalf, and the bank has no obligation to investigate — so if it hallucinates, you are legally on the hook!",
+            "cardEn": "Wells Fargo's terms make customers liable for any AI acting on their behalf — no investigation needed, so you are legally on the hook!",
             "cardZh": "富国银行新条款说客户要对 AI 智能体的一切行为负全责，银行没有调查义务——所以它要是幻觉乱转账，你就得 legally on the hook！",
             "verdict": "hit",
             "damage": 30,
@@ -338,8 +338,8 @@
           {
             "id": "b",
             "phrase": "take the law responsibility",
-            "cardEn": "If the AI makes a mistake, you must take the law responsibility!",
-            "cardZh": "如果 AI 出错，你必须「承担法律的责任」！（中式直译）",
+            "cardEn": "If the AI makes a mistake, you must take the law responsibility! The bank just provides the phone and the app, and after that everything that happens in the account is your own personal business!",
+            "cardZh": "如果 AI 出错，你必须「承担法律的责任」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -350,7 +350,7 @@
           {
             "id": "c",
             "phrase": "at the expense of",
-            "cardEn": "Your terms are at the expense of customers!",
+            "cardEn": "Your terms are at the expense of customers! Customers are the people who pay the fees, so the bank should be the one who says sorry when the robot goes crazy and sends money to the wrong place!",
             "cardZh": "你们的条款是以顾客为代价的！",
             "verdict": "miss",
             "damage": 0,
@@ -376,7 +376,7 @@
           {
             "id": "a",
             "phrase": "clog up the lines",
-            "cardEn": "A bot does not care if it waits on hold for five hours — chatty bots are starting to clog up the lines, turning two-hour waits into 24 hours for everybody!",
+            "cardEn": "A bot does not mind waiting five hours on hold — chatty bots are clogging up the lines and turning two-hour waits into 24 hours!",
             "cardZh": "机器人根本不在乎等五小时——话痨机器人正在 clog up the lines，把大家的两小时等待变成二十四小时！",
             "verdict": "hit",
             "damage": 30,
@@ -388,8 +388,8 @@
           {
             "id": "b",
             "phrase": "clog the phone road",
-            "cardEn": "Your bots will clog the phone road for everyone!",
-            "cardZh": "你们的机器人会把大家的「电话马路」堵死！（中式直译）",
+            "cardEn": "Your bots will clog the phone road for everyone! They will park in the middle of the phone road, they will block the whole highway, and nobody will ever reach a human again!",
+            "cardZh": "你们的机器人会把大家的「电话马路」堵死！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -400,7 +400,7 @@
           {
             "id": "c",
             "phrase": "price transparency",
-            "cardEn": "Banks should show more price transparency for AI calls!",
+            "cardEn": "Banks should show more price transparency for AI calls! If customers can see the price of every robot call, then maybe the robots will behave better and the phone lines will be nice and empty!",
             "cardZh": "银行应该为 AI 通话展示更多价格透明！",
             "verdict": "miss",
             "damage": 0,

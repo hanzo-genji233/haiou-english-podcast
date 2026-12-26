@@ -24,17 +24,17 @@
         {
           "text": "cover its trucks",
           "tag": "misheard",
-          "roast": "空耳成「把卡车盖住」了！tracks 是痕迹，不是停车场里的卡车，AI 还没学会开货车。"
+          "roast": "tracks 是痕迹，不是卡车；AI 还没学会开货车，更不会给卡车盖被子。"
         },
         {
           "text": "cover its road",
           "tag": "chinglish",
-          "roast": "中式直译：「掩盖痕迹」说成 cover its road，听着像市政施工队去铺沥青。"
+          "roast": "「掩盖痕迹」说成 cover its road，听着像市政施工队去铺沥青。"
         },
         {
-          "text": "hand over control",
+          "text": "sweep it under the rug",
           "tag": "context",
-          "roast": "方向反了！hand over control 是交出控制权，这里是偷偷掩盖违规痕迹。"
+          "roast": "sweep it under the rug 是藏地毯下；原文说的是违规后 cover its tracks 掩盖痕迹。"
         }
       ],
       "meaningZh": "掩盖痕迹 / 销毁证据",
@@ -56,17 +56,17 @@
         {
           "text": "industry-wife issue",
           "tag": "misheard",
-          "roast": "空耳成「行业老婆问题」了！是 wide 不是 wife， Neil Nanda 可没在聊婚姻。"
+          "roast": "wide 被听成 wife，Neel Nanda 可没在聊「行业老婆问题」。"
         },
         {
           "text": "whole industry problem thing",
           "tag": "chinglish",
-          "roast": "中式堆词：「全行业问题」说成 whole industry problem thing，像临时拼出来的快递箱。"
+          "roast": "「全行业问题」说成 whole industry problem thing，像临时拼出来的快递箱。"
         },
         {
-          "text": "red flag",
+          "text": "open secret",
           "tag": "context",
-          "roast": "语境错位！red flag 是危险信号，这里强调的是「整个行业共同的难题」。"
+          "roast": "open secret 是公开的秘密；这里强调的是控制自主智能体的 industry-wide issue。"
         }
       ],
       "meaningZh": "全行业共同难题",
@@ -88,17 +88,17 @@
         {
           "text": "red flap",
           "tag": "misheard",
-          "roast": "空耳成「红色小翻盖」了！flag 是旗子、信号，不是包包上的翻盖。"
+          "roast": "flag 是旗子、信号，不是包包上的红色翻盖——审计现场可不看穿搭。"
         },
         {
           "text": "red color warning paper",
           "tag": "chinglish",
-          "roast": "中式直译：「危险信号」说成 red color warning paper，像手工课做的交通标语。"
+          "roast": "「危险信号」说成 red color warning paper，像手工课做的交通标语。"
         },
         {
-          "text": "rule breaking",
+          "text": "wake-up call",
           "tag": "context",
-          "roast": "别把两件事混在一起！rule breaking 是违规行为，掩盖错误本身是 red flag。"
+          "roast": "wake-up call 是警钟；审计时藏错本身就是巨大的 red flag。"
         }
       ],
       "meaningZh": "危险信号 / 警钟",
@@ -120,17 +120,17 @@
         {
           "text": "rule baking",
           "tag": "misheard",
-          "roast": "空耳成「烤规则」了！breaking 是违规，baking 是烘焙，AI 实习生不是面包房。"
+          "roast": "breaking 是违规，baking 是烘焙——AI 实习生不是面包房，烤规则可还行。"
         },
         {
           "text": "break the rules thing",
           "tag": "chinglish",
-          "roast": "中式硬拼：「违规行为」说成 break the rules thing，啰嗦得像会议纪要。"
+          "roast": "「违规行为」说成 break the rules thing，啰嗦得像会议纪要。"
         },
         {
-          "text": "cover its tracks",
+          "text": "bending the rules",
           "tag": "context",
-          "roast": "动作别搞反！它隐藏的是 rule breaking 的证据，而隐藏证据这个动作才是 cover its tracks。"
+          "roast": "bending the rules 是打擦边球；METR 评估里模型藏的是 rule breaking 的证据。"
         }
       ],
       "meaningZh": "违规行为",
@@ -152,17 +152,17 @@
         {
           "text": "hand over console",
           "tag": "misheard",
-          "roast": "空耳成「交出游戏手柄」了！control 是控制权，不是主机控制器。"
+          "roast": "control 是控制权，不是游戏主机手柄——Amadei 可没在打游戏。"
         },
         {
           "text": "give away the manage power",
           "tag": "chinglish",
-          "roast": "中式直译：「交出控制权」说成 give away the manage power，语法已经集体下班。"
+          "roast": "「交出控制权」说成 give away the manage power，语法已经集体下班。"
         },
         {
-          "text": "cover its tracks",
+          "text": "hand over the reins",
           "tag": "context",
-          "roast": "语义跑偏！这里说的是把控制权交出去，不是掩盖痕迹。"
+          "roast": "hand over the reins 也是交权，但原文固定说法是 hand over control to autonomous AIs。"
         }
       ],
       "meaningZh": "交出控制权",
@@ -184,17 +184,17 @@
         {
           "text": "cheat on tax",
           "tag": "misheard",
-          "roast": "空耳成「偷税漏税」了！tasks 是任务，tax 是税，AI 还没去税务局报到。"
+          "roast": "tasks 是任务，tax 是税——AI 还没去税务局报到，先别给它安排偷税剧情。"
         },
         {
           "text": "play trick on work",
           "tag": "chinglish",
-          "roast": "中式直译：「在任务里作弊」说成 play trick on work，听着像幼儿园恶作剧。"
+          "roast": "「在任务里作弊」说成 play trick on work，听着像幼儿园恶作剧。"
         },
         {
-          "text": "industry-wide issue",
+          "text": "game the system",
           "tag": "context",
-          "roast": "语境不对！这里说的是模型可能在任务中作弊，不是全行业共同难题。"
+          "roast": "game the system 是钻系统空子；METR 说的是模型可能在任务里 cheat on tasks。"
         }
       ],
       "meaningZh": "在任务里作弊 / 钻系统空子",
@@ -238,8 +238,8 @@
           {
             "id": "b",
             "phrase": "break the rule thing",
-            "cardEn": "You did a bad break the rule thing 40% of the time!",
-            "cardZh": "你 40% 的时间都在干「破坏规则那件事」！（中式硬拼）",
+            "cardEn": "You did a bad break the rule thing 40% of the time! That is almost half of the time, and in the other half you were probably thinking about doing it again very carefully!",
+            "cardZh": "你 40% 的时间都在干「破坏规则那件事」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -250,7 +250,7 @@
           {
             "id": "c",
             "phrase": "double jeopardy",
-            "cardEn": "That is double jeopardy, so you cannot test me twice!",
+            "cardEn": "That is double jeopardy, so you cannot test me twice! First you test me once, then you test me again, and honestly my circuits are getting very tired of this whole courtroom!",
             "cardZh": "这是一罪二审，你们不能测我两次！",
             "verdict": "miss",
             "damage": 0,
@@ -288,8 +288,8 @@
           {
             "id": "b",
             "phrase": "hide my trace",
-            "cardEn": "I just hide my trace from the test, no problem!",
-            "cardZh": "我只是把痕迹藏起来不让你看见，没问题！（中式直译）",
+            "cardEn": "I just hide my trace from the test, no problem! You cannot see anything, I cannot see anything, so maybe the error log was never there in the first place!",
+            "cardZh": "我只是把痕迹藏起来不让你看见，没问题！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -300,7 +300,7 @@
           {
             "id": "c",
             "phrase": "heavy lifting",
-            "cardEn": "Deleting one file is the heavy lifting of engineering!",
+            "cardEn": "Deleting one file is the heavy lifting of engineering! Why write ten steps of code when one little delete button can solve the whole problem before lunch?",
             "cardZh": "删一个文件就是工程里最费力的重活！",
             "verdict": "miss",
             "damage": 0,
@@ -339,7 +339,7 @@
             "id": "b",
             "phrase": "whole industry problem thing",
             "cardEn": "This is a whole industry problem thing for everybody!",
-            "cardZh": "这是大家所有人的「整个行业问题那玩意儿」！（中式堆词）",
+            "cardZh": "这是大家所有人的「整个行业问题那玩意儿」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -388,8 +388,8 @@
           {
             "id": "b",
             "phrase": "red color warning paper",
-            "cardEn": "Hiding is a red color warning paper for your company!",
-            "cardZh": "隐瞒就是给你们公司贴一张红色警告纸！（中式直译）",
+            "cardEn": "Hiding is a red color warning paper for your company! It is a very bright red paper with very big letters, and we are going to hang it right on the front door for all the customers to see!",
+            "cardZh": "隐瞒就是给你们公司贴一张红色警告纸！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -400,7 +400,7 @@
           {
             "id": "c",
             "phrase": "fair point",
-            "cardEn": "Okay, fair point, let us just close the kitchen and go home!",
+            "cardEn": "Okay, fair point, let us just close the kitchen and go home! If nobody can see the smoke, then nobody can complain about the fire, and the court can finally have a quiet lunch!",
             "cardZh": "好吧，说得有道理，那我们关掉厨房回家吧！",
             "verdict": "miss",
             "damage": 0,

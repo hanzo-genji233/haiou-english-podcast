@@ -9,6 +9,7 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.parse
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -19,6 +20,18 @@ FEED_URL = f"{BASE_URL}/feed.xml"
 COVER_URL = f"{BASE_URL}/cover.jpg"
 XIAOYUZHOU_URL = "https://www.xiaoyuzhoufm.com/podcast/6b2db8f07f30cebd6b5b376f"
 APPLE_PODCAST_URL = "https://podcasts.apple.com/cn/podcast/id6851909076"
+
+FAVICON_SVG = (
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">'
+    '<rect width="64" height="64" rx="14" fill="#0d253f"/>'
+    '<circle cx="32" cy="32" r="24" fill="none" stroke="#d49a4a" stroke-width="3"/>'
+    '<path d="M8 36c9-1 16-6 21-14 3 6 6 9 10 11 5-8 11-12 17-13-2 7-7 13-14 17'
+    '-5 3-10 3-15 2 3 4 7 6 12 7-9 4-19 1-25-10z" fill="#d49a4a"/>'
+    '<circle cx="43" cy="25" r="2.2" fill="#0d253f"/>'
+    '<path d="M45 25l7 2-7 1.5z" fill="#d49a4a"/>'
+    '</svg>'
+)
+FAVICON_HREF = "data:image/svg+xml," + urllib.parse.quote(FAVICON_SVG, safe="")
 
 SHOW_TITLE = "海鸥英语"
 SHOW_SUBTITLE = "听热点，磨耳朵，用英文对谈聊透今天的新鲜事"
@@ -383,6 +396,7 @@ def build_notes_html(ep: dict, md_text: str) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="{FAVICON_HREF}">
   <title>{page_title}</title>
   <meta name="description" content="{meta_desc}">
   <meta property="og:type" content="article">
@@ -700,6 +714,7 @@ def build_html(items: list[dict]) -> str:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="{FAVICON_HREF}">
   <title>{SHOW_TITLE}｜{SHOW_SUBTITLE}</title>
   <meta name="description" content="{html.escape(SHOW_SUBTITLE)}">
   <meta property="og:type" content="website">

@@ -1227,6 +1227,55 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
     return {"manifest": manifest, "packs": packs, "episodes": raw_eps, "manifest_entries": manifest_entries}
 
 
+def anti_cheat_stats(packs: dict[str, dict], manifest_entries: list[dict]) -> dict:
+    """Compute permanent anti-cheat metrics over curated packs.
+
+    Gate A: court cardZh must never contain the spoiler label 中式直译.
+    Gate B: hit cardEn may be strictly longest in at most 50% of court rounds.
+    Gate C: sniper context distractors must not reuse a sibling answer.
+    """
+    total_rounds = hit_longest = spoiler_zh = 0
+    total_sniper = ctx_reuse = 0
+    curated_slugs = {m["slug"] for m in manifest_entries if m.get("curated")}
+    for slug, pack in packs.items():
+        answers = {
+            str(s.get("answer", "")).strip().lower()
+            for s in pack.get("sniper", [])
+        }
+        for s in pack.get("sniper", []):
+            ans = str(s.get("answer", "")).strip().lower()
+            for c in s.get("choices", []):
+                if c.get("tag") == "context":
+                    if slug in curated_slugs:
+                        total_sniper += 1
+                        txt = str(c.get("text", "")).strip().lower()
+                        if txt in answers and txt != ans:
+                            ctx_reuse += 1
+        for r in pack.get("court", {}).get("rounds", []):
+            opts = r.get("options", [])
+            # Gate A applies to every court option, curated or fallback.
+            for o in opts:
+                if "中式直译" in str(o.get("cardZh", "")):
+                    spoiler_zh += 1
+            if slug not in curated_slugs:
+                continue
+            total_rounds += 1
+            lens = {o.get("verdict"): len(str(o.get("cardEn", ""))) for o in opts}
+            hit_len = lens.get("hit", 0)
+            other_max = max([v for k, v in lens.items() if k != "hit"] or [0])
+            if hit_len > other_max:
+                hit_longest += 1
+    return {
+        "total_rounds": total_rounds,
+        "hit_longest": hit_longest,
+        "hit_longest_ratio": (hit_longest / total_rounds) if total_rounds else 0.0,
+        "spoiler_zh": spoiler_zh,
+        "total_sniper": total_sniper,
+        "ctx_reuse": ctx_reuse,
+        "ctx_reuse_ratio": (ctx_reuse / total_sniper) if total_sniper else 0.0,
+    }
+
+
 def check_all(verbose: bool = True) -> list[str]:
     """Strict --check: validate curated + generated packs + on-disk outputs."""
     errors: list[str] = []
@@ -1283,6 +1332,31 @@ def check_all(verbose: bool = True) -> list[str]:
             if not isinstance(m.get("difficulty"), str) or not m["difficulty"]:
                 errors.append(f"{slug}: curated episode missing difficulty")
 
+    # Permanent 100x anti-cheat gates (curated episodes).
+    gates = anti_cheat_stats(built["packs"], manifest["episodes"])
+    if gates["spoiler_zh"] > 0:
+        errors.append(
+            f"Anti-cheat Gate A failed: {gates['spoiler_zh']} court cardZh still contain '中式直译'"
+        )
+    if gates["hit_longest_ratio"] > 0.50:
+        errors.append(
+            f"Anti-cheat Gate B failed: hit cardEn is strictly longest in "
+            f"{gates['hit_longest']}/{gates['total_rounds']} court rounds "
+            f"({gates['hit_longest_ratio']:.1%}), limit 50%"
+        )
+    if gates["ctx_reuse_ratio"] > 0.10:
+        errors.append(
+            f"Anti-cheat Gate C failed: {gates['ctx_reuse']}/{gates['total_sniper']} "
+            f"sniper context distractors reuse a sibling answer "
+            f"({gates['ctx_reuse_ratio']:.1%}), limit 10%"
+        )
+    elif gates["ctx_reuse"] > 0:
+        print(
+            f"[WARN] Anti-cheat Gate C: {gates['ctx_reuse']}/{gates['total_sniper']} "
+            f"sniper context distractors reuse a sibling answer "
+            f"({gates['ctx_reuse_ratio']:.1%})"
+        )
+
     if errors:
         return errors
 
@@ -1291,6 +1365,9 @@ def check_all(verbose: bool = True) -> list[str]:
         auto_n = len(manifest["episodes"]) - curated_n
         print(f"[OK] --check passed: {len(manifest['episodes'])} episodes "
               f"({curated_n} curated, {auto_n} auto-fallback).")
+        print(f"[gates] hit-strictly-longest={gates['hit_longest']}/{gates['total_rounds']} "
+              f"({gates['hit_longest_ratio']:.1%}) | cardZh-中式直译={gates['spoiler_zh']}/{gates['total_rounds']} "
+              f"| sniper-context-reuse={gates['ctx_reuse']}/{gates['total_sniper']}")
         for m in manifest["episodes"]:
             e = m["echo_start_s"]
             echo_txt = f"{e:.2f}s" if isinstance(e, (int, float)) else "n/a"

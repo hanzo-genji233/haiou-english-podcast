@@ -24,17 +24,17 @@
         {
           "text": "pull out all the shops",
           "tag": "misheard",
-          "roast": "空耳成「把所有商店拔出来」了！stops 在这里指管风琴音栓，比喻拼尽全力。"
+          "roast": "stops 在这里指管风琴音栓，被听成 shops 就变成「把所有商店拔出来」，超市可没打算连店一起拔。"
         },
         {
           "text": "use all the power",
           "tag": "chinglish",
-          "roast": "中式直译：「使出浑身解数」说成 use all the power，像超级英雄在充能。"
+          "roast": "「使出浑身解数」说成 use all the power，像超级英雄在充能。"
         },
         {
-          "text": "break the bank",
+          "text": "go the extra mile",
           "tag": "context",
-          "roast": "意思反了！break the bank 是掏空钱包，超市是在使出浑身解数让你别破产。"
+          "roast": "go the extra mile 是多走一步；超市为压住圣诞菜价是 pull out all the stops。"
         }
       ],
       "meaningZh": "使出浑身解数 / 全力以赴",
@@ -56,17 +56,17 @@
         {
           "text": "at the expense off",
           "tag": "misheard",
-          "roast": "听尾音走神啦！是 of 不是 off，别把农民的账算成「关掉」。"
+          "roast": "是 of 不是 off——别把农民的账算成「关掉」，人家只是被当成代价。"
         },
         {
           "text": "with the cost by",
           "tag": "chinglish",
-          "roast": "中式直译：「以……为代价」说成 with the cost by，介词已经集体罢工。"
+          "roast": "「以……为代价」说成 with the cost by，介词已经集体罢工。"
         },
         {
-          "text": "on the exam table",
+          "text": "out of pocket for",
           "tag": "context",
-          "roast": "串到宠物医院了！这里是「以农民利益为代价」，不是躺上检查台。"
+          "roast": "out of pocket for 是自己掏腰包；Lidl 声明说的是绝不能 at the expense of 农民。"
         }
       ],
       "meaningZh": "以……为代价 / 牺牲……的利益",
@@ -88,17 +88,17 @@
         {
           "text": "break the blank",
           "tag": "misheard",
-          "roast": "空耳成「打破空白」了！bank 是银行、钱包，不是 blank 空白格。"
+          "roast": "bank 是银行、钱包，不是 blank 空白格——填错一格也不至于破产。"
         },
         {
           "text": "open the money bag",
           "tag": "chinglish",
-          "roast": "中式直译：「大破费」说成 open the money bag，听着像抢银行前的热身。"
+          "roast": "「大破费」说成 open the money bag，听着像抢银行前的热身。"
         },
         {
-          "text": "pull out all the stops",
+          "text": "cost a fortune",
           "tag": "context",
-          "roast": "搭配不对！without 后面接 break the bank 表示「不掏空钱包」，不是「不加努力」。"
+          "roast": "cost a fortune 是花大钱；原文说圣诞大餐不必 break the bank，两个都能表示贵，但搭配不同。"
         }
       ],
       "meaningZh": "大破费 / 掏空钱包",
@@ -120,17 +120,17 @@
         {
           "text": "lost leader",
           "tag": "misheard",
-          "roast": "空耳成「迷路队长」了！是 loss 亏损，不是 lost 丢掉，超市老板没走丢。"
+          "roast": "是 loss 亏损，不是 lost 丢掉——超市老板没走丢，走丢的是利润。"
         },
         {
           "text": "lose money goods",
           "tag": "chinglish",
-          "roast": "中式直译：「亏本引流商品」说成 lose money goods，像清仓大甩卖喇叭。"
+          "roast": "「亏本引流商品」说成 lose money goods，像清仓大甩卖喇叭。"
         },
         {
-          "text": "knock-on effect",
+          "text": "doorbuster deal",
           "tag": "context",
-          "roast": "概念混淆！loss leader 是亏本引流策略，knock-on effect 是它引发的连锁反应。"
+          "roast": "doorbuster deal 是开门抢购爆款；1 便士胡萝卜这种亏本引流策略叫 loss leader。"
         }
       ],
       "meaningZh": "亏本引流商品（用超低价把顾客拉进店里）",
@@ -152,17 +152,17 @@
         {
           "text": "knock-out effect",
           "tag": "misheard",
-          "roast": "空耳成「击倒效果」了！knock-on 是连锁反应，knock-out 是把人打晕。"
+          "roast": "knock-on 是连锁反应，knock-out 是把人打晕——1 便士胡萝卜可没打算把谁 KO。"
         },
         {
           "text": "one thing after one thing",
           "tag": "chinglish",
-          "roast": "中式直译：「连锁反应」说成 one thing after one thing，像在数排队的人。"
+          "roast": "「连锁反应」说成 one thing after one thing，像在数排队的人。"
         },
         {
-          "text": "loss leader",
+          "text": "ripple effect",
           "tag": "context",
-          "roast": "别把因果搞反！loss leader 是超市的策略，knock-on effect 是消费者全年都期待 1 便士的后遗症。"
+          "roast": "ripple effect 是涟漪效应，意思很近；但 Houghton 说的固定词是 knock-on effect。"
         }
       ],
       "meaningZh": "连锁反应 / 后续连带影响",
@@ -184,17 +184,17 @@
         {
           "text": "pack it ink",
           "tag": "misheard",
-          "roast": "空耳成「把墨水打包」了！in 是收摊放弃，不是墨水。"
+          "roast": "in 是收摊放弃，不是墨水——把墨水打包可没法让农民止损。"
         },
         {
           "text": "put the bag inside",
           "tag": "chinglish",
-          "roast": "中式直译：「收摊不干了」说成 put the bag inside，完全丢了放弃的意思。"
+          "roast": "「收摊不干了」说成 put the bag inside，完全丢了放弃的意思。"
         },
         {
-          "text": "break the bank",
+          "text": "throw in the towel",
           "tag": "context",
-          "roast": "主语反了！是农民被挤到支撑不住而 pack it in，不是超市 break the bank。"
+          "roast": "throw in the towel 是认输；农民被挤到撑不住、收摊不干叫 pack it in。"
         }
       ],
       "meaningZh": "收摊不干了 / 放弃坚持",
@@ -238,8 +238,8 @@
           {
             "id": "b",
             "phrase": "lose money goods",
-            "cardEn": "This is just your lose money goods to trick customers!",
-            "cardZh": "这就是你们用来骗顾客的「亏钱商品」！（中式直译）",
+            "cardEn": "This is just your lose money goods to trick customers! You lose one penny on the carrots, and then the customer feels so happy that they buy a whole trolley of turkey, wine, and chocolate!",
+            "cardZh": "这就是你们用来骗顾客的「亏钱商品」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -250,7 +250,7 @@
           {
             "id": "c",
             "phrase": "price transparency",
-            "cardEn": "We believe in total price transparency, one penny is clearly printed!",
+            "cardEn": "We believe in total price transparency, one penny is clearly printed! If the price is on the sign, then the customer knows the price, and if the customer knows the price, then everything is perfectly fair!",
             "cardZh": "我们相信彻底的价格透明，1 便士印得清清楚楚！",
             "verdict": "miss",
             "damage": 0,
@@ -276,7 +276,7 @@
           {
             "id": "a",
             "phrase": "at the expense of",
-            "cardEn": "Lidl's own statement says savings for customers should never come at the expense of the farmer — and small direct-sale farms are still getting crushed!",
+            "cardEn": "Lidl's own statement says savings should never come at the expense of the farmer — and small direct-sale farms are still getting crushed!",
             "cardZh": "Lidl 自己的声明都说顾客的优惠绝不应以农民为代价——而那些做直销的小农场照样被碾碎了！",
             "verdict": "hit",
             "damage": 30,
@@ -288,8 +288,8 @@
           {
             "id": "b",
             "phrase": "with the cost by",
-            "cardEn": "Our discount never puts cost with the farmers by!",
-            "cardZh": "我们的折扣绝不会「把成本放在农民旁边」！（中式直译）",
+            "cardEn": "Our discount never puts cost with the farmers by! The farmers are our partners, our friends, and our very favorite people, so please do not ask us where the money actually goes!",
+            "cardZh": "我们的折扣绝不会「把成本放在农民旁边」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -300,7 +300,7 @@
           {
             "id": "c",
             "phrase": "loss leader",
-            "cardEn": "Our farmers are the loss leader and they love it!",
+            "cardEn": "Our farmers are the loss leader and they love it! They wake up every morning excited to lose money on carrots, because losing money is their favorite hobby and their business model!",
             "cardZh": "我们的农民就是亏本引流品，他们可爱干了！",
             "verdict": "miss",
             "damage": 0,
@@ -339,7 +339,7 @@
             "id": "b",
             "phrase": "put the bag inside",
             "cardEn": "The farmers will just put the bag inside and leave!",
-            "cardZh": "农民们只会「把袋子放进去」然后走人！（中式直译）",
+            "cardZh": "农民们只会「把袋子放进去」然后走人！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -388,8 +388,8 @@
           {
             "id": "b",
             "phrase": "one thing after one thing effect",
-            "cardEn": "It creates a one thing after one thing effect!",
-            "cardZh": "它会产生一种「一件事接着一件事」的效果！（中式直译）",
+            "cardEn": "It creates a one thing after one thing effect! First comes the carrot, then comes the turkey, then comes the wine, and after that comes a very confused customer with a full trolley!",
+            "cardZh": "它会产生一种「一件事接着一件事」的效果！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -400,7 +400,7 @@
           {
             "id": "c",
             "phrase": "at the expense of",
-            "cardEn": "This is at the expense of the supermarket!",
+            "cardEn": "This is at the expense of the supermarket! The supermarket is the real victim here, because it only wanted to help people eat cheap vegetables and somehow ended up paying for everything!",
             "cardZh": "这是以超市为代价的！",
             "verdict": "miss",
             "damage": 0,

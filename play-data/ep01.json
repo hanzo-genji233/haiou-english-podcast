@@ -24,17 +24,17 @@
         {
           "text": "put the credit card town",
           "tag": "misheard",
-          "roast": "空耳预警！不是「把信用卡送去小镇」，主播是在求你别剁手，不是给银行卡安排周末游。"
+          "roast": "信用卡不是周末出游的行李，别把它送去小镇！主播是在求你别点结账。"
         },
         {
           "text": "close the credit card",
           "tag": "chinglish",
-          "roast": "中式直译又出手了：「关掉信用卡」听着像给银行卡办关机重启，银行柜员当场懵住。"
+          "roast": "「关掉信用卡」听着像给银行卡办关机重启，柜员只能尴尬微笑。"
         },
         {
           "text": "put the remote down",
           "tag": "context",
-          "roast": "串台了！遥控器当然可以放下，但这里真正要按住的是你的信用卡。"
+          "roast": "遥控器当然可以放下，但这里真正要按住的是你的信用卡。"
         }
       ],
       "meaningZh": "管住手，别刷卡下单",
@@ -56,17 +56,17 @@
         {
           "text": "heavenly lifting",
           "tag": "misheard",
-          "roast": "空耳成「天堂级举重」了！主播说的是搬电视上四楼的 heavy lifting，不是健身房飞升体验。"
+          "roast": "「天堂级举重」听着像健身房飞升套餐——人家说的是把巨屏搬上楼的 heavy lifting。"
         },
         {
           "text": "hard work moving",
           "tag": "chinglish",
-          "roast": "中式直译现场：「重活」硬拼成 hard work moving，听着像搬家公司的机翻广告。"
+          "roast": "「重活」硬拼成 hard work moving，活像搬家公司机翻广告。"
         },
         {
           "text": "heavy shopping",
           "tag": "context",
-          "roast": "语境跑偏！这里说的是把巨屏搬上楼的体力活，不是疯狂剁手买买买。"
+          "roast": "买买买再疯狂也不算这里的重活；主播说的是把大电视搬上楼的体力活。"
         }
       ],
       "meaningZh": "最费力的体力活 / 最吃重的部分",
@@ -88,17 +88,17 @@
         {
           "text": "practically being given a way",
           "tag": "misheard",
-          "roast": "空耳分裂现场！given a way 像在「给出一条路」，原文是 given away——直接白送。"
+          "roast": "given a way 像「给出一条路」，可原文 given away 是直接白送——差一个空格，价格差一个零。"
         },
         {
           "text": "practically being send free",
           "tag": "chinglish",
-          "roast": "中式语法事故：being send free 双重翻车，被动语态该用 being given away。"
+          "roast": "being send free 同时翻车两次：被动语态该用 being given away，不是 send free。"
         },
         {
           "text": "practically being thrown out",
           "tag": "context",
-          "roast": "意思近了但戏太多！价格便宜到接近白送是 being given away，不是被人扔出门。"
+          "roast": "便宜到接近白送不等于被人扔出门；being given away 才是「几乎白送」。"
         }
       ],
       "meaningZh": "便宜到几乎跟白送一样",
@@ -120,17 +120,17 @@
         {
           "text": "expensive sand watch",
           "tag": "misheard",
-          "roast": "空耳成「贵价沙漏手表」了！主播说的是三明治，不是沙滩限量款腕表。"
+          "roast": "三明治变成「贵价沙漏手表」，这顿午餐也太奢华了——主播说的就是 sandwich。"
         },
         {
           "text": "expensive bread food",
           "tag": "chinglish",
-          "roast": "中式直译：「贵三明治」硬翻成 expensive bread food，听着像食堂菜单翻车现场。"
+          "roast": "「贵三明治」硬翻成 expensive bread food，像食堂菜单机翻现场。"
         },
         {
           "text": "expensive oven",
           "tag": "context",
-          "roast": "把比喻记反啦！1000 美元烤箱分摊到 100 个面包上，每个面包成了 expensive sandwich，不是烤箱本身。"
+          "roast": "1000 美元烤箱分摊到 100 个面包上，每个面包才是 expensive sandwich，别把烤箱本体当答案。"
         }
       ],
       "meaningZh": "（本期类比）因分摊固定成本而变得离谱贵的东西",
@@ -152,17 +152,17 @@
         {
           "text": "gross prophet flip",
           "tag": "misheard",
-          "roast": "空耳成「大先知翻跟头」了！是 profit 利润，不是 prophet 先知，别让财报变成圣经。"
+          "roast": "profit 利润被听成 prophet 先知，财报差点变圣经，Vizio 可没请先知来翻跟头。"
         },
         {
           "text": "big money turn over",
           "tag": "chinglish",
-          "roast": "中式直译：「毛利翻转」说成 big money turn over，财务总监听了当场心梗。"
+          "roast": "「毛利翻转」说成 big money turn over，财务总监听完当场心梗。"
         },
         {
           "text": "price drop",
           "tag": "context",
-          "roast": "那只是表面现象！降价是 price drop，真正让 Vizio 赚翻的是毛利来源的 gross profit flip。"
+          "roast": "降价只是表面现象；真正让 Vizio 赚翻的是毛利来源的 gross profit flip。"
         }
       ],
       "meaningZh": "毛利结构翻转（从卖硬件赚钱转成靠平台赚钱）",
@@ -184,17 +184,17 @@
         {
           "text": "quieter living loom",
           "tag": "misheard",
-          "roast": "空耳成「更安静的客厅织布机」了！room 和 loom 只差一个字母，画面差了一整间宜家。"
+          "roast": "room 和 loom 只差一个字母，客厅却变成织布机——这画面差了一整间宜家。"
         },
         {
           "text": "more quiet living house",
           "tag": "chinglish",
-          "roast": "中式直译：「更安静的客厅」说成 more quiet living house，语法老师已经报警。"
+          "roast": "「更安静的客厅」说成 more quiet living house，语法老师已经报警。"
         },
         {
           "text": "bigger living room",
           "tag": "context",
-          "roast": "方向错了！多花 50 美元买的不是更大的客厅，而是少看广告的 quieter living room。"
+          "roast": "多花 50 美元买的不是更大的客厅，而是少看广告的 quieter living room。"
         }
       ],
       "meaningZh": "更清净、少被广告打扰的客厅",
@@ -238,8 +238,8 @@
           {
             "id": "b",
             "phrase": "practically being give away",
-            "cardEn": "TV price is down 18%, screen size up 8%, so the TV is practically being give away!",
-            "cardZh": "电视降价 18%、屏幕大 8%，所以电视几乎被白送！（语法翻车）",
+            "cardEn": "TV price is down 18%, screen size up 8%, so the TV is practically being give away, and honestly that is a very generous gift for every family in the living room!",
+            "cardZh": "电视降价 18%、屏幕大 8%，所以电视几乎被白送！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -250,7 +250,7 @@
           {
             "id": "c",
             "phrase": "price transparency",
-            "cardEn": "This is just pure price transparency, nothing to hide!",
+            "cardEn": "This is just pure price transparency, nothing to hide! You show me the price tag, I show you my remote control, and the court should simply dismiss the whole case right now!",
             "cardZh": "这只是纯粹的价格透明，没什么好藏的！",
             "verdict": "miss",
             "damage": 0,
@@ -288,8 +288,8 @@
           {
             "id": "b",
             "phrase": "big profit change",
-            "cardEn": "Your company had a big profit change from device to platform!",
-            "cardZh": "你们公司从硬件到平台有个很大的利润变化！（中式直译）",
+            "cardEn": "Your company had a big profit change from device to platform, and everybody can see it with their own eyes!",
+            "cardZh": "你们公司从硬件到平台有个很大的利润变化！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -338,7 +338,7 @@
           {
             "id": "b",
             "phrase": "hide economics",
-            "cardEn": "This is your hide economics! You hide the economics from us!",
+            "cardEn": "This is your hide economics! You hide the economics from us, you hide the profits in the software, and you hide the remote control under the sofa so nobody can find it!",
             "cardZh": "这就是你们的「隐藏经济学」，你们把经济藏起来了！",
             "verdict": "cringe",
             "damage": 0,
@@ -350,7 +350,7 @@
           {
             "id": "c",
             "phrase": "loss leader",
-            "cardEn": "You are just a loss leader, like a mattress in a Texas store!",
+            "cardEn": "You are just a loss leader, like a mattress in a Texas store! You sell the screen at a tiny price to pull people in, and then you make all your money on the pillows and the extended warranty!",
             "cardZh": "你们就是个亏本引流品，就像德州店里的床垫！",
             "verdict": "miss",
             "damage": 0,
@@ -389,7 +389,7 @@
             "id": "b",
             "phrase": "more quiet living home",
             "cardEn": "I pay 50 dollar for a more quiet living home!",
-            "cardZh": "我花 50 美元买一个更安静的居住之家！（中式直译）",
+            "cardZh": "我花 50 美元买一个更安静的居住之家！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,

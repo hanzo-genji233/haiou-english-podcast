@@ -24,17 +24,17 @@
         {
           "text": "marital asses",
           "tag": "misheard",
-          "roast": "空耳成「婚姻里的驴」了！assets 是资产，asses 是驴，法院分的是股份不是农场。"
+          "roast": "assets 是资产，asses 是驴——法院分的是股份，不是农场里的驴。"
         },
         {
           "text": "marriage money things",
           "tag": "chinglish",
-          "roast": "中式直译：「夫妻共同财产」说成 marriage money things，像把家产装进塑料袋。"
+          "roast": "「夫妻共同财产」说成 marriage money things，像把家产装进塑料袋。"
         },
         {
-          "text": "legal saga",
+          "text": "family fortune",
           "tag": "context",
-          "roast": "概念串台！legal saga 是漫长官司，这里指那 706 亿美元对应的夫妻共同财产。"
+          "roast": "family fortune 是家族财富；最高法院确认的 706 亿美元对应的法律概念是 marital assets。"
         }
       ],
       "meaningZh": "夫妻共同财产",
@@ -56,17 +56,17 @@
         {
           "text": "corporate owners sheep",
           "tag": "misheard",
-          "roast": "空耳成「公司老板羊」了！ownership 是所有权，不是牧场里的羊。"
+          "roast": "ownership 是所有权，不是牧场里的羊——「公司老板羊」听着像羊毛衫品牌。"
         },
         {
           "text": "company belong to who",
           "tag": "chinglish",
-          "roast": "中式直译：「企业所有权」说成 company belong to who，语法已经当场辞职。"
+          "roast": "「企业所有权」说成 company belong to who，语法已经当场辞职。"
         },
         {
-          "text": "marital assets",
+          "text": "boardroom control",
           "tag": "context",
-          "roast": "范围不同！marital assets 是待分割的财产，corporate ownership 是公司到底归谁控制。"
+          "roast": "boardroom control 是董事会控制权；本期讨论的是更根本的 corporate ownership。"
         }
       ],
       "meaningZh": "企业所有权 / 股权结构",
@@ -88,17 +88,17 @@
         {
           "text": "legal sugar",
           "tag": "misheard",
-          "roast": "空耳成「法律糖」了！saga 指长篇拉锯故事，sugar 只能泡咖啡。"
+          "roast": "saga 指长篇拉锯故事，sugar 只能泡咖啡——「法律糖」听着像律所联名甜品。"
         },
         {
           "text": "law long story",
           "tag": "chinglish",
-          "roast": "中式直译：「漫长法律拉锯战」说成 law long story，像给小孩讲的睡前故事。"
+          "roast": "「漫长法律拉锯战」说成 law long story，像给小孩讲的睡前故事。"
         },
         {
-          "text": "corporate ownership",
+          "text": "courtroom drama",
           "tag": "context",
-          "roast": "语义错位！corporate ownership 是股权归属，这里说的是拖了九年的 legal saga。"
+          "roast": "courtroom drama 是法庭剧；原文说的是拖了九年的 legal saga。"
         }
       ],
       "meaningZh": "漫长的法律拉锯战",
@@ -120,17 +120,17 @@
         {
           "text": "bulletproof corporate government",
           "tag": "misheard",
-          "roast": "空耳成「防弹公司政府」了！governance 是治理结构，government 是政府，差一个音节换了整套系统。"
+          "roast": "governance 是治理结构，government 是政府——差一个音节，换了整套系统。"
         },
         {
           "text": "no problem company manage",
           "tag": "chinglish",
-          "roast": "中式直译：「滴水不漏的公司治理」说成 no problem company manage，语法当场漏水。"
+          "roast": "「滴水不漏的公司治理」说成 no problem company manage，语法当场漏水。"
         },
         {
-          "text": "turbulent storm",
+          "text": "perfect risk management",
           "tag": "context",
-          "roast": "正好反了！bulletproof 是滴水不漏，turbulent storm 是惊涛骇浪。"
+          "roast": "perfect risk management 听着稳妥；主播反问的是所谓的 bulletproof corporate governance 到底防不防弹。"
         }
       ],
       "meaningZh": "滴水不漏的公司治理",
@@ -152,17 +152,17 @@
         {
           "text": "hereditary family dinosaurs",
           "tag": "misheard",
-          "roast": "空耳成「世袭家族恐龙」了！dynasties 是王朝，dinosaurs 是恐龙，财阀还没灭绝呢。"
+          "roast": "dynasties 是王朝，dinosaurs 是恐龙——财阀还没灭绝呢，别急着送进侏罗纪。"
         },
         {
           "text": "born rich family groups",
           "tag": "chinglish",
-          "roast": "中式直译：「世袭家族王朝」说成 born rich family groups，像八卦公众号标题。"
+          "roast": "「世袭家族王朝」说成 born rich family groups，像八卦公众号标题。"
         },
         {
-          "text": "corporate ownership",
+          "text": "old-money empires",
           "tag": "context",
-          "roast": "视角不对！这里问的是把未来交给世袭家族王朝，不是单纯讨论股权。"
+          "roast": "old-money empires 是老钱帝国；原文用的词是 hereditary family dynasties。"
         }
       ],
       "meaningZh": "世袭家族王朝",
@@ -184,17 +184,17 @@
         {
           "text": "hold the kids to",
           "tag": "misheard",
-          "roast": "空耳成「抓住小孩」了！keys 是钥匙，kids 是孩子，财阀家族可没在带娃。"
+          "roast": "keys 是钥匙，kids 是孩子——财阀家族可没在带娃，更没空「抓住小孩」。"
         },
         {
           "text": "take the keys of",
           "tag": "chinglish",
-          "roast": "中式直译：「握着命脉」说成 take the keys of，介词和动词一起跑偏。"
+          "roast": "「握着命脉」说成 take the keys of，介词和动词一起跑偏。"
         },
         {
-          "text": "bulletproof corporate governance",
+          "text": "pull the strings behind",
           "tag": "context",
-          "roast": "反讽用错！这里说的是掌控帝国的家族，不是夸公司治理滴水不漏。"
+          "roast": "pull the strings behind 是幕后牵线；原文说这些家族 hold the keys to 整个帝国。"
         }
       ],
       "meaningZh": "握着……的关键钥匙 / 掌握命脉",
@@ -238,8 +238,8 @@
           {
             "id": "b",
             "phrase": "marriage money things",
-            "cardEn": "It is one-third of their marriage money things!",
-            "cardZh": "这是他们「婚姻钱财那些东西」的三分之一！（中式直译）",
+            "cardEn": "It is one-third of their marriage money things! They were married for many years, they had many things, and now the court has to count all of those things one by one!",
+            "cardZh": "这是他们「婚姻钱财那些东西」的三分之一！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -250,7 +250,7 @@
           {
             "id": "c",
             "phrase": "loss leader",
-            "cardEn": "This divorce payout is just a loss leader for the family!",
+            "cardEn": "This divorce payout is just a loss leader for the family! They give away a little bit of money in the divorce, and then the family gets all the customers back for the next holiday season!",
             "cardZh": "这笔离婚赔付只是这个家族的亏本引流品！",
             "verdict": "miss",
             "damage": 0,
@@ -289,7 +289,7 @@
             "id": "b",
             "phrase": "no problem company manage",
             "cardEn": "Our company manage is no problem, very bulletproof!",
-            "cardZh": "我们公司管理没问题，非常防弹！（中式语法）",
+            "cardZh": "我们公司管理没问题，非常防弹！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -326,7 +326,7 @@
           {
             "id": "a",
             "phrase": "legal saga",
-            "cardEn": "This nine-year legal saga turned on a 30 billion won secret slush fund from 1991 — the Supreme Court refused to treat illicit money as marital assets!",
+            "cardEn": "This nine-year legal saga hinged on a 30 billion won secret slush fund from 1991 — the court refused to count illicit money as marital assets!",
             "cardZh": "这场九年的 legal saga 关键就在 1991 年那笔 300 亿韩元秘密资金——最高法院拒绝把非法资金算作夫妻共同财产！",
             "verdict": "hit",
             "damage": 30,
@@ -338,8 +338,8 @@
           {
             "id": "b",
             "phrase": "law long story",
-            "cardEn": "It is a very long law long story from 1991!",
-            "cardZh": "这是从 1991 年就开始的「很长的法律长故事」！（中式直译）",
+            "cardEn": "It is a very long law long story from 1991! The story has so many chapters that the judge had to bring a lunch box and a sleeping bag just to finish reading it!",
+            "cardZh": "这是从 1991 年就开始的「很长的法律长故事」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -350,7 +350,7 @@
           {
             "id": "c",
             "phrase": "sticker shock",
-            "cardEn": "The 1991 money will give you sticker shock!",
+            "cardEn": "The 1991 money will give you sticker shock! Thirty billion won is a lot of zeros, and every single zero is going to look at you from the page and make your eyes water!",
             "cardZh": "1991 年那笔钱会让你看到价签瞬间肉疼！",
             "verdict": "miss",
             "damage": 0,
@@ -388,8 +388,8 @@
           {
             "id": "b",
             "phrase": "born rich family groups",
-            "cardEn": "You are just some born rich family groups!",
-            "cardZh": "你们不过是一群「生来有钱的家庭团体」！（中式直译）",
+            "cardEn": "You are just some born rich family groups! You were born with a golden spoon, you grew up with a golden spoon, and now you want to keep the whole golden kitchen forever!",
+            "cardZh": "你们不过是一群「生来有钱的家庭团体」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -400,7 +400,7 @@
           {
             "id": "c",
             "phrase": "corporate ownership",
-            "cardEn": "This is all about corporate ownership, nothing else!",
+            "cardEn": "This is all about corporate ownership, nothing else! Forget the marriage, forget the family, forget the future of the global AI supply chain, just look at the share certificate!",
             "cardZh": "这全都是企业所有权问题，没别的！",
             "verdict": "miss",
             "damage": 0,

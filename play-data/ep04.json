@@ -24,17 +24,17 @@
         {
           "text": "price transparence",
           "tag": "misheard",
-          "roast": "空耳加拼写双杀！是 transparency，不是法语味儿的 transparence，也不是透明胶带。"
+          "roast": "transparency 被念成法语味儿的 transparence，透明胶带可救不了拼写。"
         },
         {
           "text": "price open clear",
           "tag": "chinglish",
-          "roast": "中式直译：「价格透明化」说成 price open clear，像把中文词序直接塞进英文。"
+          "roast": "「价格透明化」说成 price open clear，像把中文词序直接塞进英文。"
         },
         {
-          "text": "sticker shock",
+          "text": "upfront pricing",
           "tag": "context",
-          "roast": "词性串台！sticker shock 是看到价签的惊吓，规则推动的是 price transparency。"
+          "roast": "upfront pricing 是事先标价；新规推动的核心词是 price transparency。"
         }
       ],
       "meaningZh": "价格透明化",
@@ -56,17 +56,17 @@
         {
           "text": "twice the rate of in-flation",
           "tag": "misheard",
-          "roast": "空耳把 inflation 拆成「in 浮动」！通胀是 inflation，不是汇率浮动。"
+          "roast": "inflation 被拆成「in 浮动」，通胀可不是汇率浮动，兽医账单也没在玩文字游戏。"
         },
         {
           "text": "two times of price up",
           "tag": "chinglish",
-          "roast": "中式直译：「通胀两倍」说成 two times of price up，语法已经进急诊室。"
+          "roast": "「通胀两倍」说成 two times of price up，语法已经进急诊室。"
         },
         {
-          "text": "tipping point",
+          "text": "five percent a year",
           "tag": "context",
-          "roast": "概念错位！tipping point 是临界点，这里讲的是收费涨幅接近通胀两倍。"
+          "roast": "一年涨 5% 听着温和；CMA 查到兽医收费涨速接近 twice the rate of inflation。"
         }
       ],
       "meaningZh": "通胀增速的两倍",
@@ -88,17 +88,17 @@
         {
           "text": "sticker shark",
           "tag": "misheard",
-          "roast": "空耳成「贴纸鲨鱼」了！shock 是震惊，shark 是鲨鱼，账单咬人也不带这么咬的。"
+          "roast": "shock 是震惊，shark 是鲨鱼——账单再咬人也不能真变成「贴纸鲨鱼」。"
         },
         {
           "text": "paper sticker surprise",
           "tag": "chinglish",
-          "roast": "中式直译：「看到价签瞬间肉疼」翻成 paper sticker surprise，画面像小学生手账。"
+          "roast": "「看到价签瞬间肉疼」翻成 paper sticker surprise，画面像小学生手账。"
         },
         {
-          "text": "price transparency",
+          "text": "a rude awakening",
           "tag": "context",
-          "roast": "反着用了！price transparency 是解药，没菜单看到的账单才会让你 sticker shock。"
+          "roast": "a rude awakening 是当头一棒；没有菜单的体检账单带来的是 sticker shock。"
         }
       ],
       "meaningZh": "看到价签瞬间的肉疼 / 震惊",
@@ -120,17 +120,17 @@
         {
           "text": "three-horse dinner",
           "tag": "misheard",
-          "roast": "空耳成「三匹马晚餐」了！course 是道菜，不是马场赛道。"
+          "roast": "course 是道菜，不是马场赛道——「三匹马晚餐」听着像赛马庆功宴。"
         },
         {
           "text": "three dish dinner",
           "tag": "chinglish",
-          "roast": "中式直译：「三道菜正餐」说成 three dish dinner，餐厅服务员听了想报警。"
+          "roast": "「三道菜正餐」说成 three dish dinner，餐厅服务员听了想报警。"
         },
         {
-          "text": "mental anchors",
+          "text": "four-course feast",
           "tag": "context",
-          "roast": "串台到片尾复习啦！这里说的是餐厅里完整的三道菜正餐。"
+          "roast": "four-course feast 是四道菜盛宴；主播原话是 full three-course dinner，别多送一道菜。"
         }
       ],
       "meaningZh": "三道菜正餐（前菜 + 主菜 + 甜点）",
@@ -152,17 +152,17 @@
         {
           "text": "tipping coin",
           "tag": "misheard",
-          "roast": "空耳成「抛硬币」了！point 是临界点，不是硬币正反面。"
+          "roast": "point 是临界点，不是硬币正反面——抛硬币决定要不要给狗买保险也太草率了。"
         },
         {
           "text": "turn over place",
           "tag": "chinglish",
-          "roast": "中式直译：「临界点」说成 turn over place，听着像翻车现场。"
+          "roast": "「临界点」说成 turn over place，听着像翻车现场。"
         },
         {
-          "text": "twice the rate of inflation",
+          "text": "breaking point",
           "tag": "context",
-          "roast": "别把原因当结果！涨价速度是原因，强制宠物保险成为唯一选择是 tipping point。"
+          "roast": "breaking point 也是极限点，但原文问的是 mandatory pet insurance 的 tipping point。"
         }
       ],
       "meaningZh": "临界点 / 转折点",
@@ -184,17 +184,17 @@
         {
           "text": "sobering factory",
           "tag": "misheard",
-          "roast": "空耳成「让人清醒的工厂」了！trajectory 是发展轨迹，不是厂房流水线。"
+          "roast": "trajectory 是发展轨迹，不是厂房流水线——「让人清醒的工厂」听着像醒酒中心。"
         },
         {
           "text": "make people cold path",
           "tag": "chinglish",
-          "roast": "中式直译：「令人清醒的轨迹」说成 make people cold path，像在讲空调管道。"
+          "roast": "「令人清醒的轨迹」说成 make people cold path，像在讲空调管道。"
         },
         {
-          "text": "sticker shock",
+          "text": "hard truth",
           "tag": "context",
-          "roast": "情绪不对！这里说的是趋势令人警醒，不是看到价签瞬间的肉疼。"
+          "roast": "hard truth 是残酷真相；主播感叹的是那条令人警醒的 sobering trajectory。"
         }
       ],
       "meaningZh": "令人清醒甚至沉重的发展趋势",
@@ -238,8 +238,8 @@
           {
             "id": "b",
             "phrase": "three dish dinner",
-            "cardEn": "It is like eating a three dish dinner with no menu!",
-            "cardZh": "这就像没菜单吃了一顿「三个菜晚餐」！（中式直译）",
+            "cardEn": "It is like eating a three dish dinner with no menu! You sit down, you eat all three dishes very happily, and only after dessert does somebody hand you a tiny piece of paper with the price!",
+            "cardZh": "这就像没菜单吃了一顿「三个菜晚餐」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -250,7 +250,7 @@
           {
             "id": "c",
             "phrase": "loss leader",
-            "cardEn": "Your bill is just a loss leader for the pet food aisle!",
+            "cardEn": "Your bill is just a loss leader for the pet food aisle! You charge me a nice price for the checkup, and then I walk out with a giant bag of expensive dog food and a new bed!",
             "cardZh": "你的账单只是宠物食品货架的亏本引流品！",
             "verdict": "miss",
             "damage": 0,
@@ -288,8 +288,8 @@
           {
             "id": "b",
             "phrase": "two times of price up",
-            "cardEn": "Your price is two times of price up than inflation!",
-            "cardZh": "你们的价格是「通胀价格上涨的两倍」！（中式语法）",
+            "cardEn": "Your price is two times of price up than inflation! That is a very big number, and I do not need a calculator to know that my wallet is crying in the corner right now!",
+            "cardZh": "你们的价格是「通胀价格上涨的两倍」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -300,7 +300,7 @@
           {
             "id": "c",
             "phrase": "price transparency",
-            "cardEn": "We already have price transparency, we just keep the price list in the back room!",
+            "cardEn": "We already have price transparency, we just keep the price list in the back room! The room has a door, the door has a lock, and the lock is very strong, so what is the problem?",
             "cardZh": "我们早就价格透明了，只是价目表锁在后面的小房间里！",
             "verdict": "miss",
             "damage": 0,
@@ -339,7 +339,7 @@
             "id": "b",
             "phrase": "price open clear",
             "cardEn": "You must make price open clear for everybody!",
-            "cardZh": "你们必须把价格「公开清楚」给所有人！（中式直译）",
+            "cardZh": "你们必须把价格「公开清楚」给所有人！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -388,8 +388,8 @@
           {
             "id": "b",
             "phrase": "paper sticker surprise",
-            "cardEn": "The bill gives you a big paper sticker surprise!",
-            "cardZh": "这张账单给你一个大大的「纸贴纸惊喜」！（中式直译）",
+            "cardEn": "The bill gives you a big paper sticker surprise! It is a surprise because you did not expect it, and it is paper because it is printed on paper, and that is basically the same thing as shock!",
+            "cardZh": "这张账单给你一个大大的「纸贴纸惊喜」！",
             "verdict": "cringe",
             "damage": 0,
             "selfDamage": 20,
@@ -400,7 +400,7 @@
           {
             "id": "c",
             "phrase": "at the expense of",
-            "cardEn": "Your bill is at the expense of my dog's health!",
+            "cardEn": "Your bill is at the expense of my dog's health! My dog is a very good boy, and he should not have to pay for your fancy new clinic chairs with his own kibble money!",
             "cardZh": "你的账单是以我狗狗健康为代价的！",
             "verdict": "miss",
             "damage": 0,

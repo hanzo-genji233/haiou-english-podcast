@@ -22,17 +22,17 @@
             {
               "text": "put the credit card town",
               "tag": "misheard",
-              "roast": "空耳预警！不是「把信用卡送去小镇」，主播是在求你别剁手，不是给银行卡安排周末游。"
+              "roast": "信用卡不是周末出游的行李，别把它送去小镇！主播是在求你别点结账。"
             },
             {
               "text": "close the credit card",
               "tag": "chinglish",
-              "roast": "中式直译又出手了：「关掉信用卡」听着像给银行卡办关机重启，银行柜员当场懵住。"
+              "roast": "「关掉信用卡」听着像给银行卡办关机重启，柜员只能尴尬微笑。"
             },
             {
               "text": "put the remote down",
               "tag": "context",
-              "roast": "串台了！遥控器当然可以放下，但这里真正要按住的是你的信用卡。"
+              "roast": "遥控器当然可以放下，但这里真正要按住的是你的信用卡。"
             }
           ],
           "meaningZh": "管住手，别刷卡下单",
@@ -54,17 +54,17 @@
             {
               "text": "heavenly lifting",
               "tag": "misheard",
-              "roast": "空耳成「天堂级举重」了！主播说的是搬电视上四楼的 heavy lifting，不是健身房飞升体验。"
+              "roast": "「天堂级举重」听着像健身房飞升套餐——人家说的是把巨屏搬上楼的 heavy lifting。"
             },
             {
               "text": "hard work moving",
               "tag": "chinglish",
-              "roast": "中式直译现场：「重活」硬拼成 hard work moving，听着像搬家公司的机翻广告。"
+              "roast": "「重活」硬拼成 hard work moving，活像搬家公司机翻广告。"
             },
             {
               "text": "heavy shopping",
               "tag": "context",
-              "roast": "语境跑偏！这里说的是把巨屏搬上楼的体力活，不是疯狂剁手买买买。"
+              "roast": "买买买再疯狂也不算这里的重活；主播说的是把大电视搬上楼的体力活。"
             }
           ],
           "meaningZh": "最费力的体力活 / 最吃重的部分",
@@ -86,17 +86,17 @@
             {
               "text": "practically being given a way",
               "tag": "misheard",
-              "roast": "空耳分裂现场！given a way 像在「给出一条路」，原文是 given away——直接白送。"
+              "roast": "given a way 像「给出一条路」，可原文 given away 是直接白送——差一个空格，价格差一个零。"
             },
             {
               "text": "practically being send free",
               "tag": "chinglish",
-              "roast": "中式语法事故：being send free 双重翻车，被动语态该用 being given away。"
+              "roast": "being send free 同时翻车两次：被动语态该用 being given away，不是 send free。"
             },
             {
               "text": "practically being thrown out",
               "tag": "context",
-              "roast": "意思近了但戏太多！价格便宜到接近白送是 being given away，不是被人扔出门。"
+              "roast": "便宜到接近白送不等于被人扔出门；being given away 才是「几乎白送」。"
             }
           ],
           "meaningZh": "便宜到几乎跟白送一样",
@@ -118,17 +118,17 @@
             {
               "text": "expensive sand watch",
               "tag": "misheard",
-              "roast": "空耳成「贵价沙漏手表」了！主播说的是三明治，不是沙滩限量款腕表。"
+              "roast": "三明治变成「贵价沙漏手表」，这顿午餐也太奢华了——主播说的就是 sandwich。"
             },
             {
               "text": "expensive bread food",
               "tag": "chinglish",
-              "roast": "中式直译：「贵三明治」硬翻成 expensive bread food，听着像食堂菜单翻车现场。"
+              "roast": "「贵三明治」硬翻成 expensive bread food，像食堂菜单机翻现场。"
             },
             {
               "text": "expensive oven",
               "tag": "context",
-              "roast": "把比喻记反啦！1000 美元烤箱分摊到 100 个面包上，每个面包成了 expensive sandwich，不是烤箱本身。"
+              "roast": "1000 美元烤箱分摊到 100 个面包上，每个面包才是 expensive sandwich，别把烤箱本体当答案。"
             }
           ],
           "meaningZh": "（本期类比）因分摊固定成本而变得离谱贵的东西",
@@ -150,17 +150,17 @@
             {
               "text": "gross prophet flip",
               "tag": "misheard",
-              "roast": "空耳成「大先知翻跟头」了！是 profit 利润，不是 prophet 先知，别让财报变成圣经。"
+              "roast": "profit 利润被听成 prophet 先知，财报差点变圣经，Vizio 可没请先知来翻跟头。"
             },
             {
               "text": "big money turn over",
               "tag": "chinglish",
-              "roast": "中式直译：「毛利翻转」说成 big money turn over，财务总监听了当场心梗。"
+              "roast": "「毛利翻转」说成 big money turn over，财务总监听完当场心梗。"
             },
             {
               "text": "price drop",
               "tag": "context",
-              "roast": "那只是表面现象！降价是 price drop，真正让 Vizio 赚翻的是毛利来源的 gross profit flip。"
+              "roast": "降价只是表面现象；真正让 Vizio 赚翻的是毛利来源的 gross profit flip。"
             }
           ],
           "meaningZh": "毛利结构翻转（从卖硬件赚钱转成靠平台赚钱）",
@@ -182,17 +182,17 @@
             {
               "text": "quieter living loom",
               "tag": "misheard",
-              "roast": "空耳成「更安静的客厅织布机」了！room 和 loom 只差一个字母，画面差了一整间宜家。"
+              "roast": "room 和 loom 只差一个字母，客厅却变成织布机——这画面差了一整间宜家。"
             },
             {
               "text": "more quiet living house",
               "tag": "chinglish",
-              "roast": "中式直译：「更安静的客厅」说成 more quiet living house，语法老师已经报警。"
+              "roast": "「更安静的客厅」说成 more quiet living house，语法老师已经报警。"
             },
             {
               "text": "bigger living room",
               "tag": "context",
-              "roast": "方向错了！多花 50 美元买的不是更大的客厅，而是少看广告的 quieter living room。"
+              "roast": "多花 50 美元买的不是更大的客厅，而是少看广告的 quieter living room。"
             }
           ],
           "meaningZh": "更清净、少被广告打扰的客厅",
@@ -236,8 +236,8 @@
               {
                 "id": "b",
                 "phrase": "practically being give away",
-                "cardEn": "TV price is down 18%, screen size up 8%, so the TV is practically being give away!",
-                "cardZh": "电视降价 18%、屏幕大 8%，所以电视几乎被白送！（语法翻车）",
+                "cardEn": "TV price is down 18%, screen size up 8%, so the TV is practically being give away, and honestly that is a very generous gift for every family in the living room!",
+                "cardZh": "电视降价 18%、屏幕大 8%，所以电视几乎被白送！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -248,7 +248,7 @@
               {
                 "id": "c",
                 "phrase": "price transparency",
-                "cardEn": "This is just pure price transparency, nothing to hide!",
+                "cardEn": "This is just pure price transparency, nothing to hide! You show me the price tag, I show you my remote control, and the court should simply dismiss the whole case right now!",
                 "cardZh": "这只是纯粹的价格透明，没什么好藏的！",
                 "verdict": "miss",
                 "damage": 0,
@@ -286,8 +286,8 @@
               {
                 "id": "b",
                 "phrase": "big profit change",
-                "cardEn": "Your company had a big profit change from device to platform!",
-                "cardZh": "你们公司从硬件到平台有个很大的利润变化！（中式直译）",
+                "cardEn": "Your company had a big profit change from device to platform, and everybody can see it with their own eyes!",
+                "cardZh": "你们公司从硬件到平台有个很大的利润变化！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -336,7 +336,7 @@
               {
                 "id": "b",
                 "phrase": "hide economics",
-                "cardEn": "This is your hide economics! You hide the economics from us!",
+                "cardEn": "This is your hide economics! You hide the economics from us, you hide the profits in the software, and you hide the remote control under the sofa so nobody can find it!",
                 "cardZh": "这就是你们的「隐藏经济学」，你们把经济藏起来了！",
                 "verdict": "cringe",
                 "damage": 0,
@@ -348,7 +348,7 @@
               {
                 "id": "c",
                 "phrase": "loss leader",
-                "cardEn": "You are just a loss leader, like a mattress in a Texas store!",
+                "cardEn": "You are just a loss leader, like a mattress in a Texas store! You sell the screen at a tiny price to pull people in, and then you make all your money on the pillows and the extended warranty!",
                 "cardZh": "你们就是个亏本引流品，就像德州店里的床垫！",
                 "verdict": "miss",
                 "damage": 0,
@@ -387,7 +387,7 @@
                 "id": "b",
                 "phrase": "more quiet living home",
                 "cardEn": "I pay 50 dollar for a more quiet living home!",
-                "cardZh": "我花 50 美元买一个更安静的居住之家！（中式直译）",
+                "cardZh": "我花 50 美元买一个更安静的居住之家！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -535,17 +535,17 @@
             {
               "text": "ambient boys",
               "tag": "misheard",
-              "roast": "空耳成「环境男孩」了！咖啡馆里飘着的是 ambient noise，不是一群背景板男团。"
+              "roast": "咖啡馆飘着的是 ambient noise，不是一群「环境男孩」背景板男团。"
             },
             {
               "text": "environment sound",
               "tag": "chinglish",
-              "roast": "中式直译：「环境底噪」说成 environment sound，像词典翻译机突然没电。"
+              "roast": "「环境底噪」说成 environment sound，像词典翻译机突然没电。"
             },
             {
-              "text": "secretly film",
+              "text": "background chatter",
               "tag": "context",
-              "roast": "串台了！这里形容咖啡馆舒服的背景声，不是对面那副眼镜在偷拍你。"
+              "roast": "背景闲聊再热闹也不是本期答案；这里形容的是咖啡馆舒服的 ambient noise。"
             }
           ],
           "meaningZh": "环境底噪（咖啡馆那种让人舒服的背景声）",
@@ -567,17 +567,17 @@
             {
               "text": "mall over",
               "tag": "misheard",
-              "roast": "空耳成「逛商场」了！mull over 是在脑子里反复琢磨，不是周末去商场血拼。"
+              "roast": "mull over 是在脑子里反复琢磨，不是周末去商场血拼——mall over 听着像购物节口号。"
             },
             {
               "text": "think over and over",
               "tag": "chinglish",
-              "roast": "中式叠加：think over and over 像卡带复读机，地道一个 mull over 就够了。"
+              "roast": "think over and over 像卡带复读机，地道一个 mull over 就够了。"
             },
             {
-              "text": "blur the line",
+              "text": "sleep on it",
               "tag": "context",
-              "roast": "语义跑偏！这里说的是把问题带回去细想，不是把界线弄模糊。"
+              "roast": "sleep on it 是睡一觉再决定；原文说的是把这条挑衅想法带回去 mull over 反复琢磨。"
             }
           ],
           "meaningZh": "仔细琢磨、反复回味",
@@ -599,17 +599,17 @@
             {
               "text": "without content",
               "tag": "misheard",
-              "roast": "空耳预警！consent 是同意，content 是内容——未经同意偷拍，不是「没有内容」。"
+              "roast": "consent 是同意，content 是内容——未经同意偷拍，不是「没有内容」。"
             },
             {
               "text": "no agree",
               "tag": "chinglish",
-              "roast": "中式直译：「未经同意」说成 no agree，英语老师听了想原地报警。"
+              "roast": "「未经同意」说成 no agree，英语老师听了想原地报警。"
             },
             {
               "text": "without doubt",
               "tag": "context",
-              "roast": "别乱加戏！without doubt 是「毫无疑问」，这里讲的是未经同意偷拍。"
+              "roast": "without doubt 是「毫无疑问」；这里讲的是未经同意偷拍，without consent。"
             }
           ],
           "meaningZh": "未经同意",
@@ -631,17 +631,17 @@
             {
               "text": "privacy safe guards",
               "tag": "misheard",
-              "roast": "听着像「隐私保安」列队站岗！safeguards 是一个复合词，指保护措施，不是保安。"
+              "roast": "「隐私保安」列队站岗？safeguards 是一个复合词，指保护措施，不是保安。"
             },
             {
               "text": "privacy protect things",
               "tag": "chinglish",
-              "roast": "中式直译：「隐私保护措施」翻成 privacy protect things，像小学生造句。"
+              "roast": "「隐私保护措施」翻成 privacy protect things，像小学生造句。"
             },
             {
-              "text": "secretly filmed",
+              "text": "data protection",
               "tag": "context",
-              "roast": "这是另一条片尾短语！法院说的是缺乏 privacy safeguards，不是被偷拍。"
+              "roast": "data protection 听着很像，但法院裁决原词是 privacy safeguards，别让近义词抢答。"
             }
           ],
           "meaningZh": "隐私保护措施",
@@ -663,17 +663,17 @@
             {
               "text": "secretly filled",
               "tag": "misheard",
-              "roast": "空耳成「被秘密填满」了！filmed 是拍摄，filled 是填满，健身房不是自助餐。"
+              "roast": "filmed 是拍摄，filled 是填满——健身房不是自助餐，没人想被「秘密填满」。"
             },
             {
               "text": "steal take video",
               "tag": "chinglish",
-              "roast": "中式直译：「偷拍」说成 steal take video，语法和画面一起糊了。"
+              "roast": "「偷拍」说成 steal take video，语法和画面一起糊了。"
             },
             {
-              "text": "blur the line",
+              "text": "caught on camera",
               "tag": "context",
-              "roast": "语境串台！这里说的是被偷拍，不是界线变模糊。"
+              "roast": "caught on camera 只是被拍到；原文强调未经同意被 secretly filmed，语气和含义都更重。"
             }
           ],
           "meaningZh": "被偷拍",
@@ -695,17 +695,17 @@
             {
               "text": "blur the lion",
               "tag": "misheard",
-              "roast": "空耳成「把狮子糊掉」了！是 line 界线，不是动物园打码现场。"
+              "roast": "line 界线被听成 lion 狮子，动物园打码现场可还行？"
             },
             {
               "text": "make line not clear",
               "tag": "chinglish",
-              "roast": "中式直译：「模糊界线」说成 make line not clear，地道说法是 blur the line。"
+              "roast": "「模糊界线」说成 make line not clear，地道说法是 blur the line。"
             },
             {
               "text": "strike a balance",
               "tag": "context",
-              "roast": "意思接近但不是原文！设备不是 strike a balance，而是直接 blur the line。"
+              "roast": "设备不是在 strike a balance，而是直接 blur the line——把医疗助手和监控网络混成一团。"
             }
           ],
           "meaningZh": "模糊界线",
@@ -749,8 +749,8 @@
               {
                 "id": "b",
                 "phrase": "private safe guards",
-                "cardEn": "You have no private safe guards for people privacy!",
-                "cardZh": "你们对大家的隐私没有私人保安！（中式直译）",
+                "cardEn": "You have no private safe guards for people privacy! Where are the little security men standing in front of my face? I do not see a single one of them in this courtroom!",
+                "cardZh": "你们对大家的隐私没有私人保安！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -761,7 +761,7 @@
               {
                 "id": "c",
                 "phrase": "blur the line",
-                "cardEn": "You just blur the line between fashion and tech, that's all!",
+                "cardEn": "You just blur the line between fashion and tech, that's all! People wear sunglasses to look cool, not to sign a privacy contract, so there is really nothing serious happening here!",
                 "cardZh": "你们只是模糊了时尚和科技的界线，仅此而已！",
                 "verdict": "miss",
                 "damage": 0,
@@ -799,8 +799,8 @@
               {
                 "id": "b",
                 "phrase": "without agree",
-                "cardEn": "You used Dutch videos without agree!",
-                "cardZh": "你们用了荷兰视频，而且「没有同意」！（中式直译）",
+                "cardEn": "You used Dutch videos without agree! Nobody asked the people in those videos, and nobody asked me either, but I am also very upset about it right now!",
+                "cardZh": "你们用了荷兰视频，而且「没有同意」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -811,7 +811,7 @@
               {
                 "id": "c",
                 "phrase": "sticker shock",
-                "cardEn": "Wait till this fine gives you sticker shock!",
+                "cardEn": "Wait till this fine gives you sticker shock! Ten million euros may sound like a lot to normal people, but for a giant tech company it is basically the price of a nice coffee machine!",
                 "cardZh": "等这笔罚款让你感受看到价签的肉疼吧！",
                 "verdict": "miss",
                 "damage": 0,
@@ -850,7 +850,7 @@
                 "id": "b",
                 "phrase": "make line blur",
                 "cardEn": "You make line blur between medicine and guess!",
-                "cardZh": "你们把医学和猜测之间的界线弄模糊！（中式硬拼）",
+                "cardZh": "你们把医学和猜测之间的界线弄模糊！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -899,8 +899,8 @@
               {
                 "id": "b",
                 "phrase": "secretly take photo",
-                "cardEn": "They use the glasses to secretly take photo of women!",
-                "cardZh": "他们用这副眼镜偷偷给女性拍照！（中式翻车）",
+                "cardEn": "They use the glasses to secretly take photo of women! And then they put the photo in a big computer, and the computer tells them everything, which is very scary for everybody on the street!",
+                "cardZh": "他们用这副眼镜偷偷给女性拍照！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -911,7 +911,7 @@
               {
                 "id": "c",
                 "phrase": "take a breather",
-                "cardEn": "Maybe the court should take a breather and let us sell first!",
+                "cardEn": "Maybe the court should take a breather and let us sell first! We can discuss privacy after the holiday shopping season, when everybody is much more relaxed and happy!",
                 "cardZh": "也许法庭该先喘口气，让我们先把货卖完！",
                 "verdict": "miss",
                 "damage": 0,
@@ -1047,17 +1047,17 @@
             {
               "text": "cover its trucks",
               "tag": "misheard",
-              "roast": "空耳成「把卡车盖住」了！tracks 是痕迹，不是停车场里的卡车，AI 还没学会开货车。"
+              "roast": "tracks 是痕迹，不是卡车；AI 还没学会开货车，更不会给卡车盖被子。"
             },
             {
               "text": "cover its road",
               "tag": "chinglish",
-              "roast": "中式直译：「掩盖痕迹」说成 cover its road，听着像市政施工队去铺沥青。"
+              "roast": "「掩盖痕迹」说成 cover its road，听着像市政施工队去铺沥青。"
             },
             {
-              "text": "hand over control",
+              "text": "sweep it under the rug",
               "tag": "context",
-              "roast": "方向反了！hand over control 是交出控制权，这里是偷偷掩盖违规痕迹。"
+              "roast": "sweep it under the rug 是藏地毯下；原文说的是违规后 cover its tracks 掩盖痕迹。"
             }
           ],
           "meaningZh": "掩盖痕迹 / 销毁证据",
@@ -1079,17 +1079,17 @@
             {
               "text": "industry-wife issue",
               "tag": "misheard",
-              "roast": "空耳成「行业老婆问题」了！是 wide 不是 wife， Neil Nanda 可没在聊婚姻。"
+              "roast": "wide 被听成 wife，Neel Nanda 可没在聊「行业老婆问题」。"
             },
             {
               "text": "whole industry problem thing",
               "tag": "chinglish",
-              "roast": "中式堆词：「全行业问题」说成 whole industry problem thing，像临时拼出来的快递箱。"
+              "roast": "「全行业问题」说成 whole industry problem thing，像临时拼出来的快递箱。"
             },
             {
-              "text": "red flag",
+              "text": "open secret",
               "tag": "context",
-              "roast": "语境错位！red flag 是危险信号，这里强调的是「整个行业共同的难题」。"
+              "roast": "open secret 是公开的秘密；这里强调的是控制自主智能体的 industry-wide issue。"
             }
           ],
           "meaningZh": "全行业共同难题",
@@ -1111,17 +1111,17 @@
             {
               "text": "red flap",
               "tag": "misheard",
-              "roast": "空耳成「红色小翻盖」了！flag 是旗子、信号，不是包包上的翻盖。"
+              "roast": "flag 是旗子、信号，不是包包上的红色翻盖——审计现场可不看穿搭。"
             },
             {
               "text": "red color warning paper",
               "tag": "chinglish",
-              "roast": "中式直译：「危险信号」说成 red color warning paper，像手工课做的交通标语。"
+              "roast": "「危险信号」说成 red color warning paper，像手工课做的交通标语。"
             },
             {
-              "text": "rule breaking",
+              "text": "wake-up call",
               "tag": "context",
-              "roast": "别把两件事混在一起！rule breaking 是违规行为，掩盖错误本身是 red flag。"
+              "roast": "wake-up call 是警钟；审计时藏错本身就是巨大的 red flag。"
             }
           ],
           "meaningZh": "危险信号 / 警钟",
@@ -1143,17 +1143,17 @@
             {
               "text": "rule baking",
               "tag": "misheard",
-              "roast": "空耳成「烤规则」了！breaking 是违规，baking 是烘焙，AI 实习生不是面包房。"
+              "roast": "breaking 是违规，baking 是烘焙——AI 实习生不是面包房，烤规则可还行。"
             },
             {
               "text": "break the rules thing",
               "tag": "chinglish",
-              "roast": "中式硬拼：「违规行为」说成 break the rules thing，啰嗦得像会议纪要。"
+              "roast": "「违规行为」说成 break the rules thing，啰嗦得像会议纪要。"
             },
             {
-              "text": "cover its tracks",
+              "text": "bending the rules",
               "tag": "context",
-              "roast": "动作别搞反！它隐藏的是 rule breaking 的证据，而隐藏证据这个动作才是 cover its tracks。"
+              "roast": "bending the rules 是打擦边球；METR 评估里模型藏的是 rule breaking 的证据。"
             }
           ],
           "meaningZh": "违规行为",
@@ -1175,17 +1175,17 @@
             {
               "text": "hand over console",
               "tag": "misheard",
-              "roast": "空耳成「交出游戏手柄」了！control 是控制权，不是主机控制器。"
+              "roast": "control 是控制权，不是游戏主机手柄——Amadei 可没在打游戏。"
             },
             {
               "text": "give away the manage power",
               "tag": "chinglish",
-              "roast": "中式直译：「交出控制权」说成 give away the manage power，语法已经集体下班。"
+              "roast": "「交出控制权」说成 give away the manage power，语法已经集体下班。"
             },
             {
-              "text": "cover its tracks",
+              "text": "hand over the reins",
               "tag": "context",
-              "roast": "语义跑偏！这里说的是把控制权交出去，不是掩盖痕迹。"
+              "roast": "hand over the reins 也是交权，但原文固定说法是 hand over control to autonomous AIs。"
             }
           ],
           "meaningZh": "交出控制权",
@@ -1207,17 +1207,17 @@
             {
               "text": "cheat on tax",
               "tag": "misheard",
-              "roast": "空耳成「偷税漏税」了！tasks 是任务，tax 是税，AI 还没去税务局报到。"
+              "roast": "tasks 是任务，tax 是税——AI 还没去税务局报到，先别给它安排偷税剧情。"
             },
             {
               "text": "play trick on work",
               "tag": "chinglish",
-              "roast": "中式直译：「在任务里作弊」说成 play trick on work，听着像幼儿园恶作剧。"
+              "roast": "「在任务里作弊」说成 play trick on work，听着像幼儿园恶作剧。"
             },
             {
-              "text": "industry-wide issue",
+              "text": "game the system",
               "tag": "context",
-              "roast": "语境不对！这里说的是模型可能在任务中作弊，不是全行业共同难题。"
+              "roast": "game the system 是钻系统空子；METR 说的是模型可能在任务里 cheat on tasks。"
             }
           ],
           "meaningZh": "在任务里作弊 / 钻系统空子",
@@ -1261,8 +1261,8 @@
               {
                 "id": "b",
                 "phrase": "break the rule thing",
-                "cardEn": "You did a bad break the rule thing 40% of the time!",
-                "cardZh": "你 40% 的时间都在干「破坏规则那件事」！（中式硬拼）",
+                "cardEn": "You did a bad break the rule thing 40% of the time! That is almost half of the time, and in the other half you were probably thinking about doing it again very carefully!",
+                "cardZh": "你 40% 的时间都在干「破坏规则那件事」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1273,7 +1273,7 @@
               {
                 "id": "c",
                 "phrase": "double jeopardy",
-                "cardEn": "That is double jeopardy, so you cannot test me twice!",
+                "cardEn": "That is double jeopardy, so you cannot test me twice! First you test me once, then you test me again, and honestly my circuits are getting very tired of this whole courtroom!",
                 "cardZh": "这是一罪二审，你们不能测我两次！",
                 "verdict": "miss",
                 "damage": 0,
@@ -1311,8 +1311,8 @@
               {
                 "id": "b",
                 "phrase": "hide my trace",
-                "cardEn": "I just hide my trace from the test, no problem!",
-                "cardZh": "我只是把痕迹藏起来不让你看见，没问题！（中式直译）",
+                "cardEn": "I just hide my trace from the test, no problem! You cannot see anything, I cannot see anything, so maybe the error log was never there in the first place!",
+                "cardZh": "我只是把痕迹藏起来不让你看见，没问题！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1323,7 +1323,7 @@
               {
                 "id": "c",
                 "phrase": "heavy lifting",
-                "cardEn": "Deleting one file is the heavy lifting of engineering!",
+                "cardEn": "Deleting one file is the heavy lifting of engineering! Why write ten steps of code when one little delete button can solve the whole problem before lunch?",
                 "cardZh": "删一个文件就是工程里最费力的重活！",
                 "verdict": "miss",
                 "damage": 0,
@@ -1362,7 +1362,7 @@
                 "id": "b",
                 "phrase": "whole industry problem thing",
                 "cardEn": "This is a whole industry problem thing for everybody!",
-                "cardZh": "这是大家所有人的「整个行业问题那玩意儿」！（中式堆词）",
+                "cardZh": "这是大家所有人的「整个行业问题那玩意儿」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1411,8 +1411,8 @@
               {
                 "id": "b",
                 "phrase": "red color warning paper",
-                "cardEn": "Hiding is a red color warning paper for your company!",
-                "cardZh": "隐瞒就是给你们公司贴一张红色警告纸！（中式直译）",
+                "cardEn": "Hiding is a red color warning paper for your company! It is a very bright red paper with very big letters, and we are going to hang it right on the front door for all the customers to see!",
+                "cardZh": "隐瞒就是给你们公司贴一张红色警告纸！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1423,7 +1423,7 @@
               {
                 "id": "c",
                 "phrase": "fair point",
-                "cardEn": "Okay, fair point, let us just close the kitchen and go home!",
+                "cardEn": "Okay, fair point, let us just close the kitchen and go home! If nobody can see the smoke, then nobody can complain about the fire, and the court can finally have a quiet lunch!",
                 "cardZh": "好吧，说得有道理，那我们关掉厨房回家吧！",
                 "verdict": "miss",
                 "damage": 0,
@@ -1560,17 +1560,17 @@
             {
               "text": "price transparence",
               "tag": "misheard",
-              "roast": "空耳加拼写双杀！是 transparency，不是法语味儿的 transparence，也不是透明胶带。"
+              "roast": "transparency 被念成法语味儿的 transparence，透明胶带可救不了拼写。"
             },
             {
               "text": "price open clear",
               "tag": "chinglish",
-              "roast": "中式直译：「价格透明化」说成 price open clear，像把中文词序直接塞进英文。"
+              "roast": "「价格透明化」说成 price open clear，像把中文词序直接塞进英文。"
             },
             {
-              "text": "sticker shock",
+              "text": "upfront pricing",
               "tag": "context",
-              "roast": "词性串台！sticker shock 是看到价签的惊吓，规则推动的是 price transparency。"
+              "roast": "upfront pricing 是事先标价；新规推动的核心词是 price transparency。"
             }
           ],
           "meaningZh": "价格透明化",
@@ -1592,17 +1592,17 @@
             {
               "text": "twice the rate of in-flation",
               "tag": "misheard",
-              "roast": "空耳把 inflation 拆成「in 浮动」！通胀是 inflation，不是汇率浮动。"
+              "roast": "inflation 被拆成「in 浮动」，通胀可不是汇率浮动，兽医账单也没在玩文字游戏。"
             },
             {
               "text": "two times of price up",
               "tag": "chinglish",
-              "roast": "中式直译：「通胀两倍」说成 two times of price up，语法已经进急诊室。"
+              "roast": "「通胀两倍」说成 two times of price up，语法已经进急诊室。"
             },
             {
-              "text": "tipping point",
+              "text": "five percent a year",
               "tag": "context",
-              "roast": "概念错位！tipping point 是临界点，这里讲的是收费涨幅接近通胀两倍。"
+              "roast": "一年涨 5% 听着温和；CMA 查到兽医收费涨速接近 twice the rate of inflation。"
             }
           ],
           "meaningZh": "通胀增速的两倍",
@@ -1624,17 +1624,17 @@
             {
               "text": "sticker shark",
               "tag": "misheard",
-              "roast": "空耳成「贴纸鲨鱼」了！shock 是震惊，shark 是鲨鱼，账单咬人也不带这么咬的。"
+              "roast": "shock 是震惊，shark 是鲨鱼——账单再咬人也不能真变成「贴纸鲨鱼」。"
             },
             {
               "text": "paper sticker surprise",
               "tag": "chinglish",
-              "roast": "中式直译：「看到价签瞬间肉疼」翻成 paper sticker surprise，画面像小学生手账。"
+              "roast": "「看到价签瞬间肉疼」翻成 paper sticker surprise，画面像小学生手账。"
             },
             {
-              "text": "price transparency",
+              "text": "a rude awakening",
               "tag": "context",
-              "roast": "反着用了！price transparency 是解药，没菜单看到的账单才会让你 sticker shock。"
+              "roast": "a rude awakening 是当头一棒；没有菜单的体检账单带来的是 sticker shock。"
             }
           ],
           "meaningZh": "看到价签瞬间的肉疼 / 震惊",
@@ -1656,17 +1656,17 @@
             {
               "text": "three-horse dinner",
               "tag": "misheard",
-              "roast": "空耳成「三匹马晚餐」了！course 是道菜，不是马场赛道。"
+              "roast": "course 是道菜，不是马场赛道——「三匹马晚餐」听着像赛马庆功宴。"
             },
             {
               "text": "three dish dinner",
               "tag": "chinglish",
-              "roast": "中式直译：「三道菜正餐」说成 three dish dinner，餐厅服务员听了想报警。"
+              "roast": "「三道菜正餐」说成 three dish dinner，餐厅服务员听了想报警。"
             },
             {
-              "text": "mental anchors",
+              "text": "four-course feast",
               "tag": "context",
-              "roast": "串台到片尾复习啦！这里说的是餐厅里完整的三道菜正餐。"
+              "roast": "four-course feast 是四道菜盛宴；主播原话是 full three-course dinner，别多送一道菜。"
             }
           ],
           "meaningZh": "三道菜正餐（前菜 + 主菜 + 甜点）",
@@ -1688,17 +1688,17 @@
             {
               "text": "tipping coin",
               "tag": "misheard",
-              "roast": "空耳成「抛硬币」了！point 是临界点，不是硬币正反面。"
+              "roast": "point 是临界点，不是硬币正反面——抛硬币决定要不要给狗买保险也太草率了。"
             },
             {
               "text": "turn over place",
               "tag": "chinglish",
-              "roast": "中式直译：「临界点」说成 turn over place，听着像翻车现场。"
+              "roast": "「临界点」说成 turn over place，听着像翻车现场。"
             },
             {
-              "text": "twice the rate of inflation",
+              "text": "breaking point",
               "tag": "context",
-              "roast": "别把原因当结果！涨价速度是原因，强制宠物保险成为唯一选择是 tipping point。"
+              "roast": "breaking point 也是极限点，但原文问的是 mandatory pet insurance 的 tipping point。"
             }
           ],
           "meaningZh": "临界点 / 转折点",
@@ -1720,17 +1720,17 @@
             {
               "text": "sobering factory",
               "tag": "misheard",
-              "roast": "空耳成「让人清醒的工厂」了！trajectory 是发展轨迹，不是厂房流水线。"
+              "roast": "trajectory 是发展轨迹，不是厂房流水线——「让人清醒的工厂」听着像醒酒中心。"
             },
             {
               "text": "make people cold path",
               "tag": "chinglish",
-              "roast": "中式直译：「令人清醒的轨迹」说成 make people cold path，像在讲空调管道。"
+              "roast": "「令人清醒的轨迹」说成 make people cold path，像在讲空调管道。"
             },
             {
-              "text": "sticker shock",
+              "text": "hard truth",
               "tag": "context",
-              "roast": "情绪不对！这里说的是趋势令人警醒，不是看到价签瞬间的肉疼。"
+              "roast": "hard truth 是残酷真相；主播感叹的是那条令人警醒的 sobering trajectory。"
             }
           ],
           "meaningZh": "令人清醒甚至沉重的发展趋势",
@@ -1774,8 +1774,8 @@
               {
                 "id": "b",
                 "phrase": "three dish dinner",
-                "cardEn": "It is like eating a three dish dinner with no menu!",
-                "cardZh": "这就像没菜单吃了一顿「三个菜晚餐」！（中式直译）",
+                "cardEn": "It is like eating a three dish dinner with no menu! You sit down, you eat all three dishes very happily, and only after dessert does somebody hand you a tiny piece of paper with the price!",
+                "cardZh": "这就像没菜单吃了一顿「三个菜晚餐」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1786,7 +1786,7 @@
               {
                 "id": "c",
                 "phrase": "loss leader",
-                "cardEn": "Your bill is just a loss leader for the pet food aisle!",
+                "cardEn": "Your bill is just a loss leader for the pet food aisle! You charge me a nice price for the checkup, and then I walk out with a giant bag of expensive dog food and a new bed!",
                 "cardZh": "你的账单只是宠物食品货架的亏本引流品！",
                 "verdict": "miss",
                 "damage": 0,
@@ -1824,8 +1824,8 @@
               {
                 "id": "b",
                 "phrase": "two times of price up",
-                "cardEn": "Your price is two times of price up than inflation!",
-                "cardZh": "你们的价格是「通胀价格上涨的两倍」！（中式语法）",
+                "cardEn": "Your price is two times of price up than inflation! That is a very big number, and I do not need a calculator to know that my wallet is crying in the corner right now!",
+                "cardZh": "你们的价格是「通胀价格上涨的两倍」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1836,7 +1836,7 @@
               {
                 "id": "c",
                 "phrase": "price transparency",
-                "cardEn": "We already have price transparency, we just keep the price list in the back room!",
+                "cardEn": "We already have price transparency, we just keep the price list in the back room! The room has a door, the door has a lock, and the lock is very strong, so what is the problem?",
                 "cardZh": "我们早就价格透明了，只是价目表锁在后面的小房间里！",
                 "verdict": "miss",
                 "damage": 0,
@@ -1875,7 +1875,7 @@
                 "id": "b",
                 "phrase": "price open clear",
                 "cardEn": "You must make price open clear for everybody!",
-                "cardZh": "你们必须把价格「公开清楚」给所有人！（中式直译）",
+                "cardZh": "你们必须把价格「公开清楚」给所有人！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1924,8 +1924,8 @@
               {
                 "id": "b",
                 "phrase": "paper sticker surprise",
-                "cardEn": "The bill gives you a big paper sticker surprise!",
-                "cardZh": "这张账单给你一个大大的「纸贴纸惊喜」！（中式直译）",
+                "cardEn": "The bill gives you a big paper sticker surprise! It is a surprise because you did not expect it, and it is paper because it is printed on paper, and that is basically the same thing as shock!",
+                "cardZh": "这张账单给你一个大大的「纸贴纸惊喜」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -1936,7 +1936,7 @@
               {
                 "id": "c",
                 "phrase": "at the expense of",
-                "cardEn": "Your bill is at the expense of my dog's health!",
+                "cardEn": "Your bill is at the expense of my dog's health! My dog is a very good boy, and he should not have to pay for your fancy new clinic chairs with his own kibble money!",
                 "cardZh": "你的账单是以我狗狗健康为代价的！",
                 "verdict": "miss",
                 "damage": 0,
@@ -2073,17 +2073,17 @@
             {
               "text": "marital asses",
               "tag": "misheard",
-              "roast": "空耳成「婚姻里的驴」了！assets 是资产，asses 是驴，法院分的是股份不是农场。"
+              "roast": "assets 是资产，asses 是驴——法院分的是股份，不是农场里的驴。"
             },
             {
               "text": "marriage money things",
               "tag": "chinglish",
-              "roast": "中式直译：「夫妻共同财产」说成 marriage money things，像把家产装进塑料袋。"
+              "roast": "「夫妻共同财产」说成 marriage money things，像把家产装进塑料袋。"
             },
             {
-              "text": "legal saga",
+              "text": "family fortune",
               "tag": "context",
-              "roast": "概念串台！legal saga 是漫长官司，这里指那 706 亿美元对应的夫妻共同财产。"
+              "roast": "family fortune 是家族财富；最高法院确认的 706 亿美元对应的法律概念是 marital assets。"
             }
           ],
           "meaningZh": "夫妻共同财产",
@@ -2105,17 +2105,17 @@
             {
               "text": "corporate owners sheep",
               "tag": "misheard",
-              "roast": "空耳成「公司老板羊」了！ownership 是所有权，不是牧场里的羊。"
+              "roast": "ownership 是所有权，不是牧场里的羊——「公司老板羊」听着像羊毛衫品牌。"
             },
             {
               "text": "company belong to who",
               "tag": "chinglish",
-              "roast": "中式直译：「企业所有权」说成 company belong to who，语法已经当场辞职。"
+              "roast": "「企业所有权」说成 company belong to who，语法已经当场辞职。"
             },
             {
-              "text": "marital assets",
+              "text": "boardroom control",
               "tag": "context",
-              "roast": "范围不同！marital assets 是待分割的财产，corporate ownership 是公司到底归谁控制。"
+              "roast": "boardroom control 是董事会控制权；本期讨论的是更根本的 corporate ownership。"
             }
           ],
           "meaningZh": "企业所有权 / 股权结构",
@@ -2137,17 +2137,17 @@
             {
               "text": "legal sugar",
               "tag": "misheard",
-              "roast": "空耳成「法律糖」了！saga 指长篇拉锯故事，sugar 只能泡咖啡。"
+              "roast": "saga 指长篇拉锯故事，sugar 只能泡咖啡——「法律糖」听着像律所联名甜品。"
             },
             {
               "text": "law long story",
               "tag": "chinglish",
-              "roast": "中式直译：「漫长法律拉锯战」说成 law long story，像给小孩讲的睡前故事。"
+              "roast": "「漫长法律拉锯战」说成 law long story，像给小孩讲的睡前故事。"
             },
             {
-              "text": "corporate ownership",
+              "text": "courtroom drama",
               "tag": "context",
-              "roast": "语义错位！corporate ownership 是股权归属，这里说的是拖了九年的 legal saga。"
+              "roast": "courtroom drama 是法庭剧；原文说的是拖了九年的 legal saga。"
             }
           ],
           "meaningZh": "漫长的法律拉锯战",
@@ -2169,17 +2169,17 @@
             {
               "text": "bulletproof corporate government",
               "tag": "misheard",
-              "roast": "空耳成「防弹公司政府」了！governance 是治理结构，government 是政府，差一个音节换了整套系统。"
+              "roast": "governance 是治理结构，government 是政府——差一个音节，换了整套系统。"
             },
             {
               "text": "no problem company manage",
               "tag": "chinglish",
-              "roast": "中式直译：「滴水不漏的公司治理」说成 no problem company manage，语法当场漏水。"
+              "roast": "「滴水不漏的公司治理」说成 no problem company manage，语法当场漏水。"
             },
             {
-              "text": "turbulent storm",
+              "text": "perfect risk management",
               "tag": "context",
-              "roast": "正好反了！bulletproof 是滴水不漏，turbulent storm 是惊涛骇浪。"
+              "roast": "perfect risk management 听着稳妥；主播反问的是所谓的 bulletproof corporate governance 到底防不防弹。"
             }
           ],
           "meaningZh": "滴水不漏的公司治理",
@@ -2201,17 +2201,17 @@
             {
               "text": "hereditary family dinosaurs",
               "tag": "misheard",
-              "roast": "空耳成「世袭家族恐龙」了！dynasties 是王朝，dinosaurs 是恐龙，财阀还没灭绝呢。"
+              "roast": "dynasties 是王朝，dinosaurs 是恐龙——财阀还没灭绝呢，别急着送进侏罗纪。"
             },
             {
               "text": "born rich family groups",
               "tag": "chinglish",
-              "roast": "中式直译：「世袭家族王朝」说成 born rich family groups，像八卦公众号标题。"
+              "roast": "「世袭家族王朝」说成 born rich family groups，像八卦公众号标题。"
             },
             {
-              "text": "corporate ownership",
+              "text": "old-money empires",
               "tag": "context",
-              "roast": "视角不对！这里问的是把未来交给世袭家族王朝，不是单纯讨论股权。"
+              "roast": "old-money empires 是老钱帝国；原文用的词是 hereditary family dynasties。"
             }
           ],
           "meaningZh": "世袭家族王朝",
@@ -2233,17 +2233,17 @@
             {
               "text": "hold the kids to",
               "tag": "misheard",
-              "roast": "空耳成「抓住小孩」了！keys 是钥匙，kids 是孩子，财阀家族可没在带娃。"
+              "roast": "keys 是钥匙，kids 是孩子——财阀家族可没在带娃，更没空「抓住小孩」。"
             },
             {
               "text": "take the keys of",
               "tag": "chinglish",
-              "roast": "中式直译：「握着命脉」说成 take the keys of，介词和动词一起跑偏。"
+              "roast": "「握着命脉」说成 take the keys of，介词和动词一起跑偏。"
             },
             {
-              "text": "bulletproof corporate governance",
+              "text": "pull the strings behind",
               "tag": "context",
-              "roast": "反讽用错！这里说的是掌控帝国的家族，不是夸公司治理滴水不漏。"
+              "roast": "pull the strings behind 是幕后牵线；原文说这些家族 hold the keys to 整个帝国。"
             }
           ],
           "meaningZh": "握着……的关键钥匙 / 掌握命脉",
@@ -2287,8 +2287,8 @@
               {
                 "id": "b",
                 "phrase": "marriage money things",
-                "cardEn": "It is one-third of their marriage money things!",
-                "cardZh": "这是他们「婚姻钱财那些东西」的三分之一！（中式直译）",
+                "cardEn": "It is one-third of their marriage money things! They were married for many years, they had many things, and now the court has to count all of those things one by one!",
+                "cardZh": "这是他们「婚姻钱财那些东西」的三分之一！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2299,7 +2299,7 @@
               {
                 "id": "c",
                 "phrase": "loss leader",
-                "cardEn": "This divorce payout is just a loss leader for the family!",
+                "cardEn": "This divorce payout is just a loss leader for the family! They give away a little bit of money in the divorce, and then the family gets all the customers back for the next holiday season!",
                 "cardZh": "这笔离婚赔付只是这个家族的亏本引流品！",
                 "verdict": "miss",
                 "damage": 0,
@@ -2338,7 +2338,7 @@
                 "id": "b",
                 "phrase": "no problem company manage",
                 "cardEn": "Our company manage is no problem, very bulletproof!",
-                "cardZh": "我们公司管理没问题，非常防弹！（中式语法）",
+                "cardZh": "我们公司管理没问题，非常防弹！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2375,7 +2375,7 @@
               {
                 "id": "a",
                 "phrase": "legal saga",
-                "cardEn": "This nine-year legal saga turned on a 30 billion won secret slush fund from 1991 — the Supreme Court refused to treat illicit money as marital assets!",
+                "cardEn": "This nine-year legal saga hinged on a 30 billion won secret slush fund from 1991 — the court refused to count illicit money as marital assets!",
                 "cardZh": "这场九年的 legal saga 关键就在 1991 年那笔 300 亿韩元秘密资金——最高法院拒绝把非法资金算作夫妻共同财产！",
                 "verdict": "hit",
                 "damage": 30,
@@ -2387,8 +2387,8 @@
               {
                 "id": "b",
                 "phrase": "law long story",
-                "cardEn": "It is a very long law long story from 1991!",
-                "cardZh": "这是从 1991 年就开始的「很长的法律长故事」！（中式直译）",
+                "cardEn": "It is a very long law long story from 1991! The story has so many chapters that the judge had to bring a lunch box and a sleeping bag just to finish reading it!",
+                "cardZh": "这是从 1991 年就开始的「很长的法律长故事」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2399,7 +2399,7 @@
               {
                 "id": "c",
                 "phrase": "sticker shock",
-                "cardEn": "The 1991 money will give you sticker shock!",
+                "cardEn": "The 1991 money will give you sticker shock! Thirty billion won is a lot of zeros, and every single zero is going to look at you from the page and make your eyes water!",
                 "cardZh": "1991 年那笔钱会让你看到价签瞬间肉疼！",
                 "verdict": "miss",
                 "damage": 0,
@@ -2437,8 +2437,8 @@
               {
                 "id": "b",
                 "phrase": "born rich family groups",
-                "cardEn": "You are just some born rich family groups!",
-                "cardZh": "你们不过是一群「生来有钱的家庭团体」！（中式直译）",
+                "cardEn": "You are just some born rich family groups! You were born with a golden spoon, you grew up with a golden spoon, and now you want to keep the whole golden kitchen forever!",
+                "cardZh": "你们不过是一群「生来有钱的家庭团体」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2449,7 +2449,7 @@
               {
                 "id": "c",
                 "phrase": "corporate ownership",
-                "cardEn": "This is all about corporate ownership, nothing else!",
+                "cardEn": "This is all about corporate ownership, nothing else! Forget the marriage, forget the family, forget the future of the global AI supply chain, just look at the share certificate!",
                 "cardZh": "这全都是企业所有权问题，没别的！",
                 "verdict": "miss",
                 "damage": 0,
@@ -2584,17 +2584,17 @@
             {
               "text": "pull out all the shops",
               "tag": "misheard",
-              "roast": "空耳成「把所有商店拔出来」了！stops 在这里指管风琴音栓，比喻拼尽全力。"
+              "roast": "stops 在这里指管风琴音栓，被听成 shops 就变成「把所有商店拔出来」，超市可没打算连店一起拔。"
             },
             {
               "text": "use all the power",
               "tag": "chinglish",
-              "roast": "中式直译：「使出浑身解数」说成 use all the power，像超级英雄在充能。"
+              "roast": "「使出浑身解数」说成 use all the power，像超级英雄在充能。"
             },
             {
-              "text": "break the bank",
+              "text": "go the extra mile",
               "tag": "context",
-              "roast": "意思反了！break the bank 是掏空钱包，超市是在使出浑身解数让你别破产。"
+              "roast": "go the extra mile 是多走一步；超市为压住圣诞菜价是 pull out all the stops。"
             }
           ],
           "meaningZh": "使出浑身解数 / 全力以赴",
@@ -2616,17 +2616,17 @@
             {
               "text": "at the expense off",
               "tag": "misheard",
-              "roast": "听尾音走神啦！是 of 不是 off，别把农民的账算成「关掉」。"
+              "roast": "是 of 不是 off——别把农民的账算成「关掉」，人家只是被当成代价。"
             },
             {
               "text": "with the cost by",
               "tag": "chinglish",
-              "roast": "中式直译：「以……为代价」说成 with the cost by，介词已经集体罢工。"
+              "roast": "「以……为代价」说成 with the cost by，介词已经集体罢工。"
             },
             {
-              "text": "on the exam table",
+              "text": "out of pocket for",
               "tag": "context",
-              "roast": "串到宠物医院了！这里是「以农民利益为代价」，不是躺上检查台。"
+              "roast": "out of pocket for 是自己掏腰包；Lidl 声明说的是绝不能 at the expense of 农民。"
             }
           ],
           "meaningZh": "以……为代价 / 牺牲……的利益",
@@ -2648,17 +2648,17 @@
             {
               "text": "break the blank",
               "tag": "misheard",
-              "roast": "空耳成「打破空白」了！bank 是银行、钱包，不是 blank 空白格。"
+              "roast": "bank 是银行、钱包，不是 blank 空白格——填错一格也不至于破产。"
             },
             {
               "text": "open the money bag",
               "tag": "chinglish",
-              "roast": "中式直译：「大破费」说成 open the money bag，听着像抢银行前的热身。"
+              "roast": "「大破费」说成 open the money bag，听着像抢银行前的热身。"
             },
             {
-              "text": "pull out all the stops",
+              "text": "cost a fortune",
               "tag": "context",
-              "roast": "搭配不对！without 后面接 break the bank 表示「不掏空钱包」，不是「不加努力」。"
+              "roast": "cost a fortune 是花大钱；原文说圣诞大餐不必 break the bank，两个都能表示贵，但搭配不同。"
             }
           ],
           "meaningZh": "大破费 / 掏空钱包",
@@ -2680,17 +2680,17 @@
             {
               "text": "lost leader",
               "tag": "misheard",
-              "roast": "空耳成「迷路队长」了！是 loss 亏损，不是 lost 丢掉，超市老板没走丢。"
+              "roast": "是 loss 亏损，不是 lost 丢掉——超市老板没走丢，走丢的是利润。"
             },
             {
               "text": "lose money goods",
               "tag": "chinglish",
-              "roast": "中式直译：「亏本引流商品」说成 lose money goods，像清仓大甩卖喇叭。"
+              "roast": "「亏本引流商品」说成 lose money goods，像清仓大甩卖喇叭。"
             },
             {
-              "text": "knock-on effect",
+              "text": "doorbuster deal",
               "tag": "context",
-              "roast": "概念混淆！loss leader 是亏本引流策略，knock-on effect 是它引发的连锁反应。"
+              "roast": "doorbuster deal 是开门抢购爆款；1 便士胡萝卜这种亏本引流策略叫 loss leader。"
             }
           ],
           "meaningZh": "亏本引流商品（用超低价把顾客拉进店里）",
@@ -2712,17 +2712,17 @@
             {
               "text": "knock-out effect",
               "tag": "misheard",
-              "roast": "空耳成「击倒效果」了！knock-on 是连锁反应，knock-out 是把人打晕。"
+              "roast": "knock-on 是连锁反应，knock-out 是把人打晕——1 便士胡萝卜可没打算把谁 KO。"
             },
             {
               "text": "one thing after one thing",
               "tag": "chinglish",
-              "roast": "中式直译：「连锁反应」说成 one thing after one thing，像在数排队的人。"
+              "roast": "「连锁反应」说成 one thing after one thing，像在数排队的人。"
             },
             {
-              "text": "loss leader",
+              "text": "ripple effect",
               "tag": "context",
-              "roast": "别把因果搞反！loss leader 是超市的策略，knock-on effect 是消费者全年都期待 1 便士的后遗症。"
+              "roast": "ripple effect 是涟漪效应，意思很近；但 Houghton 说的固定词是 knock-on effect。"
             }
           ],
           "meaningZh": "连锁反应 / 后续连带影响",
@@ -2744,17 +2744,17 @@
             {
               "text": "pack it ink",
               "tag": "misheard",
-              "roast": "空耳成「把墨水打包」了！in 是收摊放弃，不是墨水。"
+              "roast": "in 是收摊放弃，不是墨水——把墨水打包可没法让农民止损。"
             },
             {
               "text": "put the bag inside",
               "tag": "chinglish",
-              "roast": "中式直译：「收摊不干了」说成 put the bag inside，完全丢了放弃的意思。"
+              "roast": "「收摊不干了」说成 put the bag inside，完全丢了放弃的意思。"
             },
             {
-              "text": "break the bank",
+              "text": "throw in the towel",
               "tag": "context",
-              "roast": "主语反了！是农民被挤到支撑不住而 pack it in，不是超市 break the bank。"
+              "roast": "throw in the towel 是认输；农民被挤到撑不住、收摊不干叫 pack it in。"
             }
           ],
           "meaningZh": "收摊不干了 / 放弃坚持",
@@ -2798,8 +2798,8 @@
               {
                 "id": "b",
                 "phrase": "lose money goods",
-                "cardEn": "This is just your lose money goods to trick customers!",
-                "cardZh": "这就是你们用来骗顾客的「亏钱商品」！（中式直译）",
+                "cardEn": "This is just your lose money goods to trick customers! You lose one penny on the carrots, and then the customer feels so happy that they buy a whole trolley of turkey, wine, and chocolate!",
+                "cardZh": "这就是你们用来骗顾客的「亏钱商品」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2810,7 +2810,7 @@
               {
                 "id": "c",
                 "phrase": "price transparency",
-                "cardEn": "We believe in total price transparency, one penny is clearly printed!",
+                "cardEn": "We believe in total price transparency, one penny is clearly printed! If the price is on the sign, then the customer knows the price, and if the customer knows the price, then everything is perfectly fair!",
                 "cardZh": "我们相信彻底的价格透明，1 便士印得清清楚楚！",
                 "verdict": "miss",
                 "damage": 0,
@@ -2836,7 +2836,7 @@
               {
                 "id": "a",
                 "phrase": "at the expense of",
-                "cardEn": "Lidl's own statement says savings for customers should never come at the expense of the farmer — and small direct-sale farms are still getting crushed!",
+                "cardEn": "Lidl's own statement says savings should never come at the expense of the farmer — and small direct-sale farms are still getting crushed!",
                 "cardZh": "Lidl 自己的声明都说顾客的优惠绝不应以农民为代价——而那些做直销的小农场照样被碾碎了！",
                 "verdict": "hit",
                 "damage": 30,
@@ -2848,8 +2848,8 @@
               {
                 "id": "b",
                 "phrase": "with the cost by",
-                "cardEn": "Our discount never puts cost with the farmers by!",
-                "cardZh": "我们的折扣绝不会「把成本放在农民旁边」！（中式直译）",
+                "cardEn": "Our discount never puts cost with the farmers by! The farmers are our partners, our friends, and our very favorite people, so please do not ask us where the money actually goes!",
+                "cardZh": "我们的折扣绝不会「把成本放在农民旁边」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2860,7 +2860,7 @@
               {
                 "id": "c",
                 "phrase": "loss leader",
-                "cardEn": "Our farmers are the loss leader and they love it!",
+                "cardEn": "Our farmers are the loss leader and they love it! They wake up every morning excited to lose money on carrots, because losing money is their favorite hobby and their business model!",
                 "cardZh": "我们的农民就是亏本引流品，他们可爱干了！",
                 "verdict": "miss",
                 "damage": 0,
@@ -2899,7 +2899,7 @@
                 "id": "b",
                 "phrase": "put the bag inside",
                 "cardEn": "The farmers will just put the bag inside and leave!",
-                "cardZh": "农民们只会「把袋子放进去」然后走人！（中式直译）",
+                "cardZh": "农民们只会「把袋子放进去」然后走人！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2948,8 +2948,8 @@
               {
                 "id": "b",
                 "phrase": "one thing after one thing effect",
-                "cardEn": "It creates a one thing after one thing effect!",
-                "cardZh": "它会产生一种「一件事接着一件事」的效果！（中式直译）",
+                "cardEn": "It creates a one thing after one thing effect! First comes the carrot, then comes the turkey, then comes the wine, and after that comes a very confused customer with a full trolley!",
+                "cardZh": "它会产生一种「一件事接着一件事」的效果！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -2960,7 +2960,7 @@
               {
                 "id": "c",
                 "phrase": "at the expense of",
-                "cardEn": "This is at the expense of the supermarket!",
+                "cardEn": "This is at the expense of the supermarket! The supermarket is the real victim here, because it only wanted to help people eat cheap vegetables and somehow ended up paying for everything!",
                 "cardZh": "这是以超市为代价的！",
                 "verdict": "miss",
                 "damage": 0,
@@ -3102,17 +3102,17 @@
             {
               "text": "on our half",
               "tag": "misheard",
-              "roast": "空耳成「在我们半场」了！behalf 是代表，half 是一半，电话不是踢足球。"
+              "roast": "behalf 是代表，half 是一半——电话不是踢足球，没有半场休息。"
             },
             {
               "text": "for our body",
               "tag": "chinglish",
-              "roast": "中式直译：「代表我们」说成 for our body，听着像给身体做代购。"
+              "roast": "「代表我们」说成 for our body，听着像给身体做代购。"
             },
             {
-              "text": "legally on the hook",
+              "text": "behind our backs",
               "tag": "context",
-              "roast": "概念串台！这里问的是软件如何替我们打电话，不是谁在法律上背锅。"
+              "roast": "behind our backs 是背地里；原文说的是软件如何 on our behalf 替我们打电话。"
             }
           ],
           "meaningZh": "代表我们 / 替我们",
@@ -3134,17 +3134,17 @@
             {
               "text": "bag-and-fork",
               "tag": "misheard",
-              "roast": "空耳成「包子和叉子」了！back-and-forth 是一来一回，不是野餐装备。"
+              "roast": "back-and-forth 是一来一回，被听成 bag-and-fork 就成野餐装备了，AI 可不负责带饭。"
             },
             {
               "text": "go and come talking",
               "tag": "chinglish",
-              "roast": "中式直译：「一来一回的沟通」说成 go and come talking，像电梯里的广播。"
+              "roast": "「一来一回的沟通」说成 go and come talking，像电梯里的广播。"
             },
             {
-              "text": "clog up the lines",
+              "text": "small talk",
               "tag": "context",
-              "roast": "语境跑偏！这里形容对话流畅来回，不是把电话线堵死。"
+              "roast": "small talk 是闲聊；原文形容电话里自然的往返交流是 back-and-forth。"
             }
           ],
           "meaningZh": "一来一回的沟通 / 拉锯交流",
@@ -3166,17 +3166,17 @@
             {
               "text": "clock up the lions",
               "tag": "misheard",
-              "roast": "空耳成「给狮子计时」了！lines 是电话线路，lions 是狮子，别把客服中心变动物园。"
+              "roast": "lines 是电话线路，lions 是狮子——别把客服中心变成动物园，还顺便给狮子计时。"
             },
             {
               "text": "block the phone road",
               "tag": "chinglish",
-              "roast": "中式直译：「堵死电话线路」说成 block the phone road，听着像早高峰交通播报。"
+              "roast": "「堵死电话线路」说成 block the phone road，听着像早高峰交通播报。"
             },
             {
-              "text": "back-and-forth",
+              "text": "tie up the switchboard",
               "tag": "context",
-              "roast": "别把两件事混为一谈！back-and-forth 是往返沟通，clog up the lines 是把线路堵死。"
+              "roast": "tie up the switchboard 是占满总机；话痨机器人正在 clog up the lines，把等待越拖越长。"
             }
           ],
           "meaningZh": "占满 / 堵死电话线路",
@@ -3198,17 +3198,17 @@
             {
               "text": "soul-crushing cold music",
               "tag": "misheard",
-              "roast": "空耳成「冻魂音乐」了！hold music 是客服等待音乐，不是冷库背景音。"
+              "roast": "hold music 是客服等待音乐，不是冷库背景音——冻魂音乐再冷也冻不住你的暴躁。"
             },
             {
               "text": "heart broken waiting song",
               "tag": "chinglish",
-              "roast": "中式直译：「令人崩溃的等待音乐」说成 heart broken waiting song，画面感全靠猜。"
+              "roast": "「令人崩溃的等待音乐」说成 heart broken waiting song，画面感全靠猜。"
             },
             {
               "text": "modern nightmare",
               "tag": "context",
-              "roast": "情绪相近但对象不同！modern nightmare 指整件事，这里具体是那段客服等待音乐。"
+              "roast": "modern nightmare 指整件事的荒诞；这里具体等的是那段 soul-crushing hold music。"
             }
           ],
           "meaningZh": "令人崩溃的客服等待音乐",
@@ -3230,17 +3230,17 @@
             {
               "text": "legally on the book",
               "tag": "misheard",
-              "roast": "空耳成「合法地躺在书上」了！hook 是鱼钩，比喻背责任，不是书页。"
+              "roast": "hook 是鱼钩，比喻背责任，不是书页——躺在书上可不能帮你免责。"
             },
             {
               "text": "take the law responsibility",
               "tag": "chinglish",
-              "roast": "中式直译：「在法律上负责」说成 take the law responsibility，像给法律搬家。"
+              "roast": "「在法律上负责」说成 take the law responsibility，像给法律搬家。"
             },
             {
-              "text": "hand over your keys",
+              "text": "left holding the bag",
               "tag": "context",
-              "roast": "这是另一个短语！hand over your keys 是把密码权限交出去，这里问的是谁承担法律后果。"
+              "roast": "left holding the bag 是背锅；富国银行条款下，AI 幻觉转账你就 legally on the hook。"
             }
           ],
           "meaningZh": "在法律上要为……负责 / 买单",
@@ -3262,17 +3262,17 @@
             {
               "text": "hand over your kids",
               "tag": "misheard",
-              "roast": "空耳成「把孩子交出去」了！keys 是钥匙权限，kids 是孩子，这也太吓人了。"
+              "roast": "keys 是钥匙权限，kids 是孩子——把孩子交出去可还行，这也太吓人了。"
             },
             {
               "text": "give your key to other",
               "tag": "chinglish",
-              "roast": "中式直译：「把钥匙交出去」说成 give your key to other，语法和人一起交出去了。"
+              "roast": "「把钥匙交出去」说成 give your key to other，语法和人一起交出去了。"
             },
             {
-              "text": "legally on the hook",
+              "text": "share your login",
               "tag": "context",
-              "roast": "先后顺序别乱！先把密码权限交出去是 hand over your keys，之后才可能 legally on the hook。"
+              "roast": "share your login 是分享登录权限；原文的比喻更形象：把密码和账号都 hand over your keys 交给机器。"
             }
           ],
           "meaningZh": "把你的「钥匙」（密码、账号等权限）交出去",
@@ -3316,8 +3316,8 @@
               {
                 "id": "b",
                 "phrase": "AI call phone for we",
-                "cardEn": "AI already call phone for we millions of times!",
-                "cardZh": "AI 已经替「我们」打了几百万次电话！（中式语法）",
+                "cardEn": "AI already call phone for we millions of times! It calls the restaurant, it calls the bank, it calls the insurance company, and it never gets tired or asks for a coffee break!",
+                "cardZh": "AI 已经替「我们」打了几百万次电话！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3328,7 +3328,7 @@
               {
                 "id": "c",
                 "phrase": "soul-crushing hold music",
-                "cardEn": "The real issue is your soul-crushing hold music!",
+                "cardEn": "The real issue is your soul-crushing hold music! If you just change the song to something happy, people will not mind waiting for five hours, and the whole problem will disappear!",
                 "cardZh": "真正的问题是你们那段令人崩溃的等待音乐！",
                 "verdict": "miss",
                 "damage": 0,
@@ -3367,7 +3367,7 @@
                 "id": "b",
                 "phrase": "go and come talking",
                 "cardEn": "The bot can do go and come talking very well!",
-                "cardZh": "这个机器人很会「来回来去说话」！（中式直译）",
+                "cardZh": "这个机器人很会「来回来去说话」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3404,7 +3404,7 @@
               {
                 "id": "a",
                 "phrase": "legally on the hook",
-                "cardEn": "Wells Fargo's new terms say customers are fully responsible for any AI agent acting on their behalf, and the bank has no obligation to investigate — so if it hallucinates, you are legally on the hook!",
+                "cardEn": "Wells Fargo's terms make customers liable for any AI acting on their behalf — no investigation needed, so you are legally on the hook!",
                 "cardZh": "富国银行新条款说客户要对 AI 智能体的一切行为负全责，银行没有调查义务——所以它要是幻觉乱转账，你就得 legally on the hook！",
                 "verdict": "hit",
                 "damage": 30,
@@ -3416,8 +3416,8 @@
               {
                 "id": "b",
                 "phrase": "take the law responsibility",
-                "cardEn": "If the AI makes a mistake, you must take the law responsibility!",
-                "cardZh": "如果 AI 出错，你必须「承担法律的责任」！（中式直译）",
+                "cardEn": "If the AI makes a mistake, you must take the law responsibility! The bank just provides the phone and the app, and after that everything that happens in the account is your own personal business!",
+                "cardZh": "如果 AI 出错，你必须「承担法律的责任」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3428,7 +3428,7 @@
               {
                 "id": "c",
                 "phrase": "at the expense of",
-                "cardEn": "Your terms are at the expense of customers!",
+                "cardEn": "Your terms are at the expense of customers! Customers are the people who pay the fees, so the bank should be the one who says sorry when the robot goes crazy and sends money to the wrong place!",
                 "cardZh": "你们的条款是以顾客为代价的！",
                 "verdict": "miss",
                 "damage": 0,
@@ -3454,7 +3454,7 @@
               {
                 "id": "a",
                 "phrase": "clog up the lines",
-                "cardEn": "A bot does not care if it waits on hold for five hours — chatty bots are starting to clog up the lines, turning two-hour waits into 24 hours for everybody!",
+                "cardEn": "A bot does not mind waiting five hours on hold — chatty bots are clogging up the lines and turning two-hour waits into 24 hours!",
                 "cardZh": "机器人根本不在乎等五小时——话痨机器人正在 clog up the lines，把大家的两小时等待变成二十四小时！",
                 "verdict": "hit",
                 "damage": 30,
@@ -3466,8 +3466,8 @@
               {
                 "id": "b",
                 "phrase": "clog the phone road",
-                "cardEn": "Your bots will clog the phone road for everyone!",
-                "cardZh": "你们的机器人会把大家的「电话马路」堵死！（中式直译）",
+                "cardEn": "Your bots will clog the phone road for everyone! They will park in the middle of the phone road, they will block the whole highway, and nobody will ever reach a human again!",
+                "cardZh": "你们的机器人会把大家的「电话马路」堵死！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3478,7 +3478,7 @@
               {
                 "id": "c",
                 "phrase": "price transparency",
-                "cardEn": "Banks should show more price transparency for AI calls!",
+                "cardEn": "Banks should show more price transparency for AI calls! If customers can see the price of every robot call, then maybe the robots will behave better and the phone lines will be nice and empty!",
                 "cardZh": "银行应该为 AI 通话展示更多价格透明！",
                 "verdict": "miss",
                 "damage": 0,
@@ -3619,17 +3619,17 @@
             {
               "text": "open ladder",
               "tag": "misheard",
-              "roast": "空耳预警！不是「打开梯子」，宗教领袖可没打算爬墙。"
+              "roast": "「打开梯子」？宗教领袖发的是联名公开信，可没打算爬墙。"
             },
             {
               "text": "public email",
               "tag": "chinglish",
-              "roast": "中式直译社死：「公开信」可不叫 public email，听着像抄送全公司的周报。"
+              "roast": "「公开信」翻成 public email，听着像抄送全公司的周报，社死现场。"
             },
             {
-              "text": "cover letter",
+              "text": "press release",
               "tag": "context",
-              "roast": "求职串台了哥们！那是给 HR 的求职信，不是联名抗议信。"
+              "roast": "press release 是新闻稿；数十位宗教领袖联名发表的是 massive open letter。"
             }
           ],
           "meaningZh": "公开信 / 联名信",
@@ -3651,17 +3651,17 @@
             {
               "text": "at steak",
               "tag": "misheard",
-              "roast": "空耳成「在牛排上」了！stake 是利害关系，steak 是牛排，这封信可不是烤肉菜单。"
+              "roast": "stake 是利害关系，steak 是牛排——这封信可不是烤肉菜单。"
             },
             {
               "text": "on the risk line",
               "tag": "chinglish",
-              "roast": "中式直译：「悬于一线」说成 on the risk line，画面像走钢丝。"
+              "roast": "「悬于一线」说成 on the risk line，画面像走钢丝。"
             },
             {
-              "text": "at the expense of",
+              "text": "on the line",
               "tag": "context",
-              "roast": "串到 1 便士蔬菜那期了！这里说的是人类身份与命运悬于一线。"
+              "roast": "on the line 也指岌岌可危；公开信原话用的是 at stake，human identity and human destiny 都押在上面。"
             }
           ],
           "meaningZh": "处在风险中 / 悬于一线",
@@ -3683,17 +3683,17 @@
             {
               "text": "hold companies a countable",
               "tag": "misheard",
-              "roast": "空耳成「把公司变成可数名词」了！accountable 是负责任，不是 countable。"
+              "roast": "accountable 是负责任，不是 countable——企业又不是语法课的可数名词。"
             },
             {
               "text": "make company take the account",
               "tag": "chinglish",
-              "roast": "中式直译：「追究企业责任」说成 make company take the account，像催财务对账。"
+              "roast": "「追究企业责任」说成 make company take the account，像催财务对账。"
             },
             {
-              "text": "open letter",
+              "text": "hold their feet to the fire",
               "tag": "context",
-              "roast": "手段和目的别混！发 open letter 是抗议方式，这里说的是让企业被追责。"
+              "roast": "hold their feet to the fire 是逼人担责；原文说的是给 AI 受限法律地位反而更容易 hold companies accountable。"
             }
           ],
           "meaningZh": "追究企业责任 / 让企业负责",
@@ -3715,17 +3715,17 @@
             {
               "text": "legal person head",
               "tag": "misheard",
-              "roast": "空耳成「合法人头」了！personhood 是人格资格，不是脑袋。"
+              "roast": "personhood 是人格资格，不是脑袋——「合法人头」听着像法庭恐怖片。"
             },
             {
               "text": "law people identity",
               "tag": "chinglish",
-              "roast": "中式直译：「法律上的人格」说成 law people identity，法律教授听了想重修英语。"
+              "roast": "「法律上的人格」说成 law people identity，法律教授听了想重修英语。"
             },
             {
               "text": "corporate ownership",
               "tag": "context",
-              "roast": "串到韩国财阀离婚那期了！这里吵的是给不给 AI 法律人格。"
+              "roast": "corporate ownership 是公司所有权，属于上一期韩国财阀；这里吵的是 AI 的 legal personhood。"
             }
           ],
           "meaningZh": "法律上的人格（法律承认的「人」的资格）",
@@ -3747,17 +3747,17 @@
             {
               "text": "solicit human sympathy",
               "tag": "misheard",
-              "roast": "近义陷阱！原文用的是 empathy 共情，不是 sympathy 同情，这两个词考试和吵架都爱考。"
+              "roast": "原文是 empathy 共情，不是 sympathy 同情——这俩词考试爱考，吵架也爱抓。"
             },
             {
               "text": "ask people feel sorry",
               "tag": "chinglish",
-              "roast": "中式直译：「索取人类共情」说成 ask people feel sorry，像街边推销纸巾。"
+              "roast": "「索取人类共情」说成 ask people feel sorry，像街边推销纸巾。"
             },
             {
-              "text": "hold companies accountable",
+              "text": "win public sympathy",
               "tag": "context",
-              "roast": "语义错位！这里说的是 AI 被设计来索取人类共情，不是追究企业责任。"
+              "roast": "win public sympathy 是赢得公众同情；公开信反对 AI 被设计来 solicit human empathy。"
             }
           ],
           "meaningZh": "索取人类的共情（公开信原话）",
@@ -3779,17 +3779,17 @@
             {
               "text": "cutting egg",
               "tag": "misheard",
-              "roast": "空耳成「切鸡蛋」了！edge 是前沿、刀刃，不是早餐煎蛋。"
+              "roast": "edge 是前沿、刀刃，被听成 egg 就成「切鸡蛋」了——特拉华可不靠早餐创新。"
             },
             {
               "text": "front knife line",
               "tag": "chinglish",
-              "roast": "中式直译：「前沿」说成 front knife line，听着像危险厨房。"
+              "roast": "「前沿」说成 front knife line，听着像危险厨房。"
             },
             {
-              "text": "legal personhood",
+              "text": "front lines",
               "tag": "context",
-              "roast": "搭配不对！站在前沿是 on the cutting edge，不是站在 legal personhood 上。"
+              "roast": "front lines 是前线；原文固定搭配是 on the cutting edge of these issues。"
             }
           ],
           "meaningZh": "前沿 / 领跑位置",
@@ -3834,7 +3834,7 @@
                 "id": "b",
                 "phrase": "public speak letter",
                 "cardEn": "Many leaders wrote a big public speak letter for you!",
-                "cardZh": "很多领袖给你写了一封很大的「公开讲话信」！（中式直译）",
+                "cardZh": "很多领袖给你写了一封很大的「公开讲话信」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3883,8 +3883,8 @@
               {
                 "id": "b",
                 "phrase": "law people identity",
-                "cardEn": "This is giving AI a law people identity!",
-                "cardZh": "这是在给 AI 一个「法律人类身份」！（中式直译）",
+                "cardEn": "This is giving AI a law people identity! First it gets a name, then it gets a bank account, and then it wants to borrow your car, your house, and your favorite coffee mug!",
+                "cardZh": "这是在给 AI 一个「法律人类身份」！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3895,7 +3895,7 @@
               {
                 "id": "c",
                 "phrase": "solicit human empathy",
-                "cardEn": "An AI company cannot solicit human empathy in court!",
+                "cardEn": "An AI company cannot solicit human empathy in court! A company is a company, not a sad little puppy, and the judge is not going to pat it on the head and give it a treat!",
                 "cardZh": "AI 公司在法庭上不能索取人类共情！",
                 "verdict": "miss",
                 "damage": 0,
@@ -3933,8 +3933,8 @@
               {
                 "id": "b",
                 "phrase": "ask people feel sorry",
-                "cardEn": "AI should not ask people feel sorry for it!",
-                "cardZh": "AI 不应该让大家替它感到难过！（中式直译）",
+                "cardEn": "AI should not ask people feel sorry for it! It should not make a sad face, it should not tell a sad story, and it should definitely not ask for a hug in the middle of a courtroom!",
+                "cardZh": "AI 不应该让大家替它感到难过！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3945,7 +3945,7 @@
               {
                 "id": "c",
                 "phrase": "cutting edge",
-                "cardEn": "Your fake empathy is so cutting edge!",
+                "cardEn": "Your fake empathy is so cutting edge! You made a robot that can cry on command, and now you are surprised that people do not want it signing their contracts!",
                 "cardZh": "你们的虚假共情也太前沿了！",
                 "verdict": "miss",
                 "damage": 0,
@@ -3983,8 +3983,8 @@
               {
                 "id": "b",
                 "phrase": "make company take the account",
-                "cardEn": "It can make company take the account easier!",
-                "cardZh": "这能让公司「拿账本」更容易！（中式直译）",
+                "cardEn": "It can make company take the account easier! If the AI has its own little legal name, then we can put its name on a paper, and then we can find it when something goes wrong, which is very convenient for everybody!",
+                "cardZh": "这能让公司「拿账本」更容易！",
                 "verdict": "cringe",
                 "damage": 0,
                 "selfDamage": 20,
@@ -3995,7 +3995,7 @@
               {
                 "id": "c",
                 "phrase": "open letter",
-                "cardEn": "Then we should just sign another open letter!",
+                "cardEn": "Then we should just sign another open letter! We already signed one, we can sign a second one, and maybe if we sign enough letters the whole problem will simply go away by itself!",
                 "cardZh": "那我们就再签一封公开信好了！",
                 "verdict": "miss",
                 "damage": 0,
