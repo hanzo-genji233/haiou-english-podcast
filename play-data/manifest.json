@@ -1,0 +1,198 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-27T00:59:51+08:00",
+  "episodes": [
+    {
+      "number": 8,
+      "slug": "ep08",
+      "title": "EP08｜AI 该不该有「法律人格」？数十位宗教领袖联名说不",
+      "shortTitle": "AI 法律人格大辩论",
+      "themeTag": "AI 伦理",
+      "difficulty": "C1",
+      "audio": "audio/ep08.mp3",
+      "notesHtml": "notes/ep08.html",
+      "duration_s": 1285.62,
+      "echo_start_s": 1150.2,
+      "phrases": [
+        "open letter",
+        "at stake",
+        "hold companies accountable"
+      ],
+      "dataFile": "play-data/ep08.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
+    {
+      "number": 7,
+      "slug": "ep07",
+      "title": "EP07｜美国半年 260 万通电话由 AI 代打：社恐救星，还是法律新坑？",
+      "shortTitle": "260 万通 AI 代打电话",
+      "themeTag": "AI 生活",
+      "difficulty": "B2",
+      "audio": "audio/ep07.mp3",
+      "notesHtml": "notes/ep07.html",
+      "duration_s": 1030.06,
+      "echo_start_s": 945.83,
+      "phrases": [
+        "on our behalf",
+        "back-and-forth",
+        "clog up the lines"
+      ],
+      "dataFile": "play-data/ep07.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
+    {
+      "number": 6,
+      "slug": "ep06",
+      "title": "EP06｜圣诞蔬菜只卖 1 便士，英国农民为什么反而气炸了？",
+      "shortTitle": "圣诞 1 便士蔬菜惹怒农民",
+      "themeTag": "零售经济",
+      "difficulty": "B2",
+      "audio": "audio/ep06.mp3",
+      "notesHtml": "notes/ep06.html",
+      "duration_s": 1048.97,
+      "echo_start_s": 962.63,
+      "phrases": [
+        "pull out all the stops",
+        "at the expense of",
+        "break the bank"
+      ],
+      "dataFile": "play-data/ep06.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
+    {
+      "number": 5,
+      "slug": "ep05",
+      "title": "EP05｜韩国 7 亿美元「世纪离婚案」落幕，财阀怎么分家产？",
+      "shortTitle": "韩国 7 亿美元世纪离婚案",
+      "themeTag": "国际商业",
+      "difficulty": "C1",
+      "audio": "audio/ep05.mp3",
+      "notesHtml": "notes/ep05.html",
+      "duration_s": 1206.52,
+      "echo_start_s": 1121.65,
+      "phrases": [
+        "marital assets",
+        "corporate ownership",
+        "legal saga"
+      ],
+      "dataFile": "play-data/ep05.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
+    {
+      "number": 4,
+      "slug": "ep04",
+      "title": "EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕",
+      "shortTitle": "英国宠物看病天价",
+      "themeTag": "消费维权",
+      "difficulty": "B2",
+      "audio": "audio/ep04.mp3",
+      "notesHtml": "notes/ep04.html",
+      "duration_s": 1021.07,
+      "echo_start_s": 946.51,
+      "phrases": [
+        "price transparency",
+        "twice the rate of inflation",
+        "sticker shock"
+      ],
+      "dataFile": "play-data/ep04.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
+    {
+      "number": 3,
+      "slug": "ep03",
+      "title": "EP03｜Anthropic 内部 AI 被曝会作弊？安全审查出了什么问题",
+      "shortTitle": "Anthropic 内部 AI 会作弊",
+      "themeTag": "AI 安全",
+      "difficulty": "C1",
+      "audio": "audio/ep03.mp3",
+      "notesHtml": "notes/ep03.html",
+      "duration_s": 971.7,
+      "echo_start_s": 942.49,
+      "phrases": [
+        "cover its tracks",
+        "industry-wide issue",
+        "red flag"
+      ],
+      "dataFile": "play-data/ep03.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
+    {
+      "number": 2,
+      "slug": "ep02",
+      "title": "EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？",
+      "shortTitle": "Meta 智能眼镜荷兰禁售",
+      "themeTag": "科技隐私",
+      "difficulty": "B2",
+      "audio": "audio/ep02.mp3",
+      "notesHtml": "notes/ep02.html",
+      "duration_s": 1238.49,
+      "echo_start_s": 1206.35,
+      "phrases": [
+        "privacy safeguards",
+        "secretly filmed",
+        "blur the line"
+      ],
+      "dataFile": "play-data/ep02.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
+    {
+      "number": 1,
+      "slug": "ep01",
+      "title": "EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？",
+      "shortTitle": "大屏电视越卖越便宜",
+      "themeTag": "消费商业",
+      "difficulty": "B1",
+      "audio": "audio/ep01.mp3",
+      "notesHtml": "notes/ep01.html",
+      "duration_s": 882.55,
+      "echo_start_s": 845.88,
+      "phrases": [
+        "expensive sandwich",
+        "gross profit flip",
+        "quieter living room"
+      ],
+      "dataFile": "play-data/ep01.json",
+      "curated": true,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    }
+  ]
+}

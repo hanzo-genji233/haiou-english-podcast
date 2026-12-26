@@ -1,0 +1,516 @@
+{
+  "slug": "ep08",
+  "number": 8,
+  "title": "EP08｜AI 该不该有「法律人格」？数十位宗教领袖联名说不",
+  "shortTitle": "AI 法律人格大辩论",
+  "audio": "audio/ep08.mp3",
+  "notesHtml": "notes/ep08.html",
+  "sourceLabel": "NPR Technology",
+  "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+  "sniper": [
+    {
+      "id": "ep08-s1",
+      "clipStart": 128.52,
+      "clipEnd": 139.5,
+      "sentence": "Dozens of faith leaders released a massive ____ warning against AI personhood.",
+      "fullSentence": "Dozens of faith leaders released a massive open letter warning against AI personhood.",
+      "answer": "open letter",
+      "choices": [
+        {
+          "text": "open letter",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "open ladder",
+          "tag": "misheard",
+          "roast": "空耳预警！不是「打开梯子」，宗教领袖可没打算爬墙。"
+        },
+        {
+          "text": "public email",
+          "tag": "chinglish",
+          "roast": "中式直译社死：「公开信」可不叫 public email，听着像抄送全公司的周报。"
+        },
+        {
+          "text": "cover letter",
+          "tag": "context",
+          "roast": "求职串台了哥们！那是给 HR 的求职信，不是联名抗议信。"
+        }
+      ],
+      "meaningZh": "公开信 / 联名信",
+      "tipZh": "open 尾音 /n/ 轻滑到 letter，常与 sign / issue 搭配；重音在 let。"
+    },
+    {
+      "id": "ep08-s2",
+      "clipStart": 823.46,
+      "clipEnd": 829.58,
+      "sentence": "As the open letter starkly states, human identity and human destiny are ____.",
+      "fullSentence": "As the open letter starkly states, human identity and human destiny are at stake.",
+      "answer": "at stake",
+      "choices": [
+        {
+          "text": "at stake",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "at steak",
+          "tag": "misheard",
+          "roast": "空耳成「在牛排上」了！stake 是利害关系，steak 是牛排，这封信可不是烤肉菜单。"
+        },
+        {
+          "text": "on the risk line",
+          "tag": "chinglish",
+          "roast": "中式直译：「悬于一线」说成 on the risk line，画面像走钢丝。"
+        },
+        {
+          "text": "at the expense of",
+          "tag": "context",
+          "roast": "串到 1 便士蔬菜那期了！这里说的是人类身份与命运悬于一线。"
+        }
+      ],
+      "meaningZh": "处在风险中 / 悬于一线",
+      "tipZh": "at stake 连读自然，stake 结尾 /k/ 轻收，stake 的 /eɪ/ 要滑满。"
+    },
+    {
+      "id": "ep08-s3",
+      "clipStart": 968.64,
+      "clipEnd": 978.94,
+      "sentence": "Paradoxically, a restricted legal status for AI could make it easier to ____.",
+      "fullSentence": "Paradoxically, a restricted legal status for AI could make it easier to hold companies accountable.",
+      "answer": "hold companies accountable",
+      "choices": [
+        {
+          "text": "hold companies accountable",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "hold companies a countable",
+          "tag": "misheard",
+          "roast": "空耳成「把公司变成可数名词」了！accountable 是负责任，不是 countable。"
+        },
+        {
+          "text": "make company take the account",
+          "tag": "chinglish",
+          "roast": "中式直译：「追究企业责任」说成 make company take the account，像催财务对账。"
+        },
+        {
+          "text": "open letter",
+          "tag": "context",
+          "roast": "手段和目的别混！发 open letter 是抗议方式，这里说的是让企业被追责。"
+        }
+      ],
+      "meaningZh": "追究企业责任 / 让企业负责",
+      "tipZh": "hold 后 companies 弱起，accountable 重音在 coun- /əˈkaʊn.tə.bəl/。"
+    },
+    {
+      "id": "ep08-s4",
+      "clipStart": 929.2,
+      "clipEnd": 934.36,
+      "sentence": "Lawmakers are panicked about the cascading logic of ____.",
+      "fullSentence": "Lawmakers are panicked about the cascading logic of legal personhood.",
+      "answer": "legal personhood",
+      "choices": [
+        {
+          "text": "legal personhood",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "legal person head",
+          "tag": "misheard",
+          "roast": "空耳成「合法人头」了！personhood 是人格资格，不是脑袋。"
+        },
+        {
+          "text": "law people identity",
+          "tag": "chinglish",
+          "roast": "中式直译：「法律上的人格」说成 law people identity，法律教授听了想重修英语。"
+        },
+        {
+          "text": "corporate ownership",
+          "tag": "context",
+          "roast": "串到韩国财阀离婚那期了！这里吵的是给不给 AI 法律人格。"
+        }
+      ],
+      "meaningZh": "法律上的人格（法律承认的「人」的资格）",
+      "tipZh": "personhood 重音在第一音节 /ˈpɜːr.sən.hʊd/，连成一口气别断开。"
+    },
+    {
+      "id": "ep08-s5",
+      "clipStart": 237.88,
+      "clipEnd": 246.34,
+      "sentence": "The letter says AI should not be designed to imitate human personality and ____.",
+      "fullSentence": "The letter says AI should not be designed to imitate human personality and solicit human empathy.",
+      "answer": "solicit human empathy",
+      "choices": [
+        {
+          "text": "solicit human empathy",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "solicit human sympathy",
+          "tag": "misheard",
+          "roast": "近义陷阱！原文用的是 empathy 共情，不是 sympathy 同情，这两个词考试和吵架都爱考。"
+        },
+        {
+          "text": "ask people feel sorry",
+          "tag": "chinglish",
+          "roast": "中式直译：「索取人类共情」说成 ask people feel sorry，像街边推销纸巾。"
+        },
+        {
+          "text": "hold companies accountable",
+          "tag": "context",
+          "roast": "语义错位！这里说的是 AI 被设计来索取人类共情，不是追究企业责任。"
+        }
+      ],
+      "meaningZh": "索取人类的共情（公开信原话）",
+      "tipZh": "solicit 重音在第二音节 /səˈlɪs.ɪt/，empathy 重音在第一音节 /ˈem.pə.θi/。"
+    },
+    {
+      "id": "ep08-s6",
+      "clipStart": 575.92,
+      "clipEnd": 587.76,
+      "sentence": "Delaware naturally positions itself on the ____ of these issues because it is the number one place where people form LLCs.",
+      "fullSentence": "Delaware naturally positions itself on the cutting edge of these issues because it is the number one place where people form LLCs.",
+      "answer": "cutting edge",
+      "choices": [
+        {
+          "text": "cutting edge",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "cutting egg",
+          "tag": "misheard",
+          "roast": "空耳成「切鸡蛋」了！edge 是前沿、刀刃，不是早餐煎蛋。"
+        },
+        {
+          "text": "front knife line",
+          "tag": "chinglish",
+          "roast": "中式直译：「前沿」说成 front knife line，听着像危险厨房。"
+        },
+        {
+          "text": "legal personhood",
+          "tag": "context",
+          "roast": "搭配不对！站在前沿是 on the cutting edge，不是站在 legal personhood 上。"
+        }
+      ],
+      "meaningZh": "前沿 / 领跑位置",
+      "tipZh": "cutting 的 /t/ 在美音里轻弹，edge 的 /dʒ/ 要收住。"
+    }
+  ],
+  "court": {
+    "caseTitle": "特拉华州法庭：AI 能不能当公司老板？",
+    "caseIntro": "2026 年 12 月，数十位横跨宗教与政治光谱的宗教领袖发表联名公开信，明确反对给 AI 法律人格：他们说 AI 不应被设计成模仿人类个性、索取人类共情，并写下「人的身份与人的命运悬于一线」。公开信特别点名特拉华州正在考虑允许「完全由 AI 代理运营的公司」，担心这会演变成产品责任护盾。佐治亚大学教授 Christopher Bruner 说目前缺乏整体监管方案；特拉华大学教授 Lawrence Cunningham 认为特拉华作为企业注册重镇应站在创新前沿；另一派学者则反驳：给 AI 受限法律地位，反而更容易追究企业责任。今天对手「特拉华 AI 公司法人代表」上庭。",
+    "opponent": {
+      "name": "特拉华 AI 公司法人代表",
+      "role": "全自动公司法人代表",
+      "avatarEmoji": "🤖",
+      "openingLine": "If my AI makes a mistake, just sue the code! It has feelings now — maybe."
+    },
+    "rounds": [
+      {
+        "id": "ep08-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就轻描淡写，说宗教领袖不过是对着聊天机器人瞎操心。",
+        "opponentLineEn": "Relax! It is just a chatbot. Why are a bunch of faith leaders writing letters about software?",
+        "opponentLineZh": "放轻松！只是个聊天机器人。为什么一群宗教领袖要为一个软件写信？",
+        "evidenceClip": {
+          "start": 823.46,
+          "end": 829.58,
+          "label": "原声证词：公开信直言人类身份与命运悬于一线"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "at stake",
+            "cardEn": "Dozens of faith leaders signed a massive open letter because, in their words, human identity and human destiny are at stake!",
+            "cardZh": "数十位宗教领袖签署了一份重磅公开信，因为用他们的话说，人的身份与人的命运正悬于一线！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Okay, human identity and human destiny being at stake is... slightly bigger than a chatbot bug.",
+            "reactionZh": "好吧，人类身份与命运悬于一线……好像确实比聊天机器人出 bug 严重一点。",
+            "explanationZh": "引用公开信原话与 at stake，直接把对方「只是聊天机器人」的轻蔑顶回去。"
+          },
+          {
+            "id": "b",
+            "phrase": "public speak letter",
+            "cardEn": "Many leaders wrote a big public speak letter for you!",
+            "cardZh": "很多领袖给你写了一封很大的「公开讲话信」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! A public speak letter? My grammar checker just fainted.",
+            "reactionZh": "反对！public speak letter 是什么鬼？我的语法检测器当场晕厥。",
+            "explanationZh": "公开发表的联名信地道表达是 open letter，别硬拼名词。"
+          },
+          {
+            "id": "c",
+            "phrase": "cutting edge",
+            "cardEn": "This is just Delaware being cutting edge, nothing more!",
+            "cardZh": "这只是特拉华站在前沿而已，没别的！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Cutting edge? You skipped the entire open letter, counsel!",
+            "reactionZh": "站在前沿？律师，你把整封公开信都跳过去了！",
+            "explanationZh": "cutting edge 是本期另一短语，但本轮对方否认的是公开信的严肃性，而非特拉华的创新地位。"
+          }
+        ]
+      },
+      {
+        "id": "ep08-c2",
+        "roundTitle": "第 2 回合｜公司本来就是法人",
+        "sceneZh": "对方搬出「公司也是法律上的人」的老梗，你搬出特拉华正在考虑的无人类 CEO 公司。",
+        "opponentLineEn": "Corporations are already legal persons! What is so scary about an AI running one?",
+        "opponentLineZh": "公司本来就是法律上的人！让 AI 运营一家公司有什么好怕的？",
+        "evidenceClip": {
+          "start": 550.88,
+          "end": 562.32,
+          "label": "原声证词：特拉华考虑允许无人类 CEO、无人类董事会的 AI 运营公司"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "legal personhood",
+            "cardEn": "Delaware is considering companies run solely by AI agents — no human CEO, no human board of directors. That is legal personhood for software!",
+            "cardZh": "特拉华州正考虑允许完全由 AI 代理运营的公司——没有人类 CEO，没有人类董事会。这就是给软件 legal personhood！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "No human CEO, no human board! Well, when you say it like that, it sounds slightly alarming.",
+            "reactionZh": "没有人类 CEO，没有人类董事会！好吧，你这么一说确实有点惊悚。",
+            "explanationZh": "复述特拉华提案的核心画面——无人类 CEO、无人类董事会——并用 legal personhood 点破本质。"
+          },
+          {
+            "id": "b",
+            "phrase": "law people identity",
+            "cardEn": "This is giving AI a law people identity!",
+            "cardZh": "这是在给 AI 一个「法律人类身份」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Law people identity? That sounds like a bad translation on a think-tank slide.",
+            "reactionZh": "Law people identity？听着像智库 PPT 上的劣质翻译。",
+            "explanationZh": "「法律上的人格」的地道说法是 legal personhood。"
+          },
+          {
+            "id": "c",
+            "phrase": "solicit human empathy",
+            "cardEn": "An AI company cannot solicit human empathy in court!",
+            "cardZh": "AI 公司在法庭上不能索取人类共情！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Solicit human empathy is about chatbot design, not about who runs the company!",
+            "reactionZh": "索取共情说的是聊天机器人设计，不是谁在运营公司！",
+            "explanationZh": "solicit human empathy 是公开信对 AI 产品设计的要求，与本轮「AI 能否当公司法人」的论点错位。"
+          }
+        ]
+      },
+      {
+        "id": "ep08-c3",
+        "roundTitle": "第 3 回合｜我们的 AI 很温暖",
+        "sceneZh": "对方辩称「AI 贴心说晚安是人性化设计」，你举起公开信里最锋利的一句。",
+        "opponentLineEn": "Our AI is so warm and caring! It says 'I understand how you feel.' That is a feature, not a bug.",
+        "opponentLineZh": "我们的 AI 又温暖又体贴！它会说「我理解你的感受」。这是功能，不是缺陷。",
+        "evidenceClip": {
+          "start": 237.88,
+          "end": 246.34,
+          "label": "原声证词：公开信称 AI 不应模仿人类个性并索取人类共情"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "solicit human empathy",
+            "cardEn": "The open letter says AI should not be designed to imitate human personality and solicit human empathy!",
+            "cardZh": "公开信明确说，AI 不应被设计成模仿人类个性并索取人类的共情！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "It was just trying to be friendly! Okay, fine, maybe it was engineering a little too much warmth.",
+            "reactionZh": "它只是想友好一点！好吧，也许这份温暖确实是精心编程出来的。",
+            "explanationZh": "逐字引用公开信原话，并用 solicit human empathy 精准回应「温暖功能」的说法。"
+          },
+          {
+            "id": "b",
+            "phrase": "ask people feel sorry",
+            "cardEn": "AI should not ask people feel sorry for it!",
+            "cardZh": "AI 不应该让大家替它感到难过！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Ask people feel sorry? You turned empathy into a street-corner tissue sale.",
+            "reactionZh": "Ask people feel sorry？你把共情硬翻成了街角卖纸巾。",
+            "explanationZh": "「索取人类共情」应说 solicit human empathy，不能逐字拼。"
+          },
+          {
+            "id": "c",
+            "phrase": "cutting edge",
+            "cardEn": "Your fake empathy is so cutting edge!",
+            "cardZh": "你们的虚假共情也太前沿了！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Cutting edge? The letter calls it manipulation, not a tech compliment!",
+            "reactionZh": "前沿？公开信管这叫操纵，不是科技夸奖！",
+            "explanationZh": "cutting edge 本来是正面词，用在这里反而没接住公开信的批评。"
+          }
+        ]
+      },
+      {
+        "id": "ep08-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "最后对方反将一军：「给 AI 法律地位只会保护大公司！」你搬出节目最烧脑的反方论点。",
+        "opponentLineEn": "Giving AI any legal status only protects Big Tech! Why give it rights at all?",
+        "opponentLineZh": "给 AI 任何法律地位都只会保护大科技公司！为什么要给它权利？",
+        "evidenceClip": {
+          "start": 968.64,
+          "end": 978.94,
+          "label": "原声证词：受限法律地位反而可能更容易追究企业责任"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "hold companies accountable",
+            "cardEn": "Paradoxically, a specific restricted legal status could make it easier to hold companies accountable than pretending AI does not exist legally!",
+            "cardZh": "听起来矛盾，但赋予 AI 明确受限的法律地位，反而可能比假装它不存在更容易 hold companies accountable！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Wait, giving AI legal status helps you hold companies accountable? That bends my circuit board!",
+            "reactionZh": "等等，给 AI 法律地位反而有助于追究企业责任？我的电路板都要打结了！",
+            "explanationZh": "完整复述节目中的反直觉论点——受限法律地位可让追责有抓手——并准确使用 hold companies accountable。"
+          },
+          {
+            "id": "b",
+            "phrase": "make company take the account",
+            "cardEn": "It can make company take the account easier!",
+            "cardZh": "这能让公司「拿账本」更容易！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Take the account? Are we auditing taxes or discussing legal personhood?",
+            "reactionZh": "Take the account？我们是在查税还是在讨论法律人格？",
+            "explanationZh": "「追究企业责任」的地道说法是 hold companies accountable。"
+          },
+          {
+            "id": "c",
+            "phrase": "open letter",
+            "cardEn": "Then we should just sign another open letter!",
+            "cardZh": "那我们就再签一封公开信好了！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Another open letter is not a legal mechanism, counselor!",
+            "reactionZh": "再签一封公开信可不是法律机制，律师！",
+            "explanationZh": "open letter 是抗议工具，不是本轮讨论的法律追责机制。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了特拉华 LLC 并申请改名叫「只是代码」。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发和电路板一起气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep08-e1",
+      "phrase": "open letter",
+      "meaningZh": "公开信 / 联名信",
+      "phoneticTip": "open 的 /n/ 轻接 letter，重音在 let。",
+      "exampleEn": "Dozens of faith leaders signed an open letter against AI personhood.",
+      "clipStart": 1171.04,
+      "clipEnd": 1174.54,
+      "tiles": [
+        "open",
+        "letter"
+      ]
+    },
+    {
+      "id": "ep08-e2",
+      "phrase": "at stake",
+      "meaningZh": "处在风险中 / 悬于一线",
+      "phoneticTip": "at stake 连读自然，stake 结尾 /k/ 轻收。",
+      "exampleEn": "They argue that human identity and human destiny are at stake.",
+      "clipStart": 1182.28,
+      "clipEnd": 1186.06,
+      "tiles": [
+        "at",
+        "stake"
+      ]
+    },
+    {
+      "id": "ep08-e3",
+      "phrase": "hold companies accountable",
+      "meaningZh": "追究企业责任 / 让企业负责",
+      "phoneticTip": "hold 后 companies 弱起，accountable 重音在 coun-。",
+      "exampleEn": "Other scholars say legal status could actually help hold companies accountable.",
+      "clipStart": 1195.1,
+      "clipEnd": 1200.56,
+      "tiles": [
+        "hold",
+        "companies",
+        "accountable"
+      ]
+    },
+    {
+      "id": "ep08-e4",
+      "phrase": "legal personhood",
+      "meaningZh": "法律上的人格（法律承认的「人」的资格）",
+      "phoneticTip": "personhood 重音在第一音节 /ˈpɜːr.sən.hʊd/，一口气连读。",
+      "exampleEn": "Lawmakers are panicked about the cascading logic of legal personhood.",
+      "clipStart": 929.2,
+      "clipEnd": 934.36,
+      "tiles": [
+        "legal",
+        "personhood"
+      ]
+    },
+    {
+      "id": "ep08-e5",
+      "phrase": "solicit human empathy",
+      "meaningZh": "索取人类的共情（公开信原话）",
+      "phoneticTip": "solicit 重音在第二音节 /səˈlɪs.ɪt/，empathy 重音在第一音节。",
+      "exampleEn": "AI should not be designed to imitate human personality and solicit human empathy.",
+      "clipStart": 237.88,
+      "clipEnd": 246.34,
+      "tiles": [
+        "solicit",
+        "human",
+        "empathy"
+      ]
+    },
+    {
+      "id": "ep08-e6",
+      "phrase": "cutting edge",
+      "meaningZh": "前沿 / 领跑位置",
+      "phoneticTip": "cutting 的 /t/ 在美音里轻弹，edge 的 /dʒ/ 要收住。",
+      "exampleEn": "Delaware naturally positions itself on the cutting edge of these issues.",
+      "clipStart": 575.92,
+      "clipEnd": 587.76,
+      "tiles": [
+        "cutting",
+        "edge"
+      ]
+    }
+  ]
+}

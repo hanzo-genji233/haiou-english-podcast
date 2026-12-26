@@ -1,0 +1,518 @@
+{
+  "slug": "ep01",
+  "number": 1,
+  "title": "EP01｜电视越做越大越便宜，厂家到底靠什么赚钱？",
+  "shortTitle": "大屏电视越卖越便宜",
+  "audio": "audio/ep01.mp3",
+  "notesHtml": "notes/ep01.html",
+  "sourceLabel": "BBC News: Why TV prices are beating inflation",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+  "sniper": [
+    {
+      "id": "ep01-s1",
+      "clipStart": 10.6,
+      "clipEnd": 23.2,
+      "sentence": "I am telling you, you have to help me ____. It is taking every single ounce of my willpower not to click buy right now.",
+      "fullSentence": "I am telling you, you have to help me put the credit card down. It is taking every single ounce of my willpower not to click buy right now.",
+      "answer": "put the credit card down",
+      "choices": [
+        {
+          "text": "put the credit card down",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "put the credit card town",
+          "tag": "misheard",
+          "roast": "空耳预警！不是「把信用卡送去小镇」，主播是在求你别剁手，不是给银行卡安排周末游。"
+        },
+        {
+          "text": "close the credit card",
+          "tag": "chinglish",
+          "roast": "中式直译又出手了：「关掉信用卡」听着像给银行卡办关机重启，银行柜员当场懵住。"
+        },
+        {
+          "text": "put the remote down",
+          "tag": "context",
+          "roast": "串台了！遥控器当然可以放下，但这里真正要按住的是你的信用卡。"
+        }
+      ],
+      "meaningZh": "管住手，别刷卡下单",
+      "tipZh": "put ... down 表示「放下」，口语里常连读成 /pʊt ðə ˈkrɛdɪt kɑːrd daʊn/，重音落在 credit 和 down。"
+    },
+    {
+      "id": "ep01-s2",
+      "clipStart": 52.92,
+      "clipEnd": 66.34,
+      "sentence": "And when did the ____ actually become more expensive than the high definition technology itself?",
+      "fullSentence": "And when did the heavy lifting actually become more expensive than the high definition technology itself?",
+      "answer": "heavy lifting",
+      "choices": [
+        {
+          "text": "heavy lifting",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "heavenly lifting",
+          "tag": "misheard",
+          "roast": "空耳成「天堂级举重」了！主播说的是搬电视上四楼的 heavy lifting，不是健身房飞升体验。"
+        },
+        {
+          "text": "hard work moving",
+          "tag": "chinglish",
+          "roast": "中式直译现场：「重活」硬拼成 hard work moving，听着像搬家公司的机翻广告。"
+        },
+        {
+          "text": "heavy shopping",
+          "tag": "context",
+          "roast": "语境跑偏！这里说的是把巨屏搬上楼的体力活，不是疯狂剁手买买买。"
+        }
+      ],
+      "meaningZh": "最费力的体力活 / 最吃重的部分",
+      "tipZh": "heavy lifting 中 /v/ 与 /l/ 轻接，重音落在 heav- 和 lift-；这里指搬电视上楼的重活。"
+    },
+    {
+      "id": "ep01-s3",
+      "clipStart": 94.16,
+      "clipEnd": 102.7,
+      "sentence": "These giant screens are ____ compared to historical pricing.",
+      "fullSentence": "These giant screens are practically being given away compared to historical pricing.",
+      "answer": "practically being given away",
+      "choices": [
+        {
+          "text": "practically being given away",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "practically being given a way",
+          "tag": "misheard",
+          "roast": "空耳分裂现场！given a way 像在「给出一条路」，原文是 given away——直接白送。"
+        },
+        {
+          "text": "practically being send free",
+          "tag": "chinglish",
+          "roast": "中式语法事故：being send free 双重翻车，被动语态该用 being given away。"
+        },
+        {
+          "text": "practically being thrown out",
+          "tag": "context",
+          "roast": "意思近了但戏太多！价格便宜到接近白送是 being given away，不是被人扔出门。"
+        }
+      ],
+      "meaningZh": "便宜到几乎跟白送一样",
+      "tipZh": "practically 重音在 prac-，being given away 连读成 /ˈbiːɪŋ ɡɪvən əˈweɪ/，注意 give 的过去分词是 given。"
+    },
+    {
+      "id": "ep01-s4",
+      "clipStart": 379.38,
+      "clipEnd": 384.38,
+      "sentence": "Exactly. That is a very ____.",
+      "fullSentence": "Exactly. That is a very expensive sandwich.",
+      "answer": "expensive sandwich",
+      "choices": [
+        {
+          "text": "expensive sandwich",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "expensive sand watch",
+          "tag": "misheard",
+          "roast": "空耳成「贵价沙漏手表」了！主播说的是三明治，不是沙滩限量款腕表。"
+        },
+        {
+          "text": "expensive bread food",
+          "tag": "chinglish",
+          "roast": "中式直译：「贵三明治」硬翻成 expensive bread food，听着像食堂菜单翻车现场。"
+        },
+        {
+          "text": "expensive oven",
+          "tag": "context",
+          "roast": "把比喻记反啦！1000 美元烤箱分摊到 100 个面包上，每个面包成了 expensive sandwich，不是烤箱本身。"
+        }
+      ],
+      "meaningZh": "（本期类比）因分摊固定成本而变得离谱贵的东西",
+      "tipZh": "expensive 重音在 -pen-，尾音 /v/ 轻接 sandwich 的 /s/；注意 /v/ 要咬下唇。"
+    },
+    {
+      "id": "ep01-s5",
+      "clipStart": 863.2,
+      "clipEnd": 868.2,
+      "sentence": "Vizio's numbers show a striking ____ — hardware lost money while the platform made millions.",
+      "fullSentence": "Vizio's numbers show a striking gross profit flip — hardware lost money while the platform made millions.",
+      "answer": "gross profit flip",
+      "choices": [
+        {
+          "text": "gross profit flip",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "gross prophet flip",
+          "tag": "misheard",
+          "roast": "空耳成「大先知翻跟头」了！是 profit 利润，不是 prophet 先知，别让财报变成圣经。"
+        },
+        {
+          "text": "big money turn over",
+          "tag": "chinglish",
+          "roast": "中式直译：「毛利翻转」说成 big money turn over，财务总监听了当场心梗。"
+        },
+        {
+          "text": "price drop",
+          "tag": "context",
+          "roast": "那只是表面现象！降价是 price drop，真正让 Vizio 赚翻的是毛利来源的 gross profit flip。"
+        }
+      ],
+      "meaningZh": "毛利结构翻转（从卖硬件赚钱转成靠平台赚钱）",
+      "tipZh": "gross profit 中 /s/ 与 /p/ 清晰停顿，flip 尾音 /p/ 干脆收住，不要拖成 flipper。"
+    },
+    {
+      "id": "ep01-s6",
+      "clipStart": 804.4,
+      "clipEnd": 811.12,
+      "sentence": "At that point, what I'm really buying is a ____.",
+      "fullSentence": "At that point, what I'm really buying is a quieter living room.",
+      "answer": "quieter living room",
+      "choices": [
+        {
+          "text": "quieter living room",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "quieter living loom",
+          "tag": "misheard",
+          "roast": "空耳成「更安静的客厅织布机」了！room 和 loom 只差一个字母，画面差了一整间宜家。"
+        },
+        {
+          "text": "more quiet living house",
+          "tag": "chinglish",
+          "roast": "中式直译：「更安静的客厅」说成 more quiet living house，语法老师已经报警。"
+        },
+        {
+          "text": "bigger living room",
+          "tag": "context",
+          "roast": "方向错了！多花 50 美元买的不是更大的客厅，而是少看广告的 quieter living room。"
+        }
+      ],
+      "meaningZh": "更清净、少被广告打扰的客厅",
+      "tipZh": "quieter 读作 /ˈkwaɪ.ə.tər/，三拍连贯；living room 重音在 liv- 和 room。"
+    }
+  ],
+  "court": {
+    "caseTitle": "客厅广告大战：谁才是真正付钱的人？",
+    "caseIntro": "你半价抱回 75 寸大电视，以为薅了羊毛？Vizio 2024 年第三季度财报冷笑：设备业务毛亏 670 万美元，平台业务却毛利 1.158 亿美元。今天把「智能电视偷窥广告总监」请上法庭，聊聊到底是谁在偷看你的客厅。",
+    "opponent": {
+      "name": "智能电视偷窥广告总监",
+      "role": "你客厅的隐形房东",
+      "avatarEmoji": "📺",
+      "openingLine": "You bought the screen! So why are you complaining when I just borrow your living room for a few ads?"
+    },
+    "rounds": [
+      {
+        "id": "ep01-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就装慈善家，说大屏白菜价全是消费者的胜利。",
+        "opponentLineEn": "TVs got cheaper! You should be thanking us for this incredible deal.",
+        "opponentLineZh": "电视都变便宜了！你们应该感谢我们给了这么划算的买卖。",
+        "evidenceClip": {
+          "start": 147.68,
+          "end": 156.16,
+          "label": "原声证词：2021–2025 均价降 18%，屏幕反而大 8%"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "practically being given away",
+            "cardEn": "From 2021 to 2025, TV prices fell 18% while average screen size grew 8% — these giant screens are practically being given away!",
+            "cardZh": "2021 到 2025 年电视均价降了 18%，平均屏幕尺寸反而涨了 8%——这些巨屏简直便宜到几乎白送！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Okay, fine! The screens really are practically being given away — but that is exactly the trap!",
+            "reactionZh": "好吧好吧！屏幕确实便宜到几乎白送——但这正是陷阱所在！",
+            "explanationZh": "用真实数据接住对方话术，还精准套用片尾短语 practically being given away。"
+          },
+          {
+            "id": "b",
+            "phrase": "practically being give away",
+            "cardEn": "TV price is down 18%, screen size up 8%, so the TV is practically being give away!",
+            "cardZh": "电视降价 18%、屏幕大 8%，所以电视几乎被白送！（语法翻车）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! Being give away? Is that a passive voice or a cry for grammar help?",
+            "reactionZh": "反对！being give away？你这到底是被动语态还是语法求救信号？",
+            "explanationZh": "被动语态应为 being given away，given 不能偷懒写成 give。"
+          },
+          {
+            "id": "c",
+            "phrase": "price transparency",
+            "cardEn": "This is just pure price transparency, nothing to hide!",
+            "cardZh": "这只是纯粹的价格透明，没什么好藏的！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Price transparency? That is the vet episode line, counselor. Stay in the living room!",
+            "reactionZh": "价格透明？那是宠物医院那期的台词吧，律师大人请回到客厅战场！",
+            "explanationZh": "price transparency 是 EP04 兽医账单的表达，跟电视广告套利语境不符。"
+          }
+        ]
+      },
+      {
+        "id": "ep01-c2",
+        "roundTitle": "第 2 回合｜财报打脸",
+        "sceneZh": "你搬出 Vizio 财报，对方开始吹嘘硬件「卖一台亏一台也是爱」。",
+        "opponentLineEn": "The hardware business is fine! We sell millions of TVs, so the money must be pouring in.",
+        "opponentLineZh": "硬件生意好得很！我们卖了几百万台电视，钱肯定哗哗地流进来。",
+        "evidenceClip": {
+          "start": 524.09,
+          "end": 532.41,
+          "label": "原声证词：平台毛利 1.158 亿 vs 硬件毛亏 670 万"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "gross profit flip",
+            "cardEn": "Vizio's Q3 2024 device business posted a $6.7 million gross loss, while Platform Plus made nearly $116 million in gross profit — that is a gross profit flip!",
+            "cardZh": "Vizio 2024 年第三季度设备业务毛亏 670 万美元，Platform Plus 却毛利近 1.16 亿美元——这就是 gross profit flip！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Ugh, do not read the next page of the earnings report, please!",
+            "reactionZh": "呃——求你别翻财报下一页了！",
+            "explanationZh": "精确引用财报数字并点出毛利结构翻转，直接击中对手命门。"
+          },
+          {
+            "id": "b",
+            "phrase": "big profit change",
+            "cardEn": "Your company had a big profit change from device to platform!",
+            "cardZh": "你们公司从硬件到平台有个很大的利润变化！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "A big profit change? My CFO just choked on his spreadsheet.",
+            "reactionZh": "「很大的利润变化」？我的财务总监被表格噎住了。",
+            "explanationZh": "「毛利结构翻转」的地道说法是 gross profit flip，不是硬拼 big profit change。"
+          },
+          {
+            "id": "c",
+            "phrase": "double jeopardy",
+            "cardEn": "This is double jeopardy, so the court must dismiss the case!",
+            "cardZh": "这是一罪二审，法庭必须撤案！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Double jeopardy? Wrong courtroom movie, counselor.",
+            "reactionZh": "一罪二审？律师你是不是串到别的法庭片场了。",
+            "explanationZh": "double jeopardy 是刑事法律术语，跟财报毛利完全无关。"
+          }
+        ]
+      },
+      {
+        "id": "ep01-c3",
+        "roundTitle": "第 3 回合｜揭穿广告牌",
+        "sceneZh": "对方改口说「我们只是卖电视的」，你决定掀开沃尔玛 23 亿美元收购的底牌。",
+        "opponentLineEn": "Relax! We are just a humble hardware company selling glass and plastic.",
+        "opponentLineZh": "放轻松！我们只是一家卖玻璃和塑料的朴实硬件公司。",
+        "evidenceClip": {
+          "start": 534.0,
+          "end": 543.32,
+          "label": "原声证词：沃尔玛 23 亿美元买的是软件平台与广告位"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "hidden economics",
+            "cardEn": "Walmart paid $2.3 billion for Vizio's software platform and ad space — that is the hidden economics of your cheap screen!",
+            "cardZh": "沃尔玛花 23 亿美元买的是 Vizio 的软件平台和广告位——这就是你那台「便宜」电视背后的 hidden economics！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Okay, you found the hidden economics! Just do not tell them about the cereal aisle trick.",
+            "reactionZh": "行行行，你找到 hidden economics 了！别把他们麦片货架那套也抖出来就行。",
+            "explanationZh": "用沃尔玛 23 亿美元收购的真实动机，揭露硬件只是入口、广告才是生意。"
+          },
+          {
+            "id": "b",
+            "phrase": "hide economics",
+            "cardEn": "This is your hide economics! You hide the economics from us!",
+            "cardZh": "这就是你们的「隐藏经济学」，你们把经济藏起来了！",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Hide economics? That sounds like a raccoon hiding stolen snacks.",
+            "reactionZh": "Hide economics？听着像浣熊把偷来的零食藏起来。",
+            "explanationZh": "「隐性经济学」固定说法是 hidden economics，动词 hide 不能直接顶替形容词。"
+          },
+          {
+            "id": "c",
+            "phrase": "loss leader",
+            "cardEn": "You are just a loss leader, like a mattress in a Texas store!",
+            "cardZh": "你们就是个亏本引流品，就像德州店里的床垫！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Loss leader describes the TV, not the whole company — and definitely not my ad empire!",
+            "reactionZh": "loss leader 说的是那台电视，不是整家公司，更不是我的广告帝国！",
+            "explanationZh": "loss leader 指靠亏本商品引流，这里对方否认的是「硬件公司」身份，正确回击是 hidden economics。"
+          }
+        ]
+      },
+      {
+        "id": "ep01-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终极对决：你说多花 50 美元换无广告系统，对方嘲笑你交智商税。",
+        "opponentLineEn": "Pay $50 more just to skip my ads? Nobody in their right mind would do that.",
+        "opponentLineZh": "多花 50 美元就为了跳过我的广告？正常人谁会干这种事。",
+        "evidenceClip": {
+          "start": 804.4,
+          "end": 811.12,
+          "label": "原声证词：多花 50 美元买的是更清净的客厅"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "quieter living room",
+            "cardEn": "I would pay the extra $50 up front, because what I am really buying is a quieter living room.",
+            "cardZh": "我愿意先多付 50 美元，因为我真正买的是更清净的客厅。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "A quieter living room?! Fine, I will just put my ad banner on your fridge instead!",
+            "reactionZh": "更清净的客厅？！行吧——那我就把广告横幅贴你冰箱上！",
+            "explanationZh": "直接复述主播的真实选择与金句，逻辑完整、表达地道。"
+          },
+          {
+            "id": "b",
+            "phrase": "more quiet living home",
+            "cardEn": "I pay 50 dollar for a more quiet living home!",
+            "cardZh": "我花 50 美元买一个更安静的居住之家！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! 50 dollar and more quiet living home? My ears are filing a complaint.",
+            "reactionZh": "反对！50 dollar 加 more quiet living home？我的耳朵要投诉了。",
+            "explanationZh": "地道说法是 a quieter living room，比较级用 quieter 而不是 more quiet。"
+          },
+          {
+            "id": "c",
+            "phrase": "sweet home",
+            "cardEn": "There is no place like home, so the court should honor my sweet home!",
+            "cardZh": "没有哪里比得上家，所以法庭应该尊重我的温馨小家！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Sweet home? That is not a contract clause, counselor!",
+            "reactionZh": "温馨小家？这可不是合同条款，律师！",
+            "explanationZh": "sweet home 只是歌词和口语表达，与本轮「无广告更清净」的核心无关。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了广告投放账户。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把遥控器吞下去。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep01-e1",
+      "phrase": "expensive sandwich",
+      "meaningZh": "（本期类比）因分摊固定成本而变得离谱贵的东西",
+      "phoneticTip": "expensive 重音在 -pen-，尾音 /v/ 轻接 /s/；三明治别读成 sand-witch。",
+      "exampleEn": "Without scale, one loaf turns into a very expensive sandwich.",
+      "clipStart": 858.07,
+      "clipEnd": 861.57,
+      "tiles": [
+        "expensive",
+        "sandwich"
+      ]
+    },
+    {
+      "id": "ep01-e2",
+      "phrase": "gross profit flip",
+      "meaningZh": "毛利结构翻转（从卖硬件赚转到靠平台赚）",
+      "phoneticTip": "gross profit 中 /s/ 与 /p/ 清晰停顿，flip 尾音 /p/ 收紧。",
+      "exampleEn": "Smart TVs sparked a gross profit flip from screens to ads.",
+      "clipStart": 863.2,
+      "clipEnd": 866.7,
+      "tiles": [
+        "gross",
+        "profit",
+        "flip"
+      ]
+    },
+    {
+      "id": "ep01-e3",
+      "phrase": "quieter living room",
+      "meaningZh": "更清净、少被广告打扰的客厅",
+      "phoneticTip": "quieter 读作 /ˈkwaɪ.ə.tər/，三拍连贯。",
+      "exampleEn": "I turned off tracking just to get a quieter living room.",
+      "clipStart": 869.24,
+      "clipEnd": 872.74,
+      "tiles": [
+        "quieter",
+        "living",
+        "room"
+      ]
+    },
+    {
+      "id": "ep01-e4",
+      "phrase": "practically being given away",
+      "meaningZh": "便宜到几乎跟白送一样",
+      "phoneticTip": "practically 重音在 prac-，being given away 连贯读出 /ˈbiːɪŋ ɡɪvən əˈweɪ/。",
+      "exampleEn": "These giant screens are practically being given away compared to historical pricing.",
+      "clipStart": 94.16,
+      "clipEnd": 102.7,
+      "tiles": [
+        "practically",
+        "being",
+        "given",
+        "away"
+      ]
+    },
+    {
+      "id": "ep01-e5",
+      "phrase": "fair point",
+      "meaningZh": "说得有道理",
+      "phoneticTip": "fair 的 /r/ 与 point 的 /p/ 轻连，语气轻快带一点让步。",
+      "exampleEn": "OK, yeah, fair point — did you even measure the turn on the second floor?",
+      "clipStart": 35.7,
+      "clipEnd": 39.46,
+      "tiles": [
+        "fair",
+        "point"
+      ]
+    },
+    {
+      "id": "ep01-e6",
+      "phrase": "hidden economics",
+      "meaningZh": "藏在表面背后的商业账 / 隐性经济学",
+      "phoneticTip": "hidden 的 /n/ 连到 economics 的 /i/，重音落在 -nom-。",
+      "exampleEn": "Our mission today is to explore the hidden economics of televisions.",
+      "clipStart": 103.38,
+      "clipEnd": 112.64,
+      "tiles": [
+        "hidden",
+        "economics"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "slug": "ep06",
+  "number": 6,
+  "title": "EP06｜圣诞蔬菜只卖 1 便士，英国农民为什么反而气炸了？",
+  "shortTitle": "圣诞 1 便士蔬菜惹怒农民",
+  "audio": "audio/ep06.mp3",
+  "notesHtml": "notes/ep06.html",
+  "sourceLabel": "BBC News: Festive 1p supermarket veg sale causes farmer fury",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+  "sniper": [
+    {
+      "id": "ep06-s1",
+      "clipStart": 983.08,
+      "clipEnd": 988.08,
+      "sentence": "Supermarkets will ____ to keep Christmas affordable.",
+      "fullSentence": "Supermarkets will pull out all the stops to keep Christmas affordable.",
+      "answer": "pull out all the stops",
+      "choices": [
+        {
+          "text": "pull out all the stops",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "pull out all the shops",
+          "tag": "misheard",
+          "roast": "空耳成「把所有商店拔出来」了！stops 在这里指管风琴音栓，比喻拼尽全力。"
+        },
+        {
+          "text": "use all the power",
+          "tag": "chinglish",
+          "roast": "中式直译：「使出浑身解数」说成 use all the power，像超级英雄在充能。"
+        },
+        {
+          "text": "break the bank",
+          "tag": "context",
+          "roast": "意思反了！break the bank 是掏空钱包，超市是在使出浑身解数让你别破产。"
+        }
+      ],
+      "meaningZh": "使出浑身解数 / 全力以赴",
+      "tipZh": "pull out all 自然连读为 /pʊl aʊt ɔːl/，重音落在 stops。"
+    },
+    {
+      "id": "ep06-s2",
+      "clipStart": 308.46,
+      "clipEnd": 315.86,
+      "sentence": "Lidl GB said savings for customers should never come ____ the farmer.",
+      "fullSentence": "Lidl GB said savings for customers should never come at the expense of the farmer.",
+      "answer": "at the expense of",
+      "choices": [
+        {
+          "text": "at the expense of",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "at the expense off",
+          "tag": "misheard",
+          "roast": "听尾音走神啦！是 of 不是 off，别把农民的账算成「关掉」。"
+        },
+        {
+          "text": "with the cost by",
+          "tag": "chinglish",
+          "roast": "中式直译：「以……为代价」说成 with the cost by，介词已经集体罢工。"
+        },
+        {
+          "text": "on the exam table",
+          "tag": "context",
+          "roast": "串到宠物医院了！这里是「以农民利益为代价」，不是躺上检查台。"
+        }
+      ],
+      "meaningZh": "以……为代价 / 牺牲……的利益",
+      "tipZh": "at the 与 expense 衔接，expense of 弱读成 /əv/，重音落在 -pense。"
+    },
+    {
+      "id": "ep06-s3",
+      "clipStart": 1013.14,
+      "clipEnd": 1018.14,
+      "sentence": "You can cook a great holiday dinner and still not ____.",
+      "fullSentence": "You can cook a great holiday dinner and still not break the bank.",
+      "answer": "break the bank",
+      "choices": [
+        {
+          "text": "break the bank",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "break the blank",
+          "tag": "misheard",
+          "roast": "空耳成「打破空白」了！bank 是银行、钱包，不是 blank 空白格。"
+        },
+        {
+          "text": "open the money bag",
+          "tag": "chinglish",
+          "roast": "中式直译：「大破费」说成 open the money bag，听着像抢银行前的热身。"
+        },
+        {
+          "text": "pull out all the stops",
+          "tag": "context",
+          "roast": "搭配不对！without 后面接 break the bank 表示「不掏空钱包」，不是「不加努力」。"
+        }
+      ],
+      "meaningZh": "大破费 / 掏空钱包",
+      "tipZh": "/b/ 头韵轻快，常用否定形式 without breaking the bank。"
+    },
+    {
+      "id": "ep06-s4",
+      "clipStart": 208.26,
+      "clipEnd": 214.14,
+      "sentence": "The mechanism driving this is a retail strategy known as a ____.",
+      "fullSentence": "The mechanism driving this is a retail strategy known as a loss leader.",
+      "answer": "loss leader",
+      "choices": [
+        {
+          "text": "loss leader",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "lost leader",
+          "tag": "misheard",
+          "roast": "空耳成「迷路队长」了！是 loss 亏损，不是 lost 丢掉，超市老板没走丢。"
+        },
+        {
+          "text": "lose money goods",
+          "tag": "chinglish",
+          "roast": "中式直译：「亏本引流商品」说成 lose money goods，像清仓大甩卖喇叭。"
+        },
+        {
+          "text": "knock-on effect",
+          "tag": "context",
+          "roast": "概念混淆！loss leader 是亏本引流策略，knock-on effect 是它引发的连锁反应。"
+        }
+      ],
+      "meaningZh": "亏本引流商品（用超低价把顾客拉进店里）",
+      "tipZh": "loss 的 /s/ 与 leader 的 /l/ 清晰衔接，重音落在 loss 和 lead-。"
+    },
+    {
+      "id": "ep06-s5",
+      "clipStart": 771.8,
+      "clipEnd": 776.8,
+      "sentence": "The problem, as Houghton calls it, is the ____.",
+      "fullSentence": "The problem, as Houghton calls it, is the knock-on effect.",
+      "answer": "knock-on effect",
+      "choices": [
+        {
+          "text": "knock-on effect",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "knock-out effect",
+          "tag": "misheard",
+          "roast": "空耳成「击倒效果」了！knock-on 是连锁反应，knock-out 是把人打晕。"
+        },
+        {
+          "text": "one thing after one thing",
+          "tag": "chinglish",
+          "roast": "中式直译：「连锁反应」说成 one thing after one thing，像在数排队的人。"
+        },
+        {
+          "text": "loss leader",
+          "tag": "context",
+          "roast": "别把因果搞反！loss leader 是超市的策略，knock-on effect 是消费者全年都期待 1 便士的后遗症。"
+        }
+      ],
+      "meaningZh": "连锁反应 / 后续连带影响",
+      "tipZh": "knock-on 连读紧凑，effect 重音在第二音节 /ɪˈfekt/。"
+    },
+    {
+      "id": "ep06-s6",
+      "clipStart": 853.44,
+      "clipEnd": 859.22,
+      "sentence": "Because of this squeeze between low retail expectations and high input costs, we've seen farmers just ____.",
+      "fullSentence": "Because of this squeeze between low retail expectations and high input costs, we've seen farmers just pack it in.",
+      "answer": "pack it in",
+      "choices": [
+        {
+          "text": "pack it in",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "pack it ink",
+          "tag": "misheard",
+          "roast": "空耳成「把墨水打包」了！in 是收摊放弃，不是墨水。"
+        },
+        {
+          "text": "put the bag inside",
+          "tag": "chinglish",
+          "roast": "中式直译：「收摊不干了」说成 put the bag inside，完全丢了放弃的意思。"
+        },
+        {
+          "text": "break the bank",
+          "tag": "context",
+          "roast": "主语反了！是农民被挤到支撑不住而 pack it in，不是超市 break the bank。"
+        }
+      ],
+      "meaningZh": "收摊不干了 / 放弃坚持",
+      "tipZh": "pack it in 连读成 /pæk ɪt ˈɪn/，重音落在 in，语气干脆。"
+    }
+  ],
+  "court": {
+    "caseTitle": "圣诞 1 便士蔬菜法庭：谁在毁掉英国农民？",
+    "caseIntro": "圣诞季，Morrisons、Aldi、Lidl 等英国大型超市把整袋新鲜蔬菜卖到 1 便士，其他零售商也只要 8 便士。消费者听起来像发福利，萨福克郡农场主 Russel Abbott 却说这是自 1960 年代以来最惨的一年。超市强调自己全额承担折扣成本、供应商照拿原价；但兰开夏郡的 James Houghton 和 Riverford 的 Luke King 警告，1 便士会扭曲人们对食物真实价值的认知。今天对手「超市低价引流促销总监」上庭。",
+    "opponent": {
+      "name": "超市低价引流促销总监",
+      "role": "1 便士蔬菜袋操盘手",
+      "avatarEmoji": "🥕",
+      "openingLine": "One penny carrots! Everybody wins — except maybe that one grumpy farmer."
+    },
+    "rounds": [
+      {
+        "id": "ep06-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就装圣诞老人，说 1 便士蔬菜纯粹是给家庭的节日礼物。",
+        "opponentLineEn": "We are just spreading Christmas cheer! One penny vegetables are pure charity.",
+        "opponentLineZh": "我们只是在传播圣诞欢乐！1 便士蔬菜是纯纯的慈善。",
+        "evidenceClip": {
+          "start": 127.1,
+          "end": 140.66,
+          "label": "原声证词：Morrisons、Aldi、Lidl 推 1 便士蔬菜，其他店卖 8 便士"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "loss leader",
+            "cardEn": "Pure charity? Those 1p carrots are a classic loss leader — you lose pennies on vegetables to pull shoppers in for turkey and wine!",
+            "cardZh": "纯慈善？那些 1 便士胡萝卜就是经典 loss leader——蔬菜亏几便士，只为把顾客拉进店买火鸡和红酒！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Okay, you caught our loss leader strategy! But the wine and mince pies were lovely.",
+            "reactionZh": "好吧，你识破了我们的 loss leader 策略！不过红酒和肉馅派确实很香。",
+            "explanationZh": "用节目里的 loss leader 概念揭穿「慈善」包装，并引用 Morrisons、Aldi、Lidl 的真实促销。"
+          },
+          {
+            "id": "b",
+            "phrase": "lose money goods",
+            "cardEn": "This is just your lose money goods to trick customers!",
+            "cardZh": "这就是你们用来骗顾客的「亏钱商品」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Lose money goods? That sounds like a clearance bin label, not a retail strategy.",
+            "reactionZh": "Lose money goods？听着像清仓区的纸牌，不像零售策略。",
+            "explanationZh": "「亏本引流商品」的固定术语是 loss leader。"
+          },
+          {
+            "id": "c",
+            "phrase": "price transparency",
+            "cardEn": "We believe in total price transparency, one penny is clearly printed!",
+            "cardZh": "我们相信彻底的价格透明，1 便士印得清清楚楚！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Price transparency? That is the vet-bill episode, counselor!",
+            "reactionZh": "价格透明？那是宠物医院账单那期，律师！",
+            "explanationZh": "price transparency 来自 EP04，跟零售亏本引流策略无关。"
+          }
+        ]
+      },
+      {
+        "id": "ep06-c2",
+        "roundTitle": "第 2 回合｜我们没亏待农民",
+        "sceneZh": "对方拍胸脯保证供应商照拿原价，你举起 Lidl 自己的声明逐字朗读。",
+        "opponentLineEn": "Relax! Our suppliers get paid the exact same contracted rate, so nobody loses out.",
+        "opponentLineZh": "放轻松！我们的供应商照拿合同原价，没人吃亏。",
+        "evidenceClip": {
+          "start": 308.46,
+          "end": 318.82,
+          "label": "原声证词：Lidl 声明「顾客的优惠绝不应以农民为代价」"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "at the expense of",
+            "cardEn": "Lidl's own statement says savings for customers should never come at the expense of the farmer — and small direct-sale farms are still getting crushed!",
+            "cardZh": "Lidl 自己的声明都说顾客的优惠绝不应以农民为代价——而那些做直销的小农场照样被碾碎了！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Hey, that statement was supposed to make us look generous, not expose the small guys!",
+            "reactionZh": "嘿，那份声明本来是用来显得我们大方的，不是用来暴露小农场的！",
+            "explanationZh": "用 Lidl 官方声明的原话 at the expense of the farmer 反将一军，并区分合同农场与直销小农场。"
+          },
+          {
+            "id": "b",
+            "phrase": "with the cost by",
+            "cardEn": "Our discount never puts cost with the farmers by!",
+            "cardZh": "我们的折扣绝不会「把成本放在农民旁边」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "With the cost by? Your preposition just wandered off the farm.",
+            "reactionZh": "With the cost by？你的介词已经自己溜出农场了。",
+            "explanationZh": "「以……为代价」的正确搭配是 at the expense of。"
+          },
+          {
+            "id": "c",
+            "phrase": "loss leader",
+            "cardEn": "Our farmers are the loss leader and they love it!",
+            "cardZh": "我们的农民就是亏本引流品，他们可爱干了！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Farmers are not a loss leader, the carrots are!",
+            "reactionZh": "农民不是亏本引流品，胡萝卜才是！",
+            "explanationZh": "loss leader 指商品而非供应商，本轮对方否认的是「农民有没有吃亏」。"
+          }
+        ]
+      },
+      {
+        "id": "ep06-c3",
+        "roundTitle": "第 3 回合｜农民可爱这促销了",
+        "sceneZh": "对方声称农民都爱这场促销，你搬出萨福克郡农场主 Russel Abbott 的控诉。",
+        "opponentLineEn": "Farmers love our promotion! It drives foot traffic to the countryside too.",
+        "opponentLineZh": "农民可喜欢我们的促销了！它还带火了乡村客流呢。",
+        "evidenceClip": {
+          "start": 594.42,
+          "end": 609.34,
+          "label": "原声证词：农场主称这是自 60 年代以来最惨一年，正在毁掉小生意"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "pack it in",
+            "cardEn": "Russel Abbott says it is the worst year since the 1960s and supermarkets are destroying the small guy — farmers are being squeezed until they pack it in!",
+            "cardZh": "农场主 Russel Abbott 说这是 1960 年代以来最惨的一年，超市正在毁掉小本生意——农民被挤到快 pack it in 收摊不干了！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Worst year since the sixties? Uh, that is a very long streak of bad Christmas cheer.",
+            "reactionZh": "1960 年代以来最惨一年？呃，这波圣诞喜气反得有点久啊。",
+            "explanationZh": "引用 Russel Abbott 的原话与「毁掉小本生意」观点，并用 pack it in 说明后果。"
+          },
+          {
+            "id": "b",
+            "phrase": "put the bag inside",
+            "cardEn": "The farmers will just put the bag inside and leave!",
+            "cardZh": "农民们只会「把袋子放进去」然后走人！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Put the bag inside? Farmers are quitting, not reorganizing your pantry.",
+            "reactionZh": "Put the bag inside？农民是要收摊不干了，不是在给你整理橱柜。",
+            "explanationZh": "「收摊不干了」的地道口语是 pack it in。"
+          },
+          {
+            "id": "c",
+            "phrase": "knock-on effect",
+            "cardEn": "This is a great knock-on effect for local farmers!",
+            "cardZh": "这对本地农民是多好的连锁反应啊！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Knock-on effect is the problem, not a perk!",
+            "reactionZh": "knock-on effect 在这里是麻烦，不是福利！",
+            "explanationZh": "knock-on effect 是节目里批评的负面连锁反应，不能当作正面好处来用。"
+          }
+        ]
+      },
+      {
+        "id": "ep06-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "最后对方说「只有一周而已，别大惊小怪」，你搬出锚定效应与全年后遗症。",
+        "opponentLineEn": "It is just one week of cheap vegetables! There is zero lasting effect on shoppers.",
+        "opponentLineZh": "才一周便宜蔬菜而已！对消费者的影响为零，不会留下任何后遗症。",
+        "evidenceClip": {
+          "start": 771.8,
+          "end": 782.66,
+          "label": "原声证词：1 便士锚定心理价位，消费者全年都期待这种价格"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "knock-on effect",
+            "cardEn": "One penny anchors shoppers' brains as a reference point — the knock-on effect is that they expect bargain prices all year round!",
+            "cardZh": "1 便士会把消费者的心理价位狠狠锚住——这种 knock-on effect 就是他们全年都期待这种白菜价！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Anchoring effect? Fine, you have been reading Houghton's interview again!",
+            "reactionZh": "锚定效应？行吧，你肯定又去翻 James Houghton 的采访了！",
+            "explanationZh": "复述节目里的 anchoring effect 与 knock-on effect，用真实零售心理学收尾。"
+          },
+          {
+            "id": "b",
+            "phrase": "one thing after one thing effect",
+            "cardEn": "It creates a one thing after one thing effect!",
+            "cardZh": "它会产生一种「一件事接着一件事」的效果！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "One thing after one thing effect? That sounds like my laundry schedule.",
+            "reactionZh": "One thing after one thing effect？听着像我的洗衣日程表。",
+            "explanationZh": "「连锁反应」的地道表达是 knock-on effect。"
+          },
+          {
+            "id": "c",
+            "phrase": "at the expense of",
+            "cardEn": "This is at the expense of the supermarket!",
+            "cardZh": "这是以超市为代价的！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "At the expense of the supermarket? We are the ones paying for the discount!",
+            "reactionZh": "以超市为代价？折扣可是我们自己掏钱补的啊！",
+            "explanationZh": "at the expense of 用错对象，且没有回应「长期锚定效应」这个论点。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜把 1 便士价签改成了「仅限本周」。 "
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把整袋胡萝卜吞下去。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep06-e1",
+      "phrase": "pull out all the stops",
+      "meaningZh": "使出浑身解数 / 全力以赴",
+      "phoneticTip": "pull out all 自然连读为 /pʊl aʊt ɔːl/，重音落在 stops。",
+      "exampleEn": "Supermarkets are pulling out all the stops to keep Christmas affordable.",
+      "clipStart": 983.08,
+      "clipEnd": 986.58,
+      "tiles": [
+        "pull",
+        "out",
+        "all",
+        "the",
+        "stops"
+      ]
+    },
+    {
+      "id": "ep06-e2",
+      "phrase": "at the expense of",
+      "meaningZh": "以……为代价 / 牺牲……的利益",
+      "phoneticTip": "at the 与 expense 衔接，expense of 弱读成 /əv/。",
+      "exampleEn": "Savings for shoppers should never come at the expense of local farmers.",
+      "clipStart": 999.4,
+      "clipEnd": 1004.92,
+      "tiles": [
+        "at",
+        "the",
+        "expense",
+        "of"
+      ]
+    },
+    {
+      "id": "ep06-e3",
+      "phrase": "break the bank",
+      "meaningZh": "大破费 / 掏空钱包",
+      "phoneticTip": "/b/ 头韵轻快，常用否定句 without breaking the bank。",
+      "exampleEn": "You can cook a great holiday dinner without breaking the bank.",
+      "clipStart": 1013.14,
+      "clipEnd": 1016.64,
+      "tiles": [
+        "break",
+        "the",
+        "bank"
+      ]
+    },
+    {
+      "id": "ep06-e4",
+      "phrase": "loss leader",
+      "meaningZh": "亏本引流商品（用超低价把顾客拉进店里）",
+      "phoneticTip": "loss 的 /s/ 与 leader 的 /l/ 清晰衔接，重音落在 loss 和 lead-。",
+      "exampleEn": "The mechanism driving this is a retail strategy known as a loss leader.",
+      "clipStart": 208.26,
+      "clipEnd": 214.14,
+      "tiles": [
+        "loss",
+        "leader"
+      ]
+    },
+    {
+      "id": "ep06-e5",
+      "phrase": "knock-on effect",
+      "meaningZh": "连锁反应 / 后续连带影响",
+      "phoneticTip": "knock-on 连读紧凑，effect 重音在第二音节 /ɪˈfekt/。",
+      "exampleEn": "The problem, as Houghton calls it, is the knock-on effect.",
+      "clipStart": 771.8,
+      "clipEnd": 775.74,
+      "tiles": [
+        "knock",
+        "on",
+        "effect"
+      ]
+    },
+    {
+      "id": "ep06-e6",
+      "phrase": "race to the bottom",
+      "meaningZh": "逐底竞争 / 恶性压价",
+      "phoneticTip": "race 的 /s/ 轻接 to，bottom 的 /t/ 在美音里轻弹成 /d/。",
+      "exampleEn": "He calls for an end to the supermarket's race to the bottom on price.",
+      "clipStart": 918.22,
+      "clipEnd": 921.72,
+      "tiles": [
+        "race",
+        "to",
+        "the",
+        "bottom"
+      ]
+    }
+  ]
+}

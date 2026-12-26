@@ -1,0 +1,522 @@
+{
+  "slug": "ep07",
+  "number": 7,
+  "title": "EP07｜美国半年 260 万通电话由 AI 代打：社恐救星，还是法律新坑？",
+  "shortTitle": "260 万通 AI 代打电话",
+  "audio": "audio/ep07.mp3",
+  "notesHtml": "notes/ep07.html",
+  "sourceLabel": "BBC News: I asked an AI bot to make my phone calls. Here's what happened",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+  "sniper": [
+    {
+      "id": "ep07-s1",
+      "clipStart": 121.3,
+      "clipEnd": 129.24,
+      "sentence": "How does a piece of software actually make a phone call ____ that is convincing enough to keep a human on the line?",
+      "fullSentence": "How does a piece of software actually make a phone call on our behalf that is convincing enough to keep a human on the line?",
+      "answer": "on our behalf",
+      "choices": [
+        {
+          "text": "on our behalf",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "on our half",
+          "tag": "misheard",
+          "roast": "空耳成「在我们半场」了！behalf 是代表，half 是一半，电话不是踢足球。"
+        },
+        {
+          "text": "for our body",
+          "tag": "chinglish",
+          "roast": "中式直译：「代表我们」说成 for our body，听着像给身体做代购。"
+        },
+        {
+          "text": "legally on the hook",
+          "tag": "context",
+          "roast": "概念串台！这里问的是软件如何替我们打电话，不是谁在法律上背锅。"
+        }
+      ],
+      "meaningZh": "代表我们 / 替我们",
+      "tipZh": "on our 自然滑音连读，behalf 重音在后 /bɪˈhæf/。"
+    },
+    {
+      "id": "ep07-s2",
+      "clipStart": 254.22,
+      "clipEnd": 262.62,
+      "sentence": "The goal was to see if the AI could handle conversational ping pong, you know, the natural ____ of everyday human speech.",
+      "fullSentence": "The goal was to see if the AI could handle conversational ping pong, you know, the natural back-and-forth of everyday human speech.",
+      "answer": "back-and-forth",
+      "choices": [
+        {
+          "text": "back-and-forth",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "bag-and-fork",
+          "tag": "misheard",
+          "roast": "空耳成「包子和叉子」了！back-and-forth 是一来一回，不是野餐装备。"
+        },
+        {
+          "text": "go and come talking",
+          "tag": "chinglish",
+          "roast": "中式直译：「一来一回的沟通」说成 go and come talking，像电梯里的广播。"
+        },
+        {
+          "text": "clog up the lines",
+          "tag": "context",
+          "roast": "语境跑偏！这里形容对话流畅来回，不是把电话线堵死。"
+        }
+      ],
+      "meaningZh": "一来一回的沟通 / 拉锯交流",
+      "tipZh": "三个词节奏紧凑，and 弱读成 /ən/，forth 的 /θ/ 舌尖轻吐。"
+    },
+    {
+      "id": "ep07-s3",
+      "clipStart": 975.48,
+      "clipEnd": 980.48,
+      "sentence": "Chatty, overly thorough bots are starting to ____.",
+      "fullSentence": "Chatty, overly thorough bots are starting to clog up the lines.",
+      "answer": "clog up the lines",
+      "choices": [
+        {
+          "text": "clog up the lines",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "clock up the lions",
+          "tag": "misheard",
+          "roast": "空耳成「给狮子计时」了！lines 是电话线路，lions 是狮子，别把客服中心变动物园。"
+        },
+        {
+          "text": "block the phone road",
+          "tag": "chinglish",
+          "roast": "中式直译：「堵死电话线路」说成 block the phone road，听着像早高峰交通播报。"
+        },
+        {
+          "text": "back-and-forth",
+          "tag": "context",
+          "roast": "别把两件事混为一谈！back-and-forth 是往返沟通，clog up the lines 是把线路堵死。"
+        }
+      ],
+      "meaningZh": "占满 / 堵死电话线路",
+      "tipZh": "clog up 连读 /klɑːɡ ʌp/，lines 尾音 /nz/ 清晰收住。"
+    },
+    {
+      "id": "ep07-s4",
+      "clipStart": 20.06,
+      "clipEnd": 28.26,
+      "sentence": "You finally get through, and then that repetitive, ____ starts playing.",
+      "fullSentence": "You finally get through, and then that repetitive, soul-crushing hold music starts playing.",
+      "answer": "soul-crushing hold music",
+      "choices": [
+        {
+          "text": "soul-crushing hold music",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "soul-crushing cold music",
+          "tag": "misheard",
+          "roast": "空耳成「冻魂音乐」了！hold music 是客服等待音乐，不是冷库背景音。"
+        },
+        {
+          "text": "heart broken waiting song",
+          "tag": "chinglish",
+          "roast": "中式直译：「令人崩溃的等待音乐」说成 heart broken waiting song，画面感全靠猜。"
+        },
+        {
+          "text": "modern nightmare",
+          "tag": "context",
+          "roast": "情绪相近但对象不同！modern nightmare 指整件事，这里具体是那段客服等待音乐。"
+        }
+      ],
+      "meaningZh": "令人崩溃的客服等待音乐",
+      "tipZh": "soul-crushing 复合形容词重音在 soul 和 crush-，hold music 两个词都轻快短促。"
+    },
+    {
+      "id": "ep07-s5",
+      "clipStart": 505.54,
+      "clipEnd": 510.54,
+      "sentence": "So if my AI hallucinates and authorizes a wire transfer, am I ____ for losing my own money?",
+      "fullSentence": "So if my AI hallucinates and authorizes a wire transfer, am I legally on the hook for losing my own money?",
+      "answer": "legally on the hook",
+      "choices": [
+        {
+          "text": "legally on the hook",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "legally on the book",
+          "tag": "misheard",
+          "roast": "空耳成「合法地躺在书上」了！hook 是鱼钩，比喻背责任，不是书页。"
+        },
+        {
+          "text": "take the law responsibility",
+          "tag": "chinglish",
+          "roast": "中式直译：「在法律上负责」说成 take the law responsibility，像给法律搬家。"
+        },
+        {
+          "text": "hand over your keys",
+          "tag": "context",
+          "roast": "这是另一个短语！hand over your keys 是把密码权限交出去，这里问的是谁承担法律后果。"
+        }
+      ],
+      "meaningZh": "在法律上要为……负责 / 买单",
+      "tipZh": "on the hook 连读成 /ɑn ðə hʊk/，hook 的短元音 /ʊ/ 要收住。"
+    },
+    {
+      "id": "ep07-s6",
+      "clipStart": 519.3,
+      "clipEnd": 526.7,
+      "sentence": "If you ____, so your passwords, your account numbers, to a machine, you own the consequences of its behavior.",
+      "fullSentence": "If you hand over your keys, so your passwords, your account numbers, to a machine, you own the consequences of its behavior.",
+      "answer": "hand over your keys",
+      "choices": [
+        {
+          "text": "hand over your keys",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "hand over your kids",
+          "tag": "misheard",
+          "roast": "空耳成「把孩子交出去」了！keys 是钥匙权限，kids 是孩子，这也太吓人了。"
+        },
+        {
+          "text": "give your key to other",
+          "tag": "chinglish",
+          "roast": "中式直译：「把钥匙交出去」说成 give your key to other，语法和人一起交出去了。"
+        },
+        {
+          "text": "legally on the hook",
+          "tag": "context",
+          "roast": "先后顺序别乱！先把密码权限交出去是 hand over your keys，之后才可能 legally on the hook。"
+        }
+      ],
+      "meaningZh": "把你的「钥匙」（密码、账号等权限）交出去",
+      "tipZh": "hand over 连读成 /hænˈdoʊvər/，keys 的 /z/ 接 your 的 /j/ 自然过渡。"
+    }
+  ],
+  "court": {
+    "caseTitle": "AI 代打电话法庭：260 万通机器人来电，谁来背锅？",
+    "caseIntro": "美国安全公司 Pindrop 数据显示，自 2026 年 7 月以来，仅美国就有超过 260 万通电话由 AI 代打；Meta 的 AI 智能体 Muse 一度每月贡献上千通。BBC 记者 Joe Tidy 让 ChatGPT 插件 OsmO 的虚拟形象 Lucy 打烤肉店问素食，丝滑通关；但打宽带客服问账单时，人工客服要求本人接听并直接挂断。富国银行更直接改条款：AI 发起的指令视同客户本人授权，银行无需进一步核验。今天对手「富国银行免责风控官」上庭。",
+    "opponent": {
+      "name": "富国银行免责风控官",
+      "role": "AI 代打条款起草人",
+      "avatarEmoji": "🏦",
+      "openingLine": "If your AI made the call, it is your problem! We just wrote that down somewhere in the terms."
+    },
+    "rounds": [
+      {
+        "id": "ep07-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一开庭就把这事说成「几个极客的小实验」，你甩出 Pindrop 的真实规模。",
+        "opponentLineEn": "AI phone calls? Come on, that is just a tiny pilot project by a few nerds.",
+        "opponentLineZh": "AI 打电话？拜托，那只是几个极客搞的小试点。",
+        "evidenceClip": {
+          "start": 100.76,
+          "end": 109.16,
+          "label": "原声证词：自 7 月以来美国超 260 万通电话由 AI 代打"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "on our behalf",
+            "cardEn": "Pindrop counted more than 2.6 million calls made by AI on our behalf in the US alone since July — that is not a tiny pilot!",
+            "cardZh": "Pindrop 统计，仅美国自 7 月以来就有超过 260 万通电话由 AI 代表我们打出——这可不是小试点！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "2.6 million calls?! Okay, maybe the nerds have been busy.",
+            "reactionZh": "260 万通？！好吧，看来极客们确实挺忙的。",
+            "explanationZh": "用 Pindrop 的真实数据和 on our behalf 正面击穿「小试点」说法。"
+          },
+          {
+            "id": "b",
+            "phrase": "AI call phone for we",
+            "cardEn": "AI already call phone for we millions of times!",
+            "cardZh": "AI 已经替「我们」打了几百万次电话！（中式语法）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "For we? My grammar checker just put me on hold.",
+            "reactionZh": "For we？我的语法检查器直接把我转进等待队列了。",
+            "explanationZh": "「代表我们」的地道表达是 on our behalf。"
+          },
+          {
+            "id": "c",
+            "phrase": "soul-crushing hold music",
+            "cardEn": "The real issue is your soul-crushing hold music!",
+            "cardZh": "真正的问题是你们那段令人崩溃的等待音乐！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is a vibe, not a rebuttal to 2.6 million calls!",
+            "reactionZh": "这只是一句吐槽，不是对 260 万通电话的反驳！",
+            "explanationZh": "soul-crushing hold music 是本期吐槽短语，但无法回应「AI 代打规模」这一论点。"
+          }
+        ]
+      },
+      {
+        "id": "ep07-c2",
+        "roundTitle": "第 2 回合｜机器人根本聊不来",
+        "sceneZh": "对方坚称机器听不懂人话，你搬出 Lucy 打烤肉店问素食的丝滑实录。",
+        "opponentLineEn": "Bots cannot hold a real conversation! They can barely ask for a table.",
+        "opponentLineZh": "机器人根本聊不了天！它们连订张桌子都费劲。",
+        "evidenceClip": {
+          "start": 254.22,
+          "end": 262.62,
+          "label": "原声证词：AI 能否应对日常对话的乒乓来回"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "back-and-forth",
+            "cardEn": "Lucy handled the natural back-and-forth of a phone call about vegan options at a BBQ joint — the bartender could tell it was AI and still did not mind!",
+            "cardZh": "Lucy 在一通问烤肉店素食选项的电话里流畅应对自然的 back-and-forth——店员听出是 AI，但根本没介意！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Fine, the BBQ test was smooth! But wait until you try a broadband provider.",
+            "reactionZh": "行吧，烤肉店实测确实丝滑！但你试试打宽带客服再说。",
+            "explanationZh": "复述 Joe Tidy 的烤肉店实测细节，并用 back-and-forth 概括对话能力。"
+          },
+          {
+            "id": "b",
+            "phrase": "go and come talking",
+            "cardEn": "The bot can do go and come talking very well!",
+            "cardZh": "这个机器人很会「来回来去说话」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Go and come talking? That is not a phrase, that is a traffic report.",
+            "reactionZh": "Go and come talking？这根本不是短语，这是交通路况播报。",
+            "explanationZh": "「一来一回的沟通」应为 back-and-forth。"
+          },
+          {
+            "id": "c",
+            "phrase": "legally on the hook",
+            "cardEn": "The BBQ restaurant is legally on the hook for the chicken burger!",
+            "cardZh": "烤肉店要为那个鸡肉汉堡在法律上负责！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Legally on the hook for a burger? Wrong episode, counselor!",
+            "reactionZh": "为一个汉堡负法律责任？串台了吧律师！",
+            "explanationZh": "legally on the hook 用于银行免责语境，跟烤肉店的对话流畅度无关。"
+          }
+        ]
+      },
+      {
+        "id": "ep07-c3",
+        "roundTitle": "第 3 回合｜银行条款很公平",
+        "sceneZh": "对方拿出富国银行新条款，说「你自己把 AI 交出去的，别怪银行」。",
+        "opponentLineEn": "Our updated terms are perfectly fair! If your AI authorizes a transfer, that is all on you.",
+        "opponentLineZh": "我们更新的条款非常公平！如果你的 AI 授权了转账，那全是你自己的事。",
+        "evidenceClip": {
+          "start": 463.18,
+          "end": 477.26,
+          "label": "原声证词：富国银行称对 AI 权限有效性「无义务调查」"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "legally on the hook",
+            "cardEn": "Wells Fargo's new terms say customers are fully responsible for any AI agent acting on their behalf, and the bank has no obligation to investigate — so if it hallucinates, you are legally on the hook!",
+            "cardZh": "富国银行新条款说客户要对 AI 智能体的一切行为负全责，银行没有调查义务——所以它要是幻觉乱转账，你就得 legally on the hook！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "You read the fine print?! That is supposed to be unreadable!",
+            "reactionZh": "你居然读了小字条款？！那本来应该没人看得懂的！",
+            "explanationZh": "引用富国银行条款中「无义务调查」的真实表述，并用 legally on the hook 点出消费者风险。"
+          },
+          {
+            "id": "b",
+            "phrase": "take the law responsibility",
+            "cardEn": "If the AI makes a mistake, you must take the law responsibility!",
+            "cardZh": "如果 AI 出错，你必须「承担法律的责任」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Take the law responsibility? You just invented a legal system.",
+            "reactionZh": "Take the law responsibility？你直接发明了一套法律体系。",
+            "explanationZh": "「在法律上负责」的地道说法是 be legally on the hook。"
+          },
+          {
+            "id": "c",
+            "phrase": "at the expense of",
+            "cardEn": "Your terms are at the expense of customers!",
+            "cardZh": "你们的条款是以顾客为代价的！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "At the expense of? That is the 1p vegetable episode, counselor!",
+            "reactionZh": "以……为代价？那是 1 便士蔬菜那期的词，律师！",
+            "explanationZh": "at the expense of 是 EP06 的表达，不能准确对应「AI 代打免责条款」的论点。"
+          }
+        ]
+      },
+      {
+        "id": "ep07-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "最后对方吹嘘 AI 客服耐心无限，你搬出「聊天机器人堵死客服线路」的恐怖后果。",
+        "opponentLineEn": "Our bots are polite and infinitely patient! They are the dream callers.",
+        "opponentLineZh": "我们的机器人礼貌又无限耐心！它们就是梦想来电者。",
+        "evidenceClip": {
+          "start": 741.5,
+          "end": 750.76,
+          "label": "原声证词：聊天机器人不介意等五小时，线路被彻底堵死"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "clog up the lines",
+            "cardEn": "A bot does not care if it waits on hold for five hours — chatty bots are starting to clog up the lines, turning two-hour waits into 24 hours for everybody!",
+            "cardZh": "机器人根本不在乎等五小时——话痨机器人正在 clog up the lines，把大家的两小时等待变成二十四小时！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "24-hour hold times?! Even my infinite-patience bot is complaining now.",
+            "reactionZh": "等 24 小时？！连我无限耐心的机器人都开始抱怨了。",
+            "explanationZh": "用节目里的「机器人无限等待导致公地悲剧」论点，准确使用 clog up the lines。"
+          },
+          {
+            "id": "b",
+            "phrase": "clog the phone road",
+            "cardEn": "Your bots will clog the phone road for everyone!",
+            "cardZh": "你们的机器人会把大家的「电话马路」堵死！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Clog the phone road? Did you just turn a call center into a highway?",
+            "reactionZh": "Clog the phone road？你刚才是把客服中心变成高速公路了吗？",
+            "explanationZh": "「占满电话线路」的地道说法是 clog up the lines。"
+          },
+          {
+            "id": "c",
+            "phrase": "price transparency",
+            "cardEn": "Banks should show more price transparency for AI calls!",
+            "cardZh": "银行应该为 AI 通话展示更多价格透明！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Price transparency? That is the vet episode, counselor!",
+            "reactionZh": "价格透明？那是宠物医院那期，律师！",
+            "explanationZh": "price transparency 是 EP04 的短语，不要说它就能修好堵塞的客服线路。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手的 AI 律师自动拨了 60 家法院然后全部占线。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把客服耳机吞下去。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep07-e1",
+      "phrase": "on our behalf",
+      "meaningZh": "代表我们 / 替我们",
+      "phoneticTip": "on our 自然滑音连读，behalf 重音在后 /bɪˈhæf/。",
+      "exampleEn": "AI bots are starting to make routine phone calls on our behalf.",
+      "clipStart": 963.32,
+      "clipEnd": 966.82,
+      "tiles": [
+        "on",
+        "our",
+        "behalf"
+      ]
+    },
+    {
+      "id": "ep07-e2",
+      "phrase": "back-and-forth",
+      "meaningZh": "一来一回的沟通 / 拉锯交流",
+      "phoneticTip": "三个词节奏紧凑，and 弱读成 /ən/。",
+      "exampleEn": "I hoped the simple restaurant question would spark a bit of back-and-forth.",
+      "clipStart": 970.58,
+      "clipEnd": 974.08,
+      "tiles": [
+        "back",
+        "and",
+        "forth"
+      ]
+    },
+    {
+      "id": "ep07-e3",
+      "phrase": "clog up the lines",
+      "meaningZh": "占满 / 堵死电话线路",
+      "phoneticTip": "clog up 连读 /klɑːɡ ʌp/，lines 尾音清晰。",
+      "exampleEn": "Chatty, overly thorough bots are starting to clog up the lines.",
+      "clipStart": 975.48,
+      "clipEnd": 979.72,
+      "tiles": [
+        "clog",
+        "up",
+        "the",
+        "lines"
+      ]
+    },
+    {
+      "id": "ep07-e4",
+      "phrase": "modern nightmare",
+      "meaningZh": "现代生活噩梦",
+      "phoneticTip": "modern 重音在第一音节，nightmare 的 /t/ 轻停、/m/ 收尾。",
+      "exampleEn": "After waiting 20 minutes, repeating your details to three people is a modern nightmare.",
+      "clipStart": 43.4,
+      "clipEnd": 46.9,
+      "tiles": [
+        "modern",
+        "nightmare"
+      ]
+    },
+    {
+      "id": "ep07-e5",
+      "phrase": "industry-wide panic",
+      "meaningZh": "全行业范围的恐慌 / 紧张",
+      "phoneticTip": "industry-wide 连读顺滑，panic 重音在第一音节 /ˈpæn.ɪk/。",
+      "exampleEn": "HSBC warned customers, and it is an industry-wide panic.",
+      "clipStart": 537.5,
+      "clipEnd": 541.0,
+      "tiles": [
+        "industry",
+        "wide",
+        "panic"
+      ]
+    },
+    {
+      "id": "ep07-e6",
+      "phrase": "a fraction of a second",
+      "meaningZh": "一瞬之间 / 零点几秒",
+      "phoneticTip": "fraction 的 /ʃ/ 要清晰，of a 连读成 /əv ə/。",
+      "exampleEn": "The latency, that tiny fraction of a second delay, gave it away.",
+      "clipStart": 1004.5,
+      "clipEnd": 1009.5,
+      "tiles": [
+        "a",
+        "fraction",
+        "of",
+        "a",
+        "second"
+      ]
+    }
+  ]
+}

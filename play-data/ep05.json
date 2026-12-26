@@ -1,0 +1,516 @@
+{
+  "slug": "ep05",
+  "number": 5,
+  "title": "EP05｜韩国 7 亿美元「世纪离婚案」落幕，财阀怎么分家产？",
+  "shortTitle": "韩国 7 亿美元世纪离婚案",
+  "audio": "audio/ep05.mp3",
+  "notesHtml": "notes/ep05.html",
+  "sourceLabel": "BBC News: South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+  "sniper": [
+    {
+      "id": "ep05-s1",
+      "clipStart": 155.3,
+      "clipEnd": 160.3,
+      "sentence": "And that represents exactly one-third of their ____.",
+      "fullSentence": "And that represents exactly one-third of their marital assets.",
+      "answer": "marital assets",
+      "choices": [
+        {
+          "text": "marital assets",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "marital asses",
+          "tag": "misheard",
+          "roast": "空耳成「婚姻里的驴」了！assets 是资产，asses 是驴，法院分的是股份不是农场。"
+        },
+        {
+          "text": "marriage money things",
+          "tag": "chinglish",
+          "roast": "中式直译：「夫妻共同财产」说成 marriage money things，像把家产装进塑料袋。"
+        },
+        {
+          "text": "legal saga",
+          "tag": "context",
+          "roast": "概念串台！legal saga 是漫长官司，这里指那 706 亿美元对应的夫妻共同财产。"
+        }
+      ],
+      "meaningZh": "夫妻共同财产",
+      "tipZh": "marital 重音在 ma-，与 assets 清脆衔接，assets 的 /ts/ 要收出来。"
+    },
+    {
+      "id": "ep05-s2",
+      "clipStart": 1131.14,
+      "clipEnd": 1136.14,
+      "sentence": "Mega-divorces often raise tough questions about ____.",
+      "fullSentence": "Mega-divorces often raise tough questions about corporate ownership.",
+      "answer": "corporate ownership",
+      "choices": [
+        {
+          "text": "corporate ownership",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "corporate owners sheep",
+          "tag": "misheard",
+          "roast": "空耳成「公司老板羊」了！ownership 是所有权，不是牧场里的羊。"
+        },
+        {
+          "text": "company belong to who",
+          "tag": "chinglish",
+          "roast": "中式直译：「企业所有权」说成 company belong to who，语法已经当场辞职。"
+        },
+        {
+          "text": "marital assets",
+          "tag": "context",
+          "roast": "范围不同！marital assets 是待分割的财产，corporate ownership 是公司到底归谁控制。"
+        }
+      ],
+      "meaningZh": "企业所有权 / 股权结构",
+      "tipZh": "corporate 通常读两音节 /ˈkɔːr.prət/，ownership 重音在 own-。"
+    },
+    {
+      "id": "ep05-s3",
+      "clipStart": 865.4,
+      "clipEnd": 870.5,
+      "sentence": "On Thursday, the Supreme Court finally brought this nine-year ____ to a close.",
+      "fullSentence": "On Thursday, the Supreme Court finally brought this nine-year legal saga to a close.",
+      "answer": "legal saga",
+      "choices": [
+        {
+          "text": "legal saga",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "legal sugar",
+          "tag": "misheard",
+          "roast": "空耳成「法律糖」了！saga 指长篇拉锯故事，sugar 只能泡咖啡。"
+        },
+        {
+          "text": "law long story",
+          "tag": "chinglish",
+          "roast": "中式直译：「漫长法律拉锯战」说成 law long story，像给小孩讲的睡前故事。"
+        },
+        {
+          "text": "corporate ownership",
+          "tag": "context",
+          "roast": "语义错位！corporate ownership 是股权归属，这里说的是拖了九年的 legal saga。"
+        }
+      ],
+      "meaningZh": "漫长的法律拉锯战",
+      "tipZh": "saga 重音在前 /ˈsɑː.ɡə/，指像连续剧一样拖很长的风波。"
+    },
+    {
+      "id": "ep05-s4",
+      "clipStart": 1180.88,
+      "clipEnd": 1188.52,
+      "sentence": "We like to think the modern global economy is built on logic and ____.",
+      "fullSentence": "We like to think the modern global economy is built on logic and bulletproof corporate governance.",
+      "answer": "bulletproof corporate governance",
+      "choices": [
+        {
+          "text": "bulletproof corporate governance",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "bulletproof corporate government",
+          "tag": "misheard",
+          "roast": "空耳成「防弹公司政府」了！governance 是治理结构，government 是政府，差一个音节换了整套系统。"
+        },
+        {
+          "text": "no problem company manage",
+          "tag": "chinglish",
+          "roast": "中式直译：「滴水不漏的公司治理」说成 no problem company manage，语法当场漏水。"
+        },
+        {
+          "text": "turbulent storm",
+          "tag": "context",
+          "roast": "正好反了！bulletproof 是滴水不漏，turbulent storm 是惊涛骇浪。"
+        }
+      ],
+      "meaningZh": "滴水不漏的公司治理",
+      "tipZh": "bulletproof 重音在 bul-，governance 重音在第一音节 /ˈɡʌv.ər.nəns/。"
+    },
+    {
+      "id": "ep05-s5",
+      "clipStart": 1170.44,
+      "clipEnd": 1176.14,
+      "sentence": "Are we placing too much of our collective future in the hands of ____?",
+      "fullSentence": "Are we placing too much of our collective future in the hands of hereditary family dynasties?",
+      "answer": "hereditary family dynasties",
+      "choices": [
+        {
+          "text": "hereditary family dynasties",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "hereditary family dinosaurs",
+          "tag": "misheard",
+          "roast": "空耳成「世袭家族恐龙」了！dynasties 是王朝，dinosaurs 是恐龙，财阀还没灭绝呢。"
+        },
+        {
+          "text": "born rich family groups",
+          "tag": "chinglish",
+          "roast": "中式直译：「世袭家族王朝」说成 born rich family groups，像八卦公众号标题。"
+        },
+        {
+          "text": "corporate ownership",
+          "tag": "context",
+          "roast": "视角不对！这里问的是把未来交给世袭家族王朝，不是单纯讨论股权。"
+        }
+      ],
+      "meaningZh": "世袭家族王朝",
+      "tipZh": "hereditary 重音在第二音节 /həˈred.ə.ter.i/，dynasties 的 /ˈdɪn.ə.stiz/ 或 /ˈdaɪ.nə.stiz/ 均可。"
+    },
+    {
+      "id": "ep05-s6",
+      "clipStart": 1189.96,
+      "clipEnd": 1196.84,
+      "sentence": "When you look at the families that ____ it, the walls of these corporate kingdoms aren't as impenetrable as we thought.",
+      "fullSentence": "When you look at the families that hold the keys to it, the walls of these corporate kingdoms aren't as impenetrable as we thought.",
+      "answer": "hold the keys to",
+      "choices": [
+        {
+          "text": "hold the keys to",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "hold the kids to",
+          "tag": "misheard",
+          "roast": "空耳成「抓住小孩」了！keys 是钥匙，kids 是孩子，财阀家族可没在带娃。"
+        },
+        {
+          "text": "take the keys of",
+          "tag": "chinglish",
+          "roast": "中式直译：「握着命脉」说成 take the keys of，介词和动词一起跑偏。"
+        },
+        {
+          "text": "bulletproof corporate governance",
+          "tag": "context",
+          "roast": "反讽用错！这里说的是掌控帝国的家族，不是夸公司治理滴水不漏。"
+        }
+      ],
+      "meaningZh": "握着……的关键钥匙 / 掌握命脉",
+      "tipZh": "hold the keys to 连读顺滑，keys 的 /z/ 接 to 的 /t/，重音落在 keys。"
+    }
+  ],
+  "court": {
+    "caseTitle": "首尔最高法院：7 亿美元世纪离婚案怎么分？",
+    "caseIntro": "横跨 9 年、科技亿万富翁、前总统女儿、1991 年秘密政治献金——听起来像高预算韩剧，但它是真的。韩国最高法院维持原判：SK 集团会长崔泰源须向卢素英支付 9440 亿韩元（约 7.06 亿美元 / 5.54 亿英镑），占夫妻共同财产的三分之一。SK 海力士还是 Nvidia 的 AI 存储芯片关键供货商。今天对手「财阀家族御用律师」上庭，誓死守住家族股权。",
+    "opponent": {
+      "name": "财阀家族御用律师",
+      "role": "SK 集团家族股权守门人",
+      "avatarEmoji": "💼",
+      "openingLine": "A divorce is a private family matter! Please keep your hands off our corporate shares!"
+    },
+    "rounds": [
+      {
+        "id": "ep05-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就哭穷，说 7 亿美元是媒体瞎编的天文数字。",
+        "opponentLineEn": "That $700 million number is pure tabloid fantasy! No court would ever order that.",
+        "opponentLineZh": "那个 7 亿美元的数字纯属小报幻想！没有法院会这么判。",
+        "evidenceClip": {
+          "start": 146.4,
+          "end": 159.58,
+          "label": "原声证词：5440 亿韩元约 7.06 亿美元，正好是夫妻共同财产三分之一"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "marital assets",
+            "cardEn": "The Supreme Court confirmed 944 billion won — roughly $706 million — which is exactly one-third of their marital assets!",
+            "cardZh": "最高法院确认了 9440 亿韩元——约 7.06 亿美元——正好是他们夫妻共同财产的三分之一！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Fine, the number is real! But one-third feels so... mathematically generous!",
+            "reactionZh": "行吧，数字是真的！但三分之一也太……数学上太慷慨了！",
+            "explanationZh": "用最高法院确认的金额与 marital assets 比例正面击碎「小报幻想」说法。"
+          },
+          {
+            "id": "b",
+            "phrase": "marriage money things",
+            "cardEn": "It is one-third of their marriage money things!",
+            "cardZh": "这是他们「婚姻钱财那些东西」的三分之一！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Marriage money things? That is how a toddler describes a piggy bank.",
+            "reactionZh": "Marriage money things？那是三岁小孩形容存钱罐的说法。",
+            "explanationZh": "夫妻共同财产的地道说法是 marital assets。"
+          },
+          {
+            "id": "c",
+            "phrase": "loss leader",
+            "cardEn": "This divorce payout is just a loss leader for the family!",
+            "cardZh": "这笔离婚赔付只是这个家族的亏本引流品！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Loss leader? That is the supermarket vegetable episode, counselor!",
+            "reactionZh": "亏本引流品？那是超市蔬菜那期的词，律师！",
+            "explanationZh": "loss leader 是 EP06 的零售策略术语，与离婚财产分割无关。"
+          }
+        ]
+      },
+      {
+        "id": "ep05-c2",
+        "roundTitle": "第 2 回合｜帝国稳如泰山",
+        "sceneZh": "对方吹嘘公司治理滴水不漏，你翻开「卖股份就掉投票权」的骨牌效应。",
+        "opponentLineEn": "Even if he pays, nothing changes! Our corporate structure is completely untouchable.",
+        "opponentLineZh": "就算他付了钱，什么都不会变！我们的公司结构完全不可撼动。",
+        "evidenceClip": {
+          "start": 434.62,
+          "end": 444.64,
+          "label": "原声证词：被迫卖 SK Inc. 股份，投票权下滑，财阀帝国变脆弱"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "bulletproof corporate governance",
+            "cardEn": "Bulletproof corporate governance? If he sells millions of SK Inc. shares to pay $706 million, his voting power drops and the whole Jenga tower shakes!",
+            "cardZh": "滴水不漏的公司治理？如果他为了付 7.06 亿美元卖掉数百万股 SK Inc. 股份，投票权就会下滑，整座叠叠乐高塔都要晃！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Please do not say Jenga tower in court! Our shareholders are already sweating.",
+            "reactionZh": "求你别在法庭上提叠叠乐高塔！我们的股东已经开始冒汗了。",
+            "explanationZh": "把 bulletproof corporate governance 当作反问靶子，并引用卖股削弱投票权的真实机制。"
+          },
+          {
+            "id": "b",
+            "phrase": "no problem company manage",
+            "cardEn": "Our company manage is no problem, very bulletproof!",
+            "cardZh": "我们公司管理没问题，非常防弹！（中式语法）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "No problem company manage? Your grammar just lost voting rights.",
+            "reactionZh": "No problem company manage？你的语法已经失去投票权了。",
+            "explanationZh": "「公司治理」应为 corporate governance，不能写成 company manage。"
+          },
+          {
+            "id": "c",
+            "phrase": "legal saga",
+            "cardEn": "This whole Jenga thing is just a legal saga for the movies!",
+            "cardZh": "这整出叠叠乐大戏不过是给电影准备的漫长官司！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Legal saga describes the nine-year lawsuit, not the corporate structure!",
+            "reactionZh": "legal saga 说的是九年官司，不是公司股权结构！",
+            "explanationZh": "legal saga 指案件本身拖得久，此处争的是公司治理是否真的稳固。"
+          }
+        ]
+      },
+      {
+        "id": "ep05-c3",
+        "roundTitle": "第 3 回合｜1991 年的旧账",
+        "sceneZh": "对方想翻篇 1991 年那笔秘密资金，你提醒这正是九年拉锯战的转折点。",
+        "opponentLineEn": "Forget the 1991 money! That is ancient history and has nothing to do with this case.",
+        "opponentLineZh": "忘了 1991 年那笔钱吧！那是远古历史，跟本案毫无关系。",
+        "evidenceClip": {
+          "start": 686.16,
+          "end": 695.96,
+          "label": "原声证词：时任总统通过 1991 年秘密资金注入 300 亿韩元"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "legal saga",
+            "cardEn": "This nine-year legal saga turned on a 30 billion won secret slush fund from 1991 — the Supreme Court refused to treat illicit money as marital assets!",
+            "cardZh": "这场九年的 legal saga 关键就在 1991 年那笔 300 亿韩元秘密资金——最高法院拒绝把非法资金算作夫妻共同财产！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Ugh, you brought the slush fund receipts! That is the one box I told the chairman to burn.",
+            "reactionZh": "呃，你居然把秘密资金的收据搬出来了！那是我让会长烧掉的箱子。",
+            "explanationZh": "用 1991 年 300 亿韩元秘密资金的真实事实和最高法院裁定，完整复盘 legal saga。"
+          },
+          {
+            "id": "b",
+            "phrase": "law long story",
+            "cardEn": "It is a very long law long story from 1991!",
+            "cardZh": "这是从 1991 年就开始的「很长的法律长故事」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Law long story? You sound like a bedtime story with a tax audit.",
+            "reactionZh": "Law long story？你听着像带税务审计的睡前故事。",
+            "explanationZh": "「漫长法律拉锯战」应为 legal saga。"
+          },
+          {
+            "id": "c",
+            "phrase": "sticker shock",
+            "cardEn": "The 1991 money will give you sticker shock!",
+            "cardZh": "1991 年那笔钱会让你看到价签瞬间肉疼！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Sticker shock? This is a slush fund, not a supermarket price tag!",
+            "reactionZh": "看到价签的肉疼？这是秘密政治资金，不是超市价签！",
+            "explanationZh": "sticker shock 是 EP04 的短语，不能用来描述政治献金。"
+          }
+        ]
+      },
+      {
+        "id": "ep05-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "最后对方打「家族长期主义」牌，你抛出节目结尾最扎心的问题。",
+        "opponentLineEn": "Family control is why SK could bet big on AI memory chips decades ago! Be grateful.",
+        "opponentLineZh": "正是家族控制才让 SK 几十年前就敢豪赌 AI 存储芯片！你们该感恩。",
+        "evidenceClip": {
+          "start": 1170.44,
+          "end": 1176.44,
+          "label": "原声证词：把集体未来交到世袭家族王朝手里，风险是否太大？"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "hereditary family dynasties",
+            "cardEn": "But should the global AI supply chain depend on hereditary family dynasties, where one marriage can shake a $5 billion holding company?",
+            "cardZh": "但全球 AI 供应链该依赖 hereditary family dynasties 吗？一段婚姻就能撼动一家 50 亿美元控股公司！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "That is... actually the question at the end of the episode. Ouch.",
+            "reactionZh": "这……这不就是节目结尾那个灵魂拷问吗。扎心了。",
+            "explanationZh": "复述结尾原声提问并准确使用 hereditary family dynasties，把案件提升到制度层面。"
+          },
+          {
+            "id": "b",
+            "phrase": "born rich family groups",
+            "cardEn": "You are just some born rich family groups!",
+            "cardZh": "你们不过是一群「生来有钱的家庭团体」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Born rich family groups? That is a gossip blog headline, not courtroom English.",
+            "reactionZh": "Born rich family groups？那是八卦博客标题，不是法庭英语。",
+            "explanationZh": "「世袭家族王朝」的地道表达是 hereditary family dynasties。"
+          },
+          {
+            "id": "c",
+            "phrase": "corporate ownership",
+            "cardEn": "This is all about corporate ownership, nothing else!",
+            "cardZh": "这全都是企业所有权问题，没别的！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Corporate ownership is a real issue, but you just ignored the family dynasty question!",
+            "reactionZh": "企业所有权确实是真问题，但你完全没接住「家族王朝」这一问！",
+            "explanationZh": "corporate ownership 虽是本期短语，但绕开了对方关于家族长期控制的论点。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜抱着叠叠乐股权塔跑路。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发和陈年收据一起交出来。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep05-e1",
+      "phrase": "marital assets",
+      "meaningZh": "夫妻共同财产",
+      "phoneticTip": "marital 重音在 ma-，与 assets 清脆衔接。",
+      "exampleEn": "The nine-year battle boiled down to how to divide marital assets.",
+      "clipStart": 1128.84,
+      "clipEnd": 1132.34,
+      "tiles": [
+        "marital",
+        "assets"
+      ]
+    },
+    {
+      "id": "ep05-e2",
+      "phrase": "corporate ownership",
+      "meaningZh": "企业所有权 / 股权结构",
+      "phoneticTip": "corporate 通常读两音节 /ˈkɔːr.prət/。",
+      "exampleEn": "Mega-divorces often raise tough questions about corporate ownership.",
+      "clipStart": 1131.14,
+      "clipEnd": 1134.64,
+      "tiles": [
+        "corporate",
+        "ownership"
+      ]
+    },
+    {
+      "id": "ep05-e3",
+      "phrase": "legal saga",
+      "meaningZh": "漫长的法律拉锯战",
+      "phoneticTip": "saga 重音在前，指像连续剧一样拖很长的风波。",
+      "exampleEn": "The Supreme Court finally closed a nine-year legal saga.",
+      "clipStart": 1133.22,
+      "clipEnd": 1136.72,
+      "tiles": [
+        "legal",
+        "saga"
+      ]
+    },
+    {
+      "id": "ep05-e4",
+      "phrase": "bulletproof corporate governance",
+      "meaningZh": "滴水不漏的公司治理",
+      "phoneticTip": "bulletproof 重音在 bul-，governance 重音在第一音节 /ˈɡʌv.ər.nəns/。",
+      "exampleEn": "We like to think the global economy is built on logic and bulletproof corporate governance.",
+      "clipStart": 1180.88,
+      "clipEnd": 1188.52,
+      "tiles": [
+        "bulletproof",
+        "corporate",
+        "governance"
+      ]
+    },
+    {
+      "id": "ep05-e5",
+      "phrase": "hereditary family dynasties",
+      "meaningZh": "世袭家族王朝",
+      "phoneticTip": "hereditary 重音在第二音节，dynasties 可读 /ˈdɪn.ə.stiz/。",
+      "exampleEn": "Are we placing too much of our collective future in the hands of hereditary family dynasties?",
+      "clipStart": 1170.44,
+      "clipEnd": 1176.14,
+      "tiles": [
+        "hereditary",
+        "family",
+        "dynasties"
+      ]
+    },
+    {
+      "id": "ep05-e6",
+      "phrase": "turbulent storm",
+      "meaningZh": "汹涌的风暴 / 惊涛骇浪",
+      "phoneticTip": "turbulent 重音在第一音节 /ˈtɜːr.bjə.lənt/，storm 的 /st/ 清晰。",
+      "exampleEn": "They are a complex, turbulent storm of personal drama and international stakes.",
+      "clipStart": 1196.6,
+      "clipEnd": 1203.64,
+      "tiles": [
+        "turbulent",
+        "storm"
+      ]
+    }
+  ]
+}

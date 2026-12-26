@@ -1,0 +1,517 @@
+{
+  "slug": "ep02",
+  "number": 2,
+  "title": "EP02｜Meta 智能眼镜在荷兰被禁售，隐私红线在哪？",
+  "shortTitle": "Meta 智能眼镜荷兰禁售",
+  "audio": "audio/ep02.mp3",
+  "notesHtml": "notes/ep02.html",
+  "sourceLabel": "BBC News: Sale of Meta smart glasses banned in Netherlands",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+  "sniper": [
+    {
+      "id": "ep02-s1",
+      "clipStart": 10.6,
+      "clipEnd": 19.68,
+      "sentence": "You're sitting at a small table in your favorite coffee shop. The ____ is nice.",
+      "fullSentence": "You're sitting at a small table in your favorite coffee shop. The ambient noise is nice.",
+      "answer": "ambient noise",
+      "choices": [
+        {
+          "text": "ambient noise",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "ambient boys",
+          "tag": "misheard",
+          "roast": "空耳成「环境男孩」了！咖啡馆里飘着的是 ambient noise，不是一群背景板男团。"
+        },
+        {
+          "text": "environment sound",
+          "tag": "chinglish",
+          "roast": "中式直译：「环境底噪」说成 environment sound，像词典翻译机突然没电。"
+        },
+        {
+          "text": "secretly film",
+          "tag": "context",
+          "roast": "串台了！这里形容咖啡馆舒服的背景声，不是对面那副眼镜在偷拍你。"
+        }
+      ],
+      "meaningZh": "环境底噪（咖啡馆那种让人舒服的背景声）",
+      "tipZh": "ambient 重音在 am-，/n/ 顺滑连进 noise；注意 ambient 的 /b/ 要轻。"
+    },
+    {
+      "id": "ep02-s2",
+      "clipStart": 1161.28,
+      "clipEnd": 1167.46,
+      "sentence": "Here is a final provocative thought to ____ as you go about your day.",
+      "fullSentence": "Here is a final provocative thought to mull over as you go about your day.",
+      "answer": "mull over",
+      "choices": [
+        {
+          "text": "mull over",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "mall over",
+          "tag": "misheard",
+          "roast": "空耳成「逛商场」了！mull over 是在脑子里反复琢磨，不是周末去商场血拼。"
+        },
+        {
+          "text": "think over and over",
+          "tag": "chinglish",
+          "roast": "中式叠加：think over and over 像卡带复读机，地道一个 mull over 就够了。"
+        },
+        {
+          "text": "blur the line",
+          "tag": "context",
+          "roast": "语义跑偏！这里说的是把问题带回去细想，不是把界线弄模糊。"
+        }
+      ],
+      "meaningZh": "仔细琢磨、反复回味",
+      "tipZh": "mull 读 /mʌl/，与 over 连读成 /mʌˈloʊvər/，别读成 mall over。"
+    },
+    {
+      "id": "ep02-s3",
+      "clipStart": 722.96,
+      "clipEnd": 728.66,
+      "sentence": "We're looking at widespread reports of the tech being used to secretly film women on the street ____.",
+      "fullSentence": "We're looking at widespread reports of the tech being used to secretly film women on the street without consent.",
+      "answer": "without consent",
+      "choices": [
+        {
+          "text": "without consent",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "without content",
+          "tag": "misheard",
+          "roast": "空耳预警！consent 是同意，content 是内容——未经同意偷拍，不是「没有内容」。"
+        },
+        {
+          "text": "no agree",
+          "tag": "chinglish",
+          "roast": "中式直译：「未经同意」说成 no agree，英语老师听了想原地报警。"
+        },
+        {
+          "text": "without doubt",
+          "tag": "context",
+          "roast": "别乱加戏！without doubt 是「毫无疑问」，这里讲的是未经同意偷拍。"
+        }
+      ],
+      "meaningZh": "未经同意",
+      "tipZh": "without 的尾 /t/ 轻停，consent 重音在第二音节 /kənˈsent/。"
+    },
+    {
+      "id": "ep02-s4",
+      "clipStart": 1216.0,
+      "clipEnd": 1224.88,
+      "sentence": "The court said Meta's smart glasses lacked strong ____.",
+      "fullSentence": "The court said Meta's smart glasses lacked strong privacy safeguards.",
+      "answer": "privacy safeguards",
+      "choices": [
+        {
+          "text": "privacy safeguards",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "privacy safe guards",
+          "tag": "misheard",
+          "roast": "听着像「隐私保安」列队站岗！safeguards 是一个复合词，指保护措施，不是保安。"
+        },
+        {
+          "text": "privacy protect things",
+          "tag": "chinglish",
+          "roast": "中式直译：「隐私保护措施」翻成 privacy protect things，像小学生造句。"
+        },
+        {
+          "text": "secretly filmed",
+          "tag": "context",
+          "roast": "这是另一条片尾短语！法院说的是缺乏 privacy safeguards，不是被偷拍。"
+        }
+      ],
+      "meaningZh": "隐私保护措施",
+      "tipZh": "safeguards 复合词重音在 safe-，尾音 /dz/ 轻收；privacy 的 /v/ 别漏掉。"
+    },
+    {
+      "id": "ep02-s5",
+      "clipStart": 1224.74,
+      "clipEnd": 1232.36,
+      "sentence": "Nobody wants to be ____ at the gym.",
+      "fullSentence": "Nobody wants to be secretly filmed at the gym.",
+      "answer": "secretly filmed",
+      "choices": [
+        {
+          "text": "secretly filmed",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "secretly filled",
+          "tag": "misheard",
+          "roast": "空耳成「被秘密填满」了！filmed 是拍摄，filled 是填满，健身房不是自助餐。"
+        },
+        {
+          "text": "steal take video",
+          "tag": "chinglish",
+          "roast": "中式直译：「偷拍」说成 steal take video，语法和画面一起糊了。"
+        },
+        {
+          "text": "blur the line",
+          "tag": "context",
+          "roast": "语境串台！这里说的是被偷拍，不是界线变模糊。"
+        }
+      ],
+      "meaningZh": "被偷拍",
+      "tipZh": "secretly 重音在第一音节 /ˈsiː.krət.li/，filmed 结尾 /md/ 连贯收住。"
+    },
+    {
+      "id": "ep02-s6",
+      "clipStart": 834.6,
+      "clipEnd": 841.78,
+      "sentence": "These devices fundamentally ____ between a necessary medical aid and a pervasive surveillance network.",
+      "fullSentence": "These devices fundamentally blur the line between a necessary medical aid and a pervasive surveillance network.",
+      "answer": "blur the line",
+      "choices": [
+        {
+          "text": "blur the line",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "blur the lion",
+          "tag": "misheard",
+          "roast": "空耳成「把狮子糊掉」了！是 line 界线，不是动物园打码现场。"
+        },
+        {
+          "text": "make line not clear",
+          "tag": "chinglish",
+          "roast": "中式直译：「模糊界线」说成 make line not clear，地道说法是 blur the line。"
+        },
+        {
+          "text": "strike a balance",
+          "tag": "context",
+          "roast": "意思接近但不是原文！设备不是 strike a balance，而是直接 blur the line。"
+        }
+      ],
+      "meaningZh": "模糊界线",
+      "tipZh": "blur 卷舌清晰 /blɜːr/，the line 轻快衔接，重音落在 line。"
+    }
+  ],
+  "court": {
+    "caseTitle": "阿姆斯特丹法庭：时尚墨镜还是偷拍神器？",
+    "caseIntro": "一副看起来像时尚单品的墨镜，镜框上却藏着一个小黑点。阿姆斯特丹地方法院直接下令 Meta 停售 Ray-Ban 和 Oakley 智能眼镜，还禁止用荷兰居民的视频训练 AI；不执行？自 1 月 18 日起每天最高罚 10 万欧元。今天对手「墨镜隐私公关法务」上庭，准备用公关话术把镜头糊成马赛克。",
+    "opponent": {
+      "name": "墨镜隐私公关法务",
+      "role": "智能眼镜公关救火队长",
+      "avatarEmoji": "🕶️",
+      "openingLine": "Come on, it's just a fashionable pair of sunglasses — nobody even notices the tiny camera!"
+    },
+    "rounds": [
+      {
+        "id": "ep02-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一开口就强调「我们很时尚、很安全」，你直接搬出阿姆斯特丹法院原文。",
+        "opponentLineEn": "Our glasses are totally safe! We have privacy features way beyond any smartphone.",
+        "opponentLineZh": "我们的眼镜绝对安全！隐私功能远超任何智能手机。",
+        "evidenceClip": {
+          "start": 219.28,
+          "end": 229.18,
+          "label": "原声证词：法院认定缺乏足够有效的隐私保障"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "privacy safeguards",
+            "cardEn": "The Amsterdam court ruled Meta offered these glasses without sufficiently effective privacy safeguards!",
+            "cardZh": "阿姆斯特丹法院裁定，Meta 提供这些眼镜时缺乏足够有效的隐私保护措施！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "The court actually said that?! Okay, that quote is going to hurt our PR team.",
+            "reactionZh": "法院真这么写了？！行吧，这句引文公关部要疼好几天。",
+            "explanationZh": "精准引用法院裁决措辞，用 privacy safeguards 一锤定音。"
+          },
+          {
+            "id": "b",
+            "phrase": "private safe guards",
+            "cardEn": "You have no private safe guards for people privacy!",
+            "cardZh": "你们对大家的隐私没有私人保安！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Private safe guards? Are they guarding my privacy or my mansion?",
+            "reactionZh": "私人保安？他们守的是我的隐私还是我的豪宅？",
+            "explanationZh": "privacy safeguards 是固定搭配，不能拆成 private safe guards。"
+          },
+          {
+            "id": "c",
+            "phrase": "blur the line",
+            "cardEn": "You just blur the line between fashion and tech, that's all!",
+            "cardZh": "你们只是模糊了时尚和科技的界线，仅此而已！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Blur the line? That's our defense, not your cross-examination!",
+            "reactionZh": "模糊界线？那是我们的辩词，不是你的质询！",
+            "explanationZh": "blur the line 是本期另一短语，此处对方争的是「有无隐私保障」，不是界线问题。"
+          }
+        ]
+      },
+      {
+        "id": "ep02-c2",
+        "roundTitle": "第 2 回合｜罚款只是零花钱？",
+        "sceneZh": "对方开始甩钱：「每天罚 10 万欧元？零花钱啦！」你提醒他真正疼的是数据断供。",
+        "opponentLineEn": "A hundred thousand euros a day? That's pocket change for a tech giant like us!",
+        "opponentLineZh": "每天十万欧元？对我们这种科技巨头来说就是零花钱！",
+        "evidenceClip": {
+          "start": 287.04,
+          "end": 293.92,
+          "label": "原声证词：禁止 Meta 用荷兰居民视频训练 AI"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "without consent",
+            "cardEn": "Ten million euros is pocket change — but losing Dutch videos taken without consent starves your AI model!",
+            "cardZh": "一千万欧元对你是零花钱——但失去未经同意取得的荷兰视频，会直接饿死你的 AI 模型！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Wait, you mean cutting off our video data hurts more than the fine?!",
+            "reactionZh": "等等，你是说断掉视频数据比罚款还疼？！",
+            "explanationZh": "抓住「数据断供才是真伤害」的节目论点，并用 without consent 点出视频来源问题。"
+          },
+          {
+            "id": "b",
+            "phrase": "without agree",
+            "cardEn": "You used Dutch videos without agree!",
+            "cardZh": "你们用了荷兰视频，而且「没有同意」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Without agree? Did you translate that with a stone tablet?",
+            "reactionZh": "Without agree？你这是拿石碑翻译出来的吗？",
+            "explanationZh": "「未经同意」应为 without consent，agree 是动词，不能当名词用。"
+          },
+          {
+            "id": "c",
+            "phrase": "sticker shock",
+            "cardEn": "Wait till this fine gives you sticker shock!",
+            "cardZh": "等这笔罚款让你感受看到价签的肉疼吧！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Sticker shock? That is the vet-bill episode, counselor.",
+            "reactionZh": "看到价签的肉疼？那是宠物医院那期的台词，律师。",
+            "explanationZh": "sticker shock 是 EP04 的表达，用来形容罚款冲击属于串台。"
+          }
+        ]
+      },
+      {
+        "id": "ep02-c3",
+        "roundTitle": "第 3 回合｜AI 翻车实录",
+        "sceneZh": "对方吹嘘 AI 助手超聪明，你甩出荷兰隐私监管机构 11 月对 6 款眼镜的实测。",
+        "opponentLineEn": "Our AI is brilliant! It can read medicine labels and call you an ambulance instantly.",
+        "opponentLineZh": "我们的 AI 聪明绝顶！能读药瓶说明，还能立刻帮你叫救护车。",
+        "evidenceClip": {
+          "start": 506.1,
+          "end": 516.12,
+          "label": "原声证词：11 月实测中设备完全误读药品说明"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "blur the line",
+            "cardEn": "Your AI misreads medicine instructions in the November tests — you blur the line between a confident guess and actual medical knowledge!",
+            "cardZh": "你们在 11 月测试里连药品说明都误读——你们把自信乱猜和真正医学知识之间的界线彻底抹平了！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Okay, that blur the line attack actually stings — the pill bottle is not a suggestion box!",
+            "reactionZh": "好吧，这句 blur the line 攻击真的有点疼——药瓶说明可不是许愿池！",
+            "explanationZh": "用 11 月实测的误读药品事实回击，并准确使用 blur the line 描述危险边界。"
+          },
+          {
+            "id": "b",
+            "phrase": "make line blur",
+            "cardEn": "You make line blur between medicine and guess!",
+            "cardZh": "你们把医学和猜测之间的界线弄模糊！（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Make line blur? That is not English, that is abstract art.",
+            "reactionZh": "Make line blur？这已经不是英语了，这是抽象派艺术。",
+            "explanationZh": "blur the line 本身就是动词短语，不能硬塞 make 变成 make line blur。"
+          },
+          {
+            "id": "c",
+            "phrase": "price transparency",
+            "cardEn": "Patients will want price transparency for these glasses!",
+            "cardZh": "患者会要求这些眼镜价格透明！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Price transparency? Wrong episode, counselor — that one is about vet bills!",
+            "reactionZh": "价格透明？串期了吧律师——那是宠物医院账单那期！",
+            "explanationZh": "price transparency 来自 EP04，跟本轮的医疗 AI 误读风险无关。"
+          }
+        ]
+      },
+      {
+        "id": "ep02-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "对方打出「视障人士刚需牌」，你承认价值，却举起街头偷拍的真实报道。",
+        "opponentLineEn": "These glasses change lives for visually impaired users! How can you ban a medical aid?",
+        "opponentLineZh": "这些眼镜改变了视障用户的生活！你们怎么能禁一款医疗辅助工具？",
+        "evidenceClip": {
+          "start": 722.96,
+          "end": 728.96,
+          "label": "原声证词：街头偷拍女性、未经同意的普遍举报"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "secretly filmed",
+            "cardEn": "The accessibility benefits are real, but people are already using the same glasses to secretly film women on the street!",
+            "cardZh": "无障碍价值确实真实，但已经有人用同款眼镜在街上偷偷拍女性了！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Ugh, fine — the secretly filmed reports are real. But can we at least mention the walking sign feature?",
+            "reactionZh": "呃好吧——被偷拍的报道确实是真的。但能不能至少提一句识别红绿灯的功能？",
+            "explanationZh": "先承认无障碍刚需再给出偷拍事实，立场平衡且用词地道。"
+          },
+          {
+            "id": "b",
+            "phrase": "secretly take photo",
+            "cardEn": "They use the glasses to secretly take photo of women!",
+            "cardZh": "他们用这副眼镜偷偷给女性拍照！（中式翻车）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Secretly take photo? That is not a phrase, that is a police report with bad grammar.",
+            "reactionZh": "Secretly take photo？这根本不是短语，这是一份语法稀碎的报警记录。",
+            "explanationZh": "「被偷拍」的地道表达是 be secretly filmed，take photo 既缺冠词也不自然。"
+          },
+          {
+            "id": "c",
+            "phrase": "take a breather",
+            "cardEn": "Maybe the court should take a breather and let us sell first!",
+            "cardZh": "也许法庭该先喘口气，让我们先把货卖完！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Take a breather? This is a courtroom, not a yoga retreat!",
+            "reactionZh": "喘口气？这里是法庭，不是瑜伽静修营！",
+            "explanationZh": "take a breather 是「歇一会儿」，跟隐私与无障碍的辩论核心毫不相干。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜给每副眼镜贴上了「正在录像」贴纸。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把墨镜摘下来认罪。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep02-e1",
+      "phrase": "privacy safeguards",
+      "meaningZh": "隐私保护措施",
+      "phoneticTip": "safeguards 复合词重音在 safe-，尾音 /dz/ 轻收。",
+      "exampleEn": "The court said the glasses lacked strong privacy safeguards.",
+      "clipStart": 1216.0,
+      "clipEnd": 1224.88,
+      "tiles": [
+        "privacy",
+        "safeguards"
+      ]
+    },
+    {
+      "id": "ep02-e2",
+      "phrase": "secretly filmed",
+      "meaningZh": "被偷拍",
+      "phoneticTip": "secretly 重音在第一音节，filmed 结尾 /md/ 连贯。",
+      "exampleEn": "Nobody wants to be secretly filmed at the gym.",
+      "clipStart": 1224.74,
+      "clipEnd": 1228.24,
+      "tiles": [
+        "secretly",
+        "filmed"
+      ]
+    },
+    {
+      "id": "ep02-e3",
+      "phrase": "blur the line",
+      "meaningZh": "模糊界线",
+      "phoneticTip": "blur 卷舌清晰，the line 轻快衔接。",
+      "exampleEn": "Wearable cameras blur the line between public and private space.",
+      "clipStart": 1227.7,
+      "clipEnd": 1232.36,
+      "tiles": [
+        "blur",
+        "the",
+        "line"
+      ]
+    },
+    {
+      "id": "ep02-e4",
+      "phrase": "ambient noise",
+      "meaningZh": "环境底噪（咖啡馆那种让人舒服的背景声）",
+      "phoneticTip": "ambient 重音在 am-，/n/ 顺滑连进 noise。",
+      "exampleEn": "You're sitting in a coffee shop and the ambient noise is nice.",
+      "clipStart": 10.6,
+      "clipEnd": 19.68,
+      "tiles": [
+        "ambient",
+        "noise"
+      ]
+    },
+    {
+      "id": "ep02-e5",
+      "phrase": "mull over",
+      "meaningZh": "仔细琢磨、反复回味",
+      "phoneticTip": "mull 读 /mʌl/，与 over 连读成 /mʌˈloʊvər/。",
+      "exampleEn": "A final provocative thought to mull over as you go about your day.",
+      "clipStart": 1161.28,
+      "clipEnd": 1167.46,
+      "tiles": [
+        "mull",
+        "over"
+      ]
+    },
+    {
+      "id": "ep02-e6",
+      "phrase": "unfold in real time",
+      "meaningZh": "就在眼前实时上演",
+      "phoneticTip": "unfold 重音在 -fold，in real time 连读顺滑，time 的 /m/ 轻收。",
+      "exampleEn": "It is wild to watch it unfold in real time.",
+      "clipStart": 1158.74,
+      "clipEnd": 1162.24,
+      "tiles": [
+        "unfold",
+        "in",
+        "real",
+        "time"
+      ]
+    }
+  ]
+}

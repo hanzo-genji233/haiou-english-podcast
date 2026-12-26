@@ -1,0 +1,518 @@
+{
+  "slug": "ep04",
+  "number": 4,
+  "title": "EP04｜宠物看病为什么越来越贵？英国强制公开账单内幕",
+  "shortTitle": "英国宠物看病天价",
+  "audio": "audio/ep04.mp3",
+  "notesHtml": "notes/ep04.html",
+  "sourceLabel": "BBC News: Pet owners given more information on vet costs as reforms kick in",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+  "sniper": [
+    {
+      "id": "ep04-s1",
+      "clipStart": 959.64,
+      "clipEnd": 964.64,
+      "sentence": "The new rules push clinics toward real ____.",
+      "fullSentence": "The new rules push clinics toward real price transparency.",
+      "answer": "price transparency",
+      "choices": [
+        {
+          "text": "price transparency",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "price transparence",
+          "tag": "misheard",
+          "roast": "空耳加拼写双杀！是 transparency，不是法语味儿的 transparence，也不是透明胶带。"
+        },
+        {
+          "text": "price open clear",
+          "tag": "chinglish",
+          "roast": "中式直译：「价格透明化」说成 price open clear，像把中文词序直接塞进英文。"
+        },
+        {
+          "text": "sticker shock",
+          "tag": "context",
+          "roast": "词性串台！sticker shock 是看到价签的惊吓，规则推动的是 price transparency。"
+        }
+      ],
+      "meaningZh": "价格透明化",
+      "tipZh": "transparency 重音在 -pa-，四拍稳读，不要读成 trans-par-en-cy。"
+    },
+    {
+      "id": "ep04-s2",
+      "clipStart": 170.42,
+      "clipEnd": 177.22,
+      "sentence": "Vet bills have been climbing at nearly ____.",
+      "fullSentence": "Vet bills have been climbing at nearly twice the rate of inflation.",
+      "answer": "twice the rate of inflation",
+      "choices": [
+        {
+          "text": "twice the rate of inflation",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "twice the rate of in-flation",
+          "tag": "misheard",
+          "roast": "空耳把 inflation 拆成「in 浮动」！通胀是 inflation，不是汇率浮动。"
+        },
+        {
+          "text": "two times of price up",
+          "tag": "chinglish",
+          "roast": "中式直译：「通胀两倍」说成 two times of price up，语法已经进急诊室。"
+        },
+        {
+          "text": "tipping point",
+          "tag": "context",
+          "roast": "概念错位！tipping point 是临界点，这里讲的是收费涨幅接近通胀两倍。"
+        }
+      ],
+      "meaningZh": "通胀增速的两倍",
+      "tipZh": "rate of 连读成 /reɪ.təv/，twice 的 /s/ 与 the 轻接。"
+    },
+    {
+      "id": "ep04-s3",
+      "clipStart": 968.42,
+      "clipEnd": 973.42,
+      "sentence": "Without a menu up front, every checkup feels like ____.",
+      "fullSentence": "Without a menu up front, every checkup feels like sticker shock.",
+      "answer": "sticker shock",
+      "choices": [
+        {
+          "text": "sticker shock",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "sticker shark",
+          "tag": "misheard",
+          "roast": "空耳成「贴纸鲨鱼」了！shock 是震惊，shark 是鲨鱼，账单咬人也不带这么咬的。"
+        },
+        {
+          "text": "paper sticker surprise",
+          "tag": "chinglish",
+          "roast": "中式直译：「看到价签瞬间肉疼」翻成 paper sticker surprise，画面像小学生手账。"
+        },
+        {
+          "text": "price transparency",
+          "tag": "context",
+          "roast": "反着用了！price transparency 是解药，没菜单看到的账单才会让你 sticker shock。"
+        }
+      ],
+      "meaningZh": "看到价签瞬间的肉疼 / 震惊",
+      "tipZh": "sticker 清辅音轻读，两词节奏短促有力，shock 的 /ʃ/ 别读成 /s/。"
+    },
+    {
+      "id": "ep04-s4",
+      "clipStart": 10.6,
+      "clipEnd": 18.58,
+      "sentence": "Imagine walking into a really nice restaurant and ordering a full ____.",
+      "fullSentence": "Imagine walking into a really nice restaurant and ordering a full three-course dinner.",
+      "answer": "three-course dinner",
+      "choices": [
+        {
+          "text": "three-course dinner",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "three-horse dinner",
+          "tag": "misheard",
+          "roast": "空耳成「三匹马晚餐」了！course 是道菜，不是马场赛道。"
+        },
+        {
+          "text": "three dish dinner",
+          "tag": "chinglish",
+          "roast": "中式直译：「三道菜正餐」说成 three dish dinner，餐厅服务员听了想报警。"
+        },
+        {
+          "text": "mental anchors",
+          "tag": "context",
+          "roast": "串台到片尾复习啦！这里说的是餐厅里完整的三道菜正餐。"
+        }
+      ],
+      "meaningZh": "三道菜正餐（前菜 + 主菜 + 甜点）",
+      "tipZh": "three-course 的 /s/ 与 /k/ 轻连，course 的 /ɔːr/ 要饱满。"
+    },
+    {
+      "id": "ep04-s5",
+      "clipStart": 1001.0,
+      "clipEnd": 1010.14,
+      "sentence": "Could we soon reach a ____ where mandatory pet insurance becomes the only way to afford a pet?",
+      "fullSentence": "Could we soon reach a tipping point where mandatory pet insurance becomes the only way to afford a pet?",
+      "answer": "tipping point",
+      "choices": [
+        {
+          "text": "tipping point",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "tipping coin",
+          "tag": "misheard",
+          "roast": "空耳成「抛硬币」了！point 是临界点，不是硬币正反面。"
+        },
+        {
+          "text": "turn over place",
+          "tag": "chinglish",
+          "roast": "中式直译：「临界点」说成 turn over place，听着像翻车现场。"
+        },
+        {
+          "text": "twice the rate of inflation",
+          "tag": "context",
+          "roast": "别把原因当结果！涨价速度是原因，强制宠物保险成为唯一选择是 tipping point。"
+        }
+      ],
+      "meaningZh": "临界点 / 转折点",
+      "tipZh": "tipping 的 /p/ 清晰，point 的 /ɔɪ/ 双元音要滑满。"
+    },
+    {
+      "id": "ep04-s6",
+      "clipStart": 1009.66,
+      "clipEnd": 1014.66,
+      "sentence": "That is a very ____ to consider.",
+      "fullSentence": "That is a very sobering trajectory to consider.",
+      "answer": "sobering trajectory",
+      "choices": [
+        {
+          "text": "sobering trajectory",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "sobering factory",
+          "tag": "misheard",
+          "roast": "空耳成「让人清醒的工厂」了！trajectory 是发展轨迹，不是厂房流水线。"
+        },
+        {
+          "text": "make people cold path",
+          "tag": "chinglish",
+          "roast": "中式直译：「令人清醒的轨迹」说成 make people cold path，像在讲空调管道。"
+        },
+        {
+          "text": "sticker shock",
+          "tag": "context",
+          "roast": "情绪不对！这里说的是趋势令人警醒，不是看到价签瞬间的肉疼。"
+        }
+      ],
+      "meaningZh": "令人清醒甚至沉重的发展趋势",
+      "tipZh": "sobering 重音在第一音节 /ˈsoʊ.bər.ɪŋ/，trajectory 重音在第二音节 /trəˈdʒek.tər.i/。"
+    }
+  ],
+  "court": {
+    "caseTitle": "英国宠物法庭：谁把毛孩子的账单变成了机票？",
+    "caseIntro": "约 60% 英国家庭养宠物，兽医市场规模超过 67 亿英镑；CMA 调查发现，兽医收费涨速接近通胀两倍，全英超三分之二诊所被六家大型连锁控制。新规要求公开价目表、限制处方费上限，小诊所却担心被合规成本拖垮。今天对手「天价兽医诊所链 CEO」上庭，看看他如何解释那张堪比豪华度假的账单。",
+    "opponent": {
+      "name": "天价兽医诊所链 CEO",
+      "role": "六大连锁之一 · 账单美学大师",
+      "avatarEmoji": "🐩",
+      "openingLine": "Your dog is family! And families happily pay whatever it takes, right?"
+    },
+    "rounds": [
+      {
+        "id": "ep04-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一开口就装无辜，说走进诊所跟走进普通商店没区别。",
+        "opponentLineEn": "Come on, a vet visit is just a normal shopping trip — you see the price, you pay the price.",
+        "opponentLineZh": "拜托，看兽医就跟普通购物一样——看到价格，付钱就行。",
+        "evidenceClip": {
+          "start": 10.6,
+          "end": 18.58,
+          "label": "原声证词：像走进高级餐厅点完整三道菜，却从没见过菜单"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "three-course dinner",
+            "cardEn": "A normal shopping trip?! You never show a menu — it feels like ordering a full three-course dinner and getting a luxury resort bill!",
+            "cardZh": "普通购物？！你们从不给看菜单——感觉就像点了完整三道菜正餐，最后收到一张豪华度假账单！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "A three-course dinner? Well, our waiting room chairs are very upscale.",
+            "reactionZh": "三道菜正餐？呃，我们候诊室的椅子确实挺高档的。",
+            "explanationZh": "复述节目开场核心类比，用 three-course dinner 精准吐槽「先消费后看账单」。"
+          },
+          {
+            "id": "b",
+            "phrase": "three dish dinner",
+            "cardEn": "It is like eating a three dish dinner with no menu!",
+            "cardZh": "这就像没菜单吃了一顿「三个菜晚餐」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Three dish dinner? Is that a restaurant or a dishwasher setting?",
+            "reactionZh": "Three dish dinner？这是餐厅还是洗碗机档位？",
+            "explanationZh": "「三道菜正餐」固定说法是 three-course dinner，不是 three dish dinner。"
+          },
+          {
+            "id": "c",
+            "phrase": "loss leader",
+            "cardEn": "Your bill is just a loss leader for the pet food aisle!",
+            "cardZh": "你的账单只是宠物食品货架的亏本引流品！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Loss leader? That is the supermarket christmas veg episode, counselor!",
+            "reactionZh": "亏本引流品？那是超市圣诞蔬菜那期的词，律师！",
+            "explanationZh": "loss leader 是 EP06 的零售术语，与宠物医疗账单语境不符。"
+          }
+        ]
+      },
+      {
+        "id": "ep04-c2",
+        "roundTitle": "第 2 回合｜价格没怎么涨啦",
+        "sceneZh": "对方嘴硬说收费很温和，你直接抛出 CMA 调查的涨幅数据。",
+        "opponentLineEn": "Our prices barely moved! A checkup costs about the same as ten years ago.",
+        "opponentLineZh": "我们价格几乎没动！一次体检跟十年前差不多。",
+        "evidenceClip": {
+          "start": 170.42,
+          "end": 177.22,
+          "label": "原声证词：兽医收费涨幅接近通胀率两倍"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "twice the rate of inflation",
+            "cardEn": "The CMA found vet prices have been rising at nearly twice the rate of inflation — your bill was lapping my grocery bill!",
+            "cardZh": "CMA 调查发现兽医收费涨速接近通胀率两倍——你的账单把物价涨幅都套圈了！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Lapping inflation? That is a very unflattering way to describe our premium service!",
+            "reactionZh": "把通胀套圈？这对我们的高端服务可太不中听了！",
+            "explanationZh": "精准引用 CMA 调查结论与 twice the rate of inflation，数据即暴击。"
+          },
+          {
+            "id": "b",
+            "phrase": "two times of price up",
+            "cardEn": "Your price is two times of price up than inflation!",
+            "cardZh": "你们的价格是「通胀价格上涨的两倍」！（中式语法）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Two times of price up? My accountant just fainted into a stack of receipts.",
+            "reactionZh": "Two times of price up？我的会计抱着一摞收据当场晕倒。",
+            "explanationZh": "地道的倍数表达是 twice the rate of inflation，不能这样堆词。"
+          },
+          {
+            "id": "c",
+            "phrase": "price transparency",
+            "cardEn": "We already have price transparency, we just keep the price list in the back room!",
+            "cardZh": "我们早就价格透明了，只是价目表锁在后面的小房间里！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Price transparency is what the new rules force you to do, not your defense!",
+            "reactionZh": "价格透明是新规逼你们做的事，可不是你们的辩护词！",
+            "explanationZh": "本轮对方否认的是「涨价幅度」，price transparency 属于新规话题。"
+          }
+        ]
+      },
+      {
+        "id": "ep04-c3",
+        "roundTitle": "第 3 回合｜新规只是小意思",
+        "sceneZh": "对方嘲笑新规只是「贴张纸」，你搬出 15 家门店以上必须公开价目表的硬要求。",
+        "opponentLineEn": "Publishing a price list? Big deal, we will just print a tiny poster nobody can read.",
+        "opponentLineZh": "公布价目表？多大点事，我们印一张没人看得清的小海报就完了。",
+        "evidenceClip": {
+          "start": 360.26,
+          "end": 368.76,
+          "label": "原声证词：15 家以上门店必须公开常见项目价目表"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "price transparency",
+            "cardEn": "The CMA now requires large chains with 15 or more practices to publish clear price lists for common treatments — that is real price transparency!",
+            "cardZh": "CMA 现在要求拥有 15 家以上门店的大型连锁公布常见项目的清晰价目表——这才是真正的 price transparency！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Fine, we will use a bigger font! Our graphic designer is going to quit.",
+            "reactionZh": "行吧，我们换大号字体！我们的设计师要辞职了。",
+            "explanationZh": "引用新规的适用门槛与具体要求，用 price transparency 收束论点。"
+          },
+          {
+            "id": "b",
+            "phrase": "price open clear",
+            "cardEn": "You must make price open clear for everybody!",
+            "cardZh": "你们必须把价格「公开清楚」给所有人！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Price open clear? That sounds like a sign on a discount warehouse door.",
+            "reactionZh": "Price open clear？听着像折扣仓库门口的临时告示。",
+            "explanationZh": "price transparency 是固定名词短语，不能按中文逐字拼。"
+          },
+          {
+            "id": "c",
+            "phrase": "sobering trajectory",
+            "cardEn": "Your tiny poster is a sobering trajectory for the whole industry!",
+            "cardZh": "你那张小海报是整个行业令人警醒的轨迹！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "Sobering trajectory? That is from the insurance warning at the end, not my poster!",
+            "reactionZh": "令人警醒的轨迹？那是结尾保险警告的词，不是我的海报！",
+            "explanationZh": "sobering trajectory 指长期趋势，不能用来形容一张公布价格的海报。"
+          }
+        ]
+      },
+      {
+        "id": "ep04-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "最后对决：对方说「结账时别紧张，账单很温柔」，你搬出没菜单的度假账单恐惧。",
+        "opponentLineEn": "Relax! The final bill at the front desk is always a pleasant little surprise.",
+        "opponentLineZh": "放轻松！前台最后那张账单永远是个令人愉快的小惊喜。",
+        "evidenceClip": {
+          "start": 27.4,
+          "end": 36.06,
+          "label": "原声证词：账单更像一趟惊喜周末度假，而不是晚餐账单"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "sticker shock",
+            "cardEn": "Without a menu up front, every checkup feels like pure sticker shock — the bill looks like a surprise weekend resort vacation!",
+            "cardZh": "前面不给菜单，每次体检都是纯纯的 sticker shock——账单看起来像一趟惊喜周末度假！",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "A weekend resort? And here I thought our complimentary waiting-room water was a nice touch.",
+            "reactionZh": "周末度假？我还以为候诊室免费矿泉水已经够贴心了。",
+            "explanationZh": "用节目里「晚餐账单变度假账单」的原话和 sticker shock 收尾，画面感十足。"
+          },
+          {
+            "id": "b",
+            "phrase": "paper sticker surprise",
+            "cardEn": "The bill gives you a big paper sticker surprise!",
+            "cardZh": "这张账单给你一个大大的「纸贴纸惊喜」！（中式直译）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "Paper sticker surprise? That sounds like a scrapbook activity, not a vet bill.",
+            "reactionZh": "纸贴纸惊喜？听起来像手工剪贴簿活动，不是兽医账单。",
+            "explanationZh": "「看到价签瞬间肉疼」的地道说法是 sticker shock。"
+          },
+          {
+            "id": "c",
+            "phrase": "at the expense of",
+            "cardEn": "Your bill is at the expense of my dog's health!",
+            "cardZh": "你的账单是以我狗狗健康为代价的！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "At the expense of? That is the 1p vegetable episode, counselor!",
+            "reactionZh": "以……为代价？那是 1 便士蔬菜那期的词，律师！",
+            "explanationZh": "at the expense of 是 EP06 的表达，本轮核心是账单带来的 sticker shock。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手主动交出了整本价目表并附赠免费体检券。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把听诊器吞下去。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep04-e1",
+      "phrase": "price transparency",
+      "meaningZh": "价格透明化",
+      "phoneticTip": "transparency 重音在 -pa-，四拍稳读。",
+      "exampleEn": "The new rules push clinics toward real price transparency.",
+      "clipStart": 959.64,
+      "clipEnd": 963.14,
+      "tiles": [
+        "price",
+        "transparency"
+      ]
+    },
+    {
+      "id": "ep04-e2",
+      "phrase": "twice the rate of inflation",
+      "meaningZh": "通胀增速的两倍",
+      "phoneticTip": "rate of 连读成 /reɪ.təv/。",
+      "exampleEn": "Vet bills have been climbing at nearly twice the rate of inflation.",
+      "clipStart": 965.08,
+      "clipEnd": 968.58,
+      "tiles": [
+        "twice",
+        "the",
+        "rate",
+        "of",
+        "inflation"
+      ]
+    },
+    {
+      "id": "ep04-e3",
+      "phrase": "sticker shock",
+      "meaningZh": "看到价签瞬间的肉疼 / 震惊",
+      "phoneticTip": "sticker 清辅音轻读，两词节奏短促有力。",
+      "exampleEn": "Without a menu up front, every checkup feels like sticker shock.",
+      "clipStart": 968.42,
+      "clipEnd": 971.92,
+      "tiles": [
+        "sticker",
+        "shock"
+      ]
+    },
+    {
+      "id": "ep04-e4",
+      "phrase": "three-course dinner",
+      "meaningZh": "三道菜正餐（前菜 + 主菜 + 甜点）",
+      "phoneticTip": "three-course 的 /s/ 与 /k/ 轻连，course 的 /ɔːr/ 要饱满。",
+      "exampleEn": "Imagine walking into a really nice restaurant and ordering a full three-course dinner.",
+      "clipStart": 10.6,
+      "clipEnd": 18.58,
+      "tiles": [
+        "three",
+        "course",
+        "dinner"
+      ]
+    },
+    {
+      "id": "ep04-e5",
+      "phrase": "mental anchors",
+      "meaningZh": "记忆锚点（帮助你把知识点挂牢）",
+      "phoneticTip": "mental 的 /l/ 轻收，anchors 的 /ŋk/ 清晰连接。",
+      "exampleEn": "We want to leave you with a few mental anchors from today's discussion.",
+      "clipStart": 946.16,
+      "clipEnd": 952.1,
+      "tiles": [
+        "mental",
+        "anchors"
+      ]
+    },
+    {
+      "id": "ep04-e6",
+      "phrase": "tipping point",
+      "meaningZh": "临界点 / 转折点",
+      "phoneticTip": "tipping 的 /p/ 清晰，point 的 /ɔɪ/ 双元音要滑满。",
+      "exampleEn": "Could we soon reach a tipping point where pet insurance becomes the only way to afford a pet?",
+      "clipStart": 1001.0,
+      "clipEnd": 1010.14,
+      "tiles": [
+        "tipping",
+        "point"
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -546,6 +547,7 @@ def build_notes_html(ep: dict, md_text: str) -> str:
       <div class="dl-links">
         <a href="{html.escape(player_src)}" download>下载 MP3</a>
         <a href="../{ep['srt']}" download>下载英文字幕 SRT</a>
+        <a href="../play.html?ep={ep['slug']}">🎮 去游乐场玩这期</a>
         <a href="../{ep['notes']}" download>讲义源码 MD</a>
         <a href="{html.escape(ep['source_url'])}" target="_blank" rel="noopener">原始参考</a>
       </div>
@@ -684,6 +686,7 @@ def build_html(items: list[dict]) -> str:
         <audio controls preload="none" src="{html.escape(player_src)}"></audio>
         <div class="chips"><span class="chip-label">片尾跟读</span>{chips}</div>
         <div class="ep-links">
+          <a href="play.html?ep={ep['slug']}">🎮 玩这期</a>
           <a href="{notes_html_rel(ep)}">阅读学习讲义</a>
           <a href="{html.escape(player_src)}" download>下载 MP3</a>
           <a href="{ep['srt']}" download>英文字幕 SRT</a>
@@ -856,7 +859,8 @@ def build_html(items: list[dict]) -> str:
         <h1>{SHOW_TITLE}</h1>
         <p class="subtitle">{SHOW_SUBTITLE}。美式双人英文对谈聊透真实热点，片尾纯人声跟读与完整讲义。</p>
         <div class="actions">
-          <a class="btn btn-primary" href="{XIAOYUZHOU_URL}" target="_blank" rel="noopener">小宇宙收听</a>
+          <a class="btn btn-primary" href="play.html">🎮 边玩边学 · 游乐场</a>
+          <a class="btn btn-ghost" href="{XIAOYUZHOU_URL}" target="_blank" rel="noopener">小宇宙收听</a>
           <a class="btn btn-ghost" href="{APPLE_PODCAST_URL}" target="_blank" rel="noopener">Apple 播客</a>
           <button class="btn btn-ghost" onclick="copyRss()">复制 RSS 订阅链接</button>
           <a class="btn btn-ghost" href="feed.xml">RSS XML</a>
@@ -921,6 +925,15 @@ def main() -> None:
     enriched.sort(key=lambda x: x["number"], reverse=True)
     (ROOT / "feed.xml").write_text(build_feed(enriched), encoding="utf-8")
     (ROOT / "index.html").write_text(build_html(enriched), encoding="utf-8")
+
+    # Build playable Arcade game data packs (curated EP01–EP08 + auto-fallback EP09+)
+    try:
+        import build_game_data
+
+        build_game_data.build_all()
+    except Exception as exc:
+        print(f"[WARN] Game data build skipped: {exc}", file=sys.stderr)
+
     print(f"[OK] Generated feed.xml, index.html, and {len(enriched)} HTML study guides.")
     for e in enriched:
         echo_info = fmt_mmss(e["echo_start_s"]) if e["echo_start_s"] is not None else "n/a"
