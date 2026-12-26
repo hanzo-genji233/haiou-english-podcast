@@ -220,7 +220,7 @@ So let's unpack this.
 
 56
 00:03:31,447 --> 00:03:40,187
-I want to connect that opening scenario, you know, fanking a chatbot, treating it with basic human manners, to the core argument of this December 2026 open letter.
+I want to connect that opening scenario, you know, thanking a chatbot, treating it with basic human manners, to the core argument of this December 2026 open letter.
 
 57
 00:03:40,667 --> 00:03:41,687
@@ -480,7 +480,7 @@ Exactly.
 
 121
 00:07:59,927 --> 00:08:07,027
-The letter includes signatures from people like David Robinson, who actually quit open AI this year specifically over safety concerns.
+The letter includes signatures from people like David Robinson, who actually quit OpenAI this year specifically over safety concerns.
 
 122
 00:08:07,287 --> 00:08:08,107
@@ -936,7 +936,7 @@ Yeah, they aren't waiting for a philosophical consensus. They are actively tryin
 
 235
 00:15:10,407 --> 00:15:17,307
-In fact, the sources point out that Texas currently has a bill that would literally bar artificial intelligence systems for marrying.
+In fact, the sources point out that Texas currently has a bill that would literally bar artificial intelligence systems from marrying.
 
 236
 00:15:17,307 --> 00:15:23,687
