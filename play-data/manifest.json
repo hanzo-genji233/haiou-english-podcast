@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-27T10:39:05+08:00",
+  "generatedAt": "2026-12-27T11:24:11+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
@@ -38,6 +38,17 @@
         "stealth": 8,
         "noteHits": 2,
         "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "7cac7d5d",
+        "press": 71,
+        "bell": 9,
+        "bellDisjoint": 7,
+        "topicHard": 1,
+        "reason": ""
       }
     },
     {
@@ -71,6 +82,17 @@
         "court": 14,
         "stealth": 8,
         "noteHits": 3,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "8a2d7357",
+        "press": 65,
+        "bell": 6,
+        "bellDisjoint": 6,
+        "topicHard": 2,
         "reason": ""
       }
     },
@@ -106,6 +128,17 @@
         "stealth": 8,
         "noteHits": 1,
         "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "6e980bfd",
+        "press": 61,
+        "bell": 13,
+        "bellDisjoint": 10,
+        "topicHard": 1,
+        "reason": ""
       }
     },
     {
@@ -139,6 +172,17 @@
         "court": 14,
         "stealth": 8,
         "noteHits": 2,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "fbb5f1ae",
+        "press": 90,
+        "bell": 14,
+        "bellDisjoint": 13,
+        "topicHard": 3,
         "reason": ""
       }
     },
@@ -174,6 +218,17 @@
         "stealth": 8,
         "noteHits": 3,
         "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "1330adbd",
+        "press": 80,
+        "bell": 16,
+        "bellDisjoint": 14,
+        "topicHard": 3,
+        "reason": ""
       }
     },
     {
@@ -207,6 +262,17 @@
         "court": 14,
         "stealth": 8,
         "noteHits": 0,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "66322856",
+        "press": 65,
+        "bell": 9,
+        "bellDisjoint": 9,
+        "topicHard": 3,
         "reason": ""
       }
     },
@@ -242,6 +308,17 @@
         "stealth": 8,
         "noteHits": 3,
         "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "f645e40a",
+        "press": 44,
+        "bell": 10,
+        "bellDisjoint": 9,
+        "topicHard": 0,
+        "reason": ""
       }
     },
     {
@@ -276,6 +353,17 @@
         "stealth": 8,
         "noteHits": 1,
         "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "b31810a1",
+        "press": 107,
+        "bell": 21,
+        "bellDisjoint": 17,
+        "topicHard": 4,
+        "reason": ""
       }
     },
     {
@@ -309,6 +397,17 @@
         "court": 14,
         "stealth": 8,
         "noteHits": 2,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "fb3aa665",
+        "press": 76,
+        "bell": 14,
+        "bellDisjoint": 10,
+        "topicHard": 7,
         "reason": ""
       }
     }

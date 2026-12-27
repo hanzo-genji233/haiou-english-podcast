@@ -1073,5 +1073,2181 @@
       "p_c89_c123_kingdom"
     ],
     "starter": "p_c133_c222_legal"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "1330adbd",
+    "press": [
+      {
+        "id": "ep05-p01",
+        "startSec": 46.51,
+        "endSec": 51.31,
+        "cueIds": [
+          8
+        ],
+        "text": "Right. A love child. And then a jaw dropping nine figure settlement to top it all off.",
+        "tiles": [
+          "love",
+          "dropping",
+          "child",
+          "absolute",
+          "allow",
+          "acts"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p02",
+        "startSec": 56.01,
+        "endSec": 59.75,
+        "cueIds": [
+          11
+        ],
+        "text": "You know, you watch it to escape reality, not to actually reflect it.",
+        "tiles": [
+          "escape",
+          "accept",
+          "allow",
+          "reality",
+          "alimony",
+          "watch"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p03",
+        "startSec": 96.43,
+        "endSec": 100.41,
+        "cueIds": [
+          17
+        ],
+        "text": "Right. And specifically for one of the world's most critical artificial intelligence supply chains.",
+        "tiles": [
+          "absolute",
+          "absolutely",
+          "critical",
+          "artificial",
+          "specifically",
+          "aggressively"
+        ],
+        "targets": [
+          4,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p04",
+        "startSec": 113.59,
+        "endSec": 117.09,
+        "cueIds": [
+          20
+        ],
+        "text": "Yeah, and raising huge questions about the stability of the tech industry itself.",
+        "tiles": [
+          "acts",
+          "absurdity",
+          "raising",
+          "questions",
+          "huge",
+          "alimony"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p05",
+        "startSec": 126.91,
+        "endSec": 130.57,
+        "cueIds": [
+          24
+        ],
+        "text": "Yeah, nine years. The local media over there has dubbed it the divorce of the century.",
+        "tiles": [
+          "alone",
+          "acts",
+          "allow",
+          "years",
+          "nine",
+          "local"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p06",
+        "startSec": 131.45,
+        "endSec": 136.79,
+        "cueIds": [
+          26
+        ],
+        "text": "So the key players here are SK Group Chairman Chae Tae-won and his ex-wife, Rose Soyoung.",
+        "tiles": [
+          "allow",
+          "absolute",
+          "group",
+          "alimony",
+          "chairman",
+          "players"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p07",
+        "startSec": 146.75,
+        "endSec": 151.83,
+        "cueIds": [
+          30
+        ],
+        "text": "For those of us doing the currency conversion, that is roughly 706 million U.S. dollars.",
+        "tiles": [
+          "conversion",
+          "alimony",
+          "currency",
+          "absolutely",
+          "roughly",
+          "absolute"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p08",
+        "startSec": 155.65,
+        "endSec": 159.13,
+        "cueIds": [
+          33
+        ],
+        "text": "And that represents exactly one-third of their marital assets.",
+        "tiles": [
+          "marital",
+          "analogy",
+          "alimony",
+          "absolutely",
+          "represents",
+          "exactly"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": [
+          "marital_assets"
+        ]
+      },
+      {
+        "id": "ep05-p09",
+        "startSec": 167.65,
+        "endSec": 171.23,
+        "cueIds": [
+          36
+        ],
+        "text": "You are fundamentally restructuring a massive concentration of capital.",
+        "tiles": [
+          "destabilizing",
+          "alimony",
+          "fundamentally",
+          "conglomerates",
+          "restructuring",
+          "massive"
+        ],
+        "targets": [
+          2,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p10",
+        "startSec": 171.85,
+        "endSec": 175.17,
+        "cueIds": [
+          37
+        ],
+        "text": "And in this case, that capital is the absolute bedrock of a corporate empire.",
+        "tiles": [
+          "absolute",
+          "alimony",
+          "accounts",
+          "acts",
+          "case",
+          "capital"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p11",
+        "startSec": 177.07,
+        "endSec": 182.59,
+        "cueIds": [
+          39
+        ],
+        "text": "Because before we can even begin to understand how a $706 million payout is calculated.",
+        "tiles": [
+          "allow",
+          "absolutely",
+          "million",
+          "understand",
+          "begin",
+          "alimony"
+        ],
+        "targets": [
+          4,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p12",
+        "startSec": 182.93,
+        "endSec": 186.01,
+        "cueIds": [
+          40
+        ],
+        "text": "Or how a 35-year marriage unravels to this point.",
+        "tiles": [
+          "unravels",
+          "accounts",
+          "marriage",
+          "allow",
+          "absolute",
+          "point"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p13",
+        "startSec": 194.01,
+        "endSec": 197.77,
+        "cueIds": [
+          44
+        ],
+        "text": "What blows my mind is that this AI memory titan wasn't bred in Silicon Valley.",
+        "tiles": [
+          "mind",
+          "acts",
+          "allow",
+          "blows",
+          "accept",
+          "memory"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p14",
+        "startSec": 197.99,
+        "endSec": 201.91,
+        "cueIds": [
+          45
+        ],
+        "text": "I mean, if you look at SK Group's origins back in 1953, they were making textiles.",
+        "tiles": [
+          "accept",
+          "look",
+          "acts",
+          "making",
+          "origins",
+          "alimony"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p15",
+        "startSec": 246.33,
+        "endSec": 251.31,
+        "cueIds": [
+          56
+        ],
+        "text": "But because they had that government backing and massive capital, they could aggressively diversify.",
+        "tiles": [
+          "backing",
+          "government",
+          "massive",
+          "alimony",
+          "absolutely",
+          "analogy"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p16",
+        "startSec": 254.19,
+        "endSec": 257.51,
+        "cueIds": [
+          58
+        ],
+        "text": "Exactly. They moved into telecommunications. They moved into energy.",
+        "tiles": [
+          "energy",
+          "moved",
+          "alimony",
+          "allow",
+          "exactly",
+          "accept"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p17",
+        "startSec": 258.07,
+        "endSec": 262.07,
+        "cueIds": [
+          59
+        ],
+        "text": "And eventually, they acquired a semiconductor company that would become SK Hynix.",
+        "tiles": [
+          "absolutely",
+          "absolute",
+          "semiconductor",
+          "eventually",
+          "acquired",
+          "concentration"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p18",
+        "startSec": 264.91,
+        "endSec": 269.21,
+        "cueIds": [
+          61
+        ],
+        "text": "They aren't staying in one lane. They are basically buying the highway.",
+        "tiles": [
+          "alimony",
+          "acts",
+          "buying",
+          "lane",
+          "staying",
+          "accept"
+        ],
+        "targets": [
+          4,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p19",
+        "startSec": 282.25,
+        "endSec": 287.93,
+        "cueIds": [
+          66
+        ],
+        "text": "And their specific dominance comes down to a technology called high bandwidth memory or HBM.",
+        "tiles": [
+          "comes",
+          "specific",
+          "absolute",
+          "dominance",
+          "absurdity",
+          "allow"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p20",
+        "startSec": 303.27,
+        "endSec": 307.73,
+        "cueIds": [
+          70
+        ],
+        "text": "But they're so fast that standard memory chips can't feed them data quickly enough.",
+        "tiles": [
+          "acts",
+          "fast",
+          "standard",
+          "accept",
+          "absolute",
+          "memory"
+        ],
+        "targets": [
+          1,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p21",
+        "startSec": 314.77,
+        "endSec": 318.21,
+        "cueIds": [
+          74
+        ],
+        "text": "but equipping it with a fuel line the size of a drinking straw.",
+        "tiles": [
+          "line",
+          "fuel",
+          "away",
+          "absurdity",
+          "equipping",
+          "acts"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p22",
+        "startSec": 318.69,
+        "endSec": 324.09,
+        "cueIds": [
+          75
+        ],
+        "text": "Okay, so SK Hynix essentially invented a bigger fuel line for NVIDIA's race car.",
+        "tiles": [
+          "essentially",
+          "acknowledge",
+          "invented",
+          "absolute",
+          "allow",
+          "hynix"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p23",
+        "startSec": 326.31,
+        "endSec": 330.31,
+        "cueIds": [
+          77
+        ],
+        "text": "SK Hynix figured out how to vertically stack memory chips on top of each other,",
+        "tiles": [
+          "hynix",
+          "vertically",
+          "absolutely",
+          "figured",
+          "allow",
+          "alimony"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p24",
+        "startSec": 334.57,
+        "endSec": 337.95,
+        "cueIds": [
+          79
+        ],
+        "text": "And they cornered the market on this specific HBM technology early on.",
+        "tiles": [
+          "specific",
+          "accept",
+          "accounts",
+          "absolute",
+          "cornered",
+          "market"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p25",
+        "startSec": 344.87,
+        "endSec": 348.23,
+        "cueIds": [
+          82
+        ],
+        "text": "SK Group is just completely riding the current AI boom.",
+        "tiles": [
+          "riding",
+          "allow",
+          "completely",
+          "absolutely",
+          "group",
+          "accept"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p26",
+        "startSec": 348.71,
+        "endSec": 352.61,
+        "cueIds": [
+          83
+        ],
+        "text": "I mean, SK Hynix even made a record-setting debut on the U.S. stock market in July.",
+        "tiles": [
+          "apply",
+          "hynix",
+          "stock",
+          "allow",
+          "alone",
+          "debut"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p27",
+        "startSec": 353.41,
+        "endSec": 357.17,
+        "cueIds": [
+          85
+        ],
+        "text": "So we have Che Taewon sitting at the top of this sprawling table.",
+        "tiles": [
+          "taewon",
+          "sprawling",
+          "alimony",
+          "accept",
+          "sitting",
+          "absurdity"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p28",
+        "startSec": 370.37,
+        "endSec": 373.83,
+        "cueIds": [
+          89
+        ],
+        "text": "Right. Inheriting a chable is almost like inheriting a small kingdom.",
+        "tiles": [
+          "acting",
+          "almost",
+          "absolutely",
+          "inheriting",
+          "chable",
+          "accept"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p29",
+        "startSec": 374.37,
+        "endSec": 379.29,
+        "cueIds": [
+          90
+        ],
+        "text": "The monarch's personal family dynamics don't just affect them, they directly control the national economy.",
+        "tiles": [
+          "absolute",
+          "accept",
+          "accounts",
+          "dynamics",
+          "family",
+          "personal"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p30",
+        "startSec": 399.13,
+        "endSec": 403.13,
+        "cueIds": [
+          96
+        ],
+        "text": "It's about holding corporate control through something called cross-shareholding.",
+        "tiles": [
+          "analogy",
+          "corporate",
+          "holding",
+          "absurdity",
+          "alimony",
+          "control"
+        ],
+        "targets": [
+          2,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p31",
+        "startSec": 425.97,
+        "endSec": 430.69,
+        "cueIds": [
+          106
+        ],
+        "text": "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
+        "tiles": [
+          "specific",
+          "holding",
+          "alimony",
+          "allow",
+          "jenga",
+          "absolute"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p32",
+        "startSec": 446.23,
+        "endSec": 449.69,
+        "cueIds": [
+          111
+        ],
+        "text": "Exactly. The moment he sells those shares, his voting power drops.",
+        "tiles": [
+          "accept",
+          "alimony",
+          "allow",
+          "moment",
+          "exactly",
+          "sells"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p33",
+        "startSec": 450.47,
+        "endSec": 453.87,
+        "cueIds": [
+          112
+        ],
+        "text": "Suddenly, the complex web of cross-shareholding is weakened,",
+        "tiles": [
+          "suddenly",
+          "weakened",
+          "absolute",
+          "accounts",
+          "alimony",
+          "complex"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p34",
+        "startSec": 454.31,
+        "endSec": 459.87,
+        "cueIds": [
+          113
+        ],
+        "text": "and the entire conglomerate becomes vulnerable to hostile takeovers by activist investors or rival firms.",
+        "tiles": [
+          "alimony",
+          "accept",
+          "becomes",
+          "conglomerate",
+          "aggressively",
+          "entire"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p35",
+        "startSec": 468.51,
+        "endSec": 473.83,
+        "cueIds": [
+          116
+        ],
+        "text": "a personal divorce settlement suddenly becomes a matter of international supply chain security.",
+        "tiles": [
+          "personal",
+          "settlement",
+          "alimony",
+          "absolute",
+          "divorce",
+          "absolutely"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p36",
+        "startSec": 476.23,
+        "endSec": 480.05,
+        "cueIds": [
+          118
+        ],
+        "text": "I mean, a server farm in California training the next generation of AI",
+        "tiles": [
+          "farm",
+          "accept",
+          "acts",
+          "california",
+          "absolutely",
+          "server"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p37",
+        "startSec": 480.05,
+        "endSec": 483.85,
+        "cueIds": [
+          119
+        ],
+        "text": "might theoretically be impacted by the dilution of voting rights",
+        "tiles": [
+          "accounts",
+          "absolute",
+          "concentration",
+          "theoretically",
+          "dilution",
+          "impacted"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p38",
+        "startSec": 487.85,
+        "endSec": 491.19,
+        "cueIds": [
+          122
+        ],
+        "text": "But if the stakes for global tech dominance are this high,",
+        "tiles": [
+          "accept",
+          "acts",
+          "stakes",
+          "tech",
+          "global",
+          "acting"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p39",
+        "startSec": 491.19,
+        "endSec": 494.63,
+        "cueIds": [
+          123
+        ],
+        "text": "how did the keys to the kingdom end up on trial in the first place?",
+        "tiles": [
+          "acts",
+          "kingdom",
+          "keys",
+          "allow",
+          "alimony",
+          "trial"
+        ],
+        "targets": [
+          2,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p40",
+        "startSec": 512.49,
+        "endSec": 516.75,
+        "cueIds": [
+          130
+        ],
+        "text": "For decades, they were viewed as the ultimate power couple in South Korean high society.",
+        "tiles": [
+          "alimony",
+          "ultimate",
+          "viewed",
+          "accept",
+          "absolute",
+          "decades"
+        ],
+        "targets": [
+          5,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p41",
+        "startSec": 530.01,
+        "endSec": 533.93,
+        "cueIds": [
+          136
+        ],
+        "text": "and it didn't center on child custody or alimony in the traditional sense.",
+        "tiles": [
+          "custody",
+          "center",
+          "child",
+          "analogy",
+          "accept",
+          "allow"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p42",
+        "startSec": 538.43,
+        "endSec": 542.49,
+        "cueIds": [
+          139
+        ],
+        "text": "Right. Specifically, Roe's legal team argued that Che's company shares",
+        "tiles": [
+          "legal",
+          "specifically",
+          "allow",
+          "team",
+          "aggressively",
+          "acts"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p43",
+        "startSec": 552.39,
+        "endSec": 555.97,
+        "cueIds": [
+          144
+        ],
+        "text": "the baseline legal assumption is that inherited wealth is walled off.",
+        "tiles": [
+          "baseline",
+          "absolutely",
+          "assumption",
+          "legal",
+          "allow",
+          "absolute"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p44",
+        "startSec": 556.35,
+        "endSec": 560.49,
+        "cueIds": [
+          146
+        ],
+        "text": "assets passed down from a family rather than earned during the course of the marriage",
+        "tiles": [
+          "passed",
+          "accept",
+          "active",
+          "acting",
+          "family",
+          "assets"
+        ],
+        "targets": [
+          5,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p45",
+        "startSec": 567.89,
+        "endSec": 571.15,
+        "cueIds": [
+          150
+        ],
+        "text": "his primary defense was that these corporate shares were his alone,",
+        "tiles": [
+          "corporate",
+          "absurdity",
+          "alimony",
+          "primary",
+          "defense",
+          "analogy"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p46",
+        "startSec": 576.41,
+        "endSec": 580.69,
+        "cueIds": [
+          153
+        ],
+        "text": "Because inherited corporate shares usually have an ironclad legal wall around them.",
+        "tiles": [
+          "absurdity",
+          "shares",
+          "accept",
+          "accessory",
+          "corporate",
+          "inherited"
+        ],
+        "targets": [
+          5,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p47",
+        "startSec": 581.01,
+        "endSec": 584.97,
+        "cueIds": [
+          155
+        ],
+        "text": "They're deliberately structured by estate lawyers to avoid this exact scenario.",
+        "tiles": [
+          "deliberately",
+          "accept",
+          "structured",
+          "aggressively",
+          "absolutely",
+          "estate"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p48",
+        "startSec": 632.19,
+        "endSec": 636.59,
+        "cueIds": [
+          165
+        ],
+        "text": "Rose's team didn't just argue that she was a supportive spouse at home managing the household.",
+        "tiles": [
+          "allow",
+          "absolutely",
+          "argue",
+          "team",
+          "acts",
+          "supportive"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p49",
+        "startSec": 636.99,
+        "endSec": 641.81,
+        "cueIds": [
+          166
+        ],
+        "text": "They argued something much bigger, bridging directly into an astonishing historical connection.",
+        "tiles": [
+          "accept",
+          "argued",
+          "bridging",
+          "absolute",
+          "acting",
+          "bigger"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p50",
+        "startSec": 645.81,
+        "endSec": 649.43,
+        "cueIds": [
+          169
+        ],
+        "text": "We mentioned earlier that Ro So-young is the daughter of a former head of state.",
+        "tiles": [
+          "alimony",
+          "daughter",
+          "absurdity",
+          "absolute",
+          "mentioned",
+          "earlier"
+        ],
+        "targets": [
+          4,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p51",
+        "startSec": 649.93,
+        "endSec": 655.43,
+        "cueIds": [
+          170
+        ],
+        "text": "Her father is Ro Tae-woo, who served as the president of South Korea from 1988 to 1993.",
+        "tiles": [
+          "father",
+          "served",
+          "absurdity",
+          "acting",
+          "president",
+          "accept"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p52",
+        "startSec": 681.67,
+        "endSec": 686.51,
+        "cueIds": [
+          178
+        ],
+        "text": "And we aren't talking about a small family loan to get a business off the ground.",
+        "tiles": [
+          "allow",
+          "family",
+          "alimony",
+          "small",
+          "accept",
+          "talking"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p53",
+        "startSec": 742.15,
+        "endSec": 746.91,
+        "cueIds": [
+          187
+        ],
+        "text": "It was a bombshell ruling that completely validated her claim to the corporate shares at the time.",
+        "tiles": [
+          "absurdity",
+          "accept",
+          "absolutely",
+          "completely",
+          "ruling",
+          "bombshell"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p54",
+        "startSec": 772.97,
+        "endSec": 777.65,
+        "cueIds": [
+          197
+        ],
+        "text": "The Supreme Court ruled that a slush fund is, by definition, illegally obtained money.",
+        "tiles": [
+          "court",
+          "alimony",
+          "supreme",
+          "allow",
+          "ruled",
+          "alone"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p55",
+        "startSec": 785.25,
+        "endSec": 788.63,
+        "cueIds": [
+          201
+        ],
+        "text": "the family court judge isn't going to help them split the profits of the restaurant.",
+        "tiles": [
+          "accept",
+          "allow",
+          "court",
+          "alone",
+          "family",
+          "judge"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p56",
+        "startSec": 789.89,
+        "endSec": 793.95,
+        "cueIds": [
+          203
+        ],
+        "text": "Doing so would essentially make the court an accessory to laundering stolen money.",
+        "tiles": [
+          "accessory",
+          "essentially",
+          "allow",
+          "acknowledge",
+          "court",
+          "absurdity"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p57",
+        "startSec": 795.51,
+        "endSec": 800.99,
+        "cueIds": [
+          205
+        ],
+        "text": "So the South Korean Supreme Court applied that exact same logic to the president's secret 1991 slush fund.",
+        "tiles": [
+          "korean",
+          "alimony",
+          "allow",
+          "supreme",
+          "accept",
+          "south"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p58",
+        "startSec": 816.99,
+        "endSec": 822.03,
+        "cueIds": [
+          209
+        ],
+        "text": "But by ruling on that, they avoid legitimizing illegal funds within the framework of family law.",
+        "tiles": [
+          "legitimizing",
+          "allow",
+          "avoid",
+          "ruling",
+          "aggressively",
+          "accept"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p59",
+        "startSec": 826.09,
+        "endSec": 829.29,
+        "cueIds": [
+          212
+        ],
+        "text": "The court had to acknowledge the spouse's family contribution to the business",
+        "tiles": [
+          "accept",
+          "family",
+          "court",
+          "allow",
+          "approaching",
+          "acknowledge"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p60",
+        "startSec": 829.29,
+        "endSec": 833.51,
+        "cueIds": [
+          213
+        ],
+        "text": "while simultaneously refusing to give legal weight to the proceeds of a crime.",
+        "tiles": [
+          "absolute",
+          "centralization",
+          "acts",
+          "simultaneously",
+          "refusing",
+          "give"
+        ],
+        "targets": [
+          3,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p61",
+        "startSec": 839.53,
+        "endSec": 843.53,
+        "cueIds": [
+          215
+        ],
+        "text": "the $1.38 trillion won payout suddenly evaporates.",
+        "tiles": [
+          "suddenly",
+          "accept",
+          "trillion",
+          "payout",
+          "accounts",
+          "absolute"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p62",
+        "startSec": 854.21,
+        "endSec": 857.53,
+        "cueIds": [
+          219
+        ],
+        "text": "Which is how we arrive at the final settlement that came down this week.",
+        "tiles": [
+          "final",
+          "accept",
+          "settlement",
+          "absolutely",
+          "allow",
+          "arrive"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p63",
+        "startSec": 865.75,
+        "endSec": 870.05,
+        "cueIds": [
+          222
+        ],
+        "text": "On Thursday, the Supreme Court finally brought this nine-year legal saga to a close.",
+        "tiles": [
+          "supreme",
+          "absolute",
+          "alimony",
+          "thursday",
+          "court",
+          "allow"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": [
+          "legal_saga"
+        ]
+      },
+      {
+        "id": "ep05-p64",
+        "startSec": 870.59,
+        "endSec": 875.13,
+        "cueIds": [
+          223
+        ],
+        "text": "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
+        "tiles": [
+          "july",
+          "accept",
+          "upheld",
+          "lower",
+          "allow",
+          "acts"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p65",
+        "startSec": 893.83,
+        "endSec": 896.91,
+        "cueIds": [
+          227
+        ],
+        "text": "And you know, the aftermath in the corporate world has been incredibly swift.",
+        "tiles": [
+          "world",
+          "corporate",
+          "allow",
+          "aftermath",
+          "absurdity",
+          "accessory"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p66",
+        "startSec": 908.37,
+        "endSec": 911.91,
+        "cueIds": [
+          231
+        ],
+        "text": "Very. But they did forward a statement from Che's personal lawyers.",
+        "tiles": [
+          "statement",
+          "absurdity",
+          "personal",
+          "forward",
+          "absolute",
+          "alimony"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p67",
+        "startSec": 952.41,
+        "endSec": 955.53,
+        "cueIds": [
+          240
+        ],
+        "text": "I have the means to pay it without liquidating my core voting shares.",
+        "tiles": [
+          "acknowledge",
+          "means",
+          "allow",
+          "acts",
+          "core",
+          "liquidating"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p68",
+        "startSec": 955.93,
+        "endSec": 959.75,
+        "cueIds": [
+          241
+        ],
+        "text": "And my focus remains entirely on keeping SK Group strong.",
+        "tiles": [
+          "alimony",
+          "allow",
+          "focus",
+          "entirely",
+          "remains",
+          "absolute"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p69",
+        "startSec": 1006.17,
+        "endSec": 1009.23,
+        "cueIds": [
+          250
+        ],
+        "text": "It acts as the ultimate stress test for the entire Chable system.",
+        "tiles": [
+          "absolute",
+          "ultimate",
+          "stress",
+          "accept",
+          "acts",
+          "away"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p70",
+        "startSec": 1009.99,
+        "endSec": 1013.29,
+        "cueIds": [
+          252
+        ],
+        "text": "These conglomerates were built on the idea of centralized family control",
+        "tiles": [
+          "acts",
+          "concentration",
+          "built",
+          "allow",
+          "conglomerates",
+          "idea"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p71",
+        "startSec": 1030.71,
+        "endSec": 1034.53,
+        "cueIds": [
+          258
+        ],
+        "text": "Some financial analysts argue that courts must strictly apply family law,",
+        "tiles": [
+          "absurdity",
+          "financial",
+          "analysts",
+          "allow",
+          "argue",
+          "absolute"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p72",
+        "startSec": 1037.13,
+        "endSec": 1041.53,
+        "cueIds": [
+          260
+        ],
+        "text": "While others argue that when a company is so critical to national security and global tech,",
+        "tiles": [
+          "accept",
+          "alimony",
+          "allow",
+          "argue",
+          "others",
+          "company"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p73",
+        "startSec": 1041.93,
+        "endSec": 1044.93,
+        "cueIds": [
+          261
+        ],
+        "text": "the mechanisms for wealth division need to be modernized",
+        "tiles": [
+          "division",
+          "accept",
+          "absolute",
+          "wealth",
+          "absolutely",
+          "mechanisms"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p74",
+        "startSec": 1044.93,
+        "endSec": 1049.75,
+        "cueIds": [
+          262
+        ],
+        "text": "so that a single divorce payout doesn't trigger a corporate governance crisis.",
+        "tiles": [
+          "single",
+          "payout",
+          "accept",
+          "acting",
+          "divorce",
+          "alimony"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p75",
+        "startSec": 1051.89,
+        "endSec": 1055.91,
+        "cueIds": [
+          264
+        ],
+        "text": "especially as the founders of these massive tech empires continue to age",
+        "tiles": [
+          "founders",
+          "massive",
+          "especially",
+          "absolutely",
+          "absolute",
+          "alimony"
+        ],
+        "targets": [
+          2,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p76",
+        "startSec": 1065.57,
+        "endSec": 1068.61,
+        "cueIds": [
+          269
+        ],
+        "text": "It highlights the sheer absurdity and the stark reality",
+        "tiles": [
+          "accessory",
+          "absurdity",
+          "highlights",
+          "absolutely",
+          "allow",
+          "sheer"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p77",
+        "startSec": 1068.61,
+        "endSec": 1074.11,
+        "cueIds": [
+          270
+        ],
+        "text": "that a deeply personal failing, an infidelity inside one single family",
+        "tiles": [
+          "alimony",
+          "accept",
+          "absolute",
+          "personal",
+          "failing",
+          "deeply"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p78",
+        "startSec": 1074.11,
+        "endSec": 1078.35,
+        "cueIds": [
+          271
+        ],
+        "text": "could hypothetically ripple out to affect the supply of AI chips globally.",
+        "tiles": [
+          "centralization",
+          "ripple",
+          "accept",
+          "acting",
+          "affect",
+          "hypothetically"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p79",
+        "startSec": 1087.17,
+        "endSec": 1090.65,
+        "cueIds": [
+          275
+        ],
+        "text": "And that is exactly why you, the listener, should care about this.",
+        "tiles": [
+          "acts",
+          "care",
+          "listener",
+          "exactly",
+          "alimony",
+          "absolute"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep05-p80",
+        "startSec": 1104.21,
+        "endSec": 1109.59,
+        "cueIds": [
+          280
+        ],
+        "text": "This deep dive proves that behind all that sterile technology, there are deeply human dramas driving the wheel.",
+        "tiles": [
+          "accept",
+          "dive",
+          "acts",
+          "away",
+          "deep",
+          "proves"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep05-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 10,
+        "answerCueId": 11,
+        "promptStartSec": 53.87,
+        "promptEndSec": 56.01,
+        "promptText": "It's well, it's designed to be larger than life.",
+        "answerStartSec": 56.01,
+        "answerEndSec": 59.75,
+        "answerText": "You know, you watch it to escape reality, not to actually reflect it.",
+        "choices": [
+          "You know, you watch it to escape reality, not to actually reflect it.",
+          "Because they had to look at the fundamental nature of that slush fund.",
+          "Doing so would essentially make the court an accessory to laundering stolen money."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 20,
+        "answerCueId": 21,
+        "promptStartSec": 113.59,
+        "promptEndSec": 117.09,
+        "promptText": "Yeah, and raising huge questions about the stability of the tech industry itself.",
+        "answerStartSec": 117.29,
+        "answerEndSec": 119.69,
+        "answerText": "And we are talking about a massive household here.",
+        "choices": [
+          "And we are talking about a massive household here.",
+          "And that represents exactly one-third of their marital assets.",
+          "And that argument was an incredibly steep uphill battle."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 32,
+        "answerCueId": 33,
+        "promptStartSec": 152.81,
+        "promptEndSec": 155.45,
+        "promptText": "Or about 554 million British pounds.",
+        "answerStartSec": 155.65,
+        "answerEndSec": 159.13,
+        "answerText": "And that represents exactly one-third of their marital assets.",
+        "choices": [
+          "And that represents exactly one-third of their marital assets.",
+          "And we are talking about a massive household here.",
+          "And that argument was an incredibly steep uphill battle."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "marital_assets"
+        ]
+      },
+      {
+        "id": "ep05-b04",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 36,
+        "answerCueId": 37,
+        "promptStartSec": 167.65,
+        "promptEndSec": 171.23,
+        "promptText": "You are fundamentally restructuring a massive concentration of capital.",
+        "answerStartSec": 171.85,
+        "answerEndSec": 175.17,
+        "answerText": "And in this case, that capital is the absolute bedrock of a corporate empire.",
+        "choices": [
+          "And in this case, that capital is the absolute bedrock of a corporate empire.",
+          "And their specific dominance comes down to a technology called high bandwidth memory or HBM.",
+          "And you know, the aftermath in the corporate world has been incredibly swift."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 39,
+        "answerCueId": 40,
+        "promptStartSec": 177.07,
+        "promptEndSec": 182.59,
+        "promptText": "Because before we can even begin to understand how a $706 million payout is calculated.",
+        "answerStartSec": 182.93,
+        "answerEndSec": 186.01,
+        "answerText": "Or how a 35-year marriage unravels to this point.",
+        "choices": [
+          "Or how a 35-year marriage unravels to this point.",
+          "It's well, it's designed to be larger than life.",
+          "I mean, it is just built for maximum drama."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b06",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 44,
+        "answerCueId": 45,
+        "promptStartSec": 194.01,
+        "promptEndSec": 197.77,
+        "promptText": "What blows my mind is that this AI memory titan wasn't bred in Silicon Valley.",
+        "answerStartSec": 197.99,
+        "answerEndSec": 201.91,
+        "answerText": "I mean, if you look at SK Group's origins back in 1953, they were making textiles.",
+        "choices": [
+          "I mean, if you look at SK Group's origins back in 1953, they were making textiles.",
+          "For those of us doing the currency conversion, that is roughly 706 million U.S. dollars.",
+          "Rose's team didn't just argue that she was a supportive spouse at home managing the household."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 59,
+        "answerCueId": 60,
+        "promptStartSec": 258.07,
+        "promptEndSec": 262.07,
+        "promptText": "And eventually, they acquired a semiconductor company that would become SK Hynix.",
+        "answerStartSec": 262.53,
+        "answerEndSec": 264.91,
+        "answerText": "That structural setup makes a lot of sense.",
+        "choices": [
+          "That structural setup makes a lot of sense.",
+          "How did this family orchestrate that massive pivot?",
+          "The legal dispute officially dates back to 2017."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 65,
+        "answerCueId": 66,
+        "promptStartSec": 278.75,
+        "promptEndSec": 281.59,
+        "promptText": "SK Hynix is a semiconductor giant.",
+        "answerStartSec": 282.25,
+        "answerEndSec": 287.93,
+        "answerText": "And their specific dominance comes down to a technology called high bandwidth memory or HBM.",
+        "choices": [
+          "And their specific dominance comes down to a technology called high bandwidth memory or HBM.",
+          "And in this case, that capital is the absolute bedrock of a corporate empire.",
+          "And we aren't talking about a small family loan to get a business off the ground."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 105,
+        "answerCueId": 106,
+        "promptStartSec": 422.97,
+        "promptEndSec": 425.89,
+        "promptText": "Wait, so inheriting a table isn't just getting a massive check.",
+        "answerStartSec": 425.97,
+        "answerEndSec": 430.69,
+        "answerText": "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
+        "choices": [
+          "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
+          "For decades, they were viewed as the ultimate power couple in South Korean high society.",
+          "We mentioned earlier that Ro So-young is the daughter of a former head of state."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 129,
+        "answerCueId": 130,
+        "promptStartSec": 508.81,
+        "promptEndSec": 511.49,
+        "promptText": "And over the course of their marriage, they had three children together.",
+        "answerStartSec": 512.49,
+        "answerEndSec": 516.75,
+        "answerText": "For decades, they were viewed as the ultimate power couple in South Korean high society.",
+        "choices": [
+          "For decades, they were viewed as the ultimate power couple in South Korean high society.",
+          "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
+          "We mentioned earlier that Ro So-young is the daughter of a former head of state."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b11",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 165,
+        "answerCueId": 166,
+        "promptStartSec": 632.19,
+        "promptEndSec": 636.59,
+        "promptText": "Rose's team didn't just argue that she was a supportive spouse at home managing the household.",
+        "answerStartSec": 636.99,
+        "answerEndSec": 641.81,
+        "answerText": "They argued something much bigger, bridging directly into an astonishing historical connection.",
+        "choices": [
+          "They argued something much bigger, bridging directly into an astonishing historical connection.",
+          "Because inherited corporate shares usually have an ironclad legal wall around them.",
+          "I mean, it's a very forward-looking, let's get back to business message."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b12",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 166,
+        "answerCueId": 167,
+        "promptStartSec": 636.99,
+        "promptEndSec": 641.81,
+        "promptText": "They argued something much bigger, bridging directly into an astonishing historical connection.",
+        "answerStartSec": 642.29,
+        "answerEndSec": 644.67,
+        "answerText": "And this is where the plot goes full political thriller.",
+        "choices": [
+          "And this is where the plot goes full political thriller.",
+          "And my focus remains entirely on keeping SK Group strong.",
+          "And that argument was an incredibly steep uphill battle."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b13",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 222,
+        "answerCueId": 223,
+        "promptStartSec": 865.75,
+        "promptEndSec": 870.05,
+        "promptText": "On Thursday, the Supreme Court finally brought this nine-year legal saga to a close.",
+        "answerStartSec": 870.59,
+        "answerEndSec": 875.13,
+        "answerText": "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
+        "choices": [
+          "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
+          "I have the means to pay it without liquidating my core voting shares.",
+          "Doing so would essentially make the court an accessory to laundering stolen money."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "legal_saga"
+        ]
+      },
+      {
+        "id": "ep05-b14",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 234,
+        "answerCueId": 235,
+        "promptStartSec": 933.17,
+        "promptEndSec": 936.15,
+        "promptText": "I mean, it's a very forward-looking, let's get back to business message.",
+        "answerStartSec": 936.47,
+        "answerEndSec": 939.31,
+        "answerText": "That statement is heavily engineered to calm the markets.",
+        "choices": [
+          "That statement is heavily engineered to calm the markets.",
+          "It's about holding corporate control through something called cross-shareholding.",
+          "Or how a 35-year marriage unravels to this point."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b15",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 239,
+        "answerCueId": 240,
+        "promptStartSec": 948.81,
+        "promptEndSec": 951.77,
+        "promptText": "The statement is essentially telling shareholders, I accept the ruling.",
+        "answerStartSec": 952.41,
+        "answerEndSec": 955.53,
+        "answerText": "I have the means to pay it without liquidating my core voting shares.",
+        "choices": [
+          "I have the means to pay it without liquidating my core voting shares.",
+          "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
+          "Doing so would essentially make the court an accessory to laundering stolen money."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep05-b16",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 240,
+        "answerCueId": 241,
+        "promptStartSec": 952.41,
+        "promptEndSec": 955.53,
+        "promptText": "I have the means to pay it without liquidating my core voting shares.",
+        "answerStartSec": 955.93,
+        "answerEndSec": 959.75,
+        "answerText": "And my focus remains entirely on keeping SK Group strong.",
+        "choices": [
+          "And my focus remains entirely on keeping SK Group strong.",
+          "And this is where the plot goes full political thriller.",
+          "And that argument was an incredibly steep uphill battle."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
   }
 }

@@ -1062,5 +1062,2896 @@
       "p_c121_c230_privacy"
     ],
     "starter": "p_c55_c201_fundamentally"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "b31810a1",
+    "press": [
+      {
+        "id": "ep02-p01",
+        "startSec": 69.77,
+        "endSec": 73.35,
+        "cueIds": [
+          11
+        ],
+        "text": "You're just sitting there, existing in public, trying to enjoy your coffee.",
+        "tiles": [
+          "access",
+          "absolute",
+          "existing",
+          "ability",
+          "public",
+          "sitting"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p02",
+        "startSec": 102.17,
+        "endSec": 105.87,
+        "cueIds": [
+          18
+        ],
+        "text": "And it all centers around this, frankly, unprecedented legal collision.",
+        "tiles": [
+          "ability",
+          "accessibility",
+          "frankly",
+          "centers",
+          "unprecedented",
+          "adopter"
+        ],
+        "targets": [
+          3,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p03",
+        "startSec": 116.37,
+        "endSec": 120.01,
+        "cueIds": [
+          20
+        ],
+        "text": "We are watching a paradigm shift happen in real time right now.",
+        "tiles": [
+          "paradigm",
+          "actively",
+          "absolute",
+          "watching",
+          "adapt",
+          "shift"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p04",
+        "startSec": 120.01,
+        "endSec": 125.21,
+        "cueIds": [
+          21
+        ],
+        "text": "Because, I mean, for the last couple of years, smart glasses were mostly a theoretical concern, right?",
+        "tiles": [
+          "couple",
+          "access",
+          "adapt",
+          "years",
+          "allow",
+          "smart"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p05",
+        "startSec": 128.63,
+        "endSec": 133.73,
+        "cueIds": [
+          24
+        ],
+        "text": "But the impact we are seeing this week is turning the entire consumer tech industry completely upside down.",
+        "tiles": [
+          "week",
+          "action",
+          "access",
+          "impact",
+          "away",
+          "seeing"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p06",
+        "startSec": 134.21,
+        "endSec": 138.79,
+        "cueIds": [
+          25
+        ],
+        "text": "The theoretical debate is officially over and the hard legal reality has arrived.",
+        "tiles": [
+          "officially",
+          "absolutely",
+          "debate",
+          "access",
+          "theoretical",
+          "accelerates"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p07",
+        "startSec": 158.97,
+        "endSec": 163.17,
+        "cueIds": [
+          34
+        ],
+        "text": "But this new generation of smart glasses, it's stealthy.",
+        "tiles": [
+          "absolutely",
+          "adapt",
+          "ability",
+          "generation",
+          "smart",
+          "glasses"
+        ],
+        "targets": [
+          3,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p08",
+        "startSec": 163.51,
+        "endSec": 167.55,
+        "cueIds": [
+          35
+        ],
+        "text": "It is hidden in plain sight, completely disguised as everyday fashion.",
+        "tiles": [
+          "sight",
+          "access",
+          "allow",
+          "hidden",
+          "adapt",
+          "plain"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p09",
+        "startSec": 168.05,
+        "endSec": 171.57,
+        "cueIds": [
+          36
+        ],
+        "text": "You don't know who has a camera and who just has a glare problem.",
+        "tiles": [
+          "adapt",
+          "glare",
+          "access",
+          "camera",
+          "ability",
+          "problem"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p10",
+        "startSec": 179.85,
+        "endSec": 184.45,
+        "cueIds": [
+          39
+        ],
+        "text": "And that lack of a visual warning is exactly what provoked the legal system to finally step in.",
+        "tiles": [
+          "away",
+          "visual",
+          "warning",
+          "access",
+          "lack",
+          "adopter"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p11",
+        "startSec": 188.21,
+        "endSec": 193.21,
+        "cueIds": [
+          41
+        ],
+        "text": "We have a groundbreaking legal decision out of Europe that fundamentally changes the rules of engagement here.",
+        "tiles": [
+          "constitutional",
+          "decision",
+          "groundbreaking",
+          "absolute",
+          "adapt",
+          "legal"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p12",
+        "startSec": 193.65,
+        "endSec": 197.85,
+        "cueIds": [
+          42
+        ],
+        "text": "So let's get right into that actual physical courtroom where this legal action is taking place.",
+        "tiles": [
+          "access",
+          "courtroom",
+          "actual",
+          "physical",
+          "accessory",
+          "absolute"
+        ],
+        "targets": [
+          2,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p13",
+        "startSec": 215.07,
+        "endSec": 219.43,
+        "cueIds": [
+          47
+        ],
+        "text": "And the specific language the court used in that injunction is crucial to understand here.",
+        "tiles": [
+          "court",
+          "adapt",
+          "actively",
+          "absolute",
+          "specific",
+          "language"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p14",
+        "startSec": 219.63,
+        "endSec": 224.55,
+        "cueIds": [
+          48
+        ],
+        "text": "The court ruled that Meta was actively offering these smart glasses without, and this is a quote,",
+        "tiles": [
+          "court",
+          "ruled",
+          "adapt",
+          "meta",
+          "away",
+          "allow"
+        ],
+        "targets": [
+          0,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p15",
+        "startSec": 224.55,
+        "endSec": 228.73,
+        "cueIds": [
+          49
+        ],
+        "text": "sufficiently effective safeguards to protect the privacy of others.",
+        "tiles": [
+          "sufficiently",
+          "accessory",
+          "safeguards",
+          "absolutely",
+          "aggressively",
+          "effective"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p16",
+        "startSec": 231.93,
+        "endSec": 235.01,
+        "cueIds": [
+          52
+        ],
+        "text": "Notice they didn't say putting a camera on your face is inherently illegal.",
+        "tiles": [
+          "ability",
+          "camera",
+          "putting",
+          "action",
+          "notice",
+          "access"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p17",
+        "startSec": 235.73,
+        "endSec": 239.37,
+        "cueIds": [
+          54
+        ],
+        "text": "They said the current implementation, the way Meta built this specific product,",
+        "tiles": [
+          "ability",
+          "current",
+          "bans",
+          "meta",
+          "implementation",
+          "constitutional"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p18",
+        "startSec": 239.69,
+        "endSec": 243.45,
+        "cueIds": [
+          55
+        ],
+        "text": "fundamentally fails to protect the general public from covert surveillance.",
+        "tiles": [
+          "protect",
+          "fundamentally",
+          "adapt",
+          "accessibility",
+          "fails",
+          "ability"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p19",
+        "startSec": 243.79,
+        "endSec": 247.55,
+        "cueIds": [
+          56
+        ],
+        "text": "And this wasn't just some random, you know, top-down government crackdown out of nowhere.",
+        "tiles": [
+          "absolutely",
+          "government",
+          "crackdown",
+          "random",
+          "accessory",
+          "access"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p20",
+        "startSec": 248.01,
+        "endSec": 253.57,
+        "cueIds": [
+          57
+        ],
+        "text": "This lawsuit was dragged into the court by some extremely heavy-hitting consumer rights groups in the Netherlands.",
+        "tiles": [
+          "dragged",
+          "court",
+          "adapt",
+          "adopter",
+          "ability",
+          "lawsuit"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p21",
+        "startSec": 254.27,
+        "endSec": 257.81,
+        "cueIds": [
+          58
+        ],
+        "text": "We're talking about consummation bond, off limits, and the firewall.",
+        "tiles": [
+          "ability",
+          "consummation",
+          "talking",
+          "aggressively",
+          "bans",
+          "bond"
+        ],
+        "targets": [
+          2,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p22",
+        "startSec": 259.93,
+        "endSec": 262.93,
+        "cueIds": [
+          61
+        ],
+        "text": "They basically mobilized, looked at the hardware, and told the courts,",
+        "tiles": [
+          "absolute",
+          "access",
+          "looked",
+          "accessory",
+          "mobilized",
+          "hardware"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p23",
+        "startSec": 266.45,
+        "endSec": 269.45,
+        "cueIds": [
+          63
+        ],
+        "text": "Well, those groups recognize the massive asymmetry of power there.",
+        "tiles": [
+          "accessory",
+          "groups",
+          "ability",
+          "massive",
+          "access",
+          "recognize"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p24",
+        "startSec": 269.45,
+        "endSec": 274.07,
+        "cueIds": [
+          64
+        ],
+        "text": "When a trillion-dollar company deploys stealth recording devices into a population,",
+        "tiles": [
+          "advised",
+          "stealth",
+          "adopter",
+          "deploys",
+          "ability",
+          "company"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p25",
+        "startSec": 304.89,
+        "endSec": 308.69,
+        "cueIds": [
+          75
+        ],
+        "text": "Meta faces fines of 100,000 euros per day for noncompliance.",
+        "tiles": [
+          "allow",
+          "fines",
+          "meta",
+          "away",
+          "adapt",
+          "faces"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p26",
+        "startSec": 338.89,
+        "endSec": 342.69,
+        "cueIds": [
+          81
+        ],
+        "text": "But starving their AI of data, that breaks their product.",
+        "tiles": [
+          "access",
+          "away",
+          "starving",
+          "breaks",
+          "data",
+          "absolute"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p27",
+        "startSec": 343.17,
+        "endSec": 348.91,
+        "cueIds": [
+          82
+        ],
+        "text": "AI models, specifically the multimodal ones that are powering these smart glasses, they're incredibly hungry.",
+        "tiles": [
+          "aggressively",
+          "absolutely",
+          "multimodal",
+          "access",
+          "models",
+          "specifically"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p28",
+        "startSec": 357.71,
+        "endSec": 361.21,
+        "cueIds": [
+          86
+        ],
+        "text": "They need to understand how human beings interact in complex environments,",
+        "tiles": [
+          "absolutely",
+          "understand",
+          "human",
+          "away",
+          "need",
+          "adapt"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p29",
+        "startSec": 375.91,
+        "endSec": 379.29,
+        "cueIds": [
+          89
+        ],
+        "text": "They're essentially starving the machine of its most valuable resource.",
+        "tiles": [
+          "starving",
+          "accelerates",
+          "essentially",
+          "absolute",
+          "machine",
+          "ability"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p30",
+        "startSec": 379.89,
+        "endSec": 383.03,
+        "cueIds": [
+          90
+        ],
+        "text": "A localized data ban doesn't just hurt their bottom line in the Netherlands.",
+        "tiles": [
+          "data",
+          "bell",
+          "localized",
+          "accessory",
+          "hurt",
+          "away"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p31",
+        "startSec": 383.03,
+        "endSec": 387.91,
+        "cueIds": [
+          91
+        ],
+        "text": "It actually degrades the overall quality and capability of their global AI model.",
+        "tiles": [
+          "quality",
+          "ability",
+          "overall",
+          "absolute",
+          "adopter",
+          "degrades"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p32",
+        "startSec": 388.17,
+        "endSec": 393.21,
+        "cueIds": [
+          92
+        ],
+        "text": "It proves that a single national court can basically hamstring a global tech development pipeline.",
+        "tiles": [
+          "action",
+          "access",
+          "absolute",
+          "proves",
+          "single",
+          "national"
+        ],
+        "targets": [
+          3,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p33",
+        "startSec": 394.43,
+        "endSec": 399.45,
+        "cueIds": [
+          94
+        ],
+        "text": "But there is a really weird quirk to this ruling that I found fascinating.",
+        "tiles": [
+          "access",
+          "adapt",
+          "weird",
+          "quirk",
+          "allow",
+          "ruling"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p34",
+        "startSec": 404.57,
+        "endSec": 410.15,
+        "cueIds": [
+          97
+        ],
+        "text": "But using the actual physical pairs that people have already purchased, that hasn't been made illegal yet.",
+        "tiles": [
+          "access",
+          "absolute",
+          "physical",
+          "adapt",
+          "using",
+          "actual"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p35",
+        "startSec": 419.87,
+        "endSec": 424.63,
+        "cueIds": [
+          101
+        ],
+        "text": "And that highlights the absolute nightmare of retroactive hardware regulation.",
+        "tiles": [
+          "absolute",
+          "highlights",
+          "nightmare",
+          "absolutely",
+          "actively",
+          "accessory"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p36",
+        "startSec": 448.05,
+        "endSec": 452.51,
+        "cueIds": [
+          107
+        ],
+        "text": "OK, so that perfectly brings up the technology that is actually running inside the glasses.",
+        "tiles": [
+          "perfectly",
+          "access",
+          "technology",
+          "accessory",
+          "brings",
+          "absolutely"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p37",
+        "startSec": 453.51,
+        "endSec": 456.69,
+        "cueIds": [
+          108
+        ],
+        "text": "Because Meta is currently appealing this interim decision, naturally.",
+        "tiles": [
+          "accessory",
+          "ambulance",
+          "appealing",
+          "meta",
+          "currently",
+          "away"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p38",
+        "startSec": 457.55,
+        "endSec": 460.55,
+        "cueIds": [
+          110
+        ],
+        "text": "And their main defense is that they have incredible privacy features.",
+        "tiles": [
+          "adopter",
+          "main",
+          "incredible",
+          "defense",
+          "absolutely",
+          "away"
+        ],
+        "targets": [
+          1,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p39",
+        "startSec": 461.05,
+        "endSec": 464.55,
+        "cueIds": [
+          111
+        ],
+        "text": "They claim their safeguards go way beyond what any standard smartphone offers.",
+        "tiles": [
+          "absolutely",
+          "safeguards",
+          "adapt",
+          "claim",
+          "standard",
+          "absolute"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p40",
+        "startSec": 464.97,
+        "endSec": 469.11,
+        "cueIds": [
+          112
+        ],
+        "text": "And they insist they're fully compliant with GDPR, the EU's data privacy law.",
+        "tiles": [
+          "fully",
+          "access",
+          "insist",
+          "compliant",
+          "accessory",
+          "adapt"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p41",
+        "startSec": 471.25,
+        "endSec": 474.53,
+        "cueIds": [
+          114
+        ],
+        "text": "But I was looking at the Dutch Privacy Watchdog's report from back in November,",
+        "tiles": [
+          "dutch",
+          "adapt",
+          "privacy",
+          "looking",
+          "adopter",
+          "ability"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p42",
+        "startSec": 479.69,
+        "endSec": 484.45,
+        "cueIds": [
+          117
+        ],
+        "text": "They explicitly told the public flat out, do not buy smart glasses.",
+        "tiles": [
+          "access",
+          "explicitly",
+          "absolutely",
+          "away",
+          "public",
+          "told"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p43",
+        "startSec": 499.65,
+        "endSec": 502.71,
+        "cueIds": [
+          121
+        ],
+        "text": "And what they discovered wasn't just a failure of privacy.",
+        "tiles": [
+          "privacy",
+          "ability",
+          "adopter",
+          "absolutely",
+          "discovered",
+          "failure"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p44",
+        "startSec": 502.71,
+        "endSec": 506.45,
+        "cueIds": [
+          122
+        ],
+        "text": "It was a catastrophic failure of the underlying artificial intelligence.",
+        "tiles": [
+          "aggressively",
+          "ability",
+          "underlying",
+          "absolutely",
+          "catastrophic",
+          "failure"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p45",
+        "startSec": 531.45,
+        "endSec": 535.41,
+        "cueIds": [
+          128
+        ],
+        "text": "And it exposes a massive vulnerability in how these companies are deploying AI.",
+        "tiles": [
+          "exposes",
+          "adopter",
+          "massive",
+          "vulnerability",
+          "accessibility",
+          "ability"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p46",
+        "startSec": 543.71,
+        "endSec": 546.75,
+        "cueIds": [
+          131
+        ],
+        "text": "So you have two different systems trying to talk to each other.",
+        "tiles": [
+          "access",
+          "ability",
+          "accessory",
+          "trying",
+          "systems",
+          "different"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p47",
+        "startSec": 547.05,
+        "endSec": 551.43,
+        "cueIds": [
+          132
+        ],
+        "text": "You have a computer vision model, which is just looking at a chaotic array of pixels,",
+        "tiles": [
+          "access",
+          "absolute",
+          "vision",
+          "adapt",
+          "model",
+          "computer"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p48",
+        "startSec": 557.71,
+        "endSec": 560.79,
+        "cueIds": [
+          134
+        ],
+        "text": "And then it feeds that messy visual data into the language model.",
+        "tiles": [
+          "feeds",
+          "adapt",
+          "access",
+          "visual",
+          "messy",
+          "allow"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p49",
+        "startSec": 561.95,
+        "endSec": 566.35,
+        "cueIds": [
+          136
+        ],
+        "text": "It hands that very uncertain visual data over to a large language model.",
+        "tiles": [
+          "accessory",
+          "access",
+          "adapt",
+          "uncertain",
+          "visual",
+          "hands"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p50",
+        "startSec": 606.67,
+        "endSec": 610.77,
+        "cueIds": [
+          145
+        ],
+        "text": "And that's what makes the fake ambulance call so terrifying to me.",
+        "tiles": [
+          "fake",
+          "ambulance",
+          "call",
+          "bans",
+          "accessory",
+          "away"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p51",
+        "startSec": 613.99,
+        "endSec": 618.67,
+        "cueIds": [
+          147
+        ],
+        "text": "The language model predicts that calling an ambulance is the statistically correct response.",
+        "tiles": [
+          "predicts",
+          "absolute",
+          "language",
+          "adapt",
+          "actively",
+          "model"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p52",
+        "startSec": 618.87,
+        "endSec": 622.19,
+        "cueIds": [
+          148
+        ],
+        "text": "So it outputs the audio string, I have called an ambulance.",
+        "tiles": [
+          "outputs",
+          "string",
+          "audio",
+          "adapt",
+          "ability",
+          "access"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p53",
+        "startSec": 624.15,
+        "endSec": 628.99,
+        "cueIds": [
+          151
+        ],
+        "text": "It doesn't actually have the API access or the backend capability to dial emergency services.",
+        "tiles": [
+          "action",
+          "ability",
+          "absolutely",
+          "backend",
+          "capability",
+          "access"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p54",
+        "startSec": 631.13,
+        "endSec": 634.37,
+        "cueIds": [
+          153
+        ],
+        "text": "Which is why deployment readiness is the core issue here.",
+        "tiles": [
+          "core",
+          "deployment",
+          "accessory",
+          "away",
+          "readiness",
+          "absolutely"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p55",
+        "startSec": 634.89,
+        "endSec": 638.05,
+        "cueIds": [
+          154
+        ],
+        "text": "Misreading a medicine bottle or faking an emergency call,",
+        "tiles": [
+          "absolute",
+          "access",
+          "absolutely",
+          "bottle",
+          "medicine",
+          "misreading"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p56",
+        "startSec": 641.55,
+        "endSec": 645.49,
+        "cueIds": [
+          156
+        ],
+        "text": "But when you take that exact same deeply flawed beta-level intelligence,",
+        "tiles": [
+          "take",
+          "same",
+          "away",
+          "exact",
+          "bans",
+          "adapt"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p57",
+        "startSec": 653.51,
+        "endSec": 656.79,
+        "cueIds": [
+          161
+        ],
+        "text": "When it's actively scanning crowds, trying to identify objects,",
+        "tiles": [
+          "actively",
+          "access",
+          "scanning",
+          "absolute",
+          "crowds",
+          "alarming"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p58",
+        "startSec": 671.67,
+        "endSec": 675.75,
+        "cueIds": [
+          166
+        ],
+        "text": "We are seeing really intense polarization on the ground right now.",
+        "tiles": [
+          "polarization",
+          "ability",
+          "intense",
+          "access",
+          "seeing",
+          "aggressively"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p59",
+        "startSec": 675.91,
+        "endSec": 680.41,
+        "cueIds": [
+          167
+        ],
+        "text": "On one side, you know, Meta has poured an absolute fortune into marketing these glasses.",
+        "tiles": [
+          "bans",
+          "away",
+          "access",
+          "side",
+          "meta",
+          "poured"
+        ],
+        "targets": [
+          3,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p60",
+        "startSec": 681.25,
+        "endSec": 686.85,
+        "cueIds": [
+          169
+        ],
+        "text": "They've enlisted major A-list celebrities, Chris and Kendall Jenner, Chris Pratt, Chris Hemsworth.",
+        "tiles": [
+          "major",
+          "absolute",
+          "adapt",
+          "celebrities",
+          "enlisted",
+          "accelerates"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p61",
+        "startSec": 701.63,
+        "endSec": 705.47,
+        "cueIds": [
+          173
+        ],
+        "text": "But the public is definitely questioning it because the backlash is severe.",
+        "tiles": [
+          "public",
+          "questioning",
+          "definitely",
+          "accelerates",
+          "access",
+          "absolutely"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p62",
+        "startSec": 708.41,
+        "endSec": 712.95,
+        "cueIds": [
+          175
+        ],
+        "text": "They are literally being labeled pervert glasses online and in the press.",
+        "tiles": [
+          "advised",
+          "glasses",
+          "labeled",
+          "adopter",
+          "pervert",
+          "ability"
+        ],
+        "targets": [
+          2,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p63",
+        "startSec": 728.67,
+        "endSec": 731.85,
+        "cueIds": [
+          180
+        ],
+        "text": "We're seeing people being recorded in public and then trolled online.",
+        "tiles": [
+          "absolute",
+          "recorded",
+          "access",
+          "action",
+          "public",
+          "seeing"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p64",
+        "startSec": 732.61,
+        "endSec": 737.75,
+        "cueIds": [
+          181
+        ],
+        "text": "And maybe worst of all, people are recording in prohibited, deeply private spaces like healthcare settings.",
+        "tiles": [
+          "prohibited",
+          "adapt",
+          "recording",
+          "worst",
+          "absolutely",
+          "accessory"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p65",
+        "startSec": 738.17,
+        "endSec": 742.53,
+        "cueIds": [
+          182
+        ],
+        "text": "The healthcare setting example perfectly illustrates the violation of the social contract here.",
+        "tiles": [
+          "setting",
+          "example",
+          "adopter",
+          "absolutely",
+          "healthcare",
+          "ability"
+        ],
+        "targets": [
+          4,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p66",
+        "startSec": 742.53,
+        "endSec": 748.23,
+        "cueIds": [
+          183
+        ],
+        "text": "There are spaces where society just has a deeply ingrained expectation of privacy and vulnerability.",
+        "tiles": [
+          "access",
+          "action",
+          "deeply",
+          "society",
+          "ability",
+          "spaces"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p67",
+        "startSec": 759.01,
+        "endSec": 764.15,
+        "cueIds": [
+          186
+        ],
+        "text": "When a camera is hidden inside an everyday item of clothing, it strips individuals of their agency.",
+        "tiles": [
+          "hidden",
+          "action",
+          "active",
+          "access",
+          "inside",
+          "camera"
+        ],
+        "targets": [
+          5,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p68",
+        "startSec": 797.73,
+        "endSec": 802.25,
+        "cueIds": [
+          192
+        ],
+        "text": "The camera and the AI work together to actively describe their environment in real time.",
+        "tiles": [
+          "away",
+          "work",
+          "camera",
+          "together",
+          "access",
+          "absolute"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p69",
+        "startSec": 823.07,
+        "endSec": 826.75,
+        "cueIds": [
+          197
+        ],
+        "text": "Where exactly do you draw the privacy line in a public space",
+        "tiles": [
+          "adopter",
+          "ability",
+          "bans",
+          "privacy",
+          "draw",
+          "exactly"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p70",
+        "startSec": 826.75,
+        "endSec": 832.07,
+        "cueIds": [
+          198
+        ],
+        "text": "when one person's absolute privacy nightmare is another person's essential accessibility tool?",
+        "tiles": [
+          "privacy",
+          "accessory",
+          "nightmare",
+          "actively",
+          "absolute",
+          "ability"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p71",
+        "startSec": 834.95,
+        "endSec": 838.85,
+        "cueIds": [
+          201
+        ],
+        "text": "These devices fundamentally blur the line between a necessary medical aid",
+        "tiles": [
+          "blur",
+          "ability",
+          "accessibility",
+          "bans",
+          "fundamentally",
+          "devices"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": [
+          "blur_the_line"
+        ]
+      },
+      {
+        "id": "ep02-p72",
+        "startSec": 844.03,
+        "endSec": 848.61,
+        "cueIds": [
+          204
+        ],
+        "text": "It is a regulatory tightrope, and there really are no easy answers.",
+        "tiles": [
+          "accessory",
+          "easy",
+          "tightrope",
+          "regulatory",
+          "away",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p73",
+        "startSec": 849.17,
+        "endSec": 853.45,
+        "cueIds": [
+          205
+        ],
+        "text": "You cannot simply outlaw technology that grants a form of sight to the visually impaired.",
+        "tiles": [
+          "action",
+          "simply",
+          "cannot",
+          "outlaw",
+          "active",
+          "access"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p74",
+        "startSec": 953.75,
+        "endSec": 957.49,
+        "cueIds": [
+          225
+        ],
+        "text": "it takes years of prototyping, supply chain adjustments, manufacturing.",
+        "tiles": [
+          "accelerates",
+          "takes",
+          "adapt",
+          "years",
+          "prototyping",
+          "allow"
+        ],
+        "targets": [
+          1,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p75",
+        "startSec": 957.93,
+        "endSec": 961.39,
+        "cueIds": [
+          226
+        ],
+        "text": "The fact that they pivoted in months shows absolute panic.",
+        "tiles": [
+          "adopter",
+          "access",
+          "months",
+          "away",
+          "pivoted",
+          "fact"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p76",
+        "startSec": 961.39,
+        "endSec": 965.65,
+        "cueIds": [
+          227
+        ],
+        "text": "It shows you that consumer trust and the very real threat",
+        "tiles": [
+          "absolute",
+          "allow",
+          "adapt",
+          "consumer",
+          "trust",
+          "shows"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p77",
+        "startSec": 968.17,
+        "endSec": 972.47,
+        "cueIds": [
+          229
+        ],
+        "text": "is the only thing that actually accelerates tech development towards safety.",
+        "tiles": [
+          "adjustments",
+          "development",
+          "away",
+          "tech",
+          "accelerates",
+          "billionaire"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p78",
+        "startSec": 973.33,
+        "endSec": 976.41,
+        "cueIds": [
+          230
+        ],
+        "text": "Banning sales puts a high quantifiable value on privacy.",
+        "tiles": [
+          "puts",
+          "adapt",
+          "sales",
+          "banning",
+          "bell",
+          "ability"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p79",
+        "startSec": 981.91,
+        "endSec": 985.01,
+        "cueIds": [
+          234
+        ],
+        "text": "they risk having entire continents ban their products.",
+        "tiles": [
+          "absolutely",
+          "access",
+          "continents",
+          "away",
+          "risk",
+          "entire"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p80",
+        "startSec": 987.81,
+        "endSec": 991.37,
+        "cueIds": [
+          236
+        ],
+        "text": "In a clear, direct response to this intense privacy backlash,",
+        "tiles": [
+          "adapt",
+          "access",
+          "clear",
+          "direct",
+          "absolute",
+          "response"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p81",
+        "startSec": 991.93,
+        "endSec": 995.31,
+        "cueIds": [
+          237
+        ],
+        "text": "they recently released a camera-free version of their smart glasses.",
+        "tiles": [
+          "recently",
+          "absolute",
+          "actively",
+          "ability",
+          "version",
+          "released"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p82",
+        "startSec": 996.53,
+        "endSec": 1000.19,
+        "cueIds": [
+          239
+        ],
+        "text": "No lenses, no image capture, just the audio and the AI.",
+        "tiles": [
+          "lenses",
+          "image",
+          "adapt",
+          "capture",
+          "access",
+          "ability"
+        ],
+        "targets": [
+          0,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p83",
+        "startSec": 1001.09,
+        "endSec": 1004.59,
+        "cueIds": [
+          240
+        ],
+        "text": "But honestly, I am completely baffled by this move.",
+        "tiles": [
+          "ability",
+          "baffled",
+          "completely",
+          "honestly",
+          "absolutely",
+          "absolute"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p84",
+        "startSec": 1004.59,
+        "endSec": 1007.61,
+        "cueIds": [
+          241
+        ],
+        "text": "Why does it baffle you? It solves the privacy issue instantly.",
+        "tiles": [
+          "ability",
+          "solves",
+          "action",
+          "baffle",
+          "access",
+          "privacy"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p85",
+        "startSec": 1007.61,
+        "endSec": 1011.61,
+        "cueIds": [
+          242
+        ],
+        "text": "Because taking the camera out of a smart glass defeats the entire purpose of the product.",
+        "tiles": [
+          "action",
+          "camera",
+          "access",
+          "smart",
+          "taking",
+          "adapt"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p86",
+        "startSec": 1012.09,
+        "endSec": 1015.99,
+        "cueIds": [
+          243
+        ],
+        "text": "The whole selling point, the entire revolution, was the computer vision.",
+        "tiles": [
+          "adapt",
+          "selling",
+          "ability",
+          "whole",
+          "allow",
+          "point"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p87",
+        "startSec": 1030.13,
+        "endSec": 1034.03,
+        "cueIds": [
+          248
+        ],
+        "text": "It's literally just a pair of Bluetooth headphones built into a heavy plastic frame.",
+        "tiles": [
+          "bluetooth",
+          "accessory",
+          "absolutely",
+          "pair",
+          "headphones",
+          "away"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p88",
+        "startSec": 1034.03,
+        "endSec": 1037.85,
+        "cueIds": [
+          249
+        ],
+        "text": "It is a massive compromise in functionality, certainly.",
+        "tiles": [
+          "massive",
+          "functionality",
+          "compromise",
+          "absolutely",
+          "accessibility",
+          "ability"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p89",
+        "startSec": 1038.31,
+        "endSec": 1042.19,
+        "cueIds": [
+          250
+        ],
+        "text": "But from a strategic corporate perspective, it is a brilliant holding pattern.",
+        "tiles": [
+          "strategic",
+          "ambulance",
+          "perspective",
+          "accessory",
+          "corporate",
+          "accelerates"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p90",
+        "startSec": 1058.27,
+        "endSec": 1062.21,
+        "cueIds": [
+          255
+        ],
+        "text": "They are wedging their foot in the door so they don't lose the real estate on your face.",
+        "tiles": [
+          "door",
+          "wedging",
+          "bell",
+          "bans",
+          "foot",
+          "ability"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p91",
+        "startSec": 1080.85,
+        "endSec": 1084.85,
+        "cueIds": [
+          261
+        ],
+        "text": "Apple is heavily rumored to be releasing their own smart glasses product in 2027.",
+        "tiles": [
+          "adopter",
+          "adapt",
+          "ability",
+          "apple",
+          "heavily",
+          "rumored"
+        ],
+        "targets": [
+          3,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p92",
+        "startSec": 1085.09,
+        "endSec": 1090.49,
+        "cueIds": [
+          262
+        ],
+        "text": "Which guarantees that this conversation, this legal battle, is only going to get louder and more intense.",
+        "tiles": [
+          "guarantees",
+          "conversation",
+          "absolutely",
+          "adapt",
+          "legal",
+          "aggressively"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p93",
+        "startSec": 1091.09,
+        "endSec": 1096.29,
+        "cueIds": [
+          263
+        ],
+        "text": "Whenever Apple enters a hardware category, they essentially define the mainstream expectations for it.",
+        "tiles": [
+          "absolute",
+          "enters",
+          "whenever",
+          "adapt",
+          "access",
+          "apple"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p94",
+        "startSec": 1098.05,
+        "endSec": 1102.85,
+        "cueIds": [
+          266
+        ],
+        "text": "They take niche enthusiast tech and force it onto the faces of millions of everyday consumers.",
+        "tiles": [
+          "away",
+          "niche",
+          "enthusiast",
+          "adapt",
+          "take",
+          "absolutely"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p95",
+        "startSec": 1120.49,
+        "endSec": 1125.97,
+        "cueIds": [
+          269
+        ],
+        "text": "If we synthesize everything we've looked at today, from the Amsterdam courtroom's aggressively halting sales,",
+        "tiles": [
+          "today",
+          "absolutely",
+          "looked",
+          "adapt",
+          "access",
+          "synthesize"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p96",
+        "startSec": 1126.17,
+        "endSec": 1130.63,
+        "cueIds": [
+          270
+        ],
+        "text": "to the watchdog tests exposing how fragile and dangerous the AI still is,",
+        "tiles": [
+          "watchdog",
+          "absolute",
+          "adapt",
+          "exposing",
+          "tests",
+          "actively"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p97",
+        "startSec": 1130.63,
+        "endSec": 1135.53,
+        "cueIds": [
+          271
+        ],
+        "text": "to the rapid hardware pivots happening in boardrooms, the main theme is undeniable.",
+        "tiles": [
+          "access",
+          "adapt",
+          "absolute",
+          "rapid",
+          "pivots",
+          "hardware"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p98",
+        "startSec": 1136.05,
+        "endSec": 1140.35,
+        "cueIds": [
+          272
+        ],
+        "text": "We are watching a high-stakes collision between the relentless pace of wearable tech development",
+        "tiles": [
+          "accessory",
+          "collision",
+          "relentless",
+          "watching",
+          "absolute",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p99",
+        "startSec": 1142.99,
+        "endSec": 1148.03,
+        "cueIds": [
+          274
+        ],
+        "text": "The technology is simply moving faster than our social norms and our legal frameworks can adapt.",
+        "tiles": [
+          "moving",
+          "simply",
+          "action",
+          "absolutely",
+          "technology",
+          "access"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p100",
+        "startSec": 1155.15,
+        "endSec": 1158.53,
+        "cueIds": [
+          279
+        ],
+        "text": "if the tech companies refuse to build in the necessary safeguards.",
+        "tiles": [
+          "refuse",
+          "tech",
+          "access",
+          "companies",
+          "away",
+          "accessory"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p101",
+        "startSec": 1161.63,
+        "endSec": 1165.35,
+        "cueIds": [
+          281
+        ],
+        "text": "And I want to leave you listening right now with a final provocative thought",
+        "tiles": [
+          "allow",
+          "adapt",
+          "leave",
+          "final",
+          "accessory",
+          "listening"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p102",
+        "startSec": 1167.67,
+        "endSec": 1172.79,
+        "cueIds": [
+          283
+        ],
+        "text": "Because right now, today, major international courts are struggling mightily",
+        "tiles": [
+          "accessibility",
+          "international",
+          "adapt",
+          "major",
+          "allow",
+          "today"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p103",
+        "startSec": 1175.03,
+        "endSec": 1178.45,
+        "cueIds": [
+          285
+        ],
+        "text": "But what happens when this exact same technology,",
+        "tiles": [
+          "exact",
+          "happens",
+          "adapt",
+          "bans",
+          "same",
+          "ability"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p104",
+        "startSec": 1184.49,
+        "endSec": 1190.29,
+        "cueIds": [
+          287
+        ],
+        "text": "lens. That tech isn't science fiction, by the way. It is already in active development in labs",
+        "tiles": [
+          "bans",
+          "tech",
+          "adopter",
+          "science",
+          "away",
+          "lens"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p105",
+        "startSec": 1190.29,
+        "endSec": 1195.77,
+        "cueIds": [
+          288
+        ],
+        "text": "right now. It's coming. How will privacy laws or everyday people just sitting in a coffee shop",
+        "tiles": [
+          "laws",
+          "ability",
+          "coming",
+          "bans",
+          "privacy",
+          "access"
+        ],
+        "targets": [
+          2,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p106",
+        "startSec": 1195.77,
+        "endSec": 1200.73,
+        "cueIds": [
+          289
+        ],
+        "text": "ever keep up with surveillance tech that is literally invisible to the naked eye?",
+        "tiles": [
+          "surveillance",
+          "keep",
+          "aggressively",
+          "away",
+          "ever",
+          "bans"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep02-p107",
+        "startSec": 1200.85,
+        "endSec": 1206.35,
+        "cueIds": [
+          290
+        ],
+        "text": "That's a terrifying question. Before we go, let's do a quick memory exercise to lock in the most",
+        "tiles": [
+          "absolutely",
+          "quick",
+          "question",
+          "terrifying",
+          "absolute",
+          "adapt"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep02-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 9,
+        "answerCueId": 10,
+        "promptStartSec": 64.29,
+        "promptEndSec": 66.55,
+        "promptText": "It is a deeply unsettling feeling.",
+        "answerStartSec": 66.97,
+        "answerEndSec": 69.63,
+        "answerText": "And it's rapidly becoming an everyday experience for people.",
+        "choices": [
+          "And it's rapidly becoming an everyday experience for people.",
+          "And it all centers around this, frankly, unprecedented legal collision.",
+          "And that highlights the absolute nightmare of retroactive hardware regulation."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 34,
+        "answerCueId": 35,
+        "promptStartSec": 158.97,
+        "promptEndSec": 163.17,
+        "promptText": "But this new generation of smart glasses, it's stealthy.",
+        "answerStartSec": 163.51,
+        "answerEndSec": 167.55,
+        "answerText": "It is hidden in plain sight, completely disguised as everyday fashion.",
+        "choices": [
+          "It is hidden in plain sight, completely disguised as everyday fashion.",
+          "It isn't just about pausing retail sales in a few stores.",
+          "Meta faces fines of 100,000 euros per day for noncompliance."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b03",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 90,
+        "answerCueId": 91,
+        "promptStartSec": 379.89,
+        "promptEndSec": 383.03,
+        "promptText": "A localized data ban doesn't just hurt their bottom line in the Netherlands.",
+        "answerStartSec": 383.03,
+        "answerEndSec": 387.91,
+        "answerText": "It actually degrades the overall quality and capability of their global AI model.",
+        "choices": [
+          "It actually degrades the overall quality and capability of their global AI model.",
+          "Notice they didn't say putting a camera on your face is inherently illegal.",
+          "It hands that very uncertain visual data over to a large language model."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 107,
+        "answerCueId": 108,
+        "promptStartSec": 448.05,
+        "promptEndSec": 452.51,
+        "promptText": "OK, so that perfectly brings up the technology that is actually running inside the glasses.",
+        "answerStartSec": 453.51,
+        "answerEndSec": 456.69,
+        "answerText": "Because Meta is currently appealing this interim decision, naturally.",
+        "choices": [
+          "Because Meta is currently appealing this interim decision, naturally.",
+          "How does the government even begin to legislate that?",
+          "You can't strip them of that newly found independence."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 110,
+        "answerCueId": 111,
+        "promptStartSec": 457.55,
+        "promptEndSec": 460.55,
+        "promptText": "And their main defense is that they have incredible privacy features.",
+        "answerStartSec": 461.05,
+        "answerEndSec": 464.55,
+        "answerText": "They claim their safeguards go way beyond what any standard smartphone offers.",
+        "choices": [
+          "They claim their safeguards go way beyond what any standard smartphone offers.",
+          "They explicitly told the public flat out, do not buy smart glasses.",
+          "They are literally being labeled pervert glasses online and in the press."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b06",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 111,
+        "answerCueId": 112,
+        "promptStartSec": 461.05,
+        "promptEndSec": 464.55,
+        "promptText": "They claim their safeguards go way beyond what any standard smartphone offers.",
+        "answerStartSec": 464.97,
+        "answerEndSec": 469.11,
+        "answerText": "And they insist they're fully compliant with GDPR, the EU's data privacy law.",
+        "choices": [
+          "And they insist they're fully compliant with GDPR, the EU's data privacy law.",
+          "And it exposes a massive vulnerability in how these companies are deploying AI.",
+          "And they certainly aren't the only ones trying to conquer that real estate."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b07",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 116,
+        "answerCueId": 117,
+        "promptStartSec": 477.45,
+        "promptEndSec": 479.69,
+        "promptText": "The watchdog didn't just express concern.",
+        "answerStartSec": 479.69,
+        "answerEndSec": 484.45,
+        "answerText": "They explicitly told the public flat out, do not buy smart glasses.",
+        "choices": [
+          "They explicitly told the public flat out, do not buy smart glasses.",
+          "They are literally being labeled pervert glasses online and in the press.",
+          "It is a regulatory tightrope, and there really are no easy answers."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 121,
+        "answerCueId": 122,
+        "promptStartSec": 499.65,
+        "promptEndSec": 502.71,
+        "promptText": "And what they discovered wasn't just a failure of privacy.",
+        "answerStartSec": 502.71,
+        "answerEndSec": 506.45,
+        "answerText": "It was a catastrophic failure of the underlying artificial intelligence.",
+        "choices": [
+          "It was a catastrophic failure of the underlying artificial intelligence.",
+          "Which is why deployment readiness is the core issue here.",
+          "They're essentially starving the machine of its most valuable resource."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 136,
+        "answerCueId": 137,
+        "promptStartSec": 561.95,
+        "promptEndSec": 566.35,
+        "promptText": "It hands that very uncertain visual data over to a large language model.",
+        "answerStartSec": 566.35,
+        "answerEndSec": 569.23,
+        "answerText": "And an LLM does not have human reasoning.",
+        "choices": [
+          "And an LLM does not have human reasoning.",
+          "And it's rapidly becoming an everyday experience for people.",
+          "And what they discovered wasn't just a failure of privacy."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 137,
+        "answerCueId": 138,
+        "promptStartSec": 566.35,
+        "promptEndSec": 569.23,
+        "promptText": "And an LLM does not have human reasoning.",
+        "answerStartSec": 569.75,
+        "answerEndSec": 572.57,
+        "answerText": "It doesn't understand truth or real-world consequences.",
+        "choices": [
+          "It doesn't understand truth or real-world consequences.",
+          "Everyday people aren't calling them high fashion.",
+          "It will require severe hardware level constraints."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b11",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 146,
+        "answerCueId": 147,
+        "promptStartSec": 611.11,
+        "promptEndSec": 613.39,
+        "promptText": "The AI recognizes the user is in distress.",
+        "answerStartSec": 613.99,
+        "answerEndSec": 618.67,
+        "answerText": "The language model predicts that calling an ambulance is the statistically correct response.",
+        "choices": [
+          "The language model predicts that calling an ambulance is the statistically correct response.",
+          "It hands that very uncertain visual data over to a large language model.",
+          "The healthcare setting example perfectly illustrates the violation of the social contract here."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b12",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 166,
+        "answerCueId": 167,
+        "promptStartSec": 671.67,
+        "promptEndSec": 675.75,
+        "promptText": "We are seeing really intense polarization on the ground right now.",
+        "answerStartSec": 675.91,
+        "answerEndSec": 680.41,
+        "answerText": "On one side, you know, Meta has poured an absolute fortune into marketing these glasses.",
+        "choices": [
+          "On one side, you know, Meta has poured an absolute fortune into marketing these glasses.",
+          "It doesn't actually have the API access or the backend capability to dial emergency services.",
+          "The camera and the AI work together to actively describe their environment in real time."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b13",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 174,
+        "answerCueId": 175,
+        "promptStartSec": 706.35,
+        "promptEndSec": 708.41,
+        "promptText": "Everyday people aren't calling them high fashion.",
+        "answerStartSec": 708.41,
+        "answerEndSec": 712.95,
+        "answerText": "They are literally being labeled pervert glasses online and in the press.",
+        "choices": [
+          "They are literally being labeled pervert glasses online and in the press.",
+          "It is a regulatory tightrope, and there really are no easy answers.",
+          "They explicitly told the public flat out, do not buy smart glasses."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b14",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 203,
+        "answerCueId": 204,
+        "promptStartSec": 841.83,
+        "promptEndSec": 844.03,
+        "promptText": "How does the government even begin to legislate that?",
+        "answerStartSec": 844.03,
+        "answerEndSec": 848.61,
+        "answerText": "It is a regulatory tightrope, and there really are no easy answers.",
+        "choices": [
+          "It is a regulatory tightrope, and there really are no easy answers.",
+          "They are literally being labeled pervert glasses online and in the press.",
+          "They explicitly told the public flat out, do not buy smart glasses."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b15",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 204,
+        "answerCueId": 205,
+        "promptStartSec": 844.03,
+        "promptEndSec": 848.61,
+        "promptText": "It is a regulatory tightrope, and there really are no easy answers.",
+        "answerStartSec": 849.17,
+        "answerEndSec": 853.45,
+        "answerText": "You cannot simply outlaw technology that grants a form of sight to the visually impaired.",
+        "choices": [
+          "You cannot simply outlaw technology that grants a form of sight to the visually impaired.",
+          "The camera and the AI work together to actively describe their environment in real time.",
+          "On one side, you know, Meta has poured an absolute fortune into marketing these glasses."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b16",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 205,
+        "answerCueId": 206,
+        "promptStartSec": 849.17,
+        "promptEndSec": 853.45,
+        "promptText": "You cannot simply outlaw technology that grants a form of sight to the visually impaired.",
+        "answerStartSec": 853.71,
+        "answerEndSec": 856.47,
+        "answerText": "You can't strip them of that newly found independence.",
+        "choices": [
+          "You can't strip them of that newly found independence.",
+          "What can they actually do to the physical hardware?",
+          "Banning sales puts a high quantifiable value on privacy."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b17",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 209,
+        "answerCueId": 210,
+        "promptStartSec": 864.83,
+        "promptEndSec": 867.67,
+        "promptText": "The solution likely won't just be legal bans forever.",
+        "answerStartSec": 867.89,
+        "answerEndSec": 871.29,
+        "answerText": "It will require severe hardware level constraints.",
+        "choices": [
+          "It will require severe hardware level constraints.",
+          "Everyday people aren't calling them high fashion.",
+          "It doesn't understand truth or real-world consequences."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b18",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 239,
+        "answerCueId": 240,
+        "promptStartSec": 996.53,
+        "promptEndSec": 1000.19,
+        "promptText": "No lenses, no image capture, just the audio and the AI.",
+        "answerStartSec": 1001.09,
+        "answerEndSec": 1004.59,
+        "answerText": "But honestly, I am completely baffled by this move.",
+        "choices": [
+          "But honestly, I am completely baffled by this move.",
+          "But it misses the entire point of the technology.",
+          "But this new generation of smart glasses, it's stealthy."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b19",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 242,
+        "answerCueId": 243,
+        "promptStartSec": 1007.61,
+        "promptEndSec": 1011.61,
+        "promptText": "Because taking the camera out of a smart glass defeats the entire purpose of the product.",
+        "answerStartSec": 1012.09,
+        "answerEndSec": 1015.99,
+        "answerText": "The whole selling point, the entire revolution, was the computer vision.",
+        "choices": [
+          "The whole selling point, the entire revolution, was the computer vision.",
+          "We're seeing people being recorded in public and then trolled online.",
+          "We are seeing really intense polarization on the ground right now."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b20",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 248,
+        "answerCueId": 249,
+        "promptStartSec": 1030.13,
+        "promptEndSec": 1034.03,
+        "promptText": "It's literally just a pair of Bluetooth headphones built into a heavy plastic frame.",
+        "answerStartSec": 1034.03,
+        "answerEndSec": 1037.85,
+        "answerText": "It is a massive compromise in functionality, certainly.",
+        "choices": [
+          "It is a massive compromise in functionality, certainly.",
+          "The market is getting incredibly crowded, incredibly fast.",
+          "The AI recognizes the user is in distress."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep02-b21",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 249,
+        "answerCueId": 250,
+        "promptStartSec": 1034.03,
+        "promptEndSec": 1037.85,
+        "promptText": "It is a massive compromise in functionality, certainly.",
+        "answerStartSec": 1038.31,
+        "answerEndSec": 1042.19,
+        "answerText": "But from a strategic corporate perspective, it is a brilliant holding pattern.",
+        "choices": [
+          "But from a strategic corporate perspective, it is a brilliant holding pattern.",
+          "But the public is definitely questioning it because the backlash is severe.",
+          "But there is a really weird quirk to this ruling that I found fascinating."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
   }
 }
