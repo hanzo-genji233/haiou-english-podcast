@@ -102,12 +102,27 @@ summary {
   color: var(--cyan);
   padding: 13px;
 }
-button:hover:enabled,
 .on,
-button:active {
+button:active:enabled {
   border-color: var(--cyan);
   color: var(--cyan);
   background: #174b54;
+}
+@media (hover: hover) {
+  button:hover:enabled {
+    border-color: var(--cyan);
+    color: var(--cyan);
+    background: #174b54;
+  }
+  button.jack:hover:enabled {
+    background: #ffe8a3;
+    border-color: var(--cyan);
+    color: #392415;
+  }
+  button:is(.primary, .amber):hover:enabled {
+    background: linear-gradient(#ffedae, #ffc15c);
+    color: #332311;
+  }
 }
 :focus-visible {
   outline: 3px solid white;
@@ -159,9 +174,9 @@ header button,
 .stage img {
   position: absolute;
   bottom: 0;
-  left: 18%;
-  width: 64%;
-  max-height: 94%;
+  left: 26%;
+  width: 48%;
+  max-height: 80%;
   object-fit: contain;
   filter: drop-shadow(0 6px 8px #0006);
 }
@@ -191,8 +206,7 @@ dialog {
 }
 .console,
 dialog[open],
-details[open],
-#cards {
+details[open] {
   display: grid;
   gap: 11px;
 }
@@ -222,6 +236,22 @@ article,
   font:
     800 1.1rem/1.25 Georgia,
     serif;
+}
+.hub h1,
+.hub p,
+.jack {
+  text-wrap: balance;
+}
+button.jack.on,
+button.jack:active:enabled {
+  background: #ffe8a3;
+  border-color: var(--cyan);
+  color: #392415;
+  box-shadow: 0 0 9px #68fadd66;
+}
+button:is(.primary, .amber):active:enabled {
+  background: linear-gradient(#ffedae, #ffc15c);
+  color: #332311;
 }
 .jack small {
   color: #854815;
@@ -397,9 +427,18 @@ dialog::backdrop {
   padding: 5px;
 }
 #cards {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
   max-height: 32dvh;
   overflow: auto;
   padding: 4px;
+}
+#cards button {
+  flex: none;
+  height: auto;
+  padding: 12px 14px;
 }
 #cards button,
 input {

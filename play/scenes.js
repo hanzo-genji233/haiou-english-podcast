@@ -15,6 +15,15 @@ export const esc = (s) =>
     .replaceAll('"', '&quot;')
 export const btn = (action, label, cls = '', disabled = false) =>
   `<button data-act="${action}" class="${cls}" ${disabled ? 'disabled' : ''}>${label}</button>`
+const courtWins = [
+  '公关机器人当场抽出《本人仅负责标点》免责声明，法官顺手把它垫在了桌脚下。',
+  '庭审速记员憋笑憋到敲错回车，对手的律师函当场卡在打印机里。',
+  '对方静音三秒假装信号不好，陪审团海鸥集体举起满分牌。',
+]
+const courtLosses = [
+  '公关反手甩出免责小字，这一锤咱先记在小本本上。',
+  '对手笑眯眯擦了擦领带——下轮听清原声再撕回去。',
+]
 const bit = () => Math.floor(Math.random() * 2)
 const pick = (list) => list[Math.floor(Math.random() * list.length)]
 const pair = (a, b) => `<div class="pair">${a}${b}</div>`
@@ -280,7 +289,7 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
         report.push(
           won
             ? '半仓押中 +' + r.stake + ' 🐟'
-            : '打印机吐出一米长纸条：‘您前面还有 1 位您自己’——章飞了，但这 40 🐟 精神损失费请收好。',
+            : '打印机吐出一米长纸条：‘您前面还有 1 位您自己’——押金飞了，但这 40 🐟 精神损失费请收好。',
         )
       }
       if (lift) {
@@ -300,12 +309,14 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
           ? '二号线救回来了，一号线把老板接进了智能烤肉店——就差一根线，不服立刻复仇？'
           : '一号线救回来了，二号线把老板接进了智能烤肉店——就差一根线，不服立刻复仇？',
       )
-    if (court)
+    if (court) {
+      const lines = won ? courtWins : courtLosses
       report.push(
         near
           ? '还差一槌，公关已经在收拾纸箱了'
-          : '公关机器人当场抽出《本人仅负责标点》免责声明，法官顺手把它垫在了桌脚下。',
+          : lines[(r.round - 1) % lines.length],
       )
+    }
     if (lift)
       report.push(
         won && active.some((x) => x.factor === 1.3) && !practice
@@ -379,7 +390,7 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
         return btn(
           'pick' + i,
           `<small>JACK 0${i + 1}</small>${esc(p.windows[side])}<span class="slots">${r.draws.map((a, j) => `<i class="${a.choice === side ? 'lit' + j : ''}"></i>`).join('')}</span>`,
-          'jack',
+          x.choice === side ? 'jack on' : 'jack',
           disabled,
         )
       }
@@ -510,18 +521,16 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
         btn('cancel', '跳过洗白')
       )
     }
-    const status =
-      sw && finished
-        ? r.wonSwitch
-          ? '总机过关'
-          : '总机掉线'
-        : court && finished
-          ? r.hp[1]
-            ? '败诉'
-            : '胜诉'
-          : won
-            ? '全线通过'
-            : '线路事故'
+    let status = won ? '全线通过' : '线路事故'
+    if (sw && finished) {
+      status = r.wonSwitch ? '总机过关' : '总机掉线'
+      if (!won && r.stake)
+        status = r.wonSwitch ? '半仓翻车 · 总机险过' : '半仓翻车 · 总机掉线'
+    }
+    if (court) {
+      status = won ? '证词有效 · 公关 -10 HP' : '公关反扑 · 我方 -10 HP'
+      if (finished) status = r.hp[1] ? '败诉' : '胜诉'
+    }
     return (
       '<h2>' +
       status +
@@ -660,6 +669,12 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
   }
   document.onkeydown = (e) => {
     if (e.repeat || e.altKey || e.metaKey || e.ctrlKey) return
+    if (e.code === 'Space' || e.key === ' ') {
+      if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return
+      e.preventDefault()
+      app.querySelector('[data-act="replay"]:enabled, [data-act="retry"]:enabled')?.click()
+      return
+    }
     const a = {
       1: sw && 'pick0',
       2: sw && 'pick1',
