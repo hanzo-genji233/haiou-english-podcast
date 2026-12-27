@@ -1,7 +1,7 @@
 let ctx, bus, muted
 export function mute(value) {
   muted = value
-  if (bus) bus.gain.value = value ? 0 : .25
+  if (bus) bus.gain.value = value ? 0 : 0.25
 }
 export function unlock() {
   try {
@@ -12,45 +12,69 @@ export function unlock() {
       mute(muted)
     }
     if (ctx.state !== 'running') ctx.resume().catch(() => {})
-  } catch { /* Sound effects are optional. */ }
+  } catch {
+    /* Sound effects are optional. */
+  }
   return ctx
 }
 
-function tone(hz, duration, type='sine', delay=0, end=hz, volume=.45) {
+function tone(hz, duration, type = 'sine', delay = 0, end = hz, volume = 0.45) {
   if (!bus || muted || ctx.state !== 'running') return
-  const osc = ctx.createOscillator(), gain = ctx.createGain()
+  const osc = ctx.createOscillator(),
+    gain = ctx.createGain()
   const t = ctx.currentTime + delay
   osc.type = type
-  osc.frequency.setValueAtTime(hz,t)
-  osc.frequency.exponentialRampToValueAtTime(end,t+duration)
-  gain.gain.setValueAtTime(0,t)
-  gain.gain.linearRampToValueAtTime(volume,t+.006)
-  gain.gain.exponentialRampToValueAtTime(.0001,t+duration)
+  osc.frequency.setValueAtTime(hz, t)
+  osc.frequency.exponentialRampToValueAtTime(end, t + duration)
+  gain.gain.setValueAtTime(0, t)
+  gain.gain.linearRampToValueAtTime(volume, t + 0.006)
+  gain.gain.exponentialRampToValueAtTime(0.0001, t + duration)
   osc.connect(gain).connect(bus)
   osc.start(t)
-  osc.stop(t+duration)
+  osc.stop(t + duration)
 }
-export const tick = () => tone(920,.06)
-export const buttonHover = () => tone(600,.04,'sine',0,850,.14)
-export const click = () => tone(450,.08,'triangle',0,210)
-export const lockIn = () => tone(280,.22,'triangle',0,1050)
-export const tileTap = i => tone(360*2**(i%12/12),.24)
-export function hit(combo) {
-  const f = 460*2**(Math.min(12,combo)/12)
-  tone(f,.2)
-  tone(f*1.5,.28,'triangle',.065)
+let theme = 'radio'
+export function configure(state) {
+  theme = state.sound
+  mute(state.muted)
 }
-export function feverStart() {
-  tone(220,.52,'sawtooth',0,1760,.22)
-  tone(880,.5,'sine',.14,1760)
+function accent(f, d, end = f, delay = 0) {
+  if (theme === 'jazz') {
+    for (const ratio of [1, 1.25, 1.875])
+      tone(f * ratio * 0.65, d * 1.6, 'sine', delay, end * ratio * 0.65, 0.16)
+  } else
+    tone(
+      f,
+      d,
+      theme === 'arcade' ? 'square' : 'triangle',
+      delay,
+      end,
+      theme === 'arcade' ? 0.13 : 0.36,
+    )
 }
-export function objection() {
-  for (const f of [98,147,196]) tone(f,.65,'sawtooth',0,f*.91,.34)
-  tone(1100,.08,'square',.07,100,.5)
-  tone(230,.32,'sine',.07,42,1)
+export const click = () => accent(450, 0.08, 210)
+export const plugSnap = () => accent(870, 0.09, 115)
+export function gavel() {
+  accent(240, 0.15, 60)
+  accent(135, 0.11, 55, 0.095)
 }
-export const cringe = () => tone(294,.95,'sawtooth',0,85,.4)
+export const doorSlide = () => accent(210, 0.35, 74)
+export function comedyFail() {
+  tone(330, 0.12, 'triangle', 0, 185, 0.18)
+  tone(185, 0.1, 'triangle', 0.12, 240, 0.18)
+}
+export function heartbeat() {
+  for (const t of [0, 0.24]) tone(65, 0.16, 'sine', t, 65, 0.7)
+}
+export function chipClink() {
+  for (const f of [1850, 3120]) tone(f, 0.12, 'sine', 0, f, 0.2)
+}
+export function feverChime() {
+  ;[523, 659, 1046].forEach((f, i) =>
+    tone(f, [0.08, 0.08, 0.12][i], 'sine', i * 0.08),
+  )
+}
 export function rankReveal(rank) {
-  tone(150,.35,'triangle',0,70)
-  hit(({S:12,A:9,B:6,C:3})[rank])
+  accent(150, 0.25, 70)
+  accent({ S: 920, A: 770, B: 620, C: 460 }[rank], 0.3, undefined, 0.12)
 }
