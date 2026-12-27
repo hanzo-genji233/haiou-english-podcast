@@ -1,0 +1,223 @@
+const audio = document.querySelector('audio')
+const rangeError = '原声跳转失败，请检查服务器是否支持 HTTP 206 Range。'
+let playToken = 0,
+  timer,
+  drawer = false,
+  resume,
+  meter,
+  gain
+export let phase = 'ready',
+  waiting = false
+export const paused = () => document.hidden || drawer
+// The reward clock excludes background time even when browser timers are suspended.
+let heldAt = document.hidden ? performance.now() : null,
+  heldMs = 0
+export const clockNow = () => (heldAt ?? performance.now()) - heldMs
+function visibility() {
+  if (paused()) heldAt ??= performance.now()
+  else if (heldAt !== null) {
+    heldMs += performance.now() - heldAt
+    heldAt = null
+  }
+  if (paused()) audio.pause()
+  else resume?.()
+}
+document.addEventListener('visibilitychange', visibility)
+export function drawerOpen(open) {
+  drawer = open
+  visibility()
+}
+export function stop() {
+  playToken++
+  clearInterval(timer)
+  resume = null
+  audio.onloadedmetadata =
+    audio.onwaiting =
+    audio.onstalled =
+    audio.onseeked =
+    audio.onplaying =
+    audio.onended =
+    audio.onerror =
+    audio.onseeking =
+      null
+  audio.pause()
+  if (gain) gain.gain.value = 1
+  else audio.volume = 1
+  phase = 'ready'
+  waiting = false
+}
+export function prime(src) {
+  const url = new URL(src, location.href).href
+  if (audio.src !== url || audio.error) {
+    audio.src = url
+    audio.load()
+  }
+}
+export function connect(ctx) {
+  if (!ctx || meter) return
+  try {
+    meter = ctx.createAnalyser()
+    gain = ctx.createGain()
+    ctx
+      .createMediaElementSource(audio)
+      .connect(meter)
+      .connect(gain)
+      .connect(ctx.destination)
+  } catch {
+    meter = null
+    gain = null
+  }
+}
+export function resolve() {
+  if (phase === 'complete') phase = 'resolve'
+}
+export function play(src, { startSec: start, endSec: end }, opts = {}) {
+  stop()
+  prime(src)
+  const token = playToken,
+    rate = opts.rate || 1
+  const owns = () => token === playToken
+  let elapsed = 0,
+    base = start,
+    last = performance.now(),
+    stall = 0,
+    slow = false,
+    unlocked = false,
+    verified = false
+  phase = 'seeking'
+  waiting = true
+  function fail(e) {
+    if (!owns()) return
+    stop()
+    opts.onError?.(
+      e?.name === 'NotAllowedError'
+        ? '点 ▶ 播放原声'
+        : typeof e === 'string'
+          ? e
+          : '电波走丢了，请重试',
+    )
+  }
+  function startPlaying() {
+    if (!owns() || paused() || !verified || !audio.paused) return
+    audio.playbackRate = rate
+    audio.play().catch((e) => {
+      if (!paused()) fail(e)
+    })
+  }
+  resume = () => {
+    last = performance.now()
+    base = audio.currentTime
+    startPlaying()
+  }
+  function verify() {
+    if (!owns() || verified || audio.seeking) return
+    if (
+      (start > 0 && audio.currentTime === 0) ||
+      Math.abs(audio.currentTime - start) > 0.6
+    )
+      return fail(rangeError)
+    verified = true
+    base = audio.currentTime
+    audio.onseeked = null
+    audio.onseeking = () => fail(rangeError)
+    startPlaying()
+  }
+  function seek() {
+    if (!owns() || audio.readyState < 1) return
+    audio.onloadedmetadata = null
+    if (!(start >= 0 && end > start && start < audio.duration))
+      return fail(rangeError)
+    audio.onseeked = verify
+    try {
+      // A refused autoplay attempt leaves the verified cue at its start.
+      // On retry keep play() in the click gesture when possible.
+      if (
+        Math.abs(audio.currentTime - start) > 0.001 ||
+        (start > 0 && !audio.currentTime)
+      )
+        audio.currentTime = start
+      verify()
+    } catch (e) {
+      fail(e)
+    }
+  }
+  function active() {
+    waiting = false
+    stall = 0
+    slow = false
+    phase = 'playing'
+    opts.onPlaying?.()
+  }
+  audio.onplaying = () => {
+    if (owns() && verified && !paused() && !audio.seeking) {
+      base = audio.currentTime
+      active()
+    }
+  }
+  audio.onwaiting = audio.onstalled = () => {
+    if (owns()) {
+      waiting = true
+      opts.onWaiting?.()
+    }
+  }
+  audio.onerror = fail
+  function tick() {
+    if (!owns() || paused()) return
+    const now = performance.now(),
+      delta = now - last,
+      t = audio.currentTime
+    last = now
+    if (
+      verified &&
+      !audio.seeking &&
+      (t < start - 0.6 || (start > 0 && t === 0))
+    )
+      return fail(rangeError)
+    if (
+      verified &&
+      !audio.seeking &&
+      phase === 'playing' &&
+      (t >= end || (audio.ended && end - t < 0.06))
+    ) {
+      stop()
+      phase = 'complete'
+      opts.onComplete?.()
+      return
+    }
+    if (audio.ended && verified) return fail()
+    if (!verified || audio.seeking || audio.paused || t <= base) {
+      stall += delta
+      if (stall >= 1500 && !slow) {
+        slow = true
+        waiting = true
+        opts.onSlowBuffer?.()
+      }
+      if (stall >= 15000) fail('电波堵车了，请重试')
+      return
+    }
+    if (waiting || phase !== 'playing') {
+      active()
+      base = t
+      return
+    }
+    stall = 0
+    elapsed += Math.min(t - base, (delta / 1000) * rate + 0.05)
+    base = t
+    const volume = Math.min(1, (end - t) / 0.09)
+    if (gain) gain.gain.value = volume
+    else audio.volume = volume
+    if (
+      !unlocked &&
+      opts.first &&
+      rate === 1 &&
+      elapsed >= Math.max(1.2, (end - start) * 0.6)
+    ) {
+      unlocked = true
+      opts.onEarlyUnlock?.()
+    }
+  }
+  audio.onended = tick
+  timer = setInterval(tick, 16)
+  if (audio.readyState >= 1) seek()
+  else audio.onloadedmetadata = seek
+}
