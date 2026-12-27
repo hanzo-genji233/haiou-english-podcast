@@ -1,3 +1,4 @@
+import { classic } from './classic.js'
 import { game, modes, btn, esc, stage } from './scenes.js'
 import {
   state,
@@ -15,12 +16,8 @@ const $ = (s) => document.querySelector(s),
   app = $('main'),
   dialog = $('dialog')
 const params = new URLSearchParams(location.search),
-  alias = params.get('mode')
-let mode =
-  new Map([
-    ['sniper', 'switch'],
-    ['echo', 'stealth'],
-  ]).get(alias) || (Object.hasOwn(modes, alias) ? alias : 'rush')
+  initial = params.get('mode')
+let mode
 let slug = params.get('ep'),
   episodes = [],
   ep,
@@ -80,14 +77,15 @@ async function boot() {
   try {
     const manifest = await json('play-data/manifest.json', 'no-cache')
     episodes = manifest.episodes
-    slug ??= manifest.v2?.featured || 'ep07'
-    await tune()
+    if (!episodes.some((x) => x.slug === slug))
+      slug = manifest.v2?.featured || 'ep07'
+    await tune(initial)
   } catch {
     app.innerHTML = btn('reload', '信号中断 · 重新连接')
     app.onclick = boot
   }
 }
-async function tune() {
+async function tune(id) {
   const token = ++version
   gate.stop()
   ep = null
@@ -100,33 +98,105 @@ async function tune() {
   } catch {
     if (version !== token) return
   }
+  if (ep && (Object.hasOwn(modes, id) || Object.hasOwn(classics, id)))
+    return launch(id)
   hub()
 }
+const scenes = [
+  ['switch', '🔌', 'switchboard', '两通来电，别把老板接进烤肉店。'],
+  ['court', '✂️', 'court', '公关说只改了标点，你信吗？'],
+  ['stealth', '🛗', 'elevator', '关门要快，下班要静。'],
+]
+const classics = {
+  sniper: ['🎯', '抢麦截胡', '6 题原声抢答 · FEVER 连击，空耳有毒舌点评。'],
+  'classic-court': [
+    '⚖️',
+    '热点法庭 · 经典版',
+    '中式尬聊对决地道嘴替，拍桌打出 KO！',
+  ],
+  echo: ['🎤', '回声节奏大师', '开口跟读或盲排词块，守住三颗心。'],
+  'classic-rush': [
+    '🎲',
+    '今日盲盒 Boss Rush',
+    '全季 9 期混战，下一句来自哪一集？',
+  ],
+}
 function hub() {
+  document.onkeydown = null
   version++
   gate.stop()
+  mode = null
+  address()
+  window.scrollTo(0, 0)
   app.className = 'hub'
-  const scene = mode === 'rush' ? 'switch' : mode
-  app.innerHTML = `<header><small>◉ HAI OU　/　NIGHT RADIO</small><b>海鸥英语游乐场</b></header><section>${stage(scene, '<span class="live">● 直播间</span>')}
- <div><small>${esc(slug.toUpperCase())}　/　${modes[mode]}</small><h1>今晚谁值班？</h1>
- <p>${ep ? esc(ep.title) : '这集还没接通新线路，换台试试其他集吧。'}</p>
- ${ep ? '<p class="hint">' + { switch: '两通来电，一个老板。别把他接进烤肉店。', court: '公关只改了标点？听完原声再落槌。', stealth: '下班前，别让老板挤进电梯。' }[scene] + '</p>' : ''}
- ${btn('start', '接今晚的线　▶', 'primary big', !ep)}
- <div class="row">${btn('tune', '换台') + btn('vault', '偷师本') + btn('practice', '无耳机排练', '', !ep)}</div>
- ${volatile ? '存储不可用，本次仅在内存保存。' : ''}</div></section>`
+  app.innerHTML = `<header><b>◉ HAI OU · 海鸥英语游乐场</b><span>🐟 ${state.fish} · 🔥 ${state.streak}</span>
+  ${btn('vault', '📖 偷师本 (' + Object.keys(state.cards).length + ')')}${btn('mute', state.muted ? '🔇' : '🔊')}<a href="index.html">播客首页 ↗</a></header>
+  <div class="strip">${episodes.map((e) => btn(e.slug, e.slug.toUpperCase(), slug === e.slug ? 'primary' : '')).join('')}</div>
+  <div class="tuned">${ep ? esc(ep.title) + ' <small>' + esc(ep.sourceLabel) + '</small>' : '信号中断，点选集数重试。'}</div>
+  ${volatile ? '存储不可用，本次仅在内存保存。' : ''}
+  <h2>🌙 深夜电台 <small>· 剧情新场</small></h2>
+  <div class="hero">${stage('switch', '<span class="live">● ON AIR</span>')}<div>
+  <h1>今晚值班 · 三连闯</h1><div class="row">${btn('rush', '接今晚的线 ▶', 'primary', !ep) + btn('practice', '无耳机排练', '', !ep)}</div></div></div>
+  <div class="shows">${scenes.map(([id, icon, img, hook]) => btn(id, `<img alt="" src="play/assets/${img}-bg.png"><strong>${icon} ${modes[id]}</strong><span>${hook}</span>`, 'entry', !ep)).join('')}</div>
+  <h2><img alt="" src="play/assets/mascot-captain.png"> 🕹️ 经典街机馆 <small>· 原汁原味回归</small></h2>
+  <div class="retro">${Object.entries(classics)
+    .map(([id, [icon, name, hook]]) => {
+      const rank =
+        id === 'classic-rush'
+          ? state.classicRanks[id]
+          : state.classicRanks[slug]?.[id]
+      return btn(
+        id,
+        `<b>${icon}</b>${rank ? '<em>★ ' + rank + '</em>' : ''}<strong>${name}</strong><span>${hook}</span>`,
+        'entry',
+        !ep,
+      )
+    })
+    .join('')}</div>`
   app.onclick = (e) => {
-    const a = e.target.closest('button')?.dataset.act
-    if (a === 'tune' || a === 'vault') drawer(a)
-    else if (ep && a) {
-      fx.click()
-      game(ep, mode, a === 'practice', hub, summary)
+    const a = e.target.closest('button:enabled')?.dataset.act
+    if (!a) return
+    fx.click()
+    if (a === 'vault') return drawer()
+    if (a === 'mute') {
+      state.muted = !state.muted
+      save()
+      fx.configure(state)
+      return hub()
     }
+    if (episodes.some((x) => x.slug === a)) {
+      slug = a
+      address()
+      return tune()
+    }
+    launch(a === 'practice' ? 'rush' : a, a === 'practice')
   }
 }
-function address() {
-  history.replaceState(null, '', '?' + new URLSearchParams({ ep: slug, mode }))
+async function launch(id, practice = false) {
+  mode = id
+  address()
+  app.onclick = null
+  window.scrollTo(0, 0)
+  if (Object.hasOwn(modes, id)) return game(ep, id, practice, hub, summary)
+  const token = ++version
+  app.innerHTML = btn('home', '← 游乐场') + '正在装填关卡…'
+  $('main button').onclick = hub
+  const data =
+    id === 'classic-rush'
+      ? await Promise.all(episodes.map((e) => load(e.slug).catch(() => null)))
+      : [ep]
+  if (token !== version) return
+  if (data.includes(null)) toast('部分集数暂时离线，已跳过')
+  classic(id, ep, data.filter(Boolean), hub, launch, drawer, toast)
 }
-function drawer(type) {
+function address() {
+  history.replaceState(
+    null,
+    '',
+    '?' + new URLSearchParams(mode ? { ep: slug, mode } : { ep: slug }),
+  )
+}
+function drawer() {
   gate.drawerOpen(true)
   dialog.showModal()
   dialog.onclose = () => {
@@ -134,17 +204,12 @@ function drawer(type) {
     gate.stop()
     gate.drawerOpen(false)
     if (ep) gate.prime(ep.audio)
+    if (app.classList.contains('hub')) hub()
   }
   function draw() {
     dialog.innerHTML =
-      `<header><h2>${type === 'tune' ? '换台' : '偷师本'}</h2>${btn('close', '关闭 ×')}</header><div role="status" id="notice"></div>` +
-      (type === 'tune'
-        ? `<small>节目频段</small><div class="strip">${episodes.map((e) => btn(e.slug, esc(e.slug.toUpperCase()), slug === e.slug ? 'on' : '')).join('')}</div><p>${esc(episodes.find((e) => e.slug === slug)?.title)}</p>
- <div class="pair">${Object.entries(modes)
-   .map(([id, m]) => btn(id, m, mode === id ? 'on' : ''))
-   .join('')}</div>
- <p>今晚值班 · 总机 → 公关部 → 电梯</p>${btn('mute', state.muted ? '音效已关闭' : '音效已开启')}<a href="index.html">播客首页 ↗</a>`
-        : `<p>近七日听对 ${week().reduce((n, [, d]) => n + d.hits, 0)} 段 · 升金 ${week().reduce((n, [, d]) => n + d.golds, 0)} 张</p>
+      `<header><h2>偷师本</h2>${btn('close', '关闭 ×')}</header><div role="status" id="notice"></div>` +
+      `<p>近七日听对 ${week().reduce((n, [, d]) => n + d.hits, 0)} 段 · 升金 ${week().reduce((n, [, d]) => n + d.golds, 0)} 张</p>
  <small>${state.fish} 🐟 · 连班 ${state.streak} · 最佳 ${state.best} · 🛡 ${state.shields}</small>
  <input type="search" placeholder="搜索表达、中文或集数" aria-label="搜索表达"><div id="cards"></div>
  <details><summary>供给角 · 仅使用已结算鱼干</summary>
@@ -165,11 +230,9 @@ function drawer(type) {
      c.tier === 3 && !c.forged ? btn('forge' + i, '锻造 ' + esc(c.en)) : '',
    )
    .join('')}</details>
- ${btn('clear', '清空本机存档')}`)
-    if (type === 'vault') {
-      $('input').oninput = cards
-      cards()
-    }
+ ${btn('clear', '清空本机存档')}`
+    $('input').oninput = cards
+    cards()
   }
   function cards() {
     const q = $('input').value.toLowerCase()
@@ -189,28 +252,14 @@ function drawer(type) {
     const a = e.target.closest('button')?.dataset.act
     if (!a) return
     if (a === 'close') return dialog.close()
-    if (a === 'mute') {
-      state.muted = !state.muted
-      save()
-      fx.configure(state)
-      return draw()
-    }
     if (a === 'clear') {
       if (confirm('清除本机新旧存档？')) {
+        version++
+        gate.stop()
         clear()
         fx.configure(state)
         draw()
       }
-      return
-    }
-    if (Object.hasOwn(modes, a) || episodes.some((x) => x.slug === a)) {
-      if (Object.hasOwn(modes, a)) mode = a
-      else slug = a
-      address()
-      dialog.close()
-      dialog.onclose = null
-      gate.drawerOpen(false)
-      tune()
       return
     }
     const k = Object.keys(state.cards)[Number(a.slice(5))]
@@ -224,7 +273,7 @@ function drawer(type) {
         if (token !== version || !dialog.open) return
         const v = pack.v2,
           p = v.pairs[c.pairId]
-        let cue = v.clips[p?.clipIds[c.side]]
+        let cue = c.endSec > c.startSec ? c : v.clips[p?.clipIds[c.side]]
         if (!cue)
           for (const x of Object.values(v.pairs)) {
             const side = x.windows.findIndex(
@@ -236,7 +285,6 @@ function drawer(type) {
               break
             }
           }
-        if (!cue && c.endSec > c.startSec) cue = c
         if (!cue) throw Error()
         gate.play(pack.audio, cue, { onError: toast })
       } catch {
@@ -257,8 +305,13 @@ function highlight(text, phrase) {
   const index = text.toLowerCase().indexOf(phrase.toLowerCase())
   if (!phrase || index < 0) return esc(text)
   const end = index + phrase.length
-  return esc(text.slice(0, index)) + '<mark>' + esc(text.slice(index, end)) +
-    '</mark>' + esc(text.slice(end))
+  return (
+    esc(text.slice(0, index)) +
+    '<mark>' +
+    esc(text.slice(index, end)) +
+    '</mark>' +
+    esc(text.slice(end))
+  )
 }
 function summary(r, msg, last) {
   const teaser = '▶ 偷听下期 4 秒原声预告'
@@ -274,13 +327,25 @@ function summary(r, msg, last) {
   const phrase = ep.v2.pairs[r.draws.at(-1).pairId].windows[r.draws.at(-1).side]
   fx.rankReveal(rank)
   app.className = ''
-  app.innerHTML = `<header>${btn('home', '← 电台')}<small>SHIFT REPORT</small></header><section><div><small>${r.practice ? '排练结束' : '下班打卡'}</small><h1>${rank} 级 · +${r.bank} 🐟</h1><p>${esc(line)}</p><article>${highlight(last?.text || phrase, phrase)}</article><p>老板正在输入… 电台已下班。<br>${msg}</p></div><div class="console">
+  app.innerHTML = `<header>${btn('home', '← 游乐场')}<small>SHIFT REPORT</small></header><section><div><small>${r.practice ? '排练结束' : '下班打卡'}</small><h1>${rank} 级 · +${r.bank} 🐟</h1><p>${esc(line)}</p><article>${highlight(last?.text || phrase, phrase)}</article><p>老板正在输入… 电台已下班。<br>${msg}</p></div><div class="console">
  ${btn('again', '再接一班', 'primary') + btn('copy', '复制一句话战绩') + btn('png', '导出海报 PNG')}
  <a href="${esc(ep.notesHtml)}" target="_blank" rel="noopener">读本期讲义 ↗</a>
- ${alias === 'echo' ? btn('echo', '▶ 原声跟读') : ''}
+ ${btn('echo', '▶ 原声跟读')}
  ${btn('preview', teaser)}</div></section>`
+  document.onkeydown = (e) => {
+    if (
+      e.code === 'Space' &&
+      !e.repeat &&
+      !e.target.matches('input,textarea,[contenteditable]')
+    ) {
+      e.preventDefault()
+      app.querySelector('[data-act="echo"]').click()
+    }
+  }
   const preview = app.querySelector('[data-act="preview"]')
-  const resetPreview = () => { preview.textContent = teaser }
+  const resetPreview = () => {
+    preview.textContent = teaser
+  }
   app.onclick = async (e) => {
     const a = e.target.closest('button')?.dataset.act
     if (!a) return
@@ -335,7 +400,8 @@ function summary(r, msg, last) {
           { ...c, endSec: Math.min(c.endSec, c.startSec + 4) },
           {
             onPlaying() {
-              preview.textContent = '🔊 正在偷听 ' + next.slug.toUpperCase() + ' 4 秒预告…'
+              preview.textContent =
+                '🔊 正在偷听 ' + next.slug.toUpperCase() + ' 4 秒预告…'
             },
             onComplete: resetPreview,
             onError(message) {

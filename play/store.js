@@ -29,6 +29,8 @@ const fresh = () => ({
   lastDay: '',
   firstGift: false,
   cards: {},
+  classicRanks: {},
+  ranksImported: true,
   daily: {},
   settled: [],
   run: null,
@@ -180,4 +182,66 @@ export function buy(item, k) {
   }
   save()
   return true
+}
+
+const order = { S: 4, A: 3, B: 2, C: 1 }
+function updateRank(slug, mode, rank) {
+  if (!Object.hasOwn(order, rank)) return
+  const ranks =
+    mode === 'classic-rush'
+      ? state.classicRanks
+      : (state.classicRanks[slug] ??= {})
+  if (order[rank] > (order[ranks[mode]] || 0)) ranks[mode] = rank
+}
+export function recordClassicRank(slug, mode, rank) {
+  updateRank(slug, mode, rank)
+  save()
+}
+if (!saved.ranksImported) {
+  for (const [slug, grades] of Object.entries(read(old).cleared || {})) {
+    if (slug === 'rush') updateRank('', 'classic-rush', grades)
+    if (!/^ep\d+$/.test(slug) || !grades) continue
+    for (const mode of ['sniper', 'court', 'echo', 'rush']) {
+      const grade = grades[mode]
+      // v1 kept only points or completion counts for some games.
+      updateRank(
+        slug,
+        ['court', 'rush'].includes(mode) ? 'classic-' + mode : mode,
+        Number.isFinite(grade) ? 'C' : grade,
+      )
+    }
+  }
+  save()
+}
+export function classicHit(
+  run,
+  { slug, phrase, meaningZh, startSec, endSec, points },
+) {
+  const key = slug + '::' + normalize(phrase)
+  const prior = Object.keys(state.cards).find(
+    (k) =>
+      k.startsWith(slug + '::') &&
+      normalize(state.cards[k].en) === normalize(phrase),
+  )
+  const card = state.cards[prior] || { tier: 0, forged: false }
+  if (prior && prior !== key) delete state.cards[prior]
+  if (
+    card.lastRun !== run.id &&
+    (card.tier < 2 || (card.tier === 2 && run.scene === 'classic-court'))
+  ) {
+    if (++card.tier === 3) run.golds++
+  }
+  state.cards[key] = Object.assign(card, {
+    slug,
+    en: phrase,
+    zh: meaningZh,
+    startSec,
+    endSec,
+    lastRun: run.id,
+    lastHitMs: Date.now(),
+  })
+  run.hits++
+  points += card.forged ? 20 : 0
+  run.bank += points
+  return points
 }
