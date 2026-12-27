@@ -516,7 +516,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "c0f6a620",
+    "rev": "b6ca2b89",
     "clips": {
       "c107_107": {
         "startSec": 448.05,
@@ -892,8 +892,8 @@
           "c272_272"
         ],
         "windows": [
-          "actually accelerates tech development",
-          "of wearable tech development"
+          "that actually accelerates tech development",
+          "pace of wearable tech development"
         ],
         "noteIds": [
           null,
@@ -949,7 +949,7 @@
           "c112_112"
         ],
         "windows": [
-          "to protect the privacy",
+          "the privacy of others",
           "the eu's data privacy"
         ],
         "noteIds": [
@@ -987,7 +987,7 @@
           "c138_138"
         ],
         "windows": [
-          "the immediate consequences for",
+          "immediate consequences for meta",
           "truth or real-world consequences"
         ],
         "noteIds": [
@@ -1007,7 +1007,7 @@
         ],
         "windows": [
           "overall quality and capability",
-          "or the backend capability"
+          "backend capability to dial"
         ],
         "noteIds": [
           null,
@@ -1021,8 +1021,8 @@
     },
     "switch": [
       "p_c55_c201_fundamentally",
-      "p_c229_c272_development",
       "p_c242_c261_product",
+      "p_c229_c272_development",
       "p_c195_c206_independence",
       "p_c25_c39_legal",
       "p_c132_c136_model",
@@ -1037,8 +1037,8 @@
     ],
     "court": [
       "p_c55_c201_fundamentally",
-      "p_c229_c272_development",
       "p_c242_c261_product",
+      "p_c229_c272_development",
       "p_c195_c206_independence",
       "p_c25_c39_legal",
       "p_c132_c136_model",
@@ -1053,8 +1053,8 @@
     ],
     "stealth": [
       "p_c55_c201_fundamentally",
-      "p_c229_c272_development",
       "p_c242_c261_product",
+      "p_c229_c272_development",
       "p_c195_c206_independence",
       "p_c25_c39_legal",
       "p_c132_c136_model",

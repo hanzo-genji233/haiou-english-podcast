@@ -1242,6 +1242,21 @@ def validate_curated_schema(ep: dict, cur: dict, duration: float,
 # ---------------------------------------------------------------------------
 
 DISCOURSE_FILLERS = {"and", "so", "right", "yeah", "well", "okay", "but"}
+TRAILING_DANGLE = {
+    "a", "an", "the", "of", "for", "to", "in", "on", "at", "by", "with",
+    "from", "and", "or", "but", "as", "is", "are", "was", "were", "that",
+    "this", "their", "your", "our", "my", "his", "her", "its", "if", "so",
+    "into", "about", "know", "you", "do",
+}
+LEADING_DANGLE = {
+    "and", "or", "but", "so", "yeah", "right", "okay", "ok", "oh", "well",
+    "um", "uh", "actually", "furthermore", "because", "of", "to", "for", "like",
+    "mean",
+}
+PAREN_EXTRA_FORBIDDEN_FIRST = {
+    "for", "of", "to", "in", "on", "at", "with", "from", "by", "as",
+    "sth", "sb", "someone", "something",
+}
 STOPWORDS_V2 = STOPWORDS | {
     "and", "so", "right", "yeah", "well", "okay", "but", "that", "this",
     "these", "those", "there", "here", "they", "them", "their", "theirs",
@@ -1264,6 +1279,12 @@ STOPWORDS_V2 = STOPWORDS | {
     "ways", "time", "times", "good", "great", "little", "big", "long",
     "new", "old", "first", "second", "third", "last", "next", "back",
     "forth", "something", "somebody", "someone", "anything", "everything",
+}
+ONE_WORD_FORBIDDEN = STOPWORDS_V2 | {
+    "a", "an", "the", "of", "for", "to", "in", "on", "at", "by", "with",
+    "from", "and", "or", "but", "as", "is", "are", "was", "were", "that",
+    "this", "their", "your", "our", "my", "his", "her", "its", "if", "so",
+    "into", "about", "sth", "sb", "someone", "something", "know", "you", "do",
 }
 NEGATION_TOKENS = {
     "not", "no", "never", "hardly", "without", "none", "nothing", "nobody",
@@ -1398,64 +1419,120 @@ def _match_note_tokens(text_tokens: list[str], catalog: dict) -> tuple[str | Non
     return best[1], best[2]
 
 
-def _build_note_catalog(notes: dict, segs: list[tuple[float, float, str]]) -> dict:
+def _note_variants_from_raw(raw_phrase: str, curated_seed: bool) -> tuple[list[tuple[str, ...]], set[tuple[str, ...]], list[str], str]:
+    """Extract note variants, rejecting bogus 1-word preposition fragments."""
+    abbreviations: list[str] = []
+    if curated_seed:
+        toks = tuple(_match_tokens(raw_phrase))
+        variants = [] if (not toks or (len(toks) == 1 and toks[0] in ONE_WORD_FORBIDDEN)) else [toks]
+        if variants:
+            parts = [raw_phrase.strip()]
+        else:
+            parts = []
+        return variants, set(), parts, raw_phrase.strip()
+
+    parens = re.findall(r"\(([^)]+)\)", raw_phrase)
+    base = re.sub(r"\s*\([^)]*\)", "", raw_phrase).strip()
+    parts = [p.strip() for p in base.split("/") if p.strip()]
+    variants_raw: list[str] = list(parts)
+    acronym_variants: set[tuple[str, ...]] = set()
+    for ab in parens:
+        ab_s = ab.strip()
+        ab_toks = tuple(_match_tokens(ab_s))
+        if not ab_toks:
+            continue
+        if re.fullmatch(r"[A-Z]{2,6}", ab_s):
+            variants_raw.append(ab_s)
+            acronym_variants.add(ab_toks)
+            abbreviations.append(ab_s)
+        elif len(ab_toks) >= 2 and ab_toks[0] not in PAREN_EXTRA_FORBIDDEN_FIRST:
+            variants_raw.append(ab_s)
+            abbreviations.append(ab_s)
+    if base:
+        variants_raw.append(base)
+    variants_raw.append(re.sub(r"[()（）]", " ", raw_phrase))
+    seen_v: set[tuple[str, ...]] = set()
+    variants: list[tuple[str, ...]] = []
+    for v in variants_raw:
+        toks = tuple(_match_tokens(v))
+        if not toks or toks in seen_v:
+            continue
+        if len(toks) == 1 and toks[0] in ONE_WORD_FORBIDDEN and toks not in acronym_variants:
+            continue
+        seen_v.add(toks)
+        variants.append(toks)
+    return variants, acronym_variants, parts, base
+
+
+def _build_note_catalog(notes: dict, segs: list[tuple[float, float, str]],
+                        source: dict | None = None) -> dict:
     catalog: dict[str, dict] = {}
-    raw_items: list[tuple[dict, bool]] = []
+    raw_items: list[tuple[str, str, str, str, bool, bool]] = []
     for item in notes.get("echo", []):
-        raw_items.append((item, True))
+        raw_items.append((
+            str(item.get("phrase", "")), str(item.get("meaningZh") or ""),
+            str(item.get("phoneticTip") or ""), str(item.get("exampleEn") or ""), True, False,
+        ))
     for item in notes.get("idioms", []):
-        raw_items.append((item, False))
-    for item, is_echo in raw_items:
-        raw_phrase = str(item.get("phrase", "")).strip()
+        raw_items.append((
+            str(item.get("phrase", "")), str(item.get("meaningZh") or ""), "", "", False, False,
+        ))
+    # Seed with curated v1 sniper/echo phrases so real idioms earn noteIds + zh meanings.
+    if isinstance(source, dict):
+        for s in source.get("sniper", []):
+            if not isinstance(s, dict):
+                continue
+            raw_items.append((
+                str(s.get("answer", "")), str(s.get("meaningZh") or ""),
+                str(s.get("tipZh") or ""), str(s.get("exampleEn") or s.get("fullSentence") or ""),
+                False, True,
+            ))
+        for e in source.get("echo", []):
+            if not isinstance(e, dict):
+                continue
+            raw_items.append((
+                str(e.get("phrase", "")), str(e.get("meaningZh") or ""),
+                str(e.get("phoneticTip") or ""), str(e.get("exampleEn") or ""),
+                True, True,
+            ))
+    for raw_phrase, meaning, tip, example, is_echo, curated_seed in raw_items:
+        raw_phrase = raw_phrase.strip()
         if not raw_phrase:
             continue
-        parens = re.findall(r"\(([^)]+)\)", raw_phrase)
-        base = re.sub(r"\s*\([^)]*\)", "", raw_phrase).strip()
-        parts = [p.strip() for p in base.split("/") if p.strip()]
-        variants_raw: list[str] = []
-        variants_raw.extend(parts)
-        for ab in parens:
-            if ab.strip():
-                variants_raw.append(ab.strip())
-        variants_raw.append(base)
-        variants_raw.append(re.sub(r"[()（）]", " ", raw_phrase))
-        seen_v: set[tuple[str, ...]] = set()
-        variants: list[tuple[str, ...]] = []
-        for v in variants_raw:
-            toks = tuple(_match_tokens(v))
-            if not toks or toks in seen_v:
-                continue
-            seen_v.add(toks)
-            variants.append(toks)
+        variants, acronym_variants, parts, base = _note_variants_from_raw(raw_phrase, curated_seed)
         if not variants:
             continue
         id_toks = _match_tokens(parts[0] if parts else base or raw_phrase)
         if not id_toks:
             continue
         note_id = "_".join(id_toks)
-        en = base if (is_echo and base and "/" not in base) else raw_phrase
-        meaning = (item.get("meaningZh") or "").strip()
-        tip = (item.get("phoneticTip") or "").strip()
-        example = (item.get("exampleEn") or "").strip()
+        if curated_seed:
+            en = raw_phrase
+        else:
+            en = base if (is_echo and base and "/" not in base) else raw_phrase
         entry = catalog.get(note_id)
         if entry is None:
             catalog[note_id] = {
-                "id": note_id, "en": en, "zh": meaning, "tip": tip,
-                "example": example, "variants": variants, "_isEcho": is_echo,
+                "id": note_id, "en": en, "zh": meaning.strip(), "tip": tip.strip(),
+                "example": example.strip(), "variants": variants,
+                "_acronym_variants": set(acronym_variants), "_isEcho": is_echo,
             }
         else:
             for v in variants:
                 if v not in entry["variants"]:
                     entry["variants"].append(v)
-            if not entry["zh"] and meaning:
-                entry["zh"] = meaning
-            if not entry["tip"] and tip:
-                entry["tip"] = tip
-            if not entry["example"] and example:
-                entry["example"] = example
+            entry["_acronym_variants"].update(acronym_variants)
+            if not entry["zh"] and meaning.strip():
+                entry["zh"] = meaning.strip()
+            if not entry["tip"] and tip.strip():
+                entry["tip"] = tip.strip()
+            if not entry["example"] and example.strip():
+                entry["example"] = example.strip()
             if is_echo and not entry.get("_isEcho"):
                 entry["en"] = en
                 entry["_isEcho"] = True
+            if curated_seed and "(" in entry.get("en", "") and "(" not in en:
+                entry["en"] = en
     for entry in catalog.values():
         if not entry["zh"]:
             entry["zh"] = "本期重点表达"
@@ -1467,7 +1544,9 @@ def _build_note_catalog(notes: dict, segs: list[tuple[float, float, str]]) -> di
             for _a, _b, txt in segs:
                 toks = _match_tokens(txt)
                 if _note_entry_match(toks, entry) != "none":
-                    entry["example"] = re.sub(r"\s+", " ", txt).strip()
+                    ex = re.sub(r"\s+", " ", txt).strip()
+                    ex = ex.replace("Metta", "Meta").replace("metta", "meta")
+                    entry["example"] = ex
                     break
     return catalog
 
@@ -1593,13 +1672,16 @@ def _window_candidates(clip: dict, anchor: str, catalog: dict) -> list[dict]:
                 continue
             if not any(x != anchor and len(x) >= 3 for x in w):
                 continue
+            dangle_pen = (1 if w[-1] in TRAILING_DANGLE else 0) + (1 if w[0] in LEADING_DANGLE else 0)
+            if dangle_pen >= 2:
+                continue
             key = tuple(w)
             if key in cands:
                 continue
             nid, m = _match_note_tokens(_match_tokens(" ".join(w)), catalog)
             cands[key] = {
                 "tokens": list(key), "text": " ".join(key), "start": s,
-                "noteId": nid, "match": m,
+                "noteId": nid, "match": m, "danglePen": dangle_pen,
             }
     return list(cands.values())
 
@@ -1657,10 +1739,11 @@ def _build_pair_candidates(clips: list[dict], catalog: dict) -> list[dict]:
                         if _contains_subseq(clipA["tokens"], wb["tokens"]):
                             continue
                         note_count = (1 if wa["noteId"] else 0) + (1 if wb["noteId"] else 0)
+                        dangle_pen = wa["danglePen"] + wb["danglePen"]
                         wc_diff = abs(len(wa["tokens"]) - len(wb["tokens"]))
                         dur_diff = round(abs(durA - durB), 3)
                         len_score = abs(len(wa["tokens"]) - 4) + abs(len(wb["tokens"]) - 4)
-                        key = (-note_count, wc_diff, dur_diff, len_score,
+                        key = (-note_count, dangle_pen, wc_diff, dur_diff, len_score,
                                -(len(wa["tokens"]) + len(wb["tokens"])),
                                wa["start"], wb["start"], wa["text"], wb["text"])
                         if best is None or key < best[0]:
@@ -1676,6 +1759,7 @@ def _build_pair_candidates(clips: list[dict], catalog: dict) -> list[dict]:
                 wc_diff = abs(len(w1["tokens"]) - len(w2["tokens"]))
                 dur_diff = round(abs((c1["end"] - c1["start"]) - (c2["end"] - c2["start"])), 3)
                 note_count = (1 if w1["noteId"] else 0) + (1 if w2["noteId"] else 0)
+                dangle_pen = w1["danglePen"] + w2["danglePen"]
                 len_score = abs(len(w1["tokens"]) - 4) + abs(len(w2["tokens"]) - 4)
                 candidates.append({
                     "anchor": anchor,
@@ -1685,6 +1769,7 @@ def _build_pair_candidates(clips: list[dict], catalog: dict) -> list[dict]:
                     "match": [w1["match"], w2["match"]],
                     "_pairId": pair_id,
                     "_noteCount": note_count,
+                    "_danglePen": dangle_pen,
                     "_wcDiff": wc_diff,
                     "_durDiff": dur_diff,
                     "_lenScore": len_score,
@@ -1696,9 +1781,9 @@ def _build_pair_candidates(clips: list[dict], catalog: dict) -> list[dict]:
 
 
 def _pair_pref(c: dict):
-    return (-c["_noteCount"], c["_wcDiff"], c["_durDiff"], c["_lenScore"],
-            -c["_totalWords"], c["anchor"], c["clipIds"][0], c["clipIds"][1],
-            c["windows"][0], c["windows"][1])
+    return (-c["_noteCount"], c["_danglePen"], c["_wcDiff"], c["_durDiff"],
+            c["_lenScore"], -c["_totalWords"], c["anchor"], c["clipIds"][0],
+            c["clipIds"][1], c["windows"][0], c["windows"][1])
 
 
 def _select_scene_pairs(pool: list[dict], target: int, min_count: int) -> list[dict]:
@@ -1765,14 +1850,26 @@ def _exact_max_disjoint_cue_sets(cue_sets: list[frozenset[int]]) -> int:
     return best
 
 
-def build_v2(ep: dict, duration: float, notes: dict, echo_start: float | None) -> tuple[dict, dict]:
+def build_v2(ep: dict, duration: float, notes: dict, echo_start: float | None,
+             source: dict | None = None) -> tuple[dict, dict]:
     slug = ep["slug"]
     srt_path = ROOT / ep["srt"]
     numbered = parse_srt_numbered(srt_path)
     raw_segs = [(a, b, txt) for _i, a, b, txt in numbered]
-    catalog = _build_note_catalog(notes, raw_segs)
+    if source is None:
+        try:
+            source = load_curated().get("episodes", {}).get(slug)
+        except Exception:
+            source = None
+    catalog = _build_note_catalog(notes, raw_segs, source)
     echo_limit = float(echo_start) if echo_start is not None else round(duration - 140.0, 2)
     clean = _clean_srt_cues(numbered, echo_limit)
+    clean_no_metta = [
+        c for c in clean
+        if not re.search(r"\bmetta\b", c["text"], re.IGNORECASE)
+    ]
+    if clean_no_metta and len(clean_no_metta) >= max(20, len(clean) // 2):
+        clean = clean_no_metta
     short_clips, ext_clips = _build_clip_pools(clean)
     candidates = _build_pair_candidates(short_clips, catalog)
     used_ext = False
@@ -1808,7 +1905,7 @@ def build_v2(ep: dict, duration: float, notes: dict, echo_start: float | None) -
         starter_sel = sorted(
             starter_pool,
             key=lambda c: (
-                -c["_noteCount"],
+                -c["_noteCount"], c["_danglePen"],
                 0 if c["_pairId"] in switch_ids_pre else 1,
                 c["_wcDiff"], c["_durDiff"], c["_lenScore"], c["_pairId"],
             ),
@@ -1893,7 +1990,8 @@ def build_v2(ep: dict, duration: float, notes: dict, echo_start: float | None) -
     return v2, stats
 
 
-def validate_v2(v2: dict, slug: str, duration: float, echo_start: float | None) -> list[str]:
+def validate_v2(v2: dict, slug: str, duration: float, echo_start: float | None,
+                catalog: dict | None = None) -> list[str]:
     errors: list[str] = []
     where = f"{slug}.v2"
     if not isinstance(v2, dict):
@@ -2037,6 +2135,17 @@ def validate_v2(v2: dict, slug: str, duration: float, echo_start: float | None) 
                     _err(errors, pw, f"noteIds[{side}] unknown note ref {nid!r}")
                 if m == "none":
                     _err(errors, pw, f"noteIds[{side}] set but match[{side}] is none")
+                if catalog is not None and isinstance(nid, str):
+                    entry = catalog.get(nid)
+                    if entry is None:
+                        _err(errors, pw, f"noteIds[{side}] {nid!r} missing from note catalog")
+                    elif side < len(windows) and isinstance(windows[side], str):
+                        wt_norm = _match_tokens(windows[side])
+                        got = _note_entry_match(wt_norm, entry)
+                        if got == "none":
+                            _err(errors, pw, f"noteIds[{side}] {nid!r} does not match window[{side}] {windows[side]!r} via _note_entry_match")
+                        elif m != got:
+                            _err(errors, pw, f"match[{side}] {m!r} disagrees with _note_entry_match {got!r} for {nid!r}")
 
     switch = v2.get("switch")
     court = v2.get("court")
@@ -2073,6 +2182,23 @@ def validate_v2(v2: dict, slug: str, duration: float, echo_start: float | None) 
                     dur = round(clip["endSec"] - clip["startSec"], 4)
                     if dur > 6.0 + 1e-6:
                         _err(errors, where, f"stealth clip {cid} exceeds 6.0s ({dur:.2f}s)")
+    return errors
+
+
+def validate_note_catalog_variants(catalog: dict, slug: str) -> list[str]:
+    errors: list[str] = []
+    for nid, entry in catalog.items():
+        acronyms = entry.get("_acronym_variants", set())
+        for vtoks in entry.get("variants", []):
+            if len(vtoks) != 1:
+                continue
+            tok = vtoks[0]
+            if vtoks in acronyms:
+                continue
+            if tok in ONE_WORD_FORBIDDEN or len(tok) < 4:
+                errors.append(
+                    f"{slug}.v2.notes.{nid}: bogus 1-word stopword/preposition variant {tok!r}"
+                )
     return errors
 
 
@@ -2124,9 +2250,11 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
             pack_errors = validate_generated_pack(pack, slug, duration, segs, curated=False)
             all_errors.extend(pack_errors)
 
-        v2, v2_stats = build_v2(ep, duration, notes, echo_start)
+        v2, v2_stats = build_v2(ep, duration, notes, echo_start, source=pack)
         pack["v2"] = v2
-        v2_errors = validate_v2(v2, slug, duration, echo_start)
+        v2_catalog = _build_note_catalog(notes, segs, pack)
+        v2_errors = validate_v2(v2, slug, duration, echo_start, catalog=v2_catalog)
+        v2_errors.extend(validate_note_catalog_variants(v2_catalog, slug))
         all_errors.extend(v2_errors)
         v2_ready = bool(
             not v2_errors
@@ -2302,6 +2430,7 @@ def check_all(verbose: bool = True) -> list[str]:
     """Strict --check: validate curated + generated packs + on-disk outputs + v2 gates."""
     errors: list[str] = []
     raw_eps = json.loads((ROOT / "episodes.json").read_text(encoding="utf-8"))
+    raw_by_slug = {e["slug"]: e for e in raw_eps}
     curated = load_curated()
     curated_eps = curated.get("episodes", {})
 
@@ -2334,6 +2463,8 @@ def check_all(verbose: bool = True) -> list[str]:
         errors.append("manifest episodes must be sorted newest first (number descending)")
 
     v2_meta: dict[str, dict] = {}
+    dangle_gt0_total = 0
+    trailing_dangle_total = 0
     for m in manifest["episodes"]:
         slug = m["slug"]
         data_path = ROOT / m["dataFile"]
@@ -2365,7 +2496,13 @@ def check_all(verbose: bool = True) -> list[str]:
 
         pack = built["packs"][slug]
         v2 = pack.get("v2")
-        v2_errors = validate_v2(v2, slug, m["duration_s"], m.get("echo_start_s"))
+        ep_meta = raw_by_slug.get(slug, {})
+        notes_path = ROOT / ep_meta.get("notes", "")
+        notes = parse_notes(notes_path.read_text(encoding="utf-8")) if ep_meta.get("notes") and notes_path.exists() else {"echo": [], "idioms": []}
+        segs = parse_srt(ROOT / ep_meta["srt"]) if ep_meta.get("srt") else []
+        v2_catalog = _build_note_catalog(notes, segs, pack)
+        v2_errors = validate_v2(v2, slug, m["duration_s"], m.get("echo_start_s"), catalog=v2_catalog)
+        v2_errors.extend(validate_note_catalog_variants(v2_catalog, slug))
         errors.extend(v2_errors)
 
         # Determinism: two independent in-memory builds must yield identical v2 rev.
@@ -2389,12 +2526,34 @@ def check_all(verbose: bool = True) -> list[str]:
                 errors.append(f"{slug}: stealth clip max duration {stealth_max:.2f}s exceeds 6.0s relaxation cap")
             elif stealth_max > 5.0 + 1e-6:
                 print(f"[WARN] {slug}: stealth relaxation used, max duration={stealth_max:.2f}s (<=6.0s)")
+            dangle_gt0 = 0
+            trailing_dangle = 0
+            for _pid, _pair in v2.get("pairs", {}).items():
+                if not isinstance(_pair, dict):
+                    continue
+                for _w in _pair.get("windows", []):
+                    if not isinstance(_w, str):
+                        continue
+                    wt = [mm.group(0).lower() for mm in WORD_TOKEN_RE.finditer(_w)]
+                    if not wt:
+                        continue
+                    dp = (1 if wt[-1] in TRAILING_DANGLE else 0) + (1 if wt[0] in LEADING_DANGLE else 0)
+                    if dp > 0:
+                        dangle_gt0 += 1
+                    if wt[-1] in {"a", "an", "the", "of", "for", "to"}:
+                        trailing_dangle += 1
+            dangle_gt0_total += dangle_gt0
+            trailing_dangle_total += trailing_dangle
             v2_meta[slug] = {
                 "max_disjoint": max_disjoint,
                 "rounds": rounds,
                 "stealth_max": stealth_max,
                 "note_refs": len(v2.get("notes", {})) if isinstance(v2.get("notes"), dict) else 0,
+                "dangle_gt0": dangle_gt0,
+                "trailing_dangle": trailing_dangle,
             }
+            if "metta" in json.dumps(v2, ensure_ascii=False).lower():
+                errors.append(f"{slug}: v2 payload still contains Whisper typo 'Metta'")
 
             # Every manifest arcadeV2 field must mirror the built pack.
             if dm:
@@ -2424,6 +2583,12 @@ def check_all(verbose: bool = True) -> list[str]:
                         errors.append(f"{slug}: ready arcadeV2 must have empty reason")
                     if dm.get("arcadeV2") != m.get("arcadeV2"):
                         errors.append(f"{slug}: manifest arcadeV2 mismatch {dm.get('arcadeV2')} vs {m.get('arcadeV2')}")
+
+    if trailing_dangle_total > 0:
+        errors.append(
+            f"v2 dangling windows: {trailing_dangle_total} windows end in a function word "
+            f"(a/an/the/of/for/to); target 0"
+        )
 
     # Permanent 100x anti-cheat gates (curated episodes).
     gates = anti_cheat_stats(built["packs"], manifest["episodes"])
@@ -2462,6 +2627,8 @@ def check_all(verbose: bool = True) -> list[str]:
               f"({gates['hit_longest_ratio']:.1%}) | cardZh-中式直译={gates['spoiler_zh']}/{gates['total_rounds']} "
               f"| sniper-context-reuse={gates['ctx_reuse']}/{gates['total_sniper']} "
               f"({gates['ctx_reuse_ratio']:.1%})")
+        print(f"[v2] dangling windows across EP01–EP09: dangle_pen>0={dangle_gt0_total}, "
+              f"trailing_func_words={trailing_dangle_total} (target 0)")
         for m in manifest["episodes"]:
             slug = m["slug"]
             e = m["echo_start_s"]
@@ -2473,7 +2640,8 @@ def check_all(verbose: bool = True) -> list[str]:
             print(f"        v2 rev={av2['rev']} ready={av2['ready']} switch={av2['switch']} court={av2['court']} "
                   f"stealth={av2['stealth']} noteHits={av2['noteHits']} starter={av2['starter']} "
                   f"| stealthMax={vm.get('stealth_max', 0):.2f}s "
-                  f"courtDisjointPairs={vm.get('max_disjoint', 0)} courtRounds={vm.get('rounds', 0)}")
+                  f"courtDisjointPairs={vm.get('max_disjoint', 0)} courtRounds={vm.get('rounds', 0)} "
+                  f"dangle>0={vm.get('dangle_gt0', 0)} trailingDangle={vm.get('trailing_dangle', 0)}")
     return []
 
 
@@ -2496,11 +2664,13 @@ def self_test_fallback(verbose: bool = True) -> list[str]:
     if errors:
         return errors
     echo_start = find_echo_start_s(fake, segs)
-    v2, v2_stats = build_v2(fake, duration, notes, echo_start)
+    v2, v2_stats = build_v2(fake, duration, notes, echo_start, source=pack)
     pack["v2"] = v2
-    v2_errors = validate_v2(v2, "ep99", duration, echo_start)
+    v2_catalog = _build_note_catalog(notes, segs, pack)
+    v2_errors = validate_v2(v2, "ep99", duration, echo_start, catalog=v2_catalog)
+    v2_errors.extend(validate_note_catalog_variants(v2_catalog, "ep99"))
     errors.extend(v2_errors)
-    v2_b, _stats_b = build_v2(fake, duration, notes, echo_start)
+    v2_b, _stats_b = build_v2(fake, duration, notes, echo_start, source=pack)
     if v2_b.get("rev") != v2.get("rev"):
         errors.append(f"ep99: non-deterministic v2 rev ({v2.get('rev')!r} vs {v2_b.get('rev')!r})")
     assert len(pack["sniper"]) == 6 and len(pack["court"]["rounds"]) == 4 and len(pack["echo"]) == 6

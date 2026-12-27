@@ -521,7 +521,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "1cc167e1",
+    "rev": "cb2f4870",
     "clips": {
       "c103_103": {
         "startSec": 359.97,
@@ -531,13 +531,13 @@
         ],
         "text": "and his home address, so Lucy could authenticate his identity with the human call handler."
       },
-      "c106_106": {
-        "startSec": 370.77,
-        "endSec": 375.27,
+      "c109_109": {
+        "startSec": 377.87,
+        "endSec": 380.43,
         "cueIds": [
-          106
+          109
         ],
-        "text": "speaking to a machine, likely because of that cadence and the processing latency we just"
+        "text": "They asked the bot to put the actual human on the line."
       },
       "c111_111": {
         "startSec": 385.89,
@@ -546,6 +546,30 @@
           111
         ],
         "text": "uncomfortable with this delegation of security and just hung up the phone."
+      },
+      "c113_113": {
+        "startSec": 390.43,
+        "endSec": 394.67,
+        "cueIds": [
+          113
+        ],
+        "text": "You know, it's like we've spent decades building a world where your voice and your memory of"
+      },
+      "c117_117": {
+        "startSec": 402.37,
+        "endSec": 406.19,
+        "cueIds": [
+          117
+        ],
+        "text": "It completely breaks the whole concept of voice as a form of authorization."
+      },
+      "c135_135": {
+        "startSec": 480.79,
+        "endSec": 485.45,
+        "cueIds": [
+          135
+        ],
+        "text": "But let me push back on this, because how is this legally or morally fair to the consumer?"
       },
       "c144_144": {
         "startSec": 505.89,
@@ -562,22 +586,6 @@
           147
         ],
         "text": "The legal philosophy the banks are adopting here is that your AI is your digital agent."
-      },
-      "c149_149": {
-        "startSec": 526.57,
-        "endSec": 528.99,
-        "cueIds": [
-          149
-        ],
-        "text": "So you bear the liability for its hallucinations?"
-      },
-      "c162_162": {
-        "startSec": 568.31,
-        "endSec": 571.27,
-        "cueIds": [
-          162
-        ],
-        "text": "But the banks aren't just worried about liability, are they?"
       },
       "c163_163": {
         "startSec": 571.37,
@@ -603,14 +611,6 @@
         ],
         "text": "The human handlers must have been losing their minds."
       },
-      "c186_186": {
-        "startSec": 656.63,
-        "endSec": 658.79,
-        "cueIds": [
-          186
-        ],
-        "text": "Which just backs up the entire queue for everyone else."
-      },
       "c196_196": {
         "startSec": 682.37,
         "endSec": 684.89,
@@ -618,6 +618,14 @@
           196
         ],
         "text": "It completely removes the friction of daily life."
+      },
+      "c205_205": {
+        "startSec": 714.89,
+        "endSec": 718.27,
+        "cueIds": [
+          205
+        ],
+        "text": "And the accessibility angle is incredibly important to consider."
       },
       "c209_209": {
         "startSec": 735.97,
@@ -635,14 +643,6 @@
         ],
         "text": "And furthermore, the potential for malicious misuse is huge here."
       },
-      "c22_22": {
-        "startSec": 88.67,
-        "endSec": 92.63,
-        "cueIds": [
-          22
-        ],
-        "text": "But the infrastructure wasn't built for, you know, infinite machine patients."
-      },
       "c230_230": {
         "startSec": 824.67,
         "endSec": 827.83,
@@ -650,14 +650,6 @@
           230
         ],
         "text": "They can't let the bots crash the phone lines and expose their security."
-      },
-      "c239_239": {
-        "startSec": 861.07,
-        "endSec": 865.53,
-        "cueIds": [
-          239
-        ],
-        "text": "But rather than dropping the call, they route it to a low-priority queue."
       },
       "c254_254": {
         "startSec": 928.83,
@@ -667,13 +659,13 @@
         ],
         "text": "We are literally watching human communication evolve in real time."
       },
-      "c256_256": {
-        "startSec": 938.09,
-        "endSec": 940.09,
+      "c255_255": {
+        "startSec": 933.63,
+        "endSec": 937.37,
         "cueIds": [
-          256
+          255
         ],
-        "text": "Messy is definitely the right word for it."
+        "text": "And sometimes that evolution is incredibly messy."
       },
       "c27_27": {
         "startSec": 109.55,
@@ -698,6 +690,14 @@
           5
         ],
         "text": "And then the classic robot voice chimes in."
+      },
+      "c63_63": {
+        "startSec": 235.23,
+        "endSec": 238.37,
+        "cueIds": [
+          63
+        ],
+        "text": "So Tidy ran his first test, which was a very low stakes scenario."
       },
       "c6_6": {
         "startSec": 30.59,
@@ -750,10 +750,10 @@
     },
     "notes": {
       "legally_on_the_hook": {
-        "en": "legally on the hook (for...)",
+        "en": "legally on the hook",
         "zh": "在法律上要为……负责 / 买单",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": "And then, you know, after waiting for 20 minutes, you have to repeat your account details, your address, and like the spelling of your last name to three different people."
+        "tip": "on the hook 连读成 /ɑn ðə hʊk/，hook 的短元音 /ʊ/ 要收住。",
+        "example": "So if my AI hallucinates and authorizes a wire transfer, am I legally on the hook for losing my own money?"
       }
     },
     "pairs": {
@@ -766,6 +766,25 @@
         "windows": [
           "identity with the human",
           "are literally watching human"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c109_c181_human": {
+        "anchor": "human",
+        "clipIds": [
+          "c109_109",
+          "c181_181"
+        ],
+        "windows": [
+          "put the actual human",
+          "the human handlers must"
         ],
         "noteIds": [
           null,
@@ -795,53 +814,34 @@
           "none"
         ]
       },
-      "p_c144_c181_losing": {
-        "anchor": "losing",
+      "p_c113_c117_voice": {
+        "anchor": "voice",
         "clipIds": [
-          "c144_144",
-          "c181_181"
+          "c113_113",
+          "c117_117"
         ],
         "windows": [
-          "the hook for losing",
-          "must have been losing"
+          "world where your voice",
+          "whole concept of voice"
         ],
         "noteIds": [
-          "legally_on_the_hook",
+          null,
           null
         ],
         "match": [
-          "exact",
+          "none",
           "none"
         ]
       },
-      "p_c149_c162_liability": {
-        "anchor": "liability",
+      "p_c135_c144_legally": {
+        "anchor": "legally",
         "clipIds": [
-          "c149_149",
-          "c162_162"
+          "c135_135",
+          "c144_144"
         ],
         "windows": [
-          "bear the liability for",
-          "just worried about liability"
-        ],
-        "noteIds": [
-          "legally_on_the_hook",
-          null
-        ],
-        "match": [
-          "exact",
-          "none"
-        ]
-      },
-      "p_c165_c216_potential": {
-        "anchor": "potential",
-        "clipIds": [
-          "c165_165",
-          "c216_216"
-        ],
-        "windows": [
-          "looking at a potential",
-          "furthermore the potential for"
+          "how is this legally",
+          "legally on the hook"
         ],
         "noteIds": [
           null,
@@ -852,22 +852,22 @@
           "exact"
         ]
       },
-      "p_c186_c239_queue": {
-        "anchor": "queue",
+      "p_c165_c216_potential": {
+        "anchor": "potential",
         "clipIds": [
-          "c186_186",
-          "c239_239"
+          "c165_165",
+          "c216_216"
         ],
         "windows": [
-          "the entire queue for",
-          "to a low-priority queue"
+          "looking at a potential",
+          "the potential for malicious"
         ],
         "noteIds": [
-          "legally_on_the_hook",
+          null,
           null
         ],
         "match": [
-          "exact",
+          "none",
           "none"
         ]
       },
@@ -879,7 +879,7 @@
         ],
         "windows": [
           "completely removes the friction",
-          "the friction was a"
+          "friction was a feature"
         ],
         "noteIds": [
           null,
@@ -890,22 +890,22 @@
           "none"
         ]
       },
-      "p_c22_c106_machine": {
-        "anchor": "machine",
+      "p_c205_c255_incredibly": {
+        "anchor": "incredibly",
         "clipIds": [
-          "c22_22",
-          "c106_106"
+          "c205_205",
+          "c255_255"
         ],
         "windows": [
-          "for you know infinite machine",
-          "speaking to a machine likely"
+          "accessibility angle is incredibly",
+          "that evolution is incredibly"
         ],
         "noteIds": [
-          "legally_on_the_hook",
+          null,
           null
         ],
         "match": [
-          "exact",
+          "none",
           "none"
         ]
       },
@@ -937,6 +937,25 @@
         "windows": [
           "then the classic robot",
           "talking to a robot"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c63_c99_scenario": {
+        "anchor": "scenario",
+        "clipIds": [
+          "c63_63",
+          "c99_99"
+        ],
+        "windows": [
+          "very low stakes scenario",
+          "was a high-stakes scenario"
         ],
         "noteIds": [
           null,
@@ -1003,69 +1022,50 @@
           "none",
           "none"
         ]
-      },
-      "p_c99_c256_definitely": {
-        "anchor": "definitely",
-        "clipIds": [
-          "c99_99",
-          "c256_256"
-        ],
-        "windows": [
-          "oh they definitely do the",
-          "definitely the right word for"
-        ],
-        "noteIds": [
-          null,
-          "legally_on_the_hook"
-        ],
-        "match": [
-          "none",
-          "exact"
-        ]
       }
     },
     "switch": [
-      "p_c165_c216_potential",
-      "p_c144_c181_losing",
-      "p_c149_c162_liability",
-      "p_c22_c106_machine",
-      "p_c99_c256_definitely",
-      "p_c186_c239_queue",
+      "p_c135_c144_legally",
       "p_c6_c27_calls",
       "p_c103_c254_human",
+      "p_c109_c181_human",
       "p_c5_c83_robot",
       "p_c82_c93_restaurant",
       "p_c196_c209_friction",
       "p_c39_c163_customer",
+      "p_c63_c99_scenario",
       "p_c95_c147_digital",
-      "p_c111_c230_phone"
+      "p_c165_c216_potential",
+      "p_c111_c230_phone",
+      "p_c205_c255_incredibly",
+      "p_c113_c117_voice"
     ],
     "court": [
-      "p_c165_c216_potential",
-      "p_c144_c181_losing",
-      "p_c149_c162_liability",
-      "p_c22_c106_machine",
-      "p_c99_c256_definitely",
-      "p_c186_c239_queue",
+      "p_c135_c144_legally",
       "p_c6_c27_calls",
       "p_c103_c254_human",
+      "p_c109_c181_human",
       "p_c5_c83_robot",
       "p_c82_c93_restaurant",
       "p_c196_c209_friction",
       "p_c39_c163_customer",
+      "p_c63_c99_scenario",
       "p_c95_c147_digital",
-      "p_c111_c230_phone"
+      "p_c165_c216_potential",
+      "p_c111_c230_phone",
+      "p_c205_c255_incredibly",
+      "p_c113_c117_voice"
     ],
     "stealth": [
-      "p_c165_c216_potential",
-      "p_c144_c181_losing",
-      "p_c149_c162_liability",
-      "p_c22_c106_machine",
-      "p_c99_c256_definitely",
-      "p_c186_c239_queue",
+      "p_c135_c144_legally",
       "p_c6_c27_calls",
-      "p_c103_c254_human"
+      "p_c103_c254_human",
+      "p_c109_c181_human",
+      "p_c5_c83_robot",
+      "p_c82_c93_restaurant",
+      "p_c196_c209_friction",
+      "p_c39_c163_customer"
     ],
-    "starter": "p_c165_c216_potential"
+    "starter": "p_c135_c144_legally"
   }
 }

@@ -517,7 +517,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "6ab3719f",
+    "rev": "3e0f854c",
     "clips": {
       "c105_105": {
         "startSec": 405.51,
@@ -754,8 +754,8 @@
       "fair_point": {
         "en": "fair point",
         "zh": "说得有道理",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": "OK, yeah, fair point. I mean, did you even measure the turn on the second floor?"
+        "tip": "fair 的 /r/ 与 point 的 /p/ 轻连，语气轻快带一点让步。",
+        "example": "OK, yeah, fair point — did you even measure the turn on the second floor?"
       }
     },
     "pairs": {
@@ -766,7 +766,7 @@
           "c116_116"
         ],
         "windows": [
-          "for the third quarter",
+          "third quarter of 2024",
           "i mean a quarter"
         ],
         "noteIds": [
@@ -804,8 +804,8 @@
           "c219_219"
         ],
         "windows": [
-          "at this point the",
-          "because at that point"
+          "this point the screens",
+          "at that point what"
         ],
         "noteIds": [
           null,
@@ -918,8 +918,8 @@
           "c156_156"
         ],
         "windows": [
-          "i imagine they are",
-          "all right imagine you"
+          "i imagine they are just",
+          "all right imagine you make"
         ],
         "noteIds": [
           null,
@@ -937,8 +937,8 @@
           "c230_230"
         ],
         "windows": [
-          "ok yeah fair point",
-          "to ask you point"
+          "fair point i mean",
+          "ask you point blank"
         ],
         "noteIds": [
           "fair_point",
@@ -956,7 +956,7 @@
           "c187_187"
         ],
         "windows": [
-          "the television is the",
+          "television is the flashy",
           "feeling that my television"
         ],
         "noteIds": [
@@ -994,7 +994,7 @@
           "c137_137"
         ],
         "windows": [
-          "of oven cost baked",
+          "cost baked into every",
           "all the advertising baked"
         ],
         "noteIds": [

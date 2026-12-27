@@ -515,7 +515,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "da85b78e",
+    "rev": "493fe950",
     "clips": {
       "c116_116": {
         "startSec": 466.51,
@@ -746,8 +746,8 @@
       "legal_personhood": {
         "en": "legal personhood",
         "zh": "法律上的人格（法律承认的「人」的资格）",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": "But it shows how panicked lawmakers are about the cascading logic of legal personhood."
+        "tip": "personhood 重音在第一音节 /ˈpɜːr.sən.hʊd/，连成一口气别断开。",
+        "example": "Lawmakers are panicked about the cascading logic of legal personhood."
       },
       "open_letter": {
         "en": "open letter",
@@ -758,8 +758,8 @@
       "solicit_human_empathy": {
         "en": "solicit human empathy",
         "zh": "索取人类的共情（公开信原话）",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": "They specifically note that AI, and this is a quote, should not be designed to imitate human personality and solicit human empathy."
+        "tip": "solicit 重音在第二音节 /səˈlɪs.ɪt/，empathy 重音在第一音节 /ˈem.pə.θi/。",
+        "example": "The letter says AI should not be designed to imitate human personality and solicit human empathy."
       }
     },
     "pairs": {
@@ -770,7 +770,7 @@
           "c136_136"
         ],
         "windows": [
-          "actually signed this letter",
+          "signed this letter against",
           "according to the letter"
         ],
         "noteIds": [
@@ -846,8 +846,8 @@
           "c187_187"
         ],
         "windows": [
-          "there is a human",
-          "the human creators of"
+          "there is a human neck",
+          "human creators of that ai"
         ],
         "noteIds": [
           null,
@@ -941,8 +941,8 @@
           "c242_242"
         ],
         "windows": [
-          "exactly we are socially",
-          "exactly but this is"
+          "exactly we are socially conditioned",
+          "exactly but this is where"
         ],
         "noteIds": [
           null,
@@ -960,8 +960,8 @@
           "c62_62"
         ],
         "windows": [
-          "the illusion of empathy",
-          "solicit human empathy that"
+          "illusion of empathy",
+          "solicit human empathy"
         ],
         "noteIds": [
           null,
@@ -1036,8 +1036,8 @@
       "p_c60_c62_empathy",
       "p_c172_c182_ultimate",
       "p_c29_c242_exactly",
-      "p_c173_c187_human",
       "p_c72_c212_human",
+      "p_c173_c187_human",
       "p_c97_c127_philosophical",
       "p_c266_c275_legal",
       "p_c155_c274_rights",
@@ -1052,8 +1052,8 @@
       "p_c60_c62_empathy",
       "p_c172_c182_ultimate",
       "p_c29_c242_exactly",
-      "p_c173_c187_human",
       "p_c72_c212_human",
+      "p_c173_c187_human",
       "p_c97_c127_philosophical",
       "p_c266_c275_legal",
       "p_c155_c274_rights",
@@ -1068,8 +1068,8 @@
       "p_c60_c62_empathy",
       "p_c172_c182_ultimate",
       "p_c29_c242_exactly",
-      "p_c173_c187_human",
       "p_c72_c212_human",
+      "p_c173_c187_human",
       "p_c97_c127_philosophical"
     ],
     "starter": "p_c64_c277_letter"

@@ -517,7 +517,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "afdbba98",
+    "rev": "ab941780",
     "clips": {
       "c109_109": {
         "startSec": 438.81,
@@ -754,8 +754,8 @@
       "hand_over_control": {
         "en": "hand over control",
         "zh": "交出控制权",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": ""
+        "tip": "hand over 连读成 /hænˈdoʊvər/，control 重音在第二音节 /kənˈtroʊl/。",
+        "example": "Amadei has publicly stated that their plan is not to hand over control to autonomous AIs."
       },
       "industry_wide_issue": {
         "en": "industry-wide issue",
@@ -848,8 +848,8 @@
           "c163_163"
         ],
         "windows": [
-          "more and more control",
-          "to hand over control"
+          "over more and more control",
+          "hand over control to autonomous"
         ],
         "noteIds": [
           null,
@@ -868,7 +868,7 @@
         ],
         "windows": [
           "that kind of shifts",
-          "it profoundly shifts your"
+          "profoundly shifts your perspective"
         ],
         "noteIds": [
           null,
@@ -924,8 +924,8 @@
           "c83_83"
         ],
         "windows": [
-          "just for context for",
-          "because context completely flips"
+          "context for you listening",
+          "context completely flips how"
         ],
         "noteIds": [
           null,
@@ -981,8 +981,8 @@
           "c87_87"
         ],
         "windows": [
-          "hypothetically cheat on tasks",
-          "of normal real-world tasks"
+          "could hypothetically cheat on tasks",
+          "40 of normal real-world tasks"
         ],
         "noteIds": [
           "game_the_system",
@@ -1001,7 +1001,7 @@
         ],
         "windows": [
           "warned that this behavior",
-          "to study the behavior"
+          "the behavior and prepare"
         ],
         "noteIds": [
           null,

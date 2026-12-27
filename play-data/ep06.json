@@ -522,7 +522,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "c4e4db93",
+    "rev": "6cbfe9f2",
     "clips": {
       "c104_104": {
         "startSec": 408.27,
@@ -753,14 +753,14 @@
       "loss_leader": {
         "en": "loss leader",
         "zh": "亏本引流商品（零售常见策略：用超低价商品把顾客拉进店里）",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": "Well, the mechanism driving this is a retail strategy known as a loss leader."
+        "tip": "loss 的 /s/ 与 leader 的 /l/ 清晰衔接，重音落在 loss 和 lead-。",
+        "example": "The mechanism driving this is a retail strategy known as a loss leader."
       },
       "pack_it_in": {
         "en": "pack it in",
         "zh": "收摊不干了 / 放弃坚持",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": "and high mechanical input costs, we've seen farmers just pack it in."
+        "tip": "pack it in 连读成 /pæk ɪt ˈɪn/，重音落在 in，语气干脆。",
+        "example": "Because of this squeeze between low retail expectations and high input costs, we've seen farmers just pack it in."
       }
     },
     "pairs": {
@@ -771,7 +771,7 @@
           "c206_206"
         ],
         "windows": [
-          "the contract farmers are",
+          "contract farmers are getting",
           "howan explains that farmers"
         ],
         "noteIds": [
@@ -828,7 +828,7 @@
           "c50_50"
         ],
         "windows": [
-          "a single penny is",
+          "single penny is literally",
           "carrots for a penny"
         ],
         "noteIds": [
@@ -866,7 +866,7 @@
           "c236_236"
         ],
         "windows": [
-          "for the same vegetables",
+          "same vegetables in march",
           "price of fresh vegetables"
         ],
         "noteIds": [
@@ -923,8 +923,8 @@
           "c244_244"
         ],
         "windows": [
-          "of nature and labor",
-          "in terms of labor"
+          "reality of nature and labor",
+          "requires in terms of labor"
         ],
         "noteIds": [
           null,
@@ -961,7 +961,7 @@
           "c78_78"
         ],
         "windows": [
-          "to unpack this exact",
+          "unpack this exact phenomenon",
           "are making the exact"
         ],
         "noteIds": [
@@ -1032,10 +1032,10 @@
       }
     },
     "switch": [
-      "p_c219_c226_farmers",
       "p_c53_c191_known",
-      "p_c233_c244_labor",
+      "p_c219_c226_farmers",
       "p_c17_c50_penny",
+      "p_c233_c244_labor",
       "p_c210_c234_price",
       "p_c44_c78_exact",
       "p_c71_c174_supermarkets",
@@ -1048,10 +1048,10 @@
       "p_c194_c200_penny"
     ],
     "court": [
-      "p_c219_c226_farmers",
       "p_c53_c191_known",
-      "p_c233_c244_labor",
+      "p_c219_c226_farmers",
       "p_c17_c50_penny",
+      "p_c233_c244_labor",
       "p_c210_c234_price",
       "p_c44_c78_exact",
       "p_c71_c174_supermarkets",
@@ -1064,15 +1064,15 @@
       "p_c194_c200_penny"
     ],
     "stealth": [
-      "p_c219_c226_farmers",
       "p_c53_c191_known",
-      "p_c233_c244_labor",
+      "p_c219_c226_farmers",
       "p_c17_c50_penny",
+      "p_c233_c244_labor",
       "p_c210_c234_price",
       "p_c44_c78_exact",
       "p_c71_c174_supermarkets",
       "p_c146_c229_supermarket"
     ],
-    "starter": "p_c219_c226_farmers"
+    "starter": "p_c53_c191_known"
   }
 }
