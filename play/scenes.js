@@ -1,6 +1,6 @@
 import * as gate from './audio-gate.js'
 import * as fx from './sfx.js'
-import { state, save, settle, hit, eligible } from './store.js'
+import { recordAnswer, state, save, settle, hit, eligible } from './store.js'
 export const modes = {
   rush: '今晚值班',
   switch: '串线总机',
@@ -189,7 +189,9 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
     }
     phase = 'tuning'
     render()
-    gate.play(ep.audio, clip(d), {
+    if (r.draws[r.index + 1])
+      gate.prefetch(gate.audioSrc(ep), clip(r.draws[r.index + 1]))
+    gate.play(gate.audioSrc(ep), clip(d), {
       first: !d.replays && !lift,
       rate: 1,
       onPlaying() {
@@ -267,8 +269,10 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
     oldCombo = r.combo
     for (const x of active) {
       r.total++
+      if (!practice) recordAnswer(x.choice === x.side)
       if (x.choice === x.side) {
         if (++r.combo === 3 && !practice) fx.feverChime()
+
         if (practice) r.hits++
         else {
           const reward = hit(r, v, x, won)
@@ -335,7 +339,7 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
     phase = 'slow'
     error = ''
     render()
-    gate.play(ep.audio, clip(wrong), {
+    gate.play(gate.audioSrc(ep), clip(wrong), {
       rate: 0.85,
       onComplete() {
         phase = 'wash'
@@ -670,9 +674,14 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
   document.onkeydown = (e) => {
     if (e.repeat || e.altKey || e.metaKey || e.ctrlKey) return
     if (e.code === 'Space' || e.key === ' ') {
-      if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName)) return
+      if (['INPUT', 'TEXTAREA'].includes(document.activeElement?.tagName))
+        return
       e.preventDefault()
-      app.querySelector('[data-act="replay"]:enabled, [data-act="retry"]:enabled')?.click()
+      app
+        .querySelector(
+          '[data-act="replay"]:enabled, [data-act="retry"]:enabled',
+        )
+        ?.click()
       return
     }
     const a = {

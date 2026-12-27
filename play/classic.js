@@ -1,6 +1,14 @@
+import { lookupVocab } from './tts.js'
 import * as fx from './sfx.js'
 import * as gate from './audio-gate.js'
-import { classicHit, recordClassicRank, state, settle, save } from './store.js'
+import {
+  recordAnswer,
+  classicHit,
+  recordClassicRank,
+  state,
+  settle,
+  save,
+} from './store.js'
 import { esc } from './scenes.js'
 const app = document.querySelector('main')
 const $ = (selector) => document.querySelector(selector)
@@ -138,12 +146,17 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
       return
     if (e.key === 'Escape') return hub()
     if (!turn) return
+    if (e.key.toLowerCase() === 'r') return replay()
     if (e.code === 'Space') {
+      if (turn.done && turn.m === 'sniper') {
+        e.preventDefault()
+        return $('#next')?.click()
+      }
       e.preventDefault()
       replay()
     }
     if (e.key.toLowerCase() === 's' && turn.m === 'sniper') $('#slow').click()
-    if (/^[1-9]$/.test(e.key))
+    if (!turn.spell && /^[1-9]$/.test(e.key))
       document.querySelectorAll('#choices button')[Number(e.key) - 1]?.click()
   }
   function render() {
@@ -153,6 +166,14 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
     const court = m === 'court',
       echo = m === 'echo',
       clip = q.evidenceClip
+    const next = game.queue[game.index + 1]
+    if (next) {
+      const c = next.q.evidenceClip
+      gate.prefetch(gate.audioSrc(next.e), {
+        startSec: c?.start ?? next.q.clipStart,
+        endSec: c?.end ?? next.q.clipEnd,
+      })
+    }
     turn = {
       e,
       m,
@@ -162,7 +183,7 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
       attempts: 0,
       words: [],
       item: {
-        audio: e.audio,
+        audio: gate.audioSrc(e),
         startSec: clip?.start ?? q.clipStart,
         endSec: clip?.end ?? q.clipEnd,
       },
@@ -181,7 +202,7 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
     ${court ? '<small>' + esc(clip.label) + '</small>' : ''}
     <div id="choices"></div><div id="result" aria-live="polite"></div>
     </section>
-    <div class="row"><a href="${esc(e.notesHtml)}" target="_blank" rel="noopener">看完梗顺手读讲义 ↗</a><small class="keys">数字选牌 · 空格重播 ${i === 0 ? '· S 慢放' : ''} · Esc 游乐场</small></div>`
+    <div class="row"><a href="${esc(e.notesHtml)}" target="_blank" rel="noopener">看完梗顺手读讲义 ↗</a><small class="keys">数字选牌 · R 重播 · 空格继续 ${i === 0 ? '· S 慢放' : ''} · Esc 游乐场</small></div>`
     $('#home').onclick = hub
     $('#play').onclick = replay
     function slowLabel() {
@@ -204,7 +225,41 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
         '<h2 class="sentence">' +
         esc(q.sentence).replace('____', '<mark>____</mark>') +
         '</h2>'
-      cards(q.choices)
+      $('#stage').insertAdjacentHTML(
+        'beforeend',
+        '<button id="spell">⌨️ 拼写模式 ×1.5</button>',
+      )
+      function choose() {
+        turn.spell = !!game.spell
+        $('#spell').classList.toggle('on', turn.spell)
+        $('#spell').setAttribute('aria-pressed', turn.spell)
+        if (!turn.spell) return cards(q.choices)
+        $('#choices').className = ''
+        $('#choices').innerHTML =
+          '<form class="row"><input required placeholder="拼出听到的英文" autocomplete="off" spellcheck="false"><button class="primary">提交</button></form>'
+        const input = $('#choices input')
+        input.focus()
+        $('#choices form').onsubmit = (e) => {
+          e.preventDefault()
+          const clean = (t) => t.toLowerCase().replace(/[^a-z0-9]/g, '')
+          const win = clean(input.value) === clean(q.answer)
+          input.disabled = true
+          $('.sentence').textContent = q.fullSentence
+          finish(
+            win,
+            win ? '精准拼写！' : '再听一次',
+            [q.answer + ' · ' + q.meaningZh, q.tipZh],
+            q.answer,
+            q.meaningZh,
+          )
+          $('#next').focus()
+        }
+      }
+      $('#spell').onclick = () => {
+        game.spell = !game.spell
+        choose()
+      }
+      choose()
 
       $('#stage').insertAdjacentHTML(
         'beforeend',
@@ -277,9 +332,9 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
             if (!win)
               document
                 .querySelectorAll('.option')
-                [options.findIndex((c) => c.tag === 'exact')]?.classList.add(
-                  'good',
-                )
+                [
+                  options.findIndex((c) => c.tag === 'exact')
+                ]?.classList.add('good')
             $('.sentence').textContent = q.fullSentence
             const tag = {
               misheard: '空耳陷阱',
@@ -532,6 +587,9 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
     const lost = Math.min(3, turn.attempts)
     game.lost += lost
     game.combo = win && !lost ? game.combo + 1 : 0
+    recordAnswer(win && !lost)
+    if (turn.spell && win) fx.combo(game.combo)
+    if ($('#spell')) $('#spell').disabled = true
     game.max = Math.max(game.combo, game.max)
     const speed =
       win && turn.deadline
@@ -543,7 +601,10 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
 
     let points = win
       ? Math.round(
-          base * (turn.slowUsed ? 0.75 : 1) * (game.combo >= 3 ? 2 : 1),
+          base *
+            (turn.spell ? 1.5 : 1) *
+            (turn.slowUsed ? 0.75 : 1) *
+            (game.combo >= 3 ? 2 : 1),
         )
       : 0
     if (win) {
@@ -585,6 +646,16 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
       .map((l) => '<p>' + esc(l) + '</p>')
       .join('')}
     <button id="again">🔊 重听</button> <button id="next" class="primary">${last ? '结算战绩' : '下一题'} →</button></article>`
+    if (turn.m === 'sniper') {
+      const target = $('#result article')
+      lookupVocab(phrase).then((v) => {
+        if (v && target.isConnected)
+          target.insertAdjacentHTML(
+            'afterbegin',
+            '<b>' + esc([v.p, v.zh].join(' ')) + '</b>',
+          )
+      })
+    }
     $('#again').onclick = replay
     const next = $('#next')
     if (turn.m === 'court') {
