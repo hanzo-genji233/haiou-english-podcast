@@ -24,7 +24,7 @@ export async function debate(slug, onHome, onToast, onVault, serverStatus) {
   )
   if (loading && !loading.isConnected) return
   app.className = 'trial'
-  const ids = Object.keys(scenarios).sort()
+  const ids = Object.keys(scenarios).sort().reverse()
   let ep,
     s,
     score,

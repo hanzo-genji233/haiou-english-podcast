@@ -648,12 +648,27 @@ export function classic(scene, selected, data, exit, launch, openVault, toast) {
     <button id="again">🔊 重听</button> <button id="next" class="primary">${last ? '结算战绩' : '下一题'} →</button></article>`
     if (turn.m === 'sniper') {
       const target = $('#result article')
-      lookupVocab(phrase).then((v) => {
-        if (v && target.isConnected)
-          target.insertAdjacentHTML(
+      lookupVocab(phrase).then(async (v) => {
+        if (!target.isConnected) return
+        if (v)
+          return target.insertAdjacentHTML(
             'afterbegin',
             '<b>' + esc([v.p, v.zh].join(' ')) + '</b>',
           )
+        const tokens = phrase.toLowerCase().split(/[^a-zA-Z]+/).filter(Boolean)
+        if (tokens.length < 2) return
+        const chips = []
+        for (const word of new Set(tokens.filter((w) => w.length >= 4))) {
+          const entry = await lookupVocab(word)
+          if (!target.isConnected) return
+          if (!entry) continue
+          const gloss = entry.zh.split(/[；;，]/)[0]
+          chips.push(
+            `<span class="vocab-chip">${esc(word)} ${esc(entry.p)} · ${esc(gloss)}</span>`,
+          )
+          if (chips.length === 2) break
+        }
+        if (chips.length) target.insertAdjacentHTML('afterbegin', chips.join(''))
       })
     }
     $('#again').onclick = replay

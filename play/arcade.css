@@ -1445,6 +1445,22 @@ body:has(.night) {
 .flash > * {
   margin-block: 10px;
 }
+dialog .flash {
+  animation: none;
+}
+dialog .flash h2.long {
+  font-size: clamp(0.98rem, 2.1vw, 1.25rem);
+  line-height: 1.4;
+}
+.classic .vocab-chip {
+  display: inline-block;
+  margin: 2px 6px 2px 0;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: #ffffff80;
+  color: #392415;
+  font-size: 0.86rem;
+}
 #spell {
   width: auto;
   min-height: 36px;
@@ -1490,6 +1506,12 @@ textarea {
 }
 .tiles {
   margin: 14px 0;
+}
+.links-game .tiles {
+  align-items: stretch;
+}
+.links-game .word {
+  height: 100%;
 }
 .word {
   position: relative;

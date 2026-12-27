@@ -175,5 +175,8 @@ export async function connections(slug, onHome, onToast, onVault) {
     }
     draw()
   }
-  start(0)
+  const idx = puzzles.findIndex((p) =>
+    (p.epHint || '').toLowerCase().includes(String(slug || '').toLowerCase()),
+  )
+  start(idx >= 0 ? idx : 0)
 }
