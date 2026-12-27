@@ -1,6 +1,10 @@
 import { HAS_API, apiUrl } from './tts.js'
 let online = false,
-  timer
+  timer = null,
+  serverRev = null,
+  syncStatusCallback = null,
+  syncPaused = false,
+  posting = false
 const key = 'haiou_arcade_v2',
   old = 'haiou_arcade_v1'
 export let volatile = false
@@ -66,25 +70,17 @@ state.v3Ranks = {
   press: { ...saved.v3Ranks?.press },
   bell: { ...saved.v3Ranks?.bell },
 }
-export function save() {
-  state.updatedAt = Date.now()
-  if (online) {
-    clearTimeout(timer)
-    timer = setTimeout(
-      () =>
-        fetch(apiUrl('api/state'), {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(state),
-        }).catch(() => {}),
-      600,
-    )
-  }
+function persist() {
   try {
     localStorage.setItem(key, JSON.stringify(state))
   } catch {
     volatile = true
   }
+}
+export function save() {
+  state.updatedAt = Date.now()
+  persist()
+  if (online && !syncPaused) queueSync()
 }
 if (!saved.imported) {
   const legacy = read(old)
@@ -111,17 +107,27 @@ if (!saved.imported) {
       endSec,
     }
   }
-  save()
+  // Importing a blank save must not make its balances newer than the cloud.
+  persist()
 }
 export function clear() {
+  syncPaused = true
+  online = false
   clearTimeout(timer)
+  timer = null
   Object.assign(state, fresh())
+  try {
+    sessionStorage.setItem('haiou_local_cleared', '1')
+  } catch {
+    volatile = true
+  }
   for (const k of [old, key])
     try {
       localStorage.removeItem(k)
     } catch {
       volatile = true
     }
+  syncStatusCallback?.({ synced: false, localOnly: true })
 }
 const day = () => {
   let d = new Date()
@@ -255,7 +261,7 @@ if (!saved.ranksImported) {
       )
     }
   }
-  save()
+  persist()
 }
 export function classicHit(
   run,
@@ -351,9 +357,10 @@ function retrievability(elapsedDays, stability) {
 
 export function scheduleFSRS(fsrsInput, rating, now) {
   // rating: 1=Again, 2=Hard, 3=Good, 4=Easy
-  const t = now ?? Date.now()
+  const t = Number.isFinite(now) ? now : Date.now()
   const cur = { ...newFsrs(t), ...(fsrsInput || {}) }
-  const r = clamp(Math.round(rating), 1, 4)
+  const r = clamp(Math.round(Number(rating) || 3), 1, 4)
+  if (!Number.isFinite(cur.lastReview) || cur.lastReview > t) cur.lastReview = t
 
   let state = cur.state
   let S = Number(cur.stability) || 0
@@ -408,7 +415,7 @@ export function scheduleFSRS(fsrsInput, rating, now) {
       if (r === 2) nextDays = Math.max(1, Math.round(S * 0.75 * 10) / 10)
       if (r === 3)
         nextDays = Math.max(
-          cur.reps >= 1 ? Math.ceil(cur.stability + 1) : 1,
+          cur.reps >= 1 ? Math.ceil(Number(cur.stability) + 1) : 1,
           Math.round(S),
         )
       if (r === 4) nextDays = Math.max(3, Math.round(S * 1.35))
@@ -416,6 +423,7 @@ export function scheduleFSRS(fsrsInput, rating, now) {
     }
   }
 
+  nextDays = Math.min(365, nextDays)
   return {
     state,
     stability: Math.round(S * 1000) / 1000,
@@ -455,6 +463,11 @@ export function formatDue(dueTs, now) {
     return `已逾期 ${Math.round(overDays)} 天`
   }
   return `${formatInterval(diffDays)}后`
+}
+export function dueCount(now = Date.now()) {
+  return Object.values(state.cards).filter(
+    (card) => (card.fsrs?.due ?? 0) <= now,
+  ).length
 }
 export function dueCards(now = Date.now()) {
   return Object.entries(state.cards)
@@ -551,13 +564,17 @@ export function recordDebateWin(id, turns) {
   awardFish(80)
 }
 export function checkAchievements() {
+  const ids = unlockAchievements()
+  if (ids.length) save()
+  return ids
+}
+function unlockAchievements() {
   const s = state
   const tests = {
     first_run:
-      s.firstGift ||
-      s.settled.length ||
-      s.connectionsSolved.length ||
-      s.debateWins.length,
+      (s.settled.length > 0 && (Object.keys(s.cards).length > 0 || s.fish > 0)) ||
+      s.connectionsSolved.length > 0 ||
+      s.debateWins.length > 0,
     combo_10: s.bestCombo >= 10,
     debate_1: s.debateWins.length,
     debate_all: s.debateWins.length >= 3,
@@ -569,33 +586,75 @@ export function checkAchievements() {
   const ids = Object.keys(tests).filter(
     (k) => tests[k] && !s.achievements.includes(k),
   )
-  if (ids.length) {
-    s.achievements.push(...ids)
-    save()
-  }
+  s.achievements.push(...ids)
   return ids
 }
+const counters = ['best', 'connectionsPerfect', 'debateTurns', 'bestCombo']
+const collections = [
+  'achievements',
+  'connectionsSolved',
+  'debateWins',
+  'unlockedSounds',
+]
+function hasBetterRank(local, remote) {
+  return Object.entries(local).some(([k, v]) =>
+    typeof v === 'object' && v
+      ? hasBetterRank(v, remote?.[k])
+      : order[v] > (order[remote?.[k]] || 0),
+  )
+}
+function hasLocalProgress(remote) {
+  return (
+    (Number(state.updatedAt) || 0) > (Number(remote.updatedAt) || 0) ||
+    counters.some((k) => state[k] > (remote[k] || 0)) ||
+    state.pet.fedTotal > (remote.pet?.fedTotal || 0) ||
+    (state.firstGift && !remote.firstGift) ||
+    state.lastDay > (remote.lastDay || '') ||
+    (state.lastDay === remote.lastDay && state.streak > remote.streak) ||
+    collections.some((k) => {
+      const other = Array.isArray(remote[k]) ? remote[k] : []
+      return state[k].some(
+        (v) => !(k === 'unlockedSounds' && v === 'radio') && !other.includes(v),
+      )
+    }) ||
+    hasBetterRank(state.classicRanks, remote.classicRanks) ||
+    hasBetterRank(state.v3Ranks, remote.v3Ranks) ||
+    Object.entries(state.cards).some(([key, c]) => {
+      const other = remote.cards?.[key]
+      return (
+        !other ||
+        (c.forged && !other.forged) ||
+        c.tier > (other.tier || 1) ||
+        c.lastHitMs > (other.lastHitMs || 0) ||
+        (c.fsrs && !other.fsrs) ||
+        c.fsrs?.lastReview > (other.fsrs?.lastReview || 0)
+      )
+    })
+  )
+}
 function mergeCloud(remote) {
-  for (const k of [
-    'fish',
-    'streak',
-    'best',
-    'connectionsPerfect',
-    'debateTurns',
-    'bestCombo',
-    'shields',
-  ])
+  const remoteTs = Number(remote.updatedAt) || 0,
+    localTs = Number(state.updatedAt) || 0
+  if (remoteTs > localTs) {
+    for (const k of ['fish', 'shields'])
+      if (Number.isFinite(remote[k]) && remote[k] >= 0) state[k] = remote[k]
+    if (['radio', 'jazz', 'arcade'].includes(remote.sound))
+      state.sound = remote.sound
+    state.updatedAt = remoteTs
+  }
+  const lastDay = remote.lastDay || ''
+  if (Number.isFinite(remote.streak)) {
+    if (lastDay > state.lastDay) state.streak = remote.streak
+    else if (lastDay === state.lastDay)
+      state.streak = Math.max(state.streak, remote.streak)
+  }
+  for (const k of counters)
     if (Number.isFinite(remote[k])) state[k] = Math.max(state[k], remote[k])
   state.pet.fedTotal = Math.max(
     state.pet.fedTotal,
     Number(remote.pet?.fedTotal) || 0,
   )
-  for (const k of [
-    'achievements',
-    'connectionsSolved',
-    'debateWins',
-    'unlockedSounds',
-  ])
+  for (const k of collections)
     if (Array.isArray(remote[k]))
       state[k] = [...new Set([...state[k], ...remote[k]])]
   for (const [key, c] of Object.entries(remote.cards || {})) {
@@ -637,7 +696,63 @@ function mergeCloud(remote) {
   if (remote.lastDay > state.lastDay) state.lastDay = remote.lastDay
   state.firstGift ||= !!remote.firstGift
 }
+function queueSync() {
+  clearTimeout(timer)
+  timer = setTimeout(async () => {
+    timer = null
+    if (syncPaused || !online) return
+    if (posting) return queueSync()
+    posting = true
+    try {
+      await postState()
+    } finally {
+      posting = false
+    }
+  }, 600)
+}
+async function postState(keepalive = false) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const expectedRev = serverRev
+    try {
+      const r = await fetch(apiUrl('api/state'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...state, expectedRev }),
+        keepalive,
+      })
+      const body = await r.json()
+      // A clear or a faster pagehide flush can supersede this response.
+      if (syncPaused || (expectedRev !== serverRev && body.rev !== serverRev))
+        return
+      if (r.status === 200 && body.ok) {
+        serverRev = body.rev
+        if (timer === null) syncStatusCallback?.({ online: true, synced: true })
+        return
+      }
+      if (r.status !== 409 || !body.state) break
+      serverRev = body.rev
+      mergeCloud(body.state)
+      persist()
+    } catch {
+      break
+    }
+  }
+  if (!syncPaused) syncStatusCallback?.({ online: true, synced: false })
+}
+function flushSync() {
+  if (timer === null || !online || syncPaused) return
+  clearTimeout(timer)
+  timer = null
+  postState(true).catch(() => {})
+}
+if (typeof window !== 'undefined') window.addEventListener('pagehide', flushSync)
+if (typeof document !== 'undefined')
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) flushSync()
+  })
+
 export async function initCloudSync(onUpdate) {
+  syncStatusCallback = onUpdate
   const status = { online: false, llmReady: false, synced: false }
   if (!HAS_API) return status
   async function get(path) {
@@ -651,20 +766,33 @@ export async function initCloudSync(onUpdate) {
   try {
     const health = await get('api/health')
     if (!health.ok) return status
-    const body = await get('api/state')
-    if (body?.ok === false) return status
-    mergeCloud(body?.state ?? body?.data?.state ?? body?.data ?? body ?? {})
-    online = true
-    checkAchievements()
-    save()
-    Object.assign(status, {
-      online: true,
-      llmReady: !!(health.llmReady ?? health.llm_ready),
-      synced: true,
-    })
+    status.online = true
+    status.llmReady = !!(health.llmReady ?? health.llm_ready)
+    try {
+      syncPaused ||= sessionStorage.getItem('haiou_local_cleared') === '1'
+    } catch {
+      // Session storage may be unavailable in private browsing.
+    }
+    if (!syncPaused) {
+      const body = await get('api/state')
+      if (body?.ok === false) throw Error()
+      if (!syncPaused) {
+        serverRev = body.rev ?? 0
+        const remote = body.state ?? body.data?.state ?? body.data ?? body
+        const needsUpload = hasLocalProgress(remote)
+        mergeCloud(remote)
+        // Derived badges from a pull are not a new local balance change.
+        unlockAchievements()
+        persist()
+        online = true
+        if (needsUpload) queueSync()
+        status.synced = !needsUpload
+      }
+    }
   } catch {
-    return status
+    status.synced = false
   }
+  if (syncPaused) status.localOnly = true
   onUpdate?.(status)
   return status
 }

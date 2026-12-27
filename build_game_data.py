@@ -3822,12 +3822,6 @@ def check_all(verbose: bool = True) -> list[str]:
         if ep["number"] <= 9 and ep["slug"] not in curated_eps:
             _err(errors, ep["slug"], "EP01–EP09 must be handcrafted in play-data/curated.json (curated=true)")
 
-    # Gate 1 (v4): every episode must ship its slim 64k audio-game track.
-    for ep in raw_eps:
-        game_audio = ROOT / f"audio-game/{ep['slug']}.mp3"
-        if not game_audio.exists():
-            errors.append(f"{ep['slug']}: missing audio-game track audio-game/{ep['slug']}.mp3")
-
     if not MANIFEST_PATH.exists():
         errors.append(f"Missing {MANIFEST_PATH.relative_to(ROOT)}; run build_game_data.py first")
         return errors
@@ -3835,6 +3829,23 @@ def check_all(verbose: bool = True) -> list[str]:
     built = build_all(write=False, verbose=False)
     built2 = build_all(write=False, verbose=False)
     manifest = built["manifest"]
+
+    # Gate 1 (v4): compare each slim 64k track with the original audio timeline.
+    for ep in manifest["episodes"]:
+        slug = ep["slug"]
+        game_audio = ROOT / f"audio-game/{slug}.mp3"
+        if not game_audio.is_file():
+            errors.append(f"{slug}: missing audio-game track audio-game/{slug}.mp3")
+            continue
+        try:
+            if game_audio.stat().st_size <= 100_000:
+                errors.append(f"{slug}: audio-game track must exceed 100,000 bytes")
+                continue
+            duration = audio_duration(game_audio)
+            if not (duration > 0 and abs(duration - ep["duration_s"]) <= 0.5):
+                errors.append(f"{slug}: audio-game duration {duration:.2f}s, expected {ep['duration_s']:.2f}s ±0.5s")
+        except Exception as exc:
+            errors.append(f"{slug}: unreadable audio-game track: {exc}")
 
     disk_manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
     for key in ("version", "generatedAt", "v2", "episodes"):

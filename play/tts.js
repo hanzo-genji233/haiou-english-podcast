@@ -7,13 +7,19 @@ export const apiUrl = (path) =>
 let audio,
   generation = 0,
   dictionary
-export function stopSpeak() {
-  generation++
+function releaseAudio() {
   if (audio) {
+    audio.onended = null
     audio.onerror = null
     audio.pause()
+    audio.removeAttribute('src')
+    audio.load()
     audio = null
   }
+}
+export function stopSpeak() {
+  generation++
+  releaseAudio()
   window.speechSynthesis?.cancel()
 }
 export function speak(text, opts = {}) {
@@ -23,7 +29,9 @@ export function speak(text, opts = {}) {
   if (!clean) return
   let started = false
   function fallback() {
-    if (id !== generation || started || !window.speechSynthesis) return
+    if (id !== generation || started) return
+    releaseAudio()
+    if (!window.speechSynthesis) return
     started = true
     const synth = window.speechSynthesis,
       u = new SpeechSynthesisUtterance(clean)
@@ -49,6 +57,9 @@ export function speak(text, opts = {}) {
   if (!HAS_API) return fallback()
   try {
     audio = new Audio()
+    audio.onended = () => {
+      if (id === generation) releaseAudio()
+    }
     audio.onerror = fallback
     audio.src = apiUrl('api/tts?text=' + encodeURIComponent(clean))
     audio.playbackRate = opts.rate || 1
@@ -64,8 +75,14 @@ export async function lookupVocab(word) {
     .replace(/’/g, "'")
     .replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, '')
   dictionary ??= fetch('play-data/vocab-dict.json')
-    .then((r) => (r.ok ? r.json() : {}))
-    .catch(() => ({}))
+    .then((r) => {
+      if (!r.ok) throw Error()
+      return r.json()
+    })
+    .catch(() => {
+      dictionary = null
+      return null
+    })
   const dict = await dictionary
-  return Object.hasOwn(dict, key) ? dict[key] : null
+  return dict && Object.hasOwn(dict, key) ? dict[key] : null
 }

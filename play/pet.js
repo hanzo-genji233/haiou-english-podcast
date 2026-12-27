@@ -62,7 +62,7 @@ export async function mountPet(
       gate.play(
         q.audio,
         { startSec: q.start, endSec: q.end },
-        { onError: toast },
+        { fallbackSrc: q.audioFallback, onError: toast },
       )
     }
     container.querySelector('.feed').onclick = () => {

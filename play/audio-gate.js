@@ -74,7 +74,6 @@ export function resolve() {
 }
 export function play(src, { startSec: start, endSec: end }, opts = {}) {
   stop()
-  prime(src)
   const token = playToken,
     rate = opts.rate || 1,
     ratio = opts.earlyUnlockRatio,
@@ -91,6 +90,10 @@ export function play(src, { startSec: start, endSec: end }, opts = {}) {
   waiting = true
   function fail(e) {
     if (!owns()) return
+    if (!verified && opts.fallbackSrc && opts.fallbackSrc !== src) {
+      const { fallbackSrc, ...retry } = opts
+      return play(fallbackSrc, { startSec: start, endSec: end }, retry)
+    }
     stop()
     opts.onError?.(
       e?.name === 'NotAllowedError'
@@ -99,6 +102,11 @@ export function play(src, { startSec: start, endSec: end }, opts = {}) {
           ? e
           : '电波走丢了，请重试',
     )
+  }
+  try {
+    prime(src)
+  } catch (e) {
+    return fail(e)
   }
   function startPlaying() {
     if (!owns() || paused() || !verified || !audio.paused) return
@@ -242,6 +250,10 @@ export function prefetch(src, { startSec, endSec }, kbps = 64) {
   if (ranges.size >= 64) ranges.delete(ranges.values().next().value)
   ranges.add(key)
   fetch(src, { headers: { Range } })
-    .then((r) => (r.status === 206 ? r.arrayBuffer() : r.body?.cancel()))
-    .catch(() => {})
+    .then((r) => {
+      if (r.status === 206) return r.arrayBuffer()
+      ranges.delete(key)
+      return r.body?.cancel()
+    })
+    .catch(() => ranges.delete(key))
 }

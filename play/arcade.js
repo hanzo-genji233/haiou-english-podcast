@@ -5,6 +5,7 @@ import { speak, stopSpeak, lookupVocab } from './tts.js'
 import {
   checkAchievements,
   dueCards,
+  dueCount,
   reviewCard,
   scheduleFSRS,
   formatInterval,
@@ -154,6 +155,11 @@ const classics = {
 function available(id) {
   return ready(ep, episodes.find((e) => e.slug === slug)?.arcadeV3, id)
 }
+function syncLabel() {
+  if (serverStatus.localOnly) return '仅本机保存'
+  if (!serverStatus.online) return ''
+  return serverStatus.synced ? '☁️ 已同步' : '☁️ 待同步'
+}
 function hub() {
   stopSpeak()
   checkAchievements()
@@ -164,8 +170,8 @@ function hub() {
   address()
   window.scrollTo(0, 0)
   app.className = 'hub'
-  app.innerHTML = `<header><b>◉ HAI OU · 海鸥英语游乐场</b><small id="sync">${serverStatus.online ? '☁️ 已同步' : ''}</small><span>🐟 <span class="balance">${state.fish}</span> · 🔥 ${state.streak}</span>
-  ${btn('vault', '📖 偷师本 (' + Object.keys(state.cards).length + ' · 待复习 ' + dueCards().length + ')')}${btn('mute', state.muted ? '🔇' : '🔊')}<a href="index.html">播客首页 ↗</a></header>
+  app.innerHTML = `<header><b>◉ HAI OU · 海鸥英语游乐场</b><small id="sync">${syncLabel()}</small><span>🐟 <span class="balance">${state.fish}</span> · 🔥 ${state.streak}</span>
+  ${btn('vault', '📖 偷师本 (' + Object.keys(state.cards).length + ' · 待复习 ' + dueCount() + ')')}${btn('mute', state.muted ? '🔇' : '🔊')}<a href="index.html">播客首页 ↗</a></header>
   <div id="pet"></div><div class="strip">${episodes.map((e) => btn(e.slug, e.slug.toUpperCase(), slug === e.slug ? 'primary' : '')).join('')}</div>
   <div class="tuned">${ep ? esc(ep.title) + ' <small>' + esc(ep.sourceLabel) + '</small>' : '信号中断，点选集数重试。'}</div>
   <h2>🔥 午夜特辑 · 4 款高上瘾王牌</h2>
@@ -292,11 +298,11 @@ function drawer() {
     if (app.classList.contains('hub')) hub()
   }
   function draw() {
-    const due = dueCards()
+    const count = dueCount()
     const head = `<header><h2>偷师本</h2>${btn('close', '关闭 ×')}</header><div role="status" id="notice"></div>
-      <div class="pair">${btn('library', '📖 表达库', review ? '' : 'primary')}${btn('review', '📚 科学复习 (FSRS) · ' + due.length, review ? 'primary' : '')}</div>`
+      <div class="pair">${btn('library', '📖 表达库', review ? '' : 'primary')}${btn('review', '📚 科学复习 (FSRS) · 待复习 ' + count, review ? 'primary' : '')}</div>`
     if (review) {
-      if (!revealed) current = due[0]
+      if (!revealed) current = dueCards()[0]
       if (!current) {
         dialog.innerHTML =
           head + '<p>今天的复习完成了！ · 🐟 ' + state.fish + '</p>'
@@ -307,7 +313,7 @@ function drawer() {
         hasClip = c.endSec > c.startSec || Boolean(c.pairId)
       dialog.innerHTML =
         head +
-        `<div class="flash"><small>待复习 ${due.length} · 每张 +10 🐟</small><h2${c.en.length > 70 ? ' class="long"' : ''}>${esc(c.en)}</h2>
+        `<div class="flash"><small>待复习 ${count} · 每张 +10 🐟</small><h2${c.en.length > 70 ? ' class="long"' : ''}>${esc(c.en)}</h2>
         <div${hasClip ? ' class="pair"' : ''}>${hasClip ? btn('play' + i, '▶ 原声') : ''}${btn('speak' + i, '🔊 朗读')}</div>
         ${
           revealed
@@ -364,8 +370,12 @@ function drawer() {
   dialog.onclick = async (e) => {
     const a = e.target.closest('button')?.dataset.act
     if (!a) return
+    // Every Vault action invalidates pending clip loads, including a flip or rating.
+    version++
     if (a === 'close') return dialog.close()
     if (a === 'review' || a === 'library') {
+      gate.stop()
+      stopSpeak()
       review = a === 'review'
       revealed = false
       return draw()
@@ -385,13 +395,11 @@ function drawer() {
       return
     }
     if (a.startsWith('speak')) {
-      version++
       gate.stop()
       return speak(Object.values(state.cards)[Number(a.slice(5))].en)
     }
     if (a === 'clear') {
       if (confirm('清除本机新旧存档？')) {
-        version++
         gate.stop()
         clear()
         fx.configure(state)
@@ -403,7 +411,7 @@ function drawer() {
     if (a.startsWith('play')) {
       stopSpeak()
       const c = Object.values(state.cards)[Number(a.slice(4))],
-        token = ++version
+        token = version
       gate.stop()
       gate.drawerOpen(false)
       try {
@@ -426,7 +434,7 @@ function drawer() {
         if (!cue) throw Error()
         gate.play(gate.audioSrc(pack), cue, { onError: toast })
       } catch {
-        toast('旧版收藏 · 暂无对应原声')
+        if (token === version && dialog.open) toast('旧版收藏 · 暂无对应原声')
       }
       return
     }
@@ -555,9 +563,17 @@ function summary(r, msg, last) {
 }
 initCloudSync((status) => {
   Object.assign(serverStatus, status)
-  if (app.classList.contains('hub') && !dialog.open && $('#pet')) hub()
+  if (
+    'llmReady' in status &&
+    app.classList.contains('hub') &&
+    !dialog.open &&
+    $('#pet')
+  )
+    hub()
+  const sync = $('#sync')
+  if (sync) sync.textContent = syncLabel()
   const badge = $('.mode-badge')
-  if (badge && status.llmReady && !badge.dataset.fallback)
+  if (badge && serverStatus.online && serverStatus.llmReady)
     badge.textContent = '⚡ DeepSeek 实时AI对线'
 })
 boot()

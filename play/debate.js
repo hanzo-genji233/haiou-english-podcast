@@ -34,8 +34,8 @@ export async function debate(slug, onHome, onToast, onVault, serverStatus) {
     turns,
     busy,
     mic,
-    request,
-    offline = !HAS_API
+    request
+  const isLive = () => HAS_API && serverStatus?.online && serverStatus?.llmReady
   function stopMic() {
     if (mic) {
       mic.onresult = null
@@ -70,13 +70,13 @@ export async function debate(slug, onHome, onToast, onVault, serverStatus) {
     )
   }
   function draw() {
-    const live = !offline && serverStatus?.online && serverStatus?.llmReady
-    app.innerHTML = `<header>${btn('home', '← 游乐场')}<small class="mode-badge" ${offline ? 'data-fallback="true"' : ''}>${live ? '⚡ DeepSeek 实时AI对线' : '📻 离线街机剧本模式'}</small>${btn('vault', '📖 偷师本')}</header>
+    const live = isLive()
+    app.innerHTML = `<header>${btn('home', '← 游乐场')}<small class="mode-badge">${live ? '⚡ DeepSeek 实时AI对线' : '📻 离线街机剧本模式'}</small>${btn('vault', '📖 偷师本')}</header>
  <div class="strip">${ids.map((id) => btn(id, id.toUpperCase(), id === ep ? 'primary' : '')).join('')}</div>
  <div class="case"><span class="portrait">${portraits[mood] || '😏'}</span><h2>${esc(s.title)}</h2>${esc(s.setting)}<p>${esc(s.playerRole)} vs ${esc(s.opponentName)} · ${esc(s.opponentRole)}</p><b>说服度 ${score}%</b><progress value="${score}" max="100"></progress></div>
  <h3>王牌弹药表达卡</h3><div class="ammo">${s.missionPhrases.map((p, i) => `<div><b>${esc(p)} ${used.has(p) ? '✓ 已用' : ''}</b><div class="chips">${btn('hear' + i, '▶ 原声')}${btn('fill' + i, '⚡ 填入起手式', '', busy || score >= 100)}</div></div>`).join('')}</div>
  <div class="log" aria-live="polite">${log.map((l, i) => `<div class="${l.role}">${l.role === 'opponent' ? btn('read' + i, '🔊 朗读') : ''}<b>${esc(l.text)}</b><p>${esc(l.zh)}</p>${l.coach ? `<div class="coach"><small>✨ 更地道怼法 · ${esc(l.reason)}</small><p>${esc(l.coach)}</p>${esc(l.tip)}<div class="chips">${btn('talk' + i, '🔊 朗读')}${btn('save' + i, '📌 存入偷师本')}</div></div>` : ''}</div>`).join('')}</div>
- ${score >= 100 ? `<h2>🏆 胜诉！+80 🐟</h2><div class="chips">${btn('retry', '重试')}${btn('next', '下一案', 'primary')}</div>` : `<textarea rows="2" placeholder="用英文反驳…  Ctrl / ⌘ + Enter" ${busy ? 'disabled' : ''}></textarea><div class="chips"><span title="${Recognition ? '英语听写' : '浏览器不支持语音识别'}">${btn('mic', '🎙️ 语音输入', '', !Recognition || busy)}</span>${btn('send', busy ? '对方思考中…' : '⚡ 提交反驳', 'primary', busy)}</div>`}`
+ ${score >= 100 ? `<h2>🏆 胜诉！+80 🐟</h2><div class="chips">${btn('retry', '重试')}${btn('next', '下一案', 'primary')}</div>` : `<textarea maxlength="600" rows="2" placeholder="用英文反驳…  Ctrl / ⌘ + Enter" ${busy ? 'disabled' : ''}></textarea><div class="chips"><span title="${Recognition ? '英语听写' : '浏览器不支持语音识别'}">${btn('mic', '🎙️ 语音输入', '', !Recognition || busy)}</span>${btn('send', busy ? '对方思考中…' : '⚡ 提交反驳', 'primary', busy)}</div>`}`
     const box = app.querySelector('.log')
     box.scrollTop = box.scrollHeight
     const input = app.querySelector('textarea')
@@ -130,13 +130,12 @@ export async function debate(slug, onHome, onToast, onVault, serverStatus) {
       currentPersuasion: score,
       usedPhrasesSoFar: [...used],
     }
-    turns++
     log.push({ role: 'user', text: userMessage })
     draw()
     let d
-    if (HAS_API && !offline) {
+    if (isLive()) {
       const controller = (request = new AbortController()),
-        timeout = setTimeout(() => controller.abort(), 18000)
+        timeout = setTimeout(() => controller.abort(), 28000)
       try {
         const r = await fetch(apiUrl('api/roleplay'), {
           method: 'POST',
@@ -144,23 +143,38 @@ export async function debate(slug, onHome, onToast, onVault, serverStatus) {
           body: JSON.stringify(payload),
           signal: controller.signal,
         })
-        const body = await r.json(),
-          v = body.data || body
+        const body = await r.json().catch(() => null)
+        if (request !== controller) return
+        if (r.status === 400 || r.status === 429) {
+          onToast(
+            r.status === 429
+              ? '操作太快啦，稍等片刻再反驳'
+              : body?.error || '输入格式有误，请控制在 600 字符以内',
+          )
+          log.pop()
+          busy = false
+          draw()
+          app.querySelector('textarea').value = userMessage
+          return
+        }
+        const v = body?.data || body
         if (
           !r.ok ||
-          body.ok === false ||
-          !v.opponentReply ||
+          body?.ok === false ||
+          !v?.opponentReply ||
           !Number.isFinite(v.newPersuasion)
         )
           throw Error()
         d = v
       } catch {
-        if (request === controller) offline = true
+        if (request !== controller) return
+        onToast('AI 法官信号抖动，本回合暂用离线台词')
       } finally {
         clearTimeout(timeout)
+        if (request === controller) request = null
       }
-      if (request !== controller) return
     }
+    turns++
     if (!d) {
       const isCrit = hits.some((p) => !used.has(p)),
         delta = isCrit
@@ -239,7 +253,7 @@ export async function debate(slug, onHome, onToast, onVault, serverStatus) {
       gate.play(
         c.audio,
         { startSec: c.start, endSec: c.end },
-        { onError: onToast },
+        { fallbackSrc: c.audioFallback, onError: onToast },
       )
     }
     if (a.startsWith('fill')) {

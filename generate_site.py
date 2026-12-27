@@ -947,6 +947,8 @@ def main() -> None:
 
         build_game_data.build_all()
     except Exception as exc:
+        if os.environ.get("STRICT_GAME_BUILD") == "1":
+            raise
         print(f"[WARN] Game data build skipped: {exc}", file=sys.stderr)
 
     print(f"[OK] Generated feed.xml, index.html, and {len(enriched)} HTML study guides.")

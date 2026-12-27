@@ -8,6 +8,18 @@ import {
 } from './store.js'
 import { btn, esc } from './scenes.js'
 const colors = { yellow: '🟨', green: '🟩', blue: '🟦', purple: '🟪' }
+const topics = {
+  emotion: ['情绪与心理', '表达感受与心理状态'],
+  everyday: ['日常高频词', '生活对话常用表达'],
+  faith: ['信仰与伦理', '价值立场与社会讨论'],
+  law: ['法律与监管', '法庭听证与合规责任'],
+  media: ['媒体与传播', '新闻舆论与内容表达'],
+  mobility: ['交通与出行', '道路安全与物流运输'],
+  money: ['商业与金钱', '价格、成本与财报博弈'],
+  privacy: ['隐私与安全', '数据监控与边界保护'],
+  tech: ['科技与 AI', '人工智能与数字产品'],
+  work: ['职场与管理', '公司治理与办公场景'],
+}
 function shuffle(a) {
   a = [...a]
   for (let i = a.length - 1; i > 0; i--) {
@@ -34,10 +46,11 @@ function random(pool) {
     const cards = bucket.filter((c) => !used.has(c.w.toLowerCase())).slice(0, 4)
     if (cards.length < 4) continue
     cards.forEach((c) => used.add(c.w.toLowerCase()))
+    const [title, desc] = topics[cards[0].tag] || [cards[0].tag, '同主题表达']
     groups.push({
       cards,
-      title: cards[0].tag,
-      desc: '同主题表达',
+      title,
+      desc,
       color: Object.keys(colors)[groups.length],
     })
     if (groups.length === 4)
@@ -70,8 +83,14 @@ export async function connections(slug, onHome, onToast, onVault) {
     mistakes = 0
     draw()
   }
+  function hear(i, cls = '') {
+    return `<button data-act="hear${i}" class="${cls}" aria-label="试听 ${esc(cards[i].w)} 原声">▶</button>`
+  }
+  function tile(i) {
+    return `<div class="word ${selected.includes(i) ? 'picked' : ''}"><button data-act="pick${i}" aria-pressed="${selected.includes(i)}">${esc(cards[i].w)}<br><small>${esc(cards[i].zh)}</small></button>${hear(i, 'sample')}</div>`
+  }
   function banner(g) {
-    return `<div class="group ${g.color}"><b>${esc(g.title)}</b> · ${esc(g.desc)}<div class="chips">${g.cards.map((c) => `<span>${esc(c.w)} · ${esc(c.zh)} ${btn('hear' + cards.indexOf(c), '▶')}${btn('save' + cards.indexOf(c), '+偷师本')}</span>`).join('')}</div></div>`
+    return `<div class="group ${g.color}"><b>${esc(g.title)}</b> · ${esc(g.desc)}<div class="chips">${g.cards.map((c) => `<span>${esc(c.w)} · ${esc(c.zh)} ${hear(cards.indexOf(c))}${btn('save' + cards.indexOf(c), '+偷师本')}</span>`).join('')}</div></div>`
   }
   const grid = () => [...guesses.values()].join('\n')
   function draw() {
@@ -88,7 +107,7 @@ export async function connections(slug, onHome, onToast, onVault) {
          .join(
            '',
          )}<div class="chips">${won ? btn('copy', '📋 复制战绩网格') : btn('retry', '重试')}${btn('next', '下一关', 'primary')}${btn('random', '再来随机局')}</div><pre>${grid()}</pre>`
-     : `<div class="tiles">${layout.map((i) => `<div class="word ${selected.includes(i) ? 'picked' : ''}">${btn('pick' + i, esc(cards[i].w) + '<br><small>' + esc(cards[i].zh) + '</small>')}${btn('hear' + i, '▶', 'sample')}</div>`).join('')}</div><div class="chips submit">${btn('shuffle', '🔀 洗牌')}${btn('clear', '清空选择')}${btn('submit', '提交分组', 'primary', selected.length !== 4)}</div>`
+     : `<div class="tiles">${layout.map(tile).join('')}</div><div class="chips submit">${btn('shuffle', '🔀 洗牌')}${btn('clear', '清空选择')}${btn('submit', '提交分组', 'primary', selected.length !== 4)}</div>`
  }`
     app.querySelector('select').onchange = (e) => start(e.target.selectedIndex)
   }
@@ -116,7 +135,7 @@ export async function connections(slug, onHome, onToast, onVault) {
       return gate.play(
         c.audio,
         { startSec: c.start, endSec: c.end },
-        { onError: onToast },
+        { fallbackSrc: c.audioFallback, onError: onToast },
       )
     }
     if (a.startsWith('save')) {
