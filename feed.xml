@@ -8,7 +8,7 @@
     <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     <language>zh-cn</language>
     <copyright>© 2026 海鸥英语 · BGM City Sunshine (CC0 1.0)</copyright>
-    <lastBuildDate>Sat, 26 Dec 2026 15:45:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:34:51 +0000</lastBuildDate>
     <atom:link href="https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>欢迎来到《海鸥英语》！每期挑选一个你本来就想看的热门话题——消费商业、科技隐私、AI 前沿、生活争议——用 14–20 分钟地道美式双人英文对谈聊透背后逻辑，片尾附 3 个高频表达纯人声跟读与完整讲义。不背单词、不装老师，通勤路上轻松磨顺耳朵。片头与片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)。</description>
     <itunes:subtitle>听热点，磨耳朵，用英文对谈聊透今天的新鲜事</itunes:subtitle>
@@ -30,6 +30,30 @@
       <title>海鸥英语</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     </image>
+    <item>
+      <title>EP09｜Meta 500 亿美元数据中心落地，周边车祸为何暴涨 3200%？</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep09</link>
+      <guid isPermaLink="false">haiou-ep09</guid>
+      <pubDate>Sun, 27 Dec 2026 09:34:51 +0800</pubDate>
+      <description>Meta 在路易斯安那州北部砸 500 亿美元建数据中心，一年内周边社区车祸暴涨超 3,200%，100 多名司机无有效驾照被拦停。科技巨头的账单，最后由谁买单？
+
+⏱ 00:00 开场导读 · 16:15 片尾 3 个短语跟读
+🎯 片尾跟读：pulled over / commercial driver's license / run up the chain
+📰 参考：NPR Business: Crashes on a Louisiana road have grown by 3,000% since Meta data center construction (https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep09.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep09.html</description>
+      <content:encoded><![CDATA[<p>Meta 在路易斯安那州北部砸 500 亿美元建数据中心，一年内周边社区车祸暴涨超 3,200%，100 多名司机无有效驾照被拦停。科技巨头的账单，最后由谁买单？</p><p><strong>⏱ 章节时间轴：</strong>00:00 开场导读 · 16:15 片尾 3 个短语跟读</p><p><strong>🎯 片尾跟读：</strong><code>pulled over</code> / <code>commercial driver&#x27;s license</code> / <code>run up the chain</code></p><p><strong>📰 原始参考：</strong><a href="https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction">NPR Business: Crashes on a Louisiana road have grown by 3,000% since Meta data center construction</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep09.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep09.html">中文学习讲义（网页版）</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep09.mp3" length="17461296" type="audio/mpeg"/>
+      <itunes:title>EP09｜Meta 500 亿美元数据中心落地，周边车祸为何暴涨 3200%？</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>Meta 在路易斯安那州北部砸 500 亿美元建数据中心，一年内周边社区车祸暴涨超 3,200%，100 多名司机无有效驾照被拦停。科技巨头的账单，最后由谁买单？</itunes:summary>
+      <itunes:duration>00:17:11</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
     <item>
       <title>EP08｜AI 该不该有「法律人格」？数十位宗教领袖联名说不</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep08</link>

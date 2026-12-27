@@ -144,5 +144,25 @@
     "audio": "audio/ep08.mp3",
     "srt": "subtitles/ep08.srt",
     "notes": "notes/ep08.md"
+  },
+  {
+    "number": 9,
+    "slug": "ep09",
+    "guid": "haiou-ep09",
+    "title": "EP09｜Meta 500 亿美元数据中心落地，周边车祸为何暴涨 3200%？",
+    "summary": "Meta 在路易斯安那州北部砸 500 亿美元建数据中心，一年内周边社区车祸暴涨超 3,200%，100 多名司机无有效驾照被拦停。科技巨头的账单，最后由谁买单？",
+    "phrases": [
+      "pulled over",
+      "commercial driver's license",
+      "run up the chain"
+    ],
+    "source_label": "NPR Business: Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+    "source_url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+    "pub_date": "2026-12-27T09:34:51+08:00",
+    "echo_start_s": 975.1,
+    "outro_start_s": 1025.6,
+    "audio": "audio/ep09.mp3",
+    "srt": "subtitles/ep09.srt",
+    "notes": "notes/ep09.md"
   }
 ]

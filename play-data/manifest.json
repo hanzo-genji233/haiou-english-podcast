@@ -1,7 +1,31 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-27T01:17:37+08:00",
+  "generatedAt": "2026-12-27T09:34:51+08:00",
   "episodes": [
+    {
+      "number": 9,
+      "slug": "ep09",
+      "title": "EP09｜Meta 500 亿美元数据中心落地，周边车祸为何暴涨 3200%？",
+      "shortTitle": "Meta 500 亿美元数据",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep09.mp3",
+      "notesHtml": "notes/ep09.html",
+      "duration_s": 1031.11,
+      "echo_start_s": 975.1,
+      "phrases": [
+        "pulled over",
+        "commercial driver's license",
+        "run up the chain"
+      ],
+      "dataFile": "play-data/ep09.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      }
+    },
     {
       "number": 8,
       "slug": "ep08",

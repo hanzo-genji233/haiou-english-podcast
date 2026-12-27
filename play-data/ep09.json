@@ -1,0 +1,516 @@
+{
+  "slug": "ep09",
+  "number": 9,
+  "title": "EP09｜Meta 500 亿美元数据中心落地，周边车祸为何暴涨 3200%？",
+  "shortTitle": "Meta 500 亿美元数据",
+  "audio": "audio/ep09.mp3",
+  "notesHtml": "notes/ep09.html",
+  "sourceLabel": "NPR Business: Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
+  "sourceUrl": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
+  "sniper": [
+    {
+      "id": "ep09-s1",
+      "clipStart": 230.0,
+      "clipEnd": 240.16,
+      "sentence": "Records obtained in the investigation show that more than 100 drivers around the Meta site were ____ by police without having a valid driver's license.",
+      "fullSentence": "Records obtained in the investigation show that more than 100 drivers around the Meta site were pulled over by police without having a valid driver's license.",
+      "answer": "pulled over",
+      "choices": [
+        {
+          "text": "pulled over",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "pulled oven",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「pulled over」，不是「pulled oven」，耳朵该清灰啦。"
+        },
+        {
+          "text": "say pulled over",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「被（警察）拦停靠边」结果冒出「say pulled over」，老外当场皱眉。"
+        },
+        {
+          "text": "commercial driver's license",
+          "tag": "context",
+          "roast": "串台啦！「commercial driver's license」意思是「商业驾照（简称 CDL）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "被（警察）拦停靠边",
+      "tipZh": "`pull` 与 `ed` 轻收 `/d/`，`over` 连读成 `pulled‿over`，重音在 `over`"
+    },
+    {
+      "id": "ep09-s2",
+      "clipStart": 255.48,
+      "clipEnd": 263.72,
+      "sentence": "No. Nearly two dozen of those pulled over vehicles were massive dump trucks and 18-wheelers operating without a ____.",
+      "fullSentence": "No. Nearly two dozen of those pulled over vehicles were massive dump trucks and 18-wheelers operating without a commercial driver's license.",
+      "answer": "commercial driver's license",
+      "choices": [
+        {
+          "text": "commercial driver's license",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "commercial lriver's dicense",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「commercial driver's license」，不是「commercial lriver's dicense」，耳朵该清灰啦。"
+        },
+        {
+          "text": "say commercial driver's license",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「商业驾照（简称 CDL）」结果冒出「say commercial driver's license」，老外当场皱眉。"
+        },
+        {
+          "text": "run up the chain",
+          "tag": "context",
+          "roast": "串台啦！「run up the chain」意思是「沿责任链向上追溯（追责到高层）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "商业驾照（简称 CDL）",
+      "tipZh": "`commercial` 重音在 `mér`，`driver's` 的 `/z/` 轻带，`license` 重音在 `lí`"
+    },
+    {
+      "id": "ep09-s3",
+      "clipStart": 1006.4,
+      "clipEnd": 1012.96,
+      "sentence": "specialized classroom and driving training. The third phrase is ____. This describes",
+      "fullSentence": "specialized classroom and driving training. The third phrase is run up the chain. This describes",
+      "answer": "run up the chain",
+      "choices": [
+        {
+          "text": "run up the chain",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "run up che thain",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「run up the chain」，不是「run up che thain」，耳朵该清灰啦。"
+        },
+        {
+          "text": "say run up the chain",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「沿责任链向上追溯（追责到高层）」结果冒出「say run up the chain」，老外当场皱眉。"
+        },
+        {
+          "text": "data center",
+          "tag": "context",
+          "roast": "串台啦！「data center」意思是「数据中心」，语境对不上。"
+        }
+      ],
+      "meaningZh": "沿责任链向上追溯（追责到高层）",
+      "tipZh": "`run‿up‿the` 三词连读，`chain` 重音拉长"
+    },
+    {
+      "id": "ep09-s4",
+      "clipStart": 73.68,
+      "clipEnd": 81.04,
+      "sentence": "Yeah. About two years ago, the tech giant Meta started building a ____ and not just any data center.",
+      "fullSentence": "Yeah. About two years ago, the tech giant Meta started building a data center and not just any data center.",
+      "answer": "data center",
+      "choices": [
+        {
+          "text": "data center",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "cata denter",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「data center」，不是「cata denter」，耳朵该清灰啦。"
+        },
+        {
+          "text": "say data center",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「数据中心」结果冒出「say data center」，老外当场皱眉。"
+        },
+        {
+          "text": "dump truck",
+          "tag": "context",
+          "roast": "串台啦！「dump truck」意思是「自卸卡车 / 18 轮大卡车」，语境对不上。"
+        }
+      ],
+      "meaningZh": "数据中心",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep09-s5",
+      "clipStart": 397.02,
+      "clipEnd": 408.4,
+      "sentence": "And to really understand why an unlicensed driver in a ____ is exponentially more dangerous than an unlicensed driver in, say, a regular passenger sedan, we have to look at the physics of the job.",
+      "fullSentence": "And to really understand why an unlicensed driver in a dump truck is exponentially more dangerous than an unlicensed driver in, say, a regular passenger sedan, we have to look at the physics of the job.",
+      "answer": "dump truck",
+      "choices": [
+        {
+          "text": "dump truck",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "tump druck",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「dump truck」，不是「tump druck」，耳朵该清灰啦。"
+        },
+        {
+          "text": "say dump truck",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「自卸卡车 / 18 轮大卡车」结果冒出「say dump truck」，老外当场皱眉。"
+        },
+        {
+          "text": "negligent",
+          "tag": "context",
+          "roast": "串台啦！「negligent」意思是「玩忽职守的、失职的」，语境对不上。"
+        }
+      ],
+      "meaningZh": "自卸卡车 / 18 轮大卡车",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep09-s6",
+      "clipStart": 658.9,
+      "clipEnd": 663.9,
+      "sentence": "His exact quote is, to me, it's ____.",
+      "fullSentence": "His exact quote is, to me, it's negligent.",
+      "answer": "negligent",
+      "choices": [
+        {
+          "text": "negligent",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "the negligent",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「negligent」，不是「the negligent」，耳朵该清灰啦。"
+        },
+        {
+          "text": "say negligent",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「玩忽职守的、失职的」结果冒出「say negligent」，老外当场皱眉。"
+        },
+        {
+          "text": "pulled over",
+          "tag": "context",
+          "roast": "串台啦！「pulled over」意思是「被（警察）拦停靠边」，语境对不上。"
+        }
+      ],
+      "meaningZh": "玩忽职守的、失职的",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "Meta 500 亿美元数据中心落地，周边车祸为何暴涨 3200%？｜海鸥法庭",
+    "caseIntro": "Meta 在路易斯安那州北部砸 500 亿美元建数据中心，一年内周边社区车祸暴涨超 3,200%，100 多名司机无有效驾照被拦停。科技巨头的账单，最后由谁买单？",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep09-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 230.0,
+          "end": 240.16,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "pulled over",
+            "cardEn": "Records obtained in the investigation show that more than 100 drivers around the Meta site were pulled over by police without having a valid driver's license.",
+            "cardZh": "节目原声重点：「pulled over」——被（警察）拦停靠边。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"pulled over\" against me?!",
+            "reactionZh": "等等——你居然用「pulled over」反将我一军？！",
+            "explanationZh": "用本期真实表达 pulled over（被（警察）拦停靠边）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "say commercial driver's license",
+            "cardEn": "say commercial driver's license — that is how you say it, right?",
+            "cardZh": "「say commercial driver's license」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「say commercial driver's license」是中式硬拼，地道说法是 commercial driver's license。"
+          },
+          {
+            "id": "c",
+            "phrase": "run up the chain",
+            "cardEn": "Let's talk about \"run up the chain\" instead — 沿责任链向上追溯（追责到高层）!",
+            "cardZh": "不如聊聊「run up the chain」——沿责任链向上追溯（追责到高层）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "run up the chain 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep09-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 255.48,
+          "end": 263.72,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "commercial driver's license",
+            "cardEn": "No. Nearly two dozen of those pulled over vehicles were massive dump trucks and 18-wheelers operating without a commercial driver's license.",
+            "cardZh": "节目原声重点：「commercial driver's license」——商业驾照（简称 CDL）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"commercial driver's license\" against me?!",
+            "reactionZh": "等等——你居然用「commercial driver's license」反将我一军？！",
+            "explanationZh": "用本期真实表达 commercial driver's license（商业驾照（简称 CDL））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "say run up the chain",
+            "cardEn": "say run up the chain — that is how you say it, right?",
+            "cardZh": "「say run up the chain」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「say run up the chain」是中式硬拼，地道说法是 run up the chain。"
+          },
+          {
+            "id": "c",
+            "phrase": "data center",
+            "cardEn": "Let's talk about \"data center\" instead — 数据中心!",
+            "cardZh": "不如聊聊「data center」——数据中心！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "data center 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep09-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 285.16,
+          "end": 295.18,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "run up the chain",
+            "cardEn": "specialized classroom and driving training. The third phrase is run up the chain. This describes",
+            "cardZh": "节目原声重点：「run up the chain」——沿责任链向上追溯（追责到高层）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"run up the chain\" against me?!",
+            "reactionZh": "等等——你居然用「run up the chain」反将我一军？！",
+            "explanationZh": "用本期真实表达 run up the chain（沿责任链向上追溯（追责到高层））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "say data center",
+            "cardEn": "say data center — that is how you say it, right?",
+            "cardZh": "「say data center」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「say data center」是中式硬拼，地道说法是 data center。"
+          },
+          {
+            "id": "c",
+            "phrase": "dump truck",
+            "cardEn": "Let's talk about \"dump truck\" instead — 自卸卡车 / 18 轮大卡车!",
+            "cardZh": "不如聊聊「dump truck」——自卸卡车 / 18 轮大卡车！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "dump truck 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep09-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 326.24,
+          "end": 337.12,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "data center",
+            "cardEn": "Yeah. About two years ago, the tech giant Meta started building a data center and not just any data center.",
+            "cardZh": "节目原声重点：「data center」——数据中心。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"data center\" against me?!",
+            "reactionZh": "等等——你居然用「data center」反将我一军？！",
+            "explanationZh": "用本期真实表达 data center（数据中心）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "say dump truck",
+            "cardEn": "say dump truck — that is how you say it, right?",
+            "cardZh": "「say dump truck」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「say dump truck」是中式硬拼，地道说法是 dump truck。"
+          },
+          {
+            "id": "c",
+            "phrase": "negligent",
+            "cardEn": "Let's talk about \"negligent\" instead — 玩忽职守的、失职的!",
+            "cardZh": "不如聊聊「negligent」——玩忽职守的、失职的！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "negligent 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep09-e1",
+      "phrase": "pulled over",
+      "meaningZh": "被（警察）拦停靠边",
+      "phoneticTip": "`pull` 与 `ed` 轻收 `/d/`，`over` 连读成 `pulled‿over`，重音在 `over`",
+      "exampleEn": "More than 100 drivers were pulled over without a valid license.",
+      "clipStart": 230.0,
+      "clipEnd": 240.16,
+      "tiles": [
+        "pulled",
+        "over"
+      ]
+    },
+    {
+      "id": "ep09-e2",
+      "phrase": "commercial driver's license",
+      "meaningZh": "商业驾照（简称 CDL）",
+      "phoneticTip": "`commercial` 重音在 `mér`，`driver's` 的 `/z/` 轻带，`license` 重音在 `lí`",
+      "exampleEn": "Nearly two dozen dump trucks and 18-wheelers had no commercial driver's license.",
+      "clipStart": 255.48,
+      "clipEnd": 263.72,
+      "tiles": [
+        "commercial",
+        "driver's",
+        "license"
+      ]
+    },
+    {
+      "id": "ep09-e3",
+      "phrase": "run up the chain",
+      "meaningZh": "沿责任链向上追溯（追责到高层）",
+      "phoneticTip": "`run‿up‿the` 三词连读，`chain` 重音拉长",
+      "exampleEn": "The responsibility runs up the chain through the prime contractor to Meta.",
+      "clipStart": 1006.4,
+      "clipEnd": 1012.96,
+      "tiles": [
+        "run",
+        "up",
+        "the",
+        "chain"
+      ]
+    },
+    {
+      "id": "ep09-e4",
+      "phrase": "data center",
+      "meaningZh": "数据中心",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "Yeah. About two years ago, the tech giant Meta started building a data center and not just any data center.",
+      "clipStart": 73.68,
+      "clipEnd": 81.04,
+      "tiles": [
+        "data",
+        "center"
+      ]
+    },
+    {
+      "id": "ep09-e5",
+      "phrase": "dump truck",
+      "meaningZh": "自卸卡车 / 18 轮大卡车",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "And to really understand why an unlicensed driver in a dump truck is exponentially more dangerous than an unlicensed driver in, say, a regular passenger sedan, we have to look at the physics of the job.",
+      "clipStart": 397.02,
+      "clipEnd": 408.4,
+      "tiles": [
+        "dump",
+        "truck"
+      ]
+    },
+    {
+      "id": "ep09-e6",
+      "phrase": "negligent",
+      "meaningZh": "玩忽职守的、失职的",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "His exact quote is, to me, it's negligent.",
+      "clipStart": 658.9,
+      "clipEnd": 662.4,
+      "tiles": [
+        "negligent"
+      ]
+    }
+  ]
+}
