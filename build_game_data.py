@@ -25,11 +25,14 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import json
 import re
 import shutil
 import subprocess
 import sys
+import unicodedata
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -264,10 +267,35 @@ SOUND_MAP = {
     "stops": "shops", "shops": "stops", "noise": "boys", "boys": "noise",
     "over": "oven", "oven": "over", "loss": "lost", "lost": "loss",
     "leader": "leaders", "governance": "government", "assets": "asses",
+    "accountable": "a countable", "personhood": "person head",
+    "empathy": "sympathy", "liability": "lie ability",
+    "spectrum": "spectacular", "patchwork": "patch work",
+    "rules": "ruler", "edge": "egg", "wallet": "wall it",
+    "forth": "fourth", "shield": "shell", "brace": "brace it",
 }
 
 
+def _respell_misheard_word(word: str) -> str:
+    """Deterministic awkward phonetic respelling; never a Spoonerism."""
+    original = word
+    s = word.lower()
+    s = s.replace("ph", "f")
+    s = s.replace("tion", "shun")
+    s = re.sub(r"c(?=[eiy])", "s", s)
+    s = re.sub(r"c(?!h)", "k", s)
+    s = s.replace("qu", "kw").replace("ck", "k").replace("dge", "j")
+    if s == original.lower():
+        for a, b in (("a", "ah"), ("e", "eh"), ("i", "ih"), ("o", "oh"), ("u", "uh")):
+            if a in s:
+                s = s.replace(a, b, 1)
+                break
+    if s == original.lower():
+        s = original.lower() + "eh"
+    return s
+
+
 def soundalike_variant(phrase: str) -> str:
+    """Near-homophone distractor without goofy Spoonerisms."""
     words = phrase.split()
     for idx in range(len(words) - 1, -1, -1):
         core = re.sub(r"[^A-Za-z]", "", words[idx]).lower()
@@ -277,16 +305,29 @@ def soundalike_variant(phrase: str) -> str:
             result = " ".join(words)
             if result.lower() != phrase.lower():
                 return result
-    if len(words) >= 2:
-        a, b = words[-2], words[-1]
-        if a and b:
-            words[-2] = b[0] + a[1:]
-            words[-1] = a[0] + b[1:]
+    # Fallback: awkward phonetic respelling of the longest content word.
+    candidates = [
+        (len(re.sub(r"[^A-Za-z]", "", w)), i)
+        for i, w in enumerate(words)
+        if len(re.sub(r"[^A-Za-z]", "", w)) >= 4
+    ]
+    if candidates:
+        candidates.sort(key=lambda x: (-x[0], x[1]))
+        idx = candidates[0][1]
+        core = re.sub(r"[^A-Za-z]", "", words[idx])
+        miss = _respell_misheard_word(core)
+        if miss.lower() != core.lower():
+            words[idx] = words[idx].replace(core, miss)
             result = " ".join(words)
-            if result.lower() != phrase.lower():
+            if result.lower() != phrase.lower() and phrase.lower() not in result.lower():
                 return result
-    result = "the " + phrase if not phrase.lower().startswith("the ") else phrase + " thing"
-    return result
+    # Last resort: add a wrong schwa-like tail to one word without Spoonerism.
+    if words:
+        words[-1] = words[-1] + "uh"
+        result = " ".join(words)
+        if result.lower() != phrase.lower():
+            return result
+    return "mumble " + phrase
 
 
 CHINGLISH_WORDS = {
@@ -298,11 +339,16 @@ CHINGLISH_WORDS = {
     "legal": "law", "saga": "long story", "pull": "use", "stops": "all power",
     "expense": "cost", "break": "open", "bank": "money bag", "loss": "lose money",
     "leader": "goods", "knock": "one thing after one thing", "effect": "effect",
-    "hold": "make", "accountable": "take the account", "back": "go and come",
-    "forth": "talking", "clog": "block", "lines": "phone road",
+    "hold": "make", "accountable": "take the account",
+    "back": "go and come", "forth": "talking", "clog": "block", "lines": "phone road",
     "on": "for", "our": "we", "behalf": "body", "at": "in", "stake": "risk line",
     "cutting": "front knife", "edge": "line", "solicit": "ask people feel sorry",
-    "empathy": "sympathy",
+    "empathy": "sympathy", "somebody": "someone body", "from": "come from",
+    "personhood": "person status", "shield": "block board",
+    "liability": "pay responsibility", "across": "cross over",
+    "political": "politic talk", "spectrum": "light range",
+    "patchwork": "patch cloth", "rules": "rule papers",
+    "wallet": "money bag", "brace": "prepare for", "impact": "hit",
 }
 
 
@@ -312,9 +358,16 @@ def chinglish_variant(phrase: str) -> str:
     for w in words:
         lw = re.sub(r"[^a-zA-Z]", "", w).lower()
         mapped.append(CHINGLISH_WORDS.get(lw, w))
-    result = " ".join(mapped)
-    if result.lower() == phrase.lower() or not re.search(r"[A-Za-z]", result):
-        result = "say " + phrase
+    result = " ".join(mapped).strip()
+    # Never emit a "say ..." spoiler or an option containing the exact answer.
+    if not re.search(r"[A-Za-z]", result) or result.lower() == phrase.lower() or phrase.lower() in result.lower():
+        rev = " ".join(reversed(words))
+        if rev.lower() != phrase.lower() and phrase.lower() not in rev.lower():
+            result = rev
+        else:
+            result = "the " + " the ".join(words) + " thing"
+            if phrase.lower() in result.lower():
+                result = " ".join(w[::-1] if len(w) > 3 else w for w in words)
     return result
 
 
@@ -348,79 +401,123 @@ def blank_phrase(text: str, phrase: str) -> tuple[str, str]:
 # ---------------------------------------------------------------------------
 
 
+def _is_multiword_phrase(phrase: str) -> bool:
+    return len(tokenize_phrase(phrase)) >= 2
+
+
+def _srt_multiword_candidates(segs, exclude_keys: set[str]):
+    """Find real repeated 2–3 word spoken phrases in the SRT body."""
+    counts: Counter[str] = Counter()
+    first_idx: dict[str, int] = {}
+    for i, (_a, _b, txt) in enumerate(segs):
+        words = [w.lower() for w in re.findall(r"[A-Za-z]+(?:'[A-Za-z]+)?", txt)]
+        for n in (2, 3):
+            for j in range(len(words) - n + 1):
+                seq = words[j:j + n]
+                if any(w in STOPWORDS or len(w) < 3 for w in seq):
+                    continue
+                if len(set(seq)) < 2:
+                    continue
+                phrase = " ".join(seq)
+                if norm_phrase(phrase) in exclude_keys:
+                    continue
+                counts[phrase] += 1
+                if phrase not in first_idx:
+                    first_idx[phrase] = i
+    ranked = [(cnt, phrase, first_idx[phrase]) for phrase, cnt in counts.items() if cnt >= 2]
+    ranked.sort(key=lambda x: (-x[0], x[1]))
+    return ranked
+
+
 def generate_fallback_pack(ep: dict, duration: float, segs: list[tuple[float, float, str]],
                            notes: dict) -> dict:
     slug = ep["slug"]
 
-    # Build the 6 target phrases: 3 required echo phrases + 3 idioms from notes.
+    # Real multi-word phrases available for context distractors.
+    context_pool: list[dict] = []
+    context_seen: set[str] = set()
+    for item in list(notes.get("echo", [])) + list(notes.get("idioms", [])):
+        phrase, _seg_i, _method = pick_phrase_variant(item["phrase"], segs)
+        key = norm_phrase(phrase)
+        if not _is_multiword_phrase(phrase) or key in context_seen:
+            continue
+        context_seen.add(key)
+        context_pool.append({
+            "phrase": phrase,
+            "meaningZh": item.get("meaningZh") or "本期表达",
+        })
+    for item in ep.get("phrases", []):
+        phrase, _seg_i, _method = pick_phrase_variant(item, segs)
+        key = norm_phrase(phrase)
+        if not _is_multiword_phrase(phrase) or key in context_seen:
+            continue
+        context_seen.add(key)
+        context_pool.append({"phrase": phrase, "meaningZh": "本期重点表达"})
+
+    # Build the 6 target phrases (all multi-word): 3 echo + 3 idioms from notes.
     targets: list[dict] = []
     seen: set[str] = set()
 
-    for item in notes.get("echo", [])[:3]:
-        phrase, seg_i, method = pick_phrase_variant(item["phrase"], segs)
+    def _add_target(phrase: str, seg_i: int, method: str, meaning: str,
+                    tip: str, example: str, is_echo: bool) -> None:
+        if len(targets) >= 6 or not _is_multiword_phrase(phrase):
+            return
         key = norm_phrase(phrase)
         if key in seen:
-            continue
+            return
         seen.add(key)
         targets.append({
-            "phrase": phrase,
-            "meaningZh": item.get("meaningZh") or "本期重点表达",
-            "phoneticTip": item.get("phoneticTip") or "注意关键词重音与连读，跟读时放慢半拍。",
-            "exampleEn": item.get("exampleEn") or "",
-            "segIdx": seg_i, "match": method, "isEcho": True,
+            "phrase": phrase, "meaningZh": meaning, "phoneticTip": tip,
+            "exampleEn": example, "segIdx": seg_i, "match": method, "isEcho": is_echo,
         })
+
+    echo_meaning = (notes.get("echo") or [{}])[0].get("meaningZh", "本期高频表达")
+    for item in notes.get("echo", [])[:3]:
+        phrase, seg_i, method = pick_phrase_variant(item["phrase"], segs)
+        _add_target(
+            phrase, seg_i, method,
+            item.get("meaningZh") or "本期重点表达",
+            item.get("phoneticTip") or "注意关键词重音与连读，跟读时放慢半拍。",
+            item.get("exampleEn") or "", True,
+        )
 
     for item in ep.get("phrases", []):
         if len(targets) >= 3:
             break
         phrase, seg_i, method = pick_phrase_variant(item, segs)
-        key = norm_phrase(phrase)
-        if key in seen:
-            continue
-        seen.add(key)
-        targets.append({
-            "phrase": phrase,
-            "meaningZh": notes.get("echo", [{}])[0].get("meaningZh", "本期高频表达")
-            if notes.get("echo") else "本期高频表达",
-            "phoneticTip": "注意关键词重音与连读，跟读时放慢半拍。",
-            "exampleEn": "",
-            "segIdx": seg_i, "match": method, "isEcho": True,
-        })
+        _add_target(phrase, seg_i, method, echo_meaning,
+                    "注意关键词重音与连读，跟读时放慢半拍。", "", True)
 
     for item in notes.get("idioms", []):
         if len(targets) >= 6:
             break
         phrase, seg_i, method = pick_phrase_variant(item["phrase"], segs)
-        key = norm_phrase(phrase)
-        if key in seen:
-            continue
-        seen.add(key)
-        targets.append({
-            "phrase": phrase,
-            "meaningZh": item.get("meaningZh") or "本期高频地道表达",
-            "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-            "exampleEn": "",
-            "segIdx": seg_i, "match": method, "isEcho": False,
-        })
+        _add_target(
+            phrase, seg_i, method,
+            item.get("meaningZh") or "本期高频地道表达",
+            "重音落在核心实词上，虚词轻读，跟读时注意节奏。", "", False,
+        )
 
-    # Last-resort fill from episode phrases if notes were incomplete
+    # Last-resort fill from episode phrases if notes were incomplete.
     for item in ep.get("phrases", []):
         if len(targets) >= 6:
             break
         phrase, seg_i, method = pick_phrase_variant(item, segs)
-        key = norm_phrase(phrase)
-        if key in seen:
-            continue
-        seen.add(key)
-        targets.append({
-            "phrase": phrase, "meaningZh": "本期重点表达",
-            "phoneticTip": "注意关键词重音与连读。", "exampleEn": "",
-            "segIdx": seg_i, "match": method, "isEcho": False,
-        })
+        _add_target(phrase, seg_i, method, "本期重点表达",
+                    "注意关键词重音与连读。", "", False)
+
+    # If still short, pick real distinct multi-word spoken phrases from the SRT.
+    if len(targets) < 6:
+        used_keys = {norm_phrase(t["phrase"]) for t in targets}
+        for _cnt, phrase, seg_i in _srt_multiword_candidates(segs, used_keys):
+            if len(targets) >= 6:
+                break
+            _add_target(phrase, seg_i, "srt_ngram", "本期原声高频搭配",
+                        "注意关键词重音与连读，跟读时放慢半拍。", "", False)
 
     if len(targets) < 6:
         raise RuntimeError(
-            f"[{slug}] auto-fallback needs 6 phrases, found {len(targets)}; "
+            f"[{slug}] auto-fallback needs 6 multi-word phrases, found {len(targets)}; "
             f"check notes/{slug}.md 片尾短语表与高频表达列表"
         )
 
@@ -436,17 +533,31 @@ def generate_fallback_pack(ep: dict, duration: float, segs: list[tuple[float, fl
 
     # ---------------- sniper (6) ----------------
     sniper = []
+    target_keys = {norm_phrase(t["phrase"]) for t in targets}
     for i, t in enumerate(targets):
         phrase = t["phrase"]
         mis = soundalike_variant(phrase)
-        if mis.lower() == phrase.lower():
-            mis = "the " + phrase
+        if mis.lower() == phrase.lower() or phrase.lower() in mis.lower():
+            mis = phrase + "-ish"
         ching = chinglish_variant(phrase)
-        if ching.lower() in {phrase.lower(), mis.lower()}:
-            ching = "say " + phrase
-        other = targets[(i + 1) % len(targets)]
-        if norm_phrase(other["phrase"]) == norm_phrase(phrase):
-            other = targets[(i + 2) % len(targets)]
+        if ching.lower() in {phrase.lower(), mis.lower()} or phrase.lower() in ching.lower():
+            ching = "the " + " the ".join(phrase.split()) + " thing"
+        # Prefer a real note phrase that is NOT one of the 6 sibling answers.
+        ctx_pool = [c for c in context_pool
+                    if norm_phrase(c["phrase"]) not in target_keys
+                    and norm_phrase(c["phrase"]) != norm_phrase(phrase)]
+        if not ctx_pool:
+            ctx_pool = [c for c in context_pool if norm_phrase(c["phrase"]) != norm_phrase(phrase)]
+        if ctx_pool:
+            other = ctx_pool[i % len(ctx_pool)]
+        else:
+            other = {"phrase": "another episode topic", "meaningZh": "另一个话题"}
+        texts = {phrase.lower(), mis.lower(), ching.lower(), other["phrase"].lower()}
+        if len(texts) < 4:
+            other = {"phrase": "another episode topic", "meaningZh": "另一个话题"}
+            texts = {phrase.lower(), mis.lower(), ching.lower(), other["phrase"].lower()}
+        if len(texts) < 4:
+            ching = "the " + " the ".join(phrase.split()) + " thing"
         choices = [
             {"text": phrase, "tag": "exact", "roast": ""},
             {
@@ -462,11 +573,6 @@ def generate_fallback_pack(ep: dict, duration: float, segs: list[tuple[float, fl
                 "roast": f"串台啦！「{other['phrase']}」意思是「{other['meaningZh']}」，语境对不上。",
             },
         ]
-        # Ensure 4 distinct choice texts even for odd phrase shapes.
-        texts = [c["text"] for c in choices]
-        if len({x.lower() for x in texts}) < 4:
-            choices[2]["text"] = f"public {phrase}"
-            choices[2]["roast"] = f"中式硬拼：「{t['meaningZh']}」别写成「public {phrase}」。"
         sniper.append({
             "id": f"{slug}-s{i + 1}",
             "clipStart": t["clipStart"], "clipEnd": t["clipEnd"],
@@ -545,8 +651,8 @@ def generate_fallback_pack(ep: dict, duration: float, segs: list[tuple[float, fl
         cringe_t = targets[(r + 1) % len(targets)]
         miss_t = targets[(r + 2) % len(targets)]
         ching = chinglish_variant(cringe_t["phrase"])
-        if ching.lower() == cringe_t["phrase"].lower():
-            ching = "say " + cringe_t["phrase"]
+        if ching.lower() == cringe_t["phrase"].lower() or cringe_t["phrase"].lower() in ching.lower():
+            ching = "the " + " the ".join(cringe_t["phrase"].split()) + " thing"
         _score, _idx, st, en, _txt = chosen[r]
         rounds.append({
             "id": f"{slug}-c{r + 1}",
@@ -567,7 +673,7 @@ def generate_fallback_pack(ep: dict, duration: float, segs: list[tuple[float, fl
                 },
                 {
                     "id": "b", "phrase": ching,
-                    "cardEn": f"{ching} — that is how you say it, right?",
+                    "cardEn": f"{ching} — is that the right wording?",
                     "cardZh": f"「{ching}」——应该就是这么说的吧？（中式硬拼）",
                     "verdict": "cringe", "damage": 0, "selfDamage": 20,
                     "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
@@ -1132,6 +1238,845 @@ def validate_curated_schema(ep: dict, cur: dict, duration: float,
 
 
 # ---------------------------------------------------------------------------
+# v2 deterministic SRT anchor-pair engine
+# ---------------------------------------------------------------------------
+
+DISCOURSE_FILLERS = {"and", "so", "right", "yeah", "well", "okay", "but"}
+STOPWORDS_V2 = STOPWORDS | {
+    "and", "so", "right", "yeah", "well", "okay", "but", "that", "this",
+    "these", "those", "there", "here", "they", "them", "their", "theirs",
+    "have", "has", "had", "having", "will", "would", "could", "should",
+    "can", "may", "might", "must", "about", "because", "what", "when",
+    "where", "which", "who", "whom", "whose", "why", "how", "then",
+    "than", "also", "even", "still", "only", "much", "many", "more",
+    "most", "some", "any", "all", "each", "every", "other", "another",
+    "such", "very", "really", "just", "like", "know", "think", "mean",
+    "going", "gonna", "wanna", "want", "said", "says", "say", "saying",
+    "make", "makes", "made", "does", "did", "done", "doing", "been",
+    "being", "were", "was", "are", "is", "am", "be", "not", "no",
+    "yes", "from", "into", "over", "under", "again", "once", "out",
+    "off", "down", "upon", "with", "within", "without", "through",
+    "during", "before", "after", "above", "below", "between", "among",
+    "against", "across", "behind", "beyond", "around", "along", "while",
+    "although", "though", "however", "actually", "basically", "literally",
+    "totally", "pretty", "quite", "maybe", "perhaps", "probably", "sure",
+    "course", "thing", "things", "stuff", "people", "person", "way",
+    "ways", "time", "times", "good", "great", "little", "big", "long",
+    "new", "old", "first", "second", "third", "last", "next", "back",
+    "forth", "something", "somebody", "someone", "anything", "everything",
+}
+NEGATION_TOKENS = {
+    "not", "no", "never", "hardly", "without", "none", "nothing", "nobody",
+    "neither", "nor", "cannot", "cant", "dont", "doesnt", "didnt", "isnt",
+    "arent", "wasnt", "werent", "wont", "wouldnt", "couldnt", "shouldnt",
+    "hasnt", "havent", "hadnt", "aint",
+}
+WORD_TOKEN_RE = re.compile(r"[A-Za-z0-9]+(?:['’\-][A-Za-z0-9]+)*")
+ANCHOR_RE = re.compile(r"^[a-z]{5,}$")
+SMART_PUNCT = set("’‘“”…—–")
+_IRREGULAR_FORMS = {
+    "run": ["ran"], "take": ["took", "taken"], "hold": ["held"],
+    "break": ["broke", "broken"], "get": ["got", "gotten"],
+    "give": ["gave", "given"], "make": ["made"], "say": ["said"],
+    "find": ["found"], "buy": ["bought"], "bring": ["brought"],
+    "think": ["thought"], "keep": ["kept"], "stand": ["stood"],
+    "understand": ["understood"], "lose": ["lost"], "pay": ["paid"],
+    "sell": ["sold"], "tell": ["told"], "meet": ["met"], "leave": ["left"],
+    "feel": ["felt"], "build": ["built"], "send": ["sent"],
+    "spend": ["spent"], "begin": ["began", "begun"], "drive": ["drove", "driven"],
+}
+_WORD_FORMS_CACHE: dict[str, frozenset[str]] = {}
+
+
+def _match_tokens(text: str) -> list[str]:
+    s = unicodedata.normalize("NFKC", text).lower()
+    s = s.replace("’", "'").replace("‘", "'")
+    s = re.sub(r"[–—−]", "-", s)
+    s = s.replace("'", "")
+    s = re.sub(r"[-_/]+", " ", s)
+    return re.findall(r"[a-z0-9]+", s)
+
+
+def _word_forms(word: str) -> frozenset[str]:
+    cached = _WORD_FORMS_CACHE.get(word)
+    if cached is not None:
+        return cached
+    if not word.isalpha():
+        forms = frozenset({word})
+        _WORD_FORMS_CACHE[word] = forms
+        return forms
+    bases = {word}
+    if word.endswith("ies") and len(word) > 3:
+        bases.add(word[:-3] + "y")
+    if word.endswith("ied") and len(word) > 3:
+        bases.add(word[:-3] + "y")
+    if word.endswith("es") and len(word) > 2:
+        bases.add(word[:-2])
+        bases.add(word[:-1])
+    elif word.endswith("s") and not word.endswith("ss") and len(word) > 2:
+        bases.add(word[:-1])
+    if word.endswith("ed") and len(word) > 2:
+        bases.add(word[:-2])
+        bases.add(word[:-1])
+    if word.endswith("ing") and len(word) > 3:
+        bases.add(word[:-3])
+        bases.add(word[:-3] + "e")
+    forms = {word}
+    for b in list(bases):
+        if not b:
+            continue
+        forms.add(b)
+        forms.update(_IRREGULAR_FORMS.get(b, []))
+        forms.add(b + "s")
+        forms.add(b + "es")
+        if b.endswith("e"):
+            forms.add(b + "d")
+            forms.add(b[:-1] + "ing")
+        else:
+            forms.add(b + "ed")
+            forms.add(b + "ing")
+        if b.endswith("y") and len(b) > 1 and b[-2] not in "aeiou":
+            forms.add(b[:-1] + "ies")
+            forms.add(b[:-1] + "ied")
+        if b.endswith(("s", "x", "z", "ch", "sh")):
+            forms.add(b + "es")
+        if b.endswith("fe") and len(b) > 2:
+            forms.add(b[:-2] + "ves")
+        elif b.endswith("f") and len(b) > 2:
+            forms.add(b[:-1] + "ves")
+        if (len(b) >= 3 and b[-1] not in "aeiouwxy" and b[-2] in "aeiou"
+                and b[-3] not in "aeiou"):
+            forms.add(b + b[-1] + "ed")
+            forms.add(b + b[-1] + "ing")
+    result = frozenset(forms)
+    _WORD_FORMS_CACHE[word] = result
+    return result
+
+
+def _note_entry_match(text_tokens: list[str], entry: dict) -> str:
+    best: tuple[int, int] | None = None
+    for vtoks in entry["variants"]:
+        n = len(vtoks)
+        if n == 0 or n > len(text_tokens):
+            continue
+        forms_list = [_word_forms(w) for w in vtoks]
+        neg_in_phrase = any(w in NEGATION_TOKENS for w in vtoks)
+        for i in range(len(text_tokens) - n + 1):
+            if not neg_in_phrase and i > 0:
+                prev = text_tokens[max(0, i - 2):i]
+                if any(t in NEGATION_TOKENS for t in prev):
+                    continue
+            ok = True
+            for j, w in enumerate(vtoks):
+                if text_tokens[i + j] not in forms_list[j]:
+                    ok = False
+                    break
+            if not ok:
+                continue
+            exact = tuple(text_tokens[i:i + n]) == vtoks
+            cand = (2 if exact else 1, n)
+            if best is None or cand > best:
+                best = cand
+    if best is None:
+        return "none"
+    return "exact" if best[0] == 2 else "inflected"
+
+
+def _match_note_tokens(text_tokens: list[str], catalog: dict) -> tuple[str | None, str]:
+    best: tuple[tuple[int, int], str, str] | None = None
+    for nid in sorted(catalog):
+        entry = catalog[nid]
+        m = _note_entry_match(text_tokens, entry)
+        if m == "none":
+            continue
+        max_len = max(len(v) for v in entry["variants"])
+        score = (2 if m == "exact" else 1, max_len)
+        if best is None or score > best[0]:
+            best = (score, nid, m)
+    if best is None:
+        return None, "none"
+    return best[1], best[2]
+
+
+def _build_note_catalog(notes: dict, segs: list[tuple[float, float, str]]) -> dict:
+    catalog: dict[str, dict] = {}
+    raw_items: list[tuple[dict, bool]] = []
+    for item in notes.get("echo", []):
+        raw_items.append((item, True))
+    for item in notes.get("idioms", []):
+        raw_items.append((item, False))
+    for item, is_echo in raw_items:
+        raw_phrase = str(item.get("phrase", "")).strip()
+        if not raw_phrase:
+            continue
+        parens = re.findall(r"\(([^)]+)\)", raw_phrase)
+        base = re.sub(r"\s*\([^)]*\)", "", raw_phrase).strip()
+        parts = [p.strip() for p in base.split("/") if p.strip()]
+        variants_raw: list[str] = []
+        variants_raw.extend(parts)
+        for ab in parens:
+            if ab.strip():
+                variants_raw.append(ab.strip())
+        variants_raw.append(base)
+        variants_raw.append(re.sub(r"[()（）]", " ", raw_phrase))
+        seen_v: set[tuple[str, ...]] = set()
+        variants: list[tuple[str, ...]] = []
+        for v in variants_raw:
+            toks = tuple(_match_tokens(v))
+            if not toks or toks in seen_v:
+                continue
+            seen_v.add(toks)
+            variants.append(toks)
+        if not variants:
+            continue
+        id_toks = _match_tokens(parts[0] if parts else base or raw_phrase)
+        if not id_toks:
+            continue
+        note_id = "_".join(id_toks)
+        en = base if (is_echo and base and "/" not in base) else raw_phrase
+        meaning = (item.get("meaningZh") or "").strip()
+        tip = (item.get("phoneticTip") or "").strip()
+        example = (item.get("exampleEn") or "").strip()
+        entry = catalog.get(note_id)
+        if entry is None:
+            catalog[note_id] = {
+                "id": note_id, "en": en, "zh": meaning, "tip": tip,
+                "example": example, "variants": variants, "_isEcho": is_echo,
+            }
+        else:
+            for v in variants:
+                if v not in entry["variants"]:
+                    entry["variants"].append(v)
+            if not entry["zh"] and meaning:
+                entry["zh"] = meaning
+            if not entry["tip"] and tip:
+                entry["tip"] = tip
+            if not entry["example"] and example:
+                entry["example"] = example
+            if is_echo and not entry.get("_isEcho"):
+                entry["en"] = en
+                entry["_isEcho"] = True
+    for entry in catalog.values():
+        if not entry["zh"]:
+            entry["zh"] = "本期重点表达"
+        if not entry["tip"]:
+            entry["tip"] = ("注意关键词重音与连读，跟读时放慢半拍。"
+                            if entry.get("_isEcho") else
+                            "重音落在核心实词上，虚词轻读，跟读时注意节奏。")
+        if not entry["example"]:
+            for _a, _b, txt in segs:
+                toks = _match_tokens(txt)
+                if _note_entry_match(toks, entry) != "none":
+                    entry["example"] = re.sub(r"\s+", " ", txt).strip()
+                    break
+    return catalog
+
+
+def _is_ascii_clean(text: str) -> bool:
+    return all(ord(ch) < 128 or ch in SMART_PUNCT for ch in text)
+
+
+def parse_srt_numbered(path: Path) -> list[tuple[int, float, float, str]]:
+    raw = path.read_text(encoding="utf-8", errors="ignore").strip()
+    out: list[tuple[int, float, float, str]] = []
+    block_no = 0
+    for block in re.split(r"\r?\n\r?\n", raw):
+        lines = [ln.strip() for ln in block.splitlines() if ln.strip()]
+        if len(lines) < 3 or "-->" not in lines[1]:
+            continue
+        block_no += 1
+        t0, t1 = lines[1].split("-->", 1)
+
+        def ts(x: str) -> float:
+            h, m, rest = x.strip().split(":")
+            s, ms = rest.replace(".", ",").split(",")
+            return int(h) * 3600 + int(m) * 60 + int(s) + int(ms) / 1000.0
+
+        try:
+            out.append((block_no, ts(t0), ts(t1), " ".join(lines[2:])))
+        except Exception:
+            block_no -= 1
+            continue
+    return out
+
+
+def _clean_srt_cues(numbered: list[tuple[int, float, float, str]],
+                    echo_start: float) -> list[dict]:
+    cues: list[dict] = []
+    for idx, a, b, txt in numbered:
+        a = round(float(a), 2)
+        b = round(float(b), 2)
+        if a <= 10.0:
+            continue
+        if not _is_ascii_clean(txt):
+            continue
+        if b > echo_start + 1e-6:
+            continue
+        if a >= echo_start - 1e-6 or b <= a:
+            continue
+        text = re.sub(r"\s+", " ", txt).strip()
+        toks = [m.group(0).lower() for m in WORD_TOKEN_RE.finditer(text)]
+        if not toks:
+            continue
+        cues.append({
+            "idx": idx, "start": a, "end": b, "text": text,
+            "tokens": toks, "cueIds": [idx],
+        })
+    return cues
+
+
+def _build_clip_pools(clean_cues: list[dict]) -> tuple[list[dict], list[dict]]:
+    short: list[dict] = []
+    extended: list[dict] = []
+    for c in clean_cues:
+        dur = round(c["end"] - c["start"], 2)
+        if 2.0 <= dur <= 5.0 and len(c["tokens"]) >= 7:
+            cid = f"c{c['idx']}_{c['idx']}"
+            short.append({**c, "id": cid, "start": round(c["start"], 2), "end": round(c["end"], 2)})
+    for i in range(len(clean_cues)):
+        for j in range(i + 1, len(clean_cues)):
+            prev = clean_cues[j - 1]
+            cur = clean_cues[j]
+            if cur["start"] - prev["end"] > 0.45 + 1e-9:
+                break
+            start = clean_cues[i]["start"]
+            end = clean_cues[j]["end"]
+            if end - start > 8.0 + 1e-9:
+                break
+            tokens: list[str] = []
+            texts: list[str] = []
+            cue_ids: list[int] = []
+            for k in range(i, j + 1):
+                tokens.extend(clean_cues[k]["tokens"])
+                texts.append(clean_cues[k]["text"])
+                cue_ids.append(clean_cues[k]["idx"])
+            if len(tokens) < 7:
+                continue
+            cid = f"c{cue_ids[0]}_{cue_ids[-1]}"
+            extended.append({
+                "idx": cue_ids[0], "end_idx": cue_ids[-1],
+                "start": round(float(start), 2), "end": round(float(end), 2),
+                "text": " ".join(texts), "tokens": tokens,
+                "cueIds": cue_ids, "id": cid,
+            })
+    return short, extended
+
+
+def _contains_subseq(hay: list[str], needle: list[str]) -> bool:
+    n = len(needle)
+    if n == 0:
+        return True
+    if n > len(hay):
+        return False
+    for i in range(len(hay) - n + 1):
+        if hay[i:i + n] == needle:
+            return True
+    return False
+
+
+def _window_candidates(clip: dict, anchor: str, catalog: dict) -> list[dict]:
+    toks = clip["tokens"]
+    idx = toks.index(anchor)
+    n = len(toks)
+    cands: dict[tuple[str, ...], dict] = {}
+    for length in (3, 4, 5):
+        if length > n:
+            continue
+        lo = max(0, idx - length + 1)
+        hi = min(idx, n - length)
+        for s in range(lo, hi + 1):
+            w = list(toks[s:s + length])
+            while len(w) > 3 and w[0] in DISCOURSE_FILLERS and anchor in w[1:]:
+                w = w[1:]
+                s += 1
+            if not (3 <= len(w) <= 5) or anchor not in w or w.count(anchor) != 1:
+                continue
+            if not any(x != anchor and len(x) >= 3 for x in w):
+                continue
+            key = tuple(w)
+            if key in cands:
+                continue
+            nid, m = _match_note_tokens(_match_tokens(" ".join(w)), catalog)
+            cands[key] = {
+                "tokens": list(key), "text": " ".join(key), "start": s,
+                "noteId": nid, "match": m,
+            }
+    return list(cands.values())
+
+
+def _clip_short_id(clip: dict) -> str:
+    first = clip["cueIds"][0]
+    last = clip["cueIds"][-1]
+    return f"c{first}" if first == last else f"c{first}_{last}"
+
+
+def _pair_both_short(c: dict, max_dur: float) -> bool:
+    c1, c2 = c["_clips"]
+    d1 = round(c1["end"] - c1["start"], 2)
+    d2 = round(c2["end"] - c2["start"], 2)
+    return d1 <= max_dur + 1e-9 and d2 <= max_dur + 1e-9
+
+
+def _build_pair_candidates(clips: list[dict], catalog: dict) -> list[dict]:
+    anchor_to_clips: dict[str, list[dict]] = defaultdict(list)
+    for clip in clips:
+        counts = Counter(clip["tokens"])
+        for tok in sorted(counts):
+            if not ANCHOR_RE.match(tok):
+                continue
+            if tok in STOPWORDS_V2 or tok in DISCOURSE_FILLERS:
+                continue
+            if counts[tok] != 1:
+                continue
+            anchor_to_clips[tok].append(clip)
+    candidates: list[dict] = []
+    for anchor in sorted(anchor_to_clips):
+        clips_for = anchor_to_clips[anchor]
+        if len(clips_for) < 2:
+            continue
+        entries = []
+        for clip in clips_for:
+            wins = _window_candidates(clip, anchor, catalog)
+            if wins:
+                entries.append((clip, wins))
+        for i in range(len(entries)):
+            for j in range(i + 1, len(entries)):
+                clipA, winsA = entries[i]
+                clipB, winsB = entries[j]
+                if clipA["id"] == clipB["id"]:
+                    continue
+                if abs(clipA["start"] - clipB["start"]) < 8.0 - 1e-9:
+                    continue
+                durA = round(clipA["end"] - clipA["start"], 2)
+                durB = round(clipB["end"] - clipB["start"], 2)
+                best = None
+                for wa in winsA:
+                    if _contains_subseq(clipB["tokens"], wa["tokens"]):
+                        continue
+                    for wb in winsB:
+                        if _contains_subseq(clipA["tokens"], wb["tokens"]):
+                            continue
+                        note_count = (1 if wa["noteId"] else 0) + (1 if wb["noteId"] else 0)
+                        wc_diff = abs(len(wa["tokens"]) - len(wb["tokens"]))
+                        dur_diff = round(abs(durA - durB), 3)
+                        len_score = abs(len(wa["tokens"]) - 4) + abs(len(wb["tokens"]) - 4)
+                        key = (-note_count, wc_diff, dur_diff, len_score,
+                               -(len(wa["tokens"]) + len(wb["tokens"])),
+                               wa["start"], wb["start"], wa["text"], wb["text"])
+                        if best is None or key < best[0]:
+                            best = (key, wa, wb)
+                if best is None:
+                    continue
+                _k, wa, wb = best
+                if clipA["start"] <= clipB["start"]:
+                    c1, w1, c2, w2 = clipA, wa, clipB, wb
+                else:
+                    c1, w1, c2, w2 = clipB, wb, clipA, wa
+                pair_id = f"p_{_clip_short_id(c1)}_{_clip_short_id(c2)}_{anchor}"
+                wc_diff = abs(len(w1["tokens"]) - len(w2["tokens"]))
+                dur_diff = round(abs((c1["end"] - c1["start"]) - (c2["end"] - c2["start"])), 3)
+                note_count = (1 if w1["noteId"] else 0) + (1 if w2["noteId"] else 0)
+                len_score = abs(len(w1["tokens"]) - 4) + abs(len(w2["tokens"]) - 4)
+                candidates.append({
+                    "anchor": anchor,
+                    "clipIds": [c1["id"], c2["id"]],
+                    "windows": [w1["text"], w2["text"]],
+                    "noteIds": [w1["noteId"], w2["noteId"]],
+                    "match": [w1["match"], w2["match"]],
+                    "_pairId": pair_id,
+                    "_noteCount": note_count,
+                    "_wcDiff": wc_diff,
+                    "_durDiff": dur_diff,
+                    "_lenScore": len_score,
+                    "_totalWords": len(w1["tokens"]) + len(w2["tokens"]),
+                    "_cueSet": frozenset(c1["cueIds"] + c2["cueIds"]),
+                    "_clips": [c1, c2],
+                })
+    return candidates
+
+
+def _pair_pref(c: dict):
+    return (-c["_noteCount"], c["_wcDiff"], c["_durDiff"], c["_lenScore"],
+            -c["_totalWords"], c["anchor"], c["clipIds"][0], c["clipIds"][1],
+            c["windows"][0], c["windows"][1])
+
+
+def _select_scene_pairs(pool: list[dict], target: int, min_count: int) -> list[dict]:
+    if len(pool) < min_count:
+        return []
+    ordered = sorted(pool, key=_pair_pref)
+    target = min(target, len(ordered))
+    selected: list[dict] = []
+    used_cues: set[int] = set()
+    seen: set[str] = set()
+    for c in ordered:
+        if len(selected) >= target:
+            break
+        if c["_pairId"] in seen:
+            continue
+        if c["_cueSet"] & used_cues:
+            continue
+        selected.append(c)
+        seen.add(c["_pairId"])
+        used_cues |= set(c["_cueSet"])
+    for c in ordered:
+        if len(selected) >= target:
+            break
+        if c["_pairId"] in seen:
+            continue
+        selected.append(c)
+        seen.add(c["_pairId"])
+    return selected
+
+
+def _greedy_disjoint_count(candidates: list[dict]) -> int:
+    ordered = sorted(candidates, key=lambda c: (len(c["_cueSet"]), _pair_pref(c)))
+    used: set[int] = set()
+    count = 0
+    for c in ordered:
+        if c["_cueSet"] & used:
+            continue
+        used |= set(c["_cueSet"])
+        count += 1
+    return count
+
+
+def _exact_max_disjoint_cue_sets(cue_sets: list[frozenset[int]]) -> int:
+    n = len(cue_sets)
+    best = 0
+    memo: dict[tuple[int, frozenset[int]], int] = {}
+
+    def bt(i: int, used: frozenset[int]) -> int:
+        nonlocal best
+        if i == n:
+            return 0
+        key = (i, used)
+        if key in memo:
+            return memo[key]
+        skip = bt(i + 1, used)
+        take = 0
+        if not (cue_sets[i] & used):
+            take = 1 + bt(i + 1, used | cue_sets[i])
+        res = max(skip, take)
+        memo[key] = res
+        return res
+
+    best = bt(0, frozenset())
+    return best
+
+
+def build_v2(ep: dict, duration: float, notes: dict, echo_start: float | None) -> tuple[dict, dict]:
+    slug = ep["slug"]
+    srt_path = ROOT / ep["srt"]
+    numbered = parse_srt_numbered(srt_path)
+    raw_segs = [(a, b, txt) for _i, a, b, txt in numbered]
+    catalog = _build_note_catalog(notes, raw_segs)
+    echo_limit = float(echo_start) if echo_start is not None else round(duration - 140.0, 2)
+    clean = _clean_srt_cues(numbered, echo_limit)
+    short_clips, ext_clips = _build_clip_pools(clean)
+    candidates = _build_pair_candidates(short_clips, catalog)
+    used_ext = False
+
+    def _needs_extended() -> bool:
+        if len(candidates) < 16:
+            return True
+        if len([c for c in candidates if _pair_both_short(c, 5.0)]) < 6:
+            return True
+        if _greedy_disjoint_count(candidates) < 10:
+            return True
+        return False
+
+    if _needs_extended() and ext_clips:
+        used_ext = True
+        all_clips = short_clips + ext_clips
+        candidates = _build_pair_candidates(all_clips, catalog)
+
+    switch_sel = _select_scene_pairs(candidates, target=14, min_count=8)
+    court_sel = _select_scene_pairs(candidates, target=14, min_count=8)
+
+    stealth_pool = [c for c in candidates if _pair_both_short(c, 5.0)]
+    stealth_relaxed = False
+    if len(stealth_pool) < 3:
+        stealth_relaxed = True
+        stealth_pool = [c for c in candidates if _pair_both_short(c, 6.0)]
+    stealth_sel = _select_scene_pairs(stealth_pool, target=8, min_count=3)
+
+    starter_pool = [c for c in candidates if _pair_both_short(c, 5.0)]
+    starter_sel = None
+    if starter_pool:
+        switch_ids_pre = {c["_pairId"] for c in switch_sel}
+        starter_sel = sorted(
+            starter_pool,
+            key=lambda c: (
+                -c["_noteCount"],
+                0 if c["_pairId"] in switch_ids_pre else 1,
+                c["_wcDiff"], c["_durDiff"], c["_lenScore"], c["_pairId"],
+            ),
+        )[0]
+    elif candidates:
+        starter_sel = sorted(candidates, key=_pair_pref)[0]
+
+    selected: dict[str, dict] = {}
+    for sel in (switch_sel, court_sel, stealth_sel,
+                [starter_sel] if starter_sel is not None else []):
+        for c in sel:
+            selected[c["_pairId"]] = c
+
+    used_clips: dict[str, dict] = {}
+    for c in selected.values():
+        for clip in c["_clips"]:
+            used_clips[clip["id"]] = clip
+
+    clips_out: dict[str, dict] = {}
+    for cid in sorted(used_clips):
+        cl = used_clips[cid]
+        clips_out[cid] = {
+            "startSec": round(float(cl["start"]), 2),
+            "endSec": round(float(cl["end"]), 2),
+            "cueIds": list(cl["cueIds"]),
+            "text": cl["text"],
+        }
+    pairs_out: dict[str, dict] = {}
+    for pid in sorted(selected):
+        c = selected[pid]
+        pairs_out[pid] = {
+            "anchor": c["anchor"],
+            "clipIds": list(c["clipIds"]),
+            "windows": list(c["windows"]),
+            "noteIds": list(c["noteIds"]),
+            "match": list(c["match"]),
+        }
+    referenced_notes = sorted({
+        nid for c in selected.values() for nid in c["noteIds"] if nid
+    })
+    notes_out: dict[str, dict] = {}
+    for nid in referenced_notes:
+        entry = catalog[nid]
+        notes_out[nid] = {
+            "en": entry["en"], "zh": entry["zh"],
+            "tip": entry["tip"], "example": entry["example"],
+        }
+    switch_ids = [c["_pairId"] for c in switch_sel]
+    court_ids = [c["_pairId"] for c in court_sel]
+    stealth_ids = [c["_pairId"] for c in stealth_sel]
+    starter_id = starter_sel["_pairId"] if starter_sel is not None else None
+    v2_no_rev = {
+        "version": 2, "clips": clips_out, "notes": notes_out,
+        "pairs": pairs_out, "switch": switch_ids, "court": court_ids,
+        "stealth": stealth_ids, "starter": starter_id,
+    }
+    rev = hashlib.sha256(
+        json.dumps(v2_no_rev, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()[:8]
+    v2 = {
+        "version": 2, "rev": rev, "clips": clips_out, "notes": notes_out,
+        "pairs": pairs_out, "switch": switch_ids, "court": court_ids,
+        "stealth": stealth_ids, "starter": starter_id,
+    }
+    stealth_durations = [
+        round(used_clips[cid]["end"] - used_clips[cid]["start"], 2)
+        for c in stealth_sel for cid in c["clipIds"] if cid in used_clips
+    ]
+    stats = {
+        "rev": rev,
+        "switch": len(switch_ids),
+        "court": len(court_ids),
+        "stealth": len(stealth_ids),
+        "noteHits": len(referenced_notes),
+        "starter": starter_id,
+        "stealthMaxDuration": max(stealth_durations) if stealth_durations else 0.0,
+        "stealthRelaxed": stealth_relaxed or any(d > 5.0 + 1e-9 for d in stealth_durations),
+        "candidates": len(candidates),
+        "usedExtended": used_ext,
+        "slug": slug,
+    }
+    return v2, stats
+
+
+def validate_v2(v2: dict, slug: str, duration: float, echo_start: float | None) -> list[str]:
+    errors: list[str] = []
+    where = f"{slug}.v2"
+    if not isinstance(v2, dict):
+        return [f"{where}: missing v2 object"]
+    if v2.get("version") != 2:
+        _err(errors, where, f"version must be 2 (got {v2.get('version')!r})")
+    for key in ("clips", "notes", "pairs", "switch", "court", "stealth", "starter"):
+        if key not in v2:
+            _err(errors, where, f"missing key {key}")
+    clips = v2.get("clips") if isinstance(v2.get("clips"), dict) else {}
+    notes = v2.get("notes") if isinstance(v2.get("notes"), dict) else {}
+    pairs = v2.get("pairs") if isinstance(v2.get("pairs"), dict) else {}
+    if not isinstance(v2.get("clips"), dict):
+        _err(errors, where, "clips must be an object")
+    if not isinstance(v2.get("notes"), dict):
+        _err(errors, where, "notes must be an object")
+    if not isinstance(v2.get("pairs"), dict):
+        _err(errors, where, "pairs must be an object")
+
+    # rev determinism / canonical hash
+    expected_rev = hashlib.sha256(
+        json.dumps({k: v for k, v in v2.items() if k != "rev"},
+                   sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()[:8]
+    if v2.get("rev") != expected_rev:
+        _err(errors, where, f"rev mismatch: {v2.get('rev')!r} != {expected_rev!r}")
+
+    for cid, clip in clips.items():
+        cw = f"{where}.clips.{cid}"
+        if not isinstance(clip, dict):
+            _err(errors, cw, "must be an object")
+            continue
+        st, en = clip.get("startSec"), clip.get("endSec")
+        if not (_is_num(st) and _is_num(en)):
+            _err(errors, cw, "startSec/endSec must be numbers")
+        else:
+            if st < 10.0 - 1e-9:
+                _err(errors, cw, f"startSec {st} must be >= 10.0")
+            if st < 0 or not st < en or en > duration + 1e-6:
+                _err(errors, cw, f"bad bounds [{st}, {en}] vs duration {duration:.2f}")
+            if echo_start is not None and en > float(echo_start) + 1e-6:
+                _err(errors, cw, f"endSec {en} exceeds echo_start_s {echo_start}")
+        cue_ids = clip.get("cueIds")
+        if not isinstance(cue_ids, list) or not cue_ids or not all(isinstance(x, int) and not isinstance(x, bool) for x in cue_ids):
+            _err(errors, cw, "cueIds must be a non-empty list of integers")
+        text = clip.get("text")
+        if not isinstance(text, str) or not text.strip():
+            _err(errors, cw, "missing text")
+
+    for nid, note in notes.items():
+        nw = f"{where}.notes.{nid}"
+        if not isinstance(note, dict):
+            _err(errors, nw, "must be an object")
+            continue
+        for k in ("en", "zh", "tip", "example"):
+            if not isinstance(note.get(k), str):
+                _err(errors, nw, f"missing string field {k}")
+        if not (isinstance(note.get("en"), str) and note.get("en").strip()):
+            _err(errors, nw, "en must be non-empty")
+        if not (isinstance(note.get("zh"), str) and note.get("zh").strip()):
+            _err(errors, nw, "zh must be non-empty")
+
+    clip_tokens_cache: dict[str, list[str]] = {}
+
+    def _tokens_for(cid: str) -> list[str]:
+        if cid not in clip_tokens_cache:
+            clip = clips.get(cid, {})
+            txt = clip.get("text", "") if isinstance(clip, dict) else ""
+            clip_tokens_cache[cid] = [m.group(0).lower() for m in WORD_TOKEN_RE.finditer(txt)]
+        return clip_tokens_cache[cid]
+
+    for pid, pair in pairs.items():
+        pw = f"{where}.pairs.{pid}"
+        if not isinstance(pair, dict):
+            _err(errors, pw, "must be an object")
+            continue
+        anchor = pair.get("anchor")
+        if not isinstance(anchor, str) or not ANCHOR_RE.match(anchor):
+            _err(errors, pw, f"anchor must be >=5 lowercase alpha chars ({anchor!r})")
+        elif anchor in STOPWORDS_V2 or anchor in DISCOURSE_FILLERS:
+            _err(errors, pw, f"anchor {anchor!r} is a stopword/discourse filler")
+        clip_ids = pair.get("clipIds")
+        windows = pair.get("windows")
+        note_ids = pair.get("noteIds")
+        matches = pair.get("match")
+        for name, arr in (("clipIds", clip_ids), ("windows", windows),
+                          ("noteIds", note_ids), ("match", matches)):
+            if not isinstance(arr, list) or len(arr) != 2:
+                _err(errors, pw, f"{name} must be a length-2 array")
+        if not (isinstance(clip_ids, list) and len(clip_ids) == 2 and
+                isinstance(windows, list) and len(windows) == 2 and
+                isinstance(note_ids, list) and len(note_ids) == 2 and
+                isinstance(matches, list) and len(matches) == 2):
+            continue
+        if clip_ids[0] == clip_ids[1]:
+            _err(errors, pw, "clipIds must be distinct")
+        if any(cid not in clips for cid in clip_ids):
+            _err(errors, pw, f"unknown clipId in {clip_ids!r}")
+            continue
+        c_st = [clips[cid].get("startSec") for cid in clip_ids]
+        if all(_is_num(x) for x in c_st) and abs(c_st[0] - c_st[1]) < 8.0 - 1e-9:
+            _err(errors, pw, f"|startA - startB| < 8.0 ({c_st[0]} vs {c_st[1]})")
+        toks_a = _tokens_for(clip_ids[0])
+        toks_b = _tokens_for(clip_ids[1])
+        if isinstance(anchor, str):
+            if toks_a.count(anchor.lower()) != 1:
+                _err(errors, pw, f"anchor {anchor!r} must appear exactly once in clipA")
+            if toks_b.count(anchor.lower()) != 1:
+                _err(errors, pw, f"anchor {anchor!r} must appear exactly once in clipB")
+        win_toks: list[list[str]] = []
+        for side, w in enumerate(windows):
+            if not isinstance(w, str) or not w.strip():
+                _err(errors, pw, f"window[{side}] must be a non-empty string")
+                win_toks.append([])
+                continue
+            wt = [m.group(0).lower() for m in WORD_TOKEN_RE.finditer(w)]
+            win_toks.append(wt)
+            if not (3 <= len(wt) <= 5):
+                _err(errors, pw, f"window[{side}] must be 3–5 words (got {len(wt)}: {w!r})")
+            if isinstance(anchor, str) and wt.count(anchor.lower()) != 1:
+                _err(errors, pw, f"window[{side}] must contain anchor {anchor!r} once")
+            if isinstance(anchor, str) and len(wt) > 3 and wt and wt[0] in DISCOURSE_FILLERS:
+                _err(errors, pw, f"window[{side}] has untrimmed leading filler {wt[0]!r}")
+            if isinstance(anchor, str) and not any(t != anchor.lower() and len(t) >= 3 for t in wt):
+                _err(errors, pw, f"window[{side}] needs a distinct non-anchor word (len>=3)")
+        if len(win_toks) == 2 and win_toks[0] and win_toks[1]:
+            if _contains_subseq(toks_b, win_toks[0]):
+                _err(errors, pw, f"window[0] appears in clipB text: {windows[0]!r}")
+            if _contains_subseq(toks_a, win_toks[1]):
+                _err(errors, pw, f"window[1] appears in clipA text: {windows[1]!r}")
+        for side in range(2):
+            nid = note_ids[side]
+            m = matches[side]
+            if m not in ("exact", "inflected", "none"):
+                _err(errors, pw, f"match[{side}] invalid enum {m!r}")
+            if nid is None:
+                if m != "none":
+                    _err(errors, pw, f"noteIds[{side}] is null but match[{side}] is {m!r}")
+            else:
+                if not isinstance(nid, str) or nid not in notes:
+                    _err(errors, pw, f"noteIds[{side}] unknown note ref {nid!r}")
+                if m == "none":
+                    _err(errors, pw, f"noteIds[{side}] set but match[{side}] is none")
+
+    switch = v2.get("switch")
+    court = v2.get("court")
+    stealth = v2.get("stealth")
+    starter = v2.get("starter")
+    for name, arr, min_n in (("switch", switch, 8), ("court", court, 8), ("stealth", stealth, 3)):
+        if not isinstance(arr, list):
+            _err(errors, where, f"{name} must be an array")
+            continue
+        if len(arr) < min_n:
+            _err(errors, where, f"{name} needs >= {min_n} pairs (got {len(arr)})")
+        if len(set(arr)) != len(arr):
+            _err(errors, where, f"{name} contains duplicate pairIds")
+        for pid in arr:
+            if pid not in pairs:
+                _err(errors, where, f"{name} references unknown pairId {pid!r}")
+    if starter not in pairs:
+        _err(errors, where, f"starter {starter!r} must be in pairs")
+    else:
+        sp = pairs[starter]
+        for cid in sp.get("clipIds", []):
+            clip = clips.get(cid)
+            if isinstance(clip, dict) and _is_num(clip.get("startSec")) and _is_num(clip.get("endSec")):
+                if round(clip["endSec"] - clip["startSec"], 4) > 5.0 + 1e-6:
+                    _err(errors, where, f"starter clip {cid} exceeds 5.0s")
+    if isinstance(stealth, list):
+        for pid in stealth:
+            pair = pairs.get(pid)
+            if not isinstance(pair, dict):
+                continue
+            for cid in pair.get("clipIds", []):
+                clip = clips.get(cid)
+                if isinstance(clip, dict) and _is_num(clip.get("startSec")) and _is_num(clip.get("endSec")):
+                    dur = round(clip["endSec"] - clip["startSec"], 4)
+                    if dur > 6.0 + 1e-6:
+                        _err(errors, where, f"stealth clip {cid} exceeds 6.0s ({dur:.2f}s)")
+    return errors
+
+
+# ---------------------------------------------------------------------------
 # Build orchestration
 # ---------------------------------------------------------------------------
 
@@ -1165,6 +2110,8 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
         notes_path = ROOT / ep["notes"]
         notes = parse_notes(notes_path.read_text(encoding="utf-8")) if notes_path.exists() else {"echo": [], "idioms": []}
 
+        echo_start = find_echo_start_s(ep, segs)
+
         is_curated = slug in curated_eps
         if is_curated:
             pack, errors = merge_and_validate_curated(ep, curated_eps[slug], duration, segs)
@@ -1177,7 +2124,25 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
             pack_errors = validate_generated_pack(pack, slug, duration, segs, curated=False)
             all_errors.extend(pack_errors)
 
-        echo_start = find_echo_start_s(ep, segs)
+        v2, v2_stats = build_v2(ep, duration, notes, echo_start)
+        pack["v2"] = v2
+        v2_errors = validate_v2(v2, slug, duration, echo_start)
+        all_errors.extend(v2_errors)
+        v2_ready = bool(
+            not v2_errors
+            and len(v2.get("switch", [])) >= 8
+            and len(v2.get("court", [])) >= 8
+            and len(v2.get("stealth", [])) >= 3
+            and v2.get("starter") in v2.get("pairs", {})
+        )
+        v2_reason = ""
+        if not v2_ready:
+            if v2_errors:
+                v2_reason = v2_errors[0]
+            else:
+                v2_reason = (f"insufficient v2 pools: switch={len(v2.get('switch', []))} "
+                             f"court={len(v2.get('court', []))} stealth={len(v2.get('stealth', []))}")
+
         packs[slug] = pack
         manifest_entries.append({
             "number": ep["number"],
@@ -1198,6 +2163,16 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
                 "court": len(pack.get("court", {}).get("rounds", [])),
                 "echo": len(pack.get("echo", [])),
             },
+            "arcadeV2": {
+                "ready": v2_ready,
+                "rev": v2.get("rev"),
+                "starter": v2.get("starter"),
+                "switch": len(v2.get("switch", [])),
+                "court": len(v2.get("court", [])),
+                "stealth": len(v2.get("stealth", [])),
+                "noteHits": v2_stats.get("noteHits", 0),
+                "reason": v2_reason,
+            },
         })
 
     if all_errors:
@@ -1208,6 +2183,7 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
     manifest = {
         "version": "1.0",
         "generatedAt": generated_at,
+        "v2": {"version": 2, "featured": "ep07"},
         "episodes": manifest_entries,
     }
 
@@ -1221,8 +2197,11 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
             print(f"[games] Built {len(packs)} episode packs -> {PLAY_DIR.relative_to(ROOT)}/")
             for m in manifest_entries:
                 tag = "curated" if m["curated"] else "auto"
+                av2 = m["arcadeV2"]
                 print(f"  {m['slug']}: {m['shortTitle']} | {m['themeTag']} | {m['difficulty']} | "
-                      f"sniper={m['counts']['sniper']} court={m['counts']['court']} echo={m['counts']['echo']} [{tag}]")
+                      f"sniper={m['counts']['sniper']} court={m['counts']['court']} echo={m['counts']['echo']} "
+                      f"[v2 switch={av2['switch']} court={av2['court']} stealth={av2['stealth']} "
+                      f"noteHits={av2['noteHits']} rev={av2['rev']}] [{tag}]")
 
     return {"manifest": manifest, "packs": packs, "episodes": raw_eps, "manifest_entries": manifest_entries}
 
@@ -1276,35 +2255,85 @@ def anti_cheat_stats(packs: dict[str, dict], manifest_entries: list[dict]) -> di
     }
 
 
+def _v2_court_disjoint_stats(v2: dict) -> tuple[int, int]:
+    clips = v2.get("clips", {}) if isinstance(v2.get("clips"), dict) else {}
+    pairs = v2.get("pairs", {}) if isinstance(v2.get("pairs"), dict) else {}
+    court = v2.get("court", []) if isinstance(v2.get("court"), list) else []
+    cue_sets: list[frozenset[int]] = []
+    for pid in court:
+        pair = pairs.get(pid)
+        if not isinstance(pair, dict):
+            continue
+        cues: set[int] = set()
+        ok = True
+        for cid in pair.get("clipIds", []):
+            clip = clips.get(cid)
+            if not isinstance(clip, dict):
+                ok = False
+                break
+            cids = clip.get("cueIds", [])
+            if not isinstance(cids, list):
+                ok = False
+                break
+            cues.update(cids)
+        if ok and cues:
+            cue_sets.append(frozenset(cues))
+    max_disjoint = _exact_max_disjoint_cue_sets(cue_sets)
+    return max_disjoint, max_disjoint // 2
+
+
+def _v2_stealth_max_duration(v2: dict) -> float:
+    clips = v2.get("clips", {}) if isinstance(v2.get("clips"), dict) else {}
+    pairs = v2.get("pairs", {}) if isinstance(v2.get("pairs"), dict) else {}
+    stealth = v2.get("stealth", []) if isinstance(v2.get("stealth"), list) else []
+    durs: list[float] = []
+    for pid in stealth:
+        pair = pairs.get(pid)
+        if not isinstance(pair, dict):
+            continue
+        for cid in pair.get("clipIds", []):
+            clip = clips.get(cid)
+            if isinstance(clip, dict) and _is_num(clip.get("startSec")) and _is_num(clip.get("endSec")):
+                durs.append(round(float(clip["endSec"]) - float(clip["startSec"]), 2))
+    return max(durs) if durs else 0.0
+
+
 def check_all(verbose: bool = True) -> list[str]:
-    """Strict --check: validate curated + generated packs + on-disk outputs."""
+    """Strict --check: validate curated + generated packs + on-disk outputs + v2 gates."""
     errors: list[str] = []
     raw_eps = json.loads((ROOT / "episodes.json").read_text(encoding="utf-8"))
     curated = load_curated()
     curated_eps = curated.get("episodes", {})
 
-    # Hard requirement for the shipped catalog: EP01–EP08 must be handcrafted.
+    # Hard requirement for the shipped catalog: EP01–EP09 must be handcrafted.
     for ep in raw_eps:
-        if ep["number"] <= 8 and ep["slug"] not in curated_eps:
-            _err(errors, ep["slug"], "EP01–EP08 must be handcrafted in play-data/curated.json (curated=true)")
+        if ep["number"] <= 9 and ep["slug"] not in curated_eps:
+            _err(errors, ep["slug"], "EP01–EP09 must be handcrafted in play-data/curated.json (curated=true)")
 
     if not MANIFEST_PATH.exists():
         errors.append(f"Missing {MANIFEST_PATH.relative_to(ROOT)}; run build_game_data.py first")
         return errors
 
     built = build_all(write=False, verbose=False)
+    built2 = build_all(write=False, verbose=False)
     manifest = built["manifest"]
 
     disk_manifest = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))
-    for key in ("version", "generatedAt", "episodes"):
+    for key in ("version", "generatedAt", "v2", "episodes"):
         if key not in disk_manifest:
             errors.append(f"manifest missing key {key}")
+    disk_v2 = disk_manifest.get("v2")
+    if not isinstance(disk_v2, dict) or disk_v2.get("version") != 2 or disk_v2.get("featured") != "ep07":
+        errors.append(f"manifest.v2 must be {{'version': 2, 'featured': 'ep07'}} (got {disk_v2!r})")
+    if manifest.get("v2") != {"version": 2, "featured": "ep07"}:
+        errors.append(f"built manifest.v2 invalid: {manifest.get('v2')!r}")
     disk_by_slug = {m.get("slug"): m for m in disk_manifest.get("episodes", [])}
 
     numbers = [m["number"] for m in manifest["episodes"]]
     if numbers != sorted(numbers, reverse=True):
         errors.append("manifest episodes must be sorted newest first (number descending)")
 
+    v2_meta: dict[str, dict] = {}
     for m in manifest["episodes"]:
         slug = m["slug"]
         data_path = ROOT / m["dataFile"]
@@ -1319,18 +2348,82 @@ def check_all(verbose: bool = True) -> list[str]:
             errors.append(f"{slug}: missing from manifest.json")
         else:
             for k in ("number", "slug", "title", "shortTitle", "themeTag", "difficulty", "audio",
-                      "notesHtml", "duration_s", "echo_start_s", "phrases", "dataFile", "curated", "counts"):
+                      "notesHtml", "duration_s", "echo_start_s", "phrases", "dataFile", "curated",
+                      "counts", "arcadeV2"):
                 if k not in dm:
                     errors.append(f"{slug}: manifest entry missing {k}")
             if dm.get("counts") != m["counts"]:
                 errors.append(f"{slug}: manifest counts mismatch {dm.get('counts')} vs {m['counts']}")
             if dm.get("curated") != m["curated"]:
                 errors.append(f"{slug}: manifest curated flag mismatch")
+
         if m["curated"]:
             if not isinstance(m.get("themeTag"), str) or not m["themeTag"]:
                 errors.append(f"{slug}: curated episode missing themeTag")
             if not isinstance(m.get("difficulty"), str) or not m["difficulty"]:
                 errors.append(f"{slug}: curated episode missing difficulty")
+
+        pack = built["packs"][slug]
+        v2 = pack.get("v2")
+        v2_errors = validate_v2(v2, slug, m["duration_s"], m.get("echo_start_s"))
+        errors.extend(v2_errors)
+
+        # Determinism: two independent in-memory builds must yield identical v2 rev.
+        v2_2 = built2["packs"][slug].get("v2")
+        rev1 = v2.get("rev") if isinstance(v2, dict) else None
+        rev2 = v2_2.get("rev") if isinstance(v2_2, dict) else None
+        if rev1 != rev2:
+            errors.append(f"{slug}: non-deterministic v2 rev ({rev1!r} vs {rev2!r})")
+        if v2 != v2_2:
+            errors.append(f"{slug}: non-deterministic v2 payload between two builds")
+
+        if isinstance(v2, dict):
+            max_disjoint, rounds = _v2_court_disjoint_stats(v2)
+            if max_disjoint < 10 or rounds < 5:
+                errors.append(
+                    f"{slug}: cannot form 5 non-overlapping court rounds of 2 distinct-cue pairs "
+                    f"(max disjoint pairs={max_disjoint}, rounds={rounds})"
+                )
+            stealth_max = _v2_stealth_max_duration(v2)
+            if stealth_max > 6.0 + 1e-6:
+                errors.append(f"{slug}: stealth clip max duration {stealth_max:.2f}s exceeds 6.0s relaxation cap")
+            elif stealth_max > 5.0 + 1e-6:
+                print(f"[WARN] {slug}: stealth relaxation used, max duration={stealth_max:.2f}s (<=6.0s)")
+            v2_meta[slug] = {
+                "max_disjoint": max_disjoint,
+                "rounds": rounds,
+                "stealth_max": stealth_max,
+                "note_refs": len(v2.get("notes", {})) if isinstance(v2.get("notes"), dict) else 0,
+            }
+
+            # Every manifest arcadeV2 field must mirror the built pack.
+            if dm:
+                av2 = dm.get("arcadeV2")
+                if not isinstance(av2, dict):
+                    errors.append(f"{slug}: manifest arcadeV2 missing/invalid")
+                else:
+                    for k in ("ready", "rev", "starter", "switch", "court", "stealth", "noteHits", "reason"):
+                        if k not in av2:
+                            errors.append(f"{slug}: arcadeV2 missing {k}")
+                    if av2.get("rev") != v2.get("rev"):
+                        errors.append(f"{slug}: arcadeV2.rev mismatch {av2.get('rev')!r} vs {v2.get('rev')!r}")
+                    if av2.get("starter") != v2.get("starter"):
+                        errors.append(f"{slug}: arcadeV2.starter mismatch")
+                    if av2.get("switch") != len(v2.get("switch", [])):
+                        errors.append(f"{slug}: arcadeV2.switch count mismatch")
+                    if av2.get("court") != len(v2.get("court", [])):
+                        errors.append(f"{slug}: arcadeV2.court count mismatch")
+                    if av2.get("stealth") != len(v2.get("stealth", [])):
+                        errors.append(f"{slug}: arcadeV2.stealth count mismatch")
+                    if av2.get("noteHits") != v2_meta[slug]["note_refs"]:
+                        errors.append(f"{slug}: arcadeV2.noteHits mismatch {av2.get('noteHits')!r} "
+                                      f"vs {v2_meta[slug]['note_refs']}")
+                    if (m["curated"] or m["number"] <= 9) and not av2.get("ready"):
+                        errors.append(f"{slug}: arcadeV2.ready must be true (reason={av2.get('reason')!r})")
+                    if av2.get("ready") is True and av2.get("reason", "") != "":
+                        errors.append(f"{slug}: ready arcadeV2 must have empty reason")
+                    if dm.get("arcadeV2") != m.get("arcadeV2"):
+                        errors.append(f"{slug}: manifest arcadeV2 mismatch {dm.get('arcadeV2')} vs {m.get('arcadeV2')}")
 
     # Permanent 100x anti-cheat gates (curated episodes).
     gates = anti_cheat_stats(built["packs"], manifest["episodes"])
@@ -1367,17 +2460,25 @@ def check_all(verbose: bool = True) -> list[str]:
               f"({curated_n} curated, {auto_n} auto-fallback).")
         print(f"[gates] hit-strictly-longest={gates['hit_longest']}/{gates['total_rounds']} "
               f"({gates['hit_longest_ratio']:.1%}) | cardZh-中式直译={gates['spoiler_zh']}/{gates['total_rounds']} "
-              f"| sniper-context-reuse={gates['ctx_reuse']}/{gates['total_sniper']}")
+              f"| sniper-context-reuse={gates['ctx_reuse']}/{gates['total_sniper']} "
+              f"({gates['ctx_reuse_ratio']:.1%})")
         for m in manifest["episodes"]:
+            slug = m["slug"]
             e = m["echo_start_s"]
             echo_txt = f"{e:.2f}s" if isinstance(e, (int, float)) else "n/a"
-            print(f"  {m['slug']}: curated={m['curated']} | {m['counts']['sniper']}/{m['counts']['court']}/{m['counts']['echo']} "
+            av2 = m["arcadeV2"]
+            vm = v2_meta.get(slug, {})
+            print(f"  {slug}: curated={m['curated']} | v1={m['counts']['sniper']}/{m['counts']['court']}/{m['counts']['echo']} "
                   f"| dur={m['duration_s']:.2f}s | echo_start={echo_txt} | {m['themeTag']} {m['difficulty']}")
+            print(f"        v2 rev={av2['rev']} ready={av2['ready']} switch={av2['switch']} court={av2['court']} "
+                  f"stealth={av2['stealth']} noteHits={av2['noteHits']} starter={av2['starter']} "
+                  f"| stealthMax={vm.get('stealth_max', 0):.2f}s "
+                  f"courtDisjointPairs={vm.get('max_disjoint', 0)} courtRounds={vm.get('rounds', 0)}")
     return []
 
 
 def self_test_fallback(verbose: bool = True) -> list[str]:
-    """Simulate an uncurated EP09+ in memory using real EP08 material (writes nothing)."""
+    """Simulate an uncurated EP10+ in memory using real EP08 material (writes nothing)."""
     raw_eps = json.loads((ROOT / "episodes.json").read_text(encoding="utf-8"))
     src = next(e for e in raw_eps if e["slug"] == "ep08")
     fake = dict(src)
@@ -1394,6 +2495,14 @@ def self_test_fallback(verbose: bool = True) -> list[str]:
     errors = validate_generated_pack(pack, "ep99", duration, segs, curated=False)
     if errors:
         return errors
+    echo_start = find_echo_start_s(fake, segs)
+    v2, v2_stats = build_v2(fake, duration, notes, echo_start)
+    pack["v2"] = v2
+    v2_errors = validate_v2(v2, "ep99", duration, echo_start)
+    errors.extend(v2_errors)
+    v2_b, _stats_b = build_v2(fake, duration, notes, echo_start)
+    if v2_b.get("rev") != v2.get("rev"):
+        errors.append(f"ep99: non-deterministic v2 rev ({v2.get('rev')!r} vs {v2_b.get('rev')!r})")
     assert len(pack["sniper"]) == 6 and len(pack["court"]["rounds"]) == 4 and len(pack["echo"]) == 6
     for s in pack["sniper"]:
         assert s["sentence"].count("____") == 1
@@ -1403,9 +2512,41 @@ def self_test_fallback(verbose: bool = True) -> list[str]:
         assert sum(1 for o in r["options"] if o["verdict"] == "hit") == 1
     for e in pack["echo"]:
         assert " ".join(e["tiles"]).lower() == norm_phrase(e["phrase"])
+        if len(e["tiles"]) < 2:
+            errors.append(f"ep99: 1-word echo tile for {e['phrase']!r}")
+    # No goofy Spoonerisms / `say ` spoiler prefixes in distractors.
+    artifacts: list[str] = []
+    for s in pack["sniper"]:
+        for c in s["choices"]:
+            artifacts.append(str(c.get("text", "")))
+    for r in pack["court"]["rounds"]:
+        for o in r["options"]:
+            artifacts.append(str(o.get("phrase", "")))
+            artifacts.append(str(o.get("cardZh", "")))
+    for e in pack["echo"]:
+        artifacts.append(str(e.get("phrase", "")))
+        artifacts.extend(str(t) for t in e.get("tiles", []))
+    blob = " \n ".join(artifacts).lower()
+    if "say " in blob:
+        errors.append("ep99: generated distractors still contain 'say ' spoiler")
+    if "cata " in blob or "tump druck" in blob:
+        errors.append("ep99: generated distractors still contain Spoonerism artifacts")
+    if errors:
+        return errors
+    max_disjoint, rounds = _v2_court_disjoint_stats(v2)
+    if max_disjoint < 10 or rounds < 5:
+        errors.append(f"ep99: cannot form 5 non-overlapping court rounds (max disjoint pairs={max_disjoint})")
+    stealth_max = _v2_stealth_max_duration(v2)
+    if stealth_max > 6.0 + 1e-6:
+        errors.append(f"ep99: stealth max duration {stealth_max:.2f}s > 6.0s")
+    if errors:
+        return errors
     if verbose:
         print("[OK] --self-test-fallback passed: simulated uncurated ep99 generated "
-              f"6 sniper / 4 court / 6 echo with valid timestamps (no files written).")
+              f"6 sniper / 4 court / 6 echo + v2 rev={v2.get('rev')} "
+              f"(switch={len(v2.get('switch', []))}, court={len(v2.get('court', []))}, "
+              f"stealth={len(v2.get('stealth', []))}, noteHits={v2_stats.get('noteHits')}, "
+              f"stealthMax={stealth_max:.2f}s, courtDisjointPairs={max_disjoint}).")
         for s in pack["sniper"][:3]:
             print(f"  sniper {s['id']}: {s['answer']!r} @ {s['clipStart']}-{s['clipEnd']} "
                   f"choices={[c['tag'] for c in s['choices']]}")

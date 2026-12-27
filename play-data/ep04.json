@@ -514,5 +514,547 @@
         "point"
       ]
     }
-  ]
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "3c41b5ad",
+    "clips": {
+      "c112_112": {
+        "startSec": 412.07,
+        "endSec": 415.63,
+        "cueIds": [
+          112
+        ],
+        "text": "Right. And the potential for price opacity and exploitation there is massive."
+      },
+      "c141_141": {
+        "startSec": 543.71,
+        "endSec": 547.41,
+        "cueIds": [
+          141
+        ],
+        "text": "forces the primary vendors to lower their in-house prices to stay competitive."
+      },
+      "c142_142": {
+        "startSec": 547.95,
+        "endSec": 551.49,
+        "cueIds": [
+          142
+        ],
+        "text": "So it acts as an artificial price regulator for everyone,"
+      },
+      "c146_146": {
+        "startSec": 559.73,
+        "endSec": 563.35,
+        "cueIds": [
+          146
+        ],
+        "text": "While the intention of these rules is obviously to protect the consumer,"
+      },
+      "c164_164": {
+        "startSec": 594.87,
+        "endSec": 599.79,
+        "cueIds": [
+          164
+        ],
+        "text": "and an IT team to seamlessly update the website with price lists across the whole country."
+      },
+      "c167_167": {
+        "startSec": 604.29,
+        "endSec": 607.27,
+        "cueIds": [
+          167
+        ],
+        "text": "they have a receptionist who's already answering three phones at once"
+      },
+      "c170_170": {
+        "startSec": 610.85,
+        "endSec": 615.63,
+        "cueIds": [
+          170
+        ],
+        "text": "So the corporate chains can effortlessly absorb the cost of compliance through their economies of scale."
+      },
+      "c172_172": {
+        "startSec": 617.85,
+        "endSec": 620.85,
+        "cueIds": [
+          172
+        ],
+        "text": "They either have to eat into their already thin margins"
+      },
+      "c173_173": {
+        "startSec": 620.85,
+        "endSec": 624.27,
+        "cueIds": [
+          173
+        ],
+        "text": "or they have to raise their prices even more to cover the administrative time."
+      },
+      "c175_175": {
+        "startSec": 632.27,
+        "endSec": 636.41,
+        "cueIds": [
+          175
+        ],
+        "text": "It's like trying to regulate a mega supermarket's supply chain."
+      },
+      "c177_177": {
+        "startSec": 637.13,
+        "endSec": 639.67,
+        "cueIds": [
+          177
+        ],
+        "text": "But the rules end up bankrupting the corner store."
+      },
+      "c186_186": {
+        "startSec": 685.83,
+        "endSec": 690.69,
+        "cueIds": [
+          186
+        ],
+        "text": "complying with the CMA's new measures. Really? So they aren't pushing back on the price lists?"
+      },
+      "c196_196": {
+        "startSec": 732.71,
+        "endSec": 736.87,
+        "cueIds": [
+          196
+        ],
+        "text": "Right. But it does not possess the legal framework to regulate veterinary businesses."
+      },
+      "c223_223": {
+        "startSec": 849.37,
+        "endSec": 852.91,
+        "cueIds": [
+          223
+        ],
+        "text": "DEFRA is promising direct oversight and accountability for the businesses themselves."
+      },
+      "c224_224": {
+        "startSec": 852.91,
+        "endSec": 857.75,
+        "cueIds": [
+          224
+        ],
+        "text": "So if a corporate policy violates ethical care, the corporation faces the penalty."
+      },
+      "c230_230": {
+        "startSec": 885.43,
+        "endSec": 888.89,
+        "cueIds": [
+          230
+        ],
+        "text": "Absolutely. We're witnessing a massive structural shift."
+      },
+      "c233_233": {
+        "startSec": 901.49,
+        "endSec": 904.09,
+        "cueIds": [
+          233
+        ],
+        "text": "The market recognizes that you love your pet like a family member."
+      },
+      "c23_23": {
+        "startSec": 89.79,
+        "endSec": 94.17,
+        "cueIds": [
+          23
+        ],
+        "text": "You're suddenly looking at this piece of paper, wondering how a 15-minute consultation"
+      },
+      "c25_25": {
+        "startSec": 99.75,
+        "endSec": 103.37,
+        "cueIds": [
+          25
+        ],
+        "text": "And that highly relatable, very expensive dilemma is our focus today."
+      },
+      "c58_58": {
+        "startSec": 223.79,
+        "endSec": 226.31,
+        "cueIds": [
+          58
+        ],
+        "text": "Six companies control over 66% of the market."
+      },
+      "c66_66": {
+        "startSec": 243.45,
+        "endSec": 246.57,
+        "cueIds": [
+          66
+        ],
+        "text": "all of that is now dictated by a massive corporate network."
+      },
+      "c72_72": {
+        "startSec": 259.39,
+        "endSec": 263.87,
+        "cueIds": [
+          72
+        ],
+        "text": "And when a market becomes that consolidated, the normal competitive pressures"
+      },
+      "c76_76": {
+        "startSec": 273.63,
+        "endSec": 277.63,
+        "cueIds": [
+          76
+        ],
+        "text": "I mean, if my dog is suddenly lethargic and won't eat, I am terrified."
+      },
+      "c82_82": {
+        "startSec": 291.07,
+        "endSec": 294.47,
+        "cueIds": [
+          82
+        ],
+        "text": "You're describing a market with highly inelastic demand."
+      },
+      "c83_83": {
+        "startSec": 294.47,
+        "endSec": 297.75,
+        "cueIds": [
+          83
+        ],
+        "text": "The consumer is essentially held hostage by emotion and urgency."
+      },
+      "c87_87": {
+        "startSec": 311.57,
+        "endSec": 315.85,
+        "cueIds": [
+          87
+        ],
+        "text": "There's no invisible hand to guide the market when the buyer is operating purely on panic."
+      },
+      "c96_96": {
+        "startSec": 350.27,
+        "endSec": 352.85,
+        "cueIds": [
+          96
+        ],
+        "text": "What are the actual new rules of the game here?"
+      },
+      "c99_99": {
+        "startSec": 360.61,
+        "endSec": 364.45,
+        "cueIds": [
+          99
+        ],
+        "text": "For large vet chains, which they define as businesses with 15 or more practices,"
+      }
+    },
+    "notes": {},
+    "pairs": {
+      "p_c112_c142_price": {
+        "anchor": "price",
+        "clipIds": [
+          "c112_112",
+          "c142_142"
+        ],
+        "windows": [
+          "the potential for price",
+          "as an artificial price"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c141_c173_prices": {
+        "anchor": "prices",
+        "clipIds": [
+          "c141_141",
+          "c173_173"
+        ],
+        "windows": [
+          "lower their in-house prices",
+          "to raise their prices"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c164_c186_lists": {
+        "anchor": "lists",
+        "clipIds": [
+          "c164_164",
+          "c186_186"
+        ],
+        "windows": [
+          "website with price lists",
+          "on the price lists"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c167_c172_already": {
+        "anchor": "already",
+        "clipIds": [
+          "c167_167",
+          "c172_172"
+        ],
+        "windows": [
+          "a receptionist who's already",
+          "eat into their already"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c170_c224_corporate": {
+        "anchor": "corporate",
+        "clipIds": [
+          "c170_170",
+          "c224_224"
+        ],
+        "windows": [
+          "the corporate chains can",
+          "if a corporate policy"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c175_c196_regulate": {
+        "anchor": "regulate",
+        "clipIds": [
+          "c175_175",
+          "c196_196"
+        ],
+        "windows": [
+          "like trying to regulate",
+          "legal framework to regulate"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c23_c76_suddenly": {
+        "anchor": "suddenly",
+        "clipIds": [
+          "c23_23",
+          "c76_76"
+        ],
+        "windows": [
+          "you're suddenly looking at",
+          "my dog is suddenly"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c25_c82_highly": {
+        "anchor": "highly",
+        "clipIds": [
+          "c25_25",
+          "c82_82"
+        ],
+        "windows": [
+          "that highly relatable very",
+          "a market with highly"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c58_c233_market": {
+        "anchor": "market",
+        "clipIds": [
+          "c58_58",
+          "c233_233"
+        ],
+        "windows": [
+          "66 of the market",
+          "the market recognizes that"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c66_c230_massive": {
+        "anchor": "massive",
+        "clipIds": [
+          "c66_66",
+          "c230_230"
+        ],
+        "windows": [
+          "dictated by a massive",
+          "we're witnessing a massive"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c72_c87_market": {
+        "anchor": "market",
+        "clipIds": [
+          "c72_72",
+          "c87_87"
+        ],
+        "windows": [
+          "when a market becomes",
+          "to guide the market"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c83_c146_consumer": {
+        "anchor": "consumer",
+        "clipIds": [
+          "c83_83",
+          "c146_146"
+        ],
+        "windows": [
+          "the consumer is essentially",
+          "to protect the consumer"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c96_c177_rules": {
+        "anchor": "rules",
+        "clipIds": [
+          "c96_96",
+          "c177_177"
+        ],
+        "windows": [
+          "the actual new rules",
+          "the rules end up"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c99_c223_businesses": {
+        "anchor": "businesses",
+        "clipIds": [
+          "c99_99",
+          "c223_223"
+        ],
+        "windows": [
+          "they define as businesses",
+          "accountability for the businesses"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c167_c172_already",
+      "p_c112_c142_price",
+      "p_c175_c196_regulate",
+      "p_c96_c177_rules",
+      "p_c170_c224_corporate",
+      "p_c164_c186_lists",
+      "p_c58_c233_market",
+      "p_c72_c87_market",
+      "p_c25_c82_highly",
+      "p_c141_c173_prices",
+      "p_c99_c223_businesses",
+      "p_c83_c146_consumer",
+      "p_c66_c230_massive",
+      "p_c23_c76_suddenly"
+    ],
+    "court": [
+      "p_c167_c172_already",
+      "p_c112_c142_price",
+      "p_c175_c196_regulate",
+      "p_c96_c177_rules",
+      "p_c170_c224_corporate",
+      "p_c164_c186_lists",
+      "p_c58_c233_market",
+      "p_c72_c87_market",
+      "p_c25_c82_highly",
+      "p_c141_c173_prices",
+      "p_c99_c223_businesses",
+      "p_c83_c146_consumer",
+      "p_c66_c230_massive",
+      "p_c23_c76_suddenly"
+    ],
+    "stealth": [
+      "p_c167_c172_already",
+      "p_c112_c142_price",
+      "p_c175_c196_regulate",
+      "p_c96_c177_rules",
+      "p_c170_c224_corporate",
+      "p_c164_c186_lists",
+      "p_c58_c233_market",
+      "p_c72_c87_market"
+    ],
+    "starter": "p_c112_c142_price"
+  }
 }

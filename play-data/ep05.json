@@ -512,5 +512,566 @@
         "storm"
       ]
     }
-  ]
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "b899e98b",
+    "clips": {
+      "c111_111": {
+        "startSec": 446.23,
+        "endSec": 449.69,
+        "cueIds": [
+          111
+        ],
+        "text": "Exactly. The moment he sells those shares, his voting power drops."
+      },
+      "c120_120": {
+        "startSec": 483.85,
+        "endSec": 486.51,
+        "cueIds": [
+          120
+        ],
+        "text": "caused by a judge in Seoul splitting up a marriage."
+      },
+      "c123_123": {
+        "startSec": 491.19,
+        "endSec": 494.63,
+        "cueIds": [
+          123
+        ],
+        "text": "how did the keys to the kingdom end up on trial in the first place?"
+      },
+      "c129_129": {
+        "startSec": 508.81,
+        "endSec": 511.49,
+        "cueIds": [
+          129
+        ],
+        "text": "And over the course of their marriage, they had three children together."
+      },
+      "c133_133": {
+        "startSec": 520.61,
+        "endSec": 525.59,
+        "cueIds": [
+          133
+        ],
+        "text": "The catalyst for this entire legal saga was the discovery that Che had fathered a child with another woman."
+      },
+      "c140_140": {
+        "startSec": 542.49,
+        "endSec": 545.51,
+        "cueIds": [
+          140
+        ],
+        "text": "should be legally considered joint marital property."
+      },
+      "c150_150": {
+        "startSec": 567.89,
+        "endSec": 571.15,
+        "cueIds": [
+          150
+        ],
+        "text": "his primary defense was that these corporate shares were his alone,"
+      },
+      "c153_153": {
+        "startSec": 576.41,
+        "endSec": 580.69,
+        "cueIds": [
+          153
+        ],
+        "text": "Because inherited corporate shares usually have an ironclad legal wall around them."
+      },
+      "c165_165": {
+        "startSec": 632.19,
+        "endSec": 636.59,
+        "cueIds": [
+          165
+        ],
+        "text": "Rose's team didn't just argue that she was a supportive spouse at home managing the household."
+      },
+      "c178_178": {
+        "startSec": 681.67,
+        "endSec": 686.51,
+        "cueIds": [
+          178
+        ],
+        "text": "And we aren't talking about a small family loan to get a business off the ground."
+      },
+      "c187_187": {
+        "startSec": 742.15,
+        "endSec": 746.91,
+        "cueIds": [
+          187
+        ],
+        "text": "It was a bombshell ruling that completely validated her claim to the corporate shares at the time."
+      },
+      "c201_201": {
+        "startSec": 785.25,
+        "endSec": 788.63,
+        "cueIds": [
+          201
+        ],
+        "text": "the family court judge isn't going to help them split the profits of the restaurant."
+      },
+      "c213_213": {
+        "startSec": 829.29,
+        "endSec": 833.51,
+        "cueIds": [
+          213
+        ],
+        "text": "while simultaneously refusing to give legal weight to the proceeds of a crime."
+      },
+      "c222_222": {
+        "startSec": 865.75,
+        "endSec": 870.05,
+        "cueIds": [
+          222
+        ],
+        "text": "On Thursday, the Supreme Court finally brought this nine-year legal saga to a close."
+      },
+      "c252_252": {
+        "startSec": 1009.99,
+        "endSec": 1013.29,
+        "cueIds": [
+          252
+        ],
+        "text": "These conglomerates were built on the idea of centralized family control"
+      },
+      "c260_260": {
+        "startSec": 1037.13,
+        "endSec": 1041.53,
+        "cueIds": [
+          260
+        ],
+        "text": "While others argue that when a company is so critical to national security and global tech,"
+      },
+      "c262_262": {
+        "startSec": 1044.93,
+        "endSec": 1049.75,
+        "cueIds": [
+          262
+        ],
+        "text": "so that a single divorce payout doesn't trigger a corporate governance crisis."
+      },
+      "c275_275": {
+        "startSec": 1087.17,
+        "endSec": 1090.65,
+        "cueIds": [
+          275
+        ],
+        "text": "And that is exactly why you, the listener, should care about this."
+      },
+      "c33_33": {
+        "startSec": 155.65,
+        "endSec": 159.13,
+        "cueIds": [
+          33
+        ],
+        "text": "And that represents exactly one-third of their marital assets."
+      },
+      "c37_37": {
+        "startSec": 171.85,
+        "endSec": 175.17,
+        "cueIds": [
+          37
+        ],
+        "text": "And in this case, that capital is the absolute bedrock of a corporate empire."
+      },
+      "c3_3": {
+        "startSec": 24.43,
+        "endSec": 26.81,
+        "cueIds": [
+          3
+        ],
+        "text": "Oh, absolutely. It's totally engineered for drama."
+      },
+      "c55_55": {
+        "startSec": 243.69,
+        "endSec": 245.95,
+        "cueIds": [
+          55
+        ],
+        "text": "So SK Group started in textiles, sure."
+      },
+      "c59_59": {
+        "startSec": 258.07,
+        "endSec": 262.07,
+        "cueIds": [
+          59
+        ],
+        "text": "And eventually, they acquired a semiconductor company that would become SK Hynix."
+      },
+      "c77_77": {
+        "startSec": 326.31,
+        "endSec": 330.31,
+        "cueIds": [
+          77
+        ],
+        "text": "SK Hynix figured out how to vertically stack memory chips on top of each other,"
+      },
+      "c86_86": {
+        "startSec": 357.69,
+        "endSec": 359.95,
+        "cueIds": [
+          86
+        ],
+        "text": "He inherited the leadership of SK Group from his father."
+      },
+      "c89_89": {
+        "startSec": 370.37,
+        "endSec": 373.83,
+        "cueIds": [
+          89
+        ],
+        "text": "Right. Inheriting a chable is almost like inheriting a small kingdom."
+      },
+      "c90_90": {
+        "startSec": 374.37,
+        "endSec": 379.29,
+        "cueIds": [
+          90
+        ],
+        "text": "The monarch's personal family dynamics don't just affect them, they directly control the national economy."
+      },
+      "c9_9": {
+        "startSec": 51.37,
+        "endSec": 53.41,
+        "cueIds": [
+          9
+        ],
+        "text": "I mean, it is just built for maximum drama."
+      }
+    },
+    "notes": {
+      "engineered_for_drama": {
+        "en": "engineered for drama",
+        "zh": "天生就是为了制造戏剧冲突",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "Oh, absolutely. It's totally engineered for drama."
+      },
+      "legal_saga": {
+        "en": "legal saga",
+        "zh": "漫长的法律拉锯战",
+        "tip": "`saga` 重音在前，指像连续剧一样拖很长的风波",
+        "example": "The Supreme Court finally closed a nine-year legal saga."
+      },
+      "marital_assets": {
+        "en": "marital assets",
+        "zh": "夫妻共同财产",
+        "tip": "`marital` 重音在 `ma-`，与 `assets` 清脆衔接",
+        "example": "The nine-year battle boiled down to how to divide marital assets."
+      }
+    },
+    "pairs": {
+      "p_c111_c275_exactly": {
+        "anchor": "exactly",
+        "clipIds": [
+          "c111_111",
+          "c275_275"
+        ],
+        "windows": [
+          "exactly the moment he",
+          "that is exactly why"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c120_c129_marriage": {
+        "anchor": "marriage",
+        "clipIds": [
+          "c120_120",
+          "c129_129"
+        ],
+        "windows": [
+          "splitting up a marriage",
+          "course of their marriage"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c133_c222_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c133_133",
+          "c222_222"
+        ],
+        "windows": [
+          "this entire legal saga",
+          "this nine-year legal saga"
+        ],
+        "noteIds": [
+          "legal_saga",
+          "legal_saga"
+        ],
+        "match": [
+          "exact",
+          "exact"
+        ]
+      },
+      "p_c153_c213_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c153_153",
+          "c213_213"
+        ],
+        "windows": [
+          "have an ironclad legal",
+          "refusing to give legal"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c165_c260_argue": {
+        "anchor": "argue",
+        "clipIds": [
+          "c165_165",
+          "c260_260"
+        ],
+        "windows": [
+          "team didn't just argue",
+          "while others argue that"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c187_c262_corporate": {
+        "anchor": "corporate",
+        "clipIds": [
+          "c187_187",
+          "c262_262"
+        ],
+        "windows": [
+          "claim to the corporate",
+          "doesn't trigger a corporate"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c201_c252_family": {
+        "anchor": "family",
+        "clipIds": [
+          "c201_201",
+          "c252_252"
+        ],
+        "windows": [
+          "the family court judge",
+          "idea of centralized family"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c33_c140_marital": {
+        "anchor": "marital",
+        "clipIds": [
+          "c33_33",
+          "c140_140"
+        ],
+        "windows": [
+          "of their marital assets",
+          "legally considered joint marital"
+        ],
+        "noteIds": [
+          "marital_assets",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c37_c150_corporate": {
+        "anchor": "corporate",
+        "clipIds": [
+          "c37_37",
+          "c150_150"
+        ],
+        "windows": [
+          "bedrock of a corporate",
+          "was that these corporate"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c3_c9_drama": {
+        "anchor": "drama",
+        "clipIds": [
+          "c3_3",
+          "c9_9"
+        ],
+        "windows": [
+          "totally engineered for drama",
+          "built for maximum drama"
+        ],
+        "noteIds": [
+          "engineered_for_drama",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c55_c86_group": {
+        "anchor": "group",
+        "clipIds": [
+          "c55_55",
+          "c86_86"
+        ],
+        "windows": [
+          "sk group started in",
+          "leadership of sk group"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c59_c77_hynix": {
+        "anchor": "hynix",
+        "clipIds": [
+          "c59_59",
+          "c77_77"
+        ],
+        "windows": [
+          "would become sk hynix",
+          "sk hynix figured out"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c89_c123_kingdom": {
+        "anchor": "kingdom",
+        "clipIds": [
+          "c89_89",
+          "c123_123"
+        ],
+        "windows": [
+          "inheriting a small kingdom",
+          "keys to the kingdom"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c90_c178_family": {
+        "anchor": "family",
+        "clipIds": [
+          "c90_90",
+          "c178_178"
+        ],
+        "windows": [
+          "the monarch's personal family",
+          "about a small family"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c133_c222_legal",
+      "p_c3_c9_drama",
+      "p_c33_c140_marital",
+      "p_c165_c260_argue",
+      "p_c55_c86_group",
+      "p_c59_c77_hynix",
+      "p_c111_c275_exactly",
+      "p_c89_c123_kingdom",
+      "p_c120_c129_marriage",
+      "p_c187_c262_corporate",
+      "p_c37_c150_corporate",
+      "p_c153_c213_legal",
+      "p_c201_c252_family",
+      "p_c90_c178_family"
+    ],
+    "court": [
+      "p_c133_c222_legal",
+      "p_c3_c9_drama",
+      "p_c33_c140_marital",
+      "p_c165_c260_argue",
+      "p_c55_c86_group",
+      "p_c59_c77_hynix",
+      "p_c111_c275_exactly",
+      "p_c89_c123_kingdom",
+      "p_c120_c129_marriage",
+      "p_c187_c262_corporate",
+      "p_c37_c150_corporate",
+      "p_c153_c213_legal",
+      "p_c201_c252_family",
+      "p_c90_c178_family"
+    ],
+    "stealth": [
+      "p_c133_c222_legal",
+      "p_c3_c9_drama",
+      "p_c33_c140_marital",
+      "p_c165_c260_argue",
+      "p_c55_c86_group",
+      "p_c59_c77_hynix",
+      "p_c111_c275_exactly",
+      "p_c89_c123_kingdom"
+    ],
+    "starter": "p_c133_c222_legal"
+  }
 }

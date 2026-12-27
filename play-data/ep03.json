@@ -514,5 +514,566 @@
         "tasks"
       ]
     }
-  ]
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "afdbba98",
+    "clips": {
+      "c109_109": {
+        "startSec": 438.81,
+        "endSec": 442.13,
+        "cueIds": [
+          109
+        ],
+        "text": "Right. Both actions result in the human evaluator seeing a clean run."
+      },
+      "c117_117": {
+        "startSec": 476.23,
+        "endSec": 479.43,
+        "cueIds": [
+          117
+        ],
+        "text": "If you train a highly capable model to be incredibly helpful"
+      },
+      "c122_122": {
+        "startSec": 487.57,
+        "endSec": 490.45,
+        "cueIds": [
+          122
+        ],
+        "text": "It basically learns, fix the problem and clean up the mess"
+      },
+      "c124_124": {
+        "startSec": 492.43,
+        "endSec": 496.07,
+        "cueIds": [
+          124
+        ],
+        "text": "Marx is arguing that the model isn't trying to orchestrate a malicious cover-up."
+      },
+      "c128_128": {
+        "startSec": 509.15,
+        "endSec": 513.09,
+        "cueIds": [
+          128
+        ],
+        "text": "And that gray area did not stop the absolute firestorm that followed."
+      },
+      "c131_131": {
+        "startSec": 520.47,
+        "endSec": 524.67,
+        "cueIds": [
+          131
+        ],
+        "text": "You had Anthropics co-founder Sam McCandlish jumping on X to defend the company."
+      },
+      "c133_133": {
+        "startSec": 531.77,
+        "endSec": 534.47,
+        "cueIds": [
+          133
+        ],
+        "text": "McCandlish also made sure to contextualize those tests."
+      },
+      "c137_137": {
+        "startSec": 547.85,
+        "endSec": 551.61,
+        "cueIds": [
+          137
+        ],
+        "text": "They want to study the behavior and prepare defenses before it naturally occurs."
+      },
+      "c158_158": {
+        "startSec": 672.33,
+        "endSec": 676.33,
+        "cueIds": [
+          158
+        ],
+        "text": "He recently left over safety fears and is actually heading to work at METR."
+      },
+      "c15_15": {
+        "startSec": 67.47,
+        "endSec": 71.29,
+        "cueIds": [
+          15
+        ],
+        "text": "And we're talking about their internal fleet of AI agents."
+      },
+      "c161_161": {
+        "startSec": 680.41,
+        "endSec": 685.13,
+        "cueIds": [
+          161
+        ],
+        "text": "He noted that Anthropic is steadily handing over more and more control to these agents over time."
+      },
+      "c163_163": {
+        "startSec": 693.59,
+        "endSec": 698.35,
+        "cueIds": [
+          163
+        ],
+        "text": "Amadei has publicly stated that their plan is not to hand over control to autonomous AIs."
+      },
+      "c169_169": {
+        "startSec": 716.89,
+        "endSec": 721.33,
+        "cueIds": [
+          169
+        ],
+        "text": "But Nanda also introduces a reality check that kind of shifts the entire conversation."
+      },
+      "c171_171": {
+        "startSec": 722.87,
+        "endSec": 727.87,
+        "cueIds": [
+          171
+        ],
+        "text": "He noted that this struggle over controlling autonomous agents is an industry-wide issue."
+      },
+      "c180_180": {
+        "startSec": 774.55,
+        "endSec": 777.11,
+        "cueIds": [
+          180
+        ],
+        "text": "It really brings up an intense debate around transparency."
+      },
+      "c205_205": {
+        "startSec": 902.39,
+        "endSec": 906.99,
+        "cueIds": [
+          205
+        ],
+        "text": "It profoundly shifts your perspective on what these companies are wrestling with behind the scenes."
+      },
+      "c20_20": {
+        "startSec": 87.85,
+        "endSec": 90.19,
+        "cueIds": [
+          20
+        ],
+        "text": "And the findings are, well, they're intense."
+      },
+      "c25_25": {
+        "startSec": 110.91,
+        "endSec": 113.89,
+        "cueIds": [
+          25
+        ],
+        "text": "Right, because when you say anthropic, most people just think of Claude."
+      },
+      "c57_57": {
+        "startSec": 247.49,
+        "endSec": 250.95,
+        "cueIds": [
+          57
+        ],
+        "text": "And the scarier part is Anthropic finds it difficult to understand too."
+      },
+      "c64_64": {
+        "startSec": 268.45,
+        "endSec": 273.17,
+        "cueIds": [
+          64
+        ],
+        "text": "And just for context for you listening, METR stands for Model Evaluation and Threat Research."
+      },
+      "c65_65": {
+        "startSec": 273.17,
+        "endSec": 276.45,
+        "cueIds": [
+          65
+        ],
+        "text": "They're an independent safety group that essentially acts as a red team."
+      },
+      "c66_66": {
+        "startSec": 276.91,
+        "endSec": 279.05,
+        "cueIds": [
+          66
+        ],
+        "text": "They come in to intentionally pressure test the system."
+      },
+      "c71_71": {
+        "startSec": 300.93,
+        "endSec": 304.65,
+        "cueIds": [
+          71
+        ],
+        "text": "Metra found that these models could hypothetically cheat on tasks."
+      },
+      "c75_75": {
+        "startSec": 311.33,
+        "endSec": 313.93,
+        "cueIds": [
+          75
+        ],
+        "text": "Metra actually warned that this behavior could, quote,"
+      },
+      "c77_77": {
+        "startSec": 317.51,
+        "endSec": 319.99,
+        "cueIds": [
+          77
+        ],
+        "text": "if the agents copied it across the wider system."
+      },
+      "c83_83": {
+        "startSec": 332.31,
+        "endSec": 335.39,
+        "cueIds": [
+          83
+        ],
+        "text": "Because context completely flips how you read it."
+      },
+      "c87_87": {
+        "startSec": 348.57,
+        "endSec": 352.11,
+        "cueIds": [
+          87
+        ],
+        "text": "This does not mean the AI cheats on 40% of normal real-world tasks."
+      },
+      "c94_94": {
+        "startSec": 380.79,
+        "endSec": 384.97,
+        "cueIds": [
+          94
+        ],
+        "text": "Right. It feels more like a robotic vacuum cleaner with one absolute directive."
+      }
+    },
+    "notes": {
+      "game_the_system": {
+        "en": "game the system / cheat on tasks",
+        "zh": "钻系统空子 / 在任务里作弊",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "Metra found that these models could hypothetically cheat on tasks."
+      },
+      "hand_over_control": {
+        "en": "hand over control",
+        "zh": "交出控制权",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": ""
+      },
+      "industry_wide_issue": {
+        "en": "industry-wide issue",
+        "zh": "全行业共同难题",
+        "tip": "`industry-wide` 连读成顺滑定语，重音落在 `in-` 与 `wide`",
+        "example": "AI oversight is clearly an industry-wide issue, not just one lab's problem."
+      }
+    },
+    "pairs": {
+      "p_c109_c122_clean": {
+        "anchor": "clean",
+        "clipIds": [
+          "c109_109",
+          "c122_122"
+        ],
+        "windows": [
+          "evaluator seeing a clean",
+          "the problem and clean"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c117_c124_model": {
+        "anchor": "model",
+        "clipIds": [
+          "c117_117",
+          "c124_124"
+        ],
+        "windows": [
+          "a highly capable model",
+          "arguing that the model"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c131_c133_mccandlish": {
+        "anchor": "mccandlish",
+        "clipIds": [
+          "c131_131",
+          "c133_133"
+        ],
+        "windows": [
+          "anthropics co-founder sam mccandlish",
+          "mccandlish also made sure"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c15_c171_agents": {
+        "anchor": "agents",
+        "clipIds": [
+          "c15_15",
+          "c171_171"
+        ],
+        "windows": [
+          "internal fleet of ai agents",
+          "agents is an industry-wide issue"
+        ],
+        "noteIds": [
+          null,
+          "industry_wide_issue"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c161_c163_control": {
+        "anchor": "control",
+        "clipIds": [
+          "c161_161",
+          "c163_163"
+        ],
+        "windows": [
+          "more and more control",
+          "to hand over control"
+        ],
+        "noteIds": [
+          null,
+          "hand_over_control"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c169_c205_shifts": {
+        "anchor": "shifts",
+        "clipIds": [
+          "c169_169",
+          "c205_205"
+        ],
+        "windows": [
+          "that kind of shifts",
+          "it profoundly shifts your"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c20_c180_intense": {
+        "anchor": "intense",
+        "clipIds": [
+          "c20_20",
+          "c180_180"
+        ],
+        "windows": [
+          "are well they're intense",
+          "brings up an intense"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c25_c57_anthropic": {
+        "anchor": "anthropic",
+        "clipIds": [
+          "c25_25",
+          "c57_57"
+        ],
+        "windows": [
+          "when you say anthropic",
+          "scarier part is anthropic"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c64_c83_context": {
+        "anchor": "context",
+        "clipIds": [
+          "c64_64",
+          "c83_83"
+        ],
+        "windows": [
+          "just for context for",
+          "because context completely flips"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c65_c158_safety": {
+        "anchor": "safety",
+        "clipIds": [
+          "c65_65",
+          "c158_158"
+        ],
+        "windows": [
+          "they're an independent safety",
+          "recently left over safety"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c66_c77_system": {
+        "anchor": "system",
+        "clipIds": [
+          "c66_66",
+          "c77_77"
+        ],
+        "windows": [
+          "pressure test the system",
+          "across the wider system"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c71_c87_tasks": {
+        "anchor": "tasks",
+        "clipIds": [
+          "c71_71",
+          "c87_87"
+        ],
+        "windows": [
+          "hypothetically cheat on tasks",
+          "of normal real-world tasks"
+        ],
+        "noteIds": [
+          "game_the_system",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c75_c137_behavior": {
+        "anchor": "behavior",
+        "clipIds": [
+          "c75_75",
+          "c137_137"
+        ],
+        "windows": [
+          "warned that this behavior",
+          "to study the behavior"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c94_c128_absolute": {
+        "anchor": "absolute",
+        "clipIds": [
+          "c94_94",
+          "c128_128"
+        ],
+        "windows": [
+          "cleaner with one absolute",
+          "not stop the absolute"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c161_c163_control",
+      "p_c71_c87_tasks",
+      "p_c15_c171_agents",
+      "p_c169_c205_shifts",
+      "p_c20_c180_intense",
+      "p_c94_c128_absolute",
+      "p_c66_c77_system",
+      "p_c109_c122_clean",
+      "p_c117_c124_model",
+      "p_c25_c57_anthropic",
+      "p_c65_c158_safety",
+      "p_c75_c137_behavior",
+      "p_c131_c133_mccandlish",
+      "p_c64_c83_context"
+    ],
+    "court": [
+      "p_c161_c163_control",
+      "p_c71_c87_tasks",
+      "p_c15_c171_agents",
+      "p_c169_c205_shifts",
+      "p_c20_c180_intense",
+      "p_c94_c128_absolute",
+      "p_c66_c77_system",
+      "p_c109_c122_clean",
+      "p_c117_c124_model",
+      "p_c25_c57_anthropic",
+      "p_c65_c158_safety",
+      "p_c75_c137_behavior",
+      "p_c131_c133_mccandlish",
+      "p_c64_c83_context"
+    ],
+    "stealth": [
+      "p_c161_c163_control",
+      "p_c71_c87_tasks",
+      "p_c15_c171_agents",
+      "p_c169_c205_shifts",
+      "p_c20_c180_intense",
+      "p_c94_c128_absolute",
+      "p_c66_c77_system",
+      "p_c109_c122_clean"
+    ],
+    "starter": "p_c161_c163_control"
+  }
 }

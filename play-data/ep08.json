@@ -512,5 +512,566 @@
         "edge"
       ]
     }
-  ]
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "da85b78e",
+    "clips": {
+      "c116_116": {
+        "startSec": 466.51,
+        "endSec": 471.17,
+        "cueIds": [
+          116
+        ],
+        "text": "Several current and former AI company employees actually signed this letter against personhood too."
+      },
+      "c127_127": {
+        "startSec": 507.11,
+        "endSec": 511.67,
+        "cueIds": [
+          127
+        ],
+        "text": "It absolutely grounds the philosophical debate in immediate practical reality."
+      },
+      "c133_133": {
+        "startSec": 530.01,
+        "endSec": 534.13,
+        "cueIds": [
+          133
+        ],
+        "text": "Okay. Yes. And this brings us to the cold, hard reality of corporate law."
+      },
+      "c136_136": {
+        "startSec": 537.11,
+        "endSec": 541.61,
+        "cueIds": [
+          136
+        ],
+        "text": "The central battleground for this fight, according to the letter, is the state of Delaware."
+      },
+      "c155_155": {
+        "startSec": 617.65,
+        "endSec": 620.17,
+        "cueIds": [
+          155
+        ],
+        "text": "Legally, that corporation has rights similar to a person."
+      },
+      "c163_163": {
+        "startSec": 634.29,
+        "endSec": 638.75,
+        "cueIds": [
+          163
+        ],
+        "text": "Let's say I set up an AI agent, give it API access to a corporate bank account,"
+      },
+      "c172_172": {
+        "startSec": 668.49,
+        "endSec": 671.49,
+        "cueIds": [
+          172
+        ],
+        "text": "Yeah, there is an ultimate backstop of human accountability."
+      },
+      "c173_173": {
+        "startSec": 672.23,
+        "endSec": 675.29,
+        "cueIds": [
+          173
+        ],
+        "text": "Like there is a human neck to ring when things go terribly wrong."
+      },
+      "c182_182": {
+        "startSec": 709.27,
+        "endSec": 712.27,
+        "cueIds": [
+          182
+        ],
+        "text": "It sounds like the ultimate get out of jail free card for tech developers."
+      },
+      "c187_187": {
+        "startSec": 730.29,
+        "endSec": 733.41,
+        "cueIds": [
+          187
+        ],
+        "text": "The human creators of that AI could just throw their hands up."
+      },
+      "c18_18": {
+        "startSec": 73.33,
+        "endSec": 76.29,
+        "cueIds": [
+          18
+        ],
+        "text": "It's a very human reaction to a completely non-human thing."
+      },
+      "c212_212": {
+        "startSec": 820.25,
+        "endSec": 823.07,
+        "cueIds": [
+          212
+        ],
+        "text": "It legally codifies the blur between human and machine."
+      },
+      "c222_222": {
+        "startSec": 856.41,
+        "endSec": 859.63,
+        "cueIds": [
+          222
+        ],
+        "text": "and fundamentally undermining what it means to be human."
+      },
+      "c239_239": {
+        "startSec": 929.55,
+        "endSec": 933.91,
+        "cueIds": [
+          239
+        ],
+        "text": "But it shows how panicked lawmakers are about the cascading logic of legal personhood."
+      },
+      "c242_242": {
+        "startSec": 942.99,
+        "endSec": 946.99,
+        "cueIds": [
+          242
+        ],
+        "text": "Exactly. But this is where the academic perspective pushes back."
+      },
+      "c247_247": {
+        "startSec": 963.57,
+        "endSec": 967.53,
+        "cueIds": [
+          247
+        ],
+        "text": "So the counterargument focuses on the tricky nature of legal remedies and accountability."
+      },
+      "c252_252": {
+        "startSec": 981.57,
+        "endSec": 985.89,
+        "cueIds": [
+          252
+        ],
+        "text": "If we don't want AI to have power, why on earth would we give it legal status?"
+      },
+      "c261_261": {
+        "startSec": 1027.73,
+        "endSec": 1031.95,
+        "cueIds": [
+          261
+        ],
+        "text": "So by bringing it into the legal system, you actually create a tangible leash for it."
+      },
+      "c266_266": {
+        "startSec": 1060.49,
+        "endSec": 1063.71,
+        "cueIds": [
+          266
+        ],
+        "text": "What's that? The messy legal patchwork it creates across the country."
+      },
+      "c274_274": {
+        "startSec": 1091.41,
+        "endSec": 1093.79,
+        "cueIds": [
+          274
+        ],
+        "text": "in a state where it has no rights..."
+      },
+      "c275_275": {
+        "startSec": 1093.79,
+        "endSec": 1096.87,
+        "cueIds": [
+          275
+        ],
+        "text": "The legal liability becomes just impossible to untangle."
+      },
+      "c277_277": {
+        "startSec": 1098.13,
+        "endSec": 1102.37,
+        "cueIds": [
+          277
+        ],
+        "text": "Which is exactly why this December open letter arrives at such a critical moment."
+      },
+      "c29_29": {
+        "startSec": 110.07,
+        "endSec": 114.11,
+        "cueIds": [
+          29
+        ],
+        "text": "Exactly. We are socially conditioned to reciprocate politeness."
+      },
+      "c60_60": {
+        "startSec": 234.25,
+        "endSec": 237.85,
+        "cueIds": [
+          60
+        ],
+        "text": "Yeah, they issue a very stark warning about the illusion of empathy."
+      },
+      "c62_62": {
+        "startSec": 246.37,
+        "endSec": 250.07,
+        "cueIds": [
+          62
+        ],
+        "text": "Right. Solicit human empathy. That is the operative phrase there."
+      },
+      "c64_64": {
+        "startSec": 252.11,
+        "endSec": 256.37,
+        "cueIds": [
+          64
+        ],
+        "text": "It is. Because the authors of the letter are pointing out a deliberate engineering choice."
+      },
+      "c72_72": {
+        "startSec": 278.87,
+        "endSec": 281.63,
+        "cueIds": [
+          72
+        ],
+        "text": "just based on billions of data points of human text."
+      },
+      "c97_97": {
+        "startSec": 384.55,
+        "endSec": 388.99,
+        "cueIds": [
+          97
+        ],
+        "text": "But it brings up a much deeper philosophical puzzle that the sources highlight."
+      }
+    },
+    "notes": {
+      "legal_personhood": {
+        "en": "legal personhood",
+        "zh": "法律上的人格（法律承认的「人」的资格）",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "But it shows how panicked lawmakers are about the cascading logic of legal personhood."
+      },
+      "open_letter": {
+        "en": "open letter",
+        "zh": "公开信",
+        "tip": "`open` 与 `letter` 之间用舌尖轻触连接，重音在 `let`",
+        "example": "Dozens of faith leaders signed an open letter against AI personhood."
+      },
+      "solicit_human_empathy": {
+        "en": "solicit human empathy",
+        "zh": "索取人类的共情（公开信原话）",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "They specifically note that AI, and this is a quote, should not be designed to imitate human personality and solicit human empathy."
+      }
+    },
+    "pairs": {
+      "p_c116_c136_letter": {
+        "anchor": "letter",
+        "clipIds": [
+          "c116_116",
+          "c136_136"
+        ],
+        "windows": [
+          "actually signed this letter",
+          "according to the letter"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c133_c163_corporate": {
+        "anchor": "corporate",
+        "clipIds": [
+          "c133_133",
+          "c163_163"
+        ],
+        "windows": [
+          "hard reality of corporate",
+          "access to a corporate"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c155_c274_rights": {
+        "anchor": "rights",
+        "clipIds": [
+          "c155_155",
+          "c274_274"
+        ],
+        "windows": [
+          "that corporation has rights",
+          "it has no rights"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c172_c182_ultimate": {
+        "anchor": "ultimate",
+        "clipIds": [
+          "c172_172",
+          "c182_182"
+        ],
+        "windows": [
+          "there is an ultimate",
+          "sounds like the ultimate"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c173_c187_human": {
+        "anchor": "human",
+        "clipIds": [
+          "c173_173",
+          "c187_187"
+        ],
+        "windows": [
+          "there is a human",
+          "the human creators of"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c18_c222_human": {
+        "anchor": "human",
+        "clipIds": [
+          "c18_18",
+          "c222_222"
+        ],
+        "windows": [
+          "it's a very human",
+          "means to be human"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c239_c252_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c239_239",
+          "c252_252"
+        ],
+        "windows": [
+          "logic of legal personhood",
+          "we give it legal"
+        ],
+        "noteIds": [
+          "legal_personhood",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c247_c261_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c247_247",
+          "c261_261"
+        ],
+        "windows": [
+          "tricky nature of legal",
+          "it into the legal"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c266_c275_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c266_266",
+          "c275_275"
+        ],
+        "windows": [
+          "that the messy legal",
+          "the legal liability becomes"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c29_c242_exactly": {
+        "anchor": "exactly",
+        "clipIds": [
+          "c29_29",
+          "c242_242"
+        ],
+        "windows": [
+          "exactly we are socially",
+          "exactly but this is"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c60_c62_empathy": {
+        "anchor": "empathy",
+        "clipIds": [
+          "c60_60",
+          "c62_62"
+        ],
+        "windows": [
+          "the illusion of empathy",
+          "solicit human empathy that"
+        ],
+        "noteIds": [
+          null,
+          "solicit_human_empathy"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c64_c277_letter": {
+        "anchor": "letter",
+        "clipIds": [
+          "c64_64",
+          "c277_277"
+        ],
+        "windows": [
+          "authors of the letter",
+          "this december open letter"
+        ],
+        "noteIds": [
+          null,
+          "open_letter"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c72_c212_human": {
+        "anchor": "human",
+        "clipIds": [
+          "c72_72",
+          "c212_212"
+        ],
+        "windows": [
+          "data points of human",
+          "the blur between human"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c97_c127_philosophical": {
+        "anchor": "philosophical",
+        "clipIds": [
+          "c97_97",
+          "c127_127"
+        ],
+        "windows": [
+          "a much deeper philosophical",
+          "absolutely grounds the philosophical"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c64_c277_letter",
+      "p_c239_c252_legal",
+      "p_c60_c62_empathy",
+      "p_c172_c182_ultimate",
+      "p_c29_c242_exactly",
+      "p_c173_c187_human",
+      "p_c72_c212_human",
+      "p_c97_c127_philosophical",
+      "p_c266_c275_legal",
+      "p_c155_c274_rights",
+      "p_c116_c136_letter",
+      "p_c18_c222_human",
+      "p_c247_c261_legal",
+      "p_c133_c163_corporate"
+    ],
+    "court": [
+      "p_c64_c277_letter",
+      "p_c239_c252_legal",
+      "p_c60_c62_empathy",
+      "p_c172_c182_ultimate",
+      "p_c29_c242_exactly",
+      "p_c173_c187_human",
+      "p_c72_c212_human",
+      "p_c97_c127_philosophical",
+      "p_c266_c275_legal",
+      "p_c155_c274_rights",
+      "p_c116_c136_letter",
+      "p_c18_c222_human",
+      "p_c247_c261_legal",
+      "p_c133_c163_corporate"
+    ],
+    "stealth": [
+      "p_c64_c277_letter",
+      "p_c239_c252_legal",
+      "p_c60_c62_empathy",
+      "p_c172_c182_ultimate",
+      "p_c29_c242_exactly",
+      "p_c173_c187_human",
+      "p_c72_c212_human",
+      "p_c97_c127_philosophical"
+    ],
+    "starter": "p_c64_c277_letter"
+  }
 }
