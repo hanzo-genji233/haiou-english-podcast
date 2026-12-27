@@ -21,6 +21,7 @@ function visibility() {
   }
   if (paused()) audio.pause()
   else resume?.()
+  document.dispatchEvent(new Event('gatepause'))
 }
 document.addEventListener('visibilitychange', visibility)
 export function drawerOpen(open) {
@@ -75,7 +76,9 @@ export function play(src, { startSec: start, endSec: end }, opts = {}) {
   stop()
   prime(src)
   const token = playToken,
-    rate = opts.rate || 1
+    rate = opts.rate || 1,
+    ratio = opts.earlyUnlockRatio,
+    custom = Number.isFinite(ratio) && ratio > 0 && ratio < 1
   const owns = () => token === playToken
   let elapsed = 0,
     base = start,
@@ -202,6 +205,8 @@ export function play(src, { startSec: start, endSec: end }, opts = {}) {
     }
     stall = 0
     elapsed += Math.min(t - base, (delta / 1000) * rate + 0.05)
+    opts.onProgress?.(t)
+    if (!owns()) return
     base = t
     const volume = Math.min(1, (end - t) / 0.09)
     if (gain) gain.gain.value = volume
@@ -209,8 +214,8 @@ export function play(src, { startSec: start, endSec: end }, opts = {}) {
     if (
       !unlocked &&
       opts.first &&
-      rate === 1 &&
-      elapsed >= Math.max(1.2, (end - start) * 0.6)
+      (custom || rate === 1) &&
+      elapsed >= Math.max(1.2, (end - start) * (custom ? ratio : 0.6))
     ) {
       unlocked = true
       opts.onEarlyUnlock?.()
