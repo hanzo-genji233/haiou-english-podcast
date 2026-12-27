@@ -26,6 +26,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import itertools
 import json
 import re
 import shutil
@@ -2203,6 +2204,921 @@ def validate_note_catalog_variants(catalog: dict, slug: str) -> list[str]:
 
 
 # ---------------------------------------------------------------------------
+# v3 deterministic Press Deck + Closing Bell engine
+# ---------------------------------------------------------------------------
+
+V3_PRESS_GLUE = {
+    "that", "this", "they", "what", "when", "where", "which", "with",
+    "into", "from", "very", "just", "like", "have", "your", "these",
+    "those", "their", "there", "they're",
+}
+V3_CONTENT_STOP = STOPWORDS_V2 | DISCOURSE_FILLERS | V3_PRESS_GLUE
+V3_STARTER_BUCKETS = {"well", "yeah", "right", "and", "but", "so", "oh"}
+V3_BRIDGE_STARTERS = {"well", "yeah", "right", "and", "but", "so", "oh", "exactly"}
+V3_ANAPHORA = {"it", "they", "this", "that", "these", "those"}
+V3_SENT_TRAIL = {
+    "and", "or", "but", "so", "because", "of", "to", "for", "in", "on",
+    "at", "with", "from", "as", "than", "the", "a", "an", "into", "if",
+    "while", "although", "though", "whether",
+}
+V3_ABBR_RE = re.compile(
+    r"\b(?:Mr|Mrs|Ms|Dr|Prof|St|Jr|Sr|vs|etc|Inc|Ltd|Co|No|U\.S|U\.K|a\.m|p\.m|e\.g|i\.e)\.",
+    re.IGNORECASE,
+)
+V3_NUMDEC_RE = re.compile(r"(?<=\d)\.(?=\d)")
+V3_QUOTE_CHARS = "\"'\u201c\u201d\u2018\u2019"
+V3_PRESS_KEYS = {
+    "id", "startSec", "endSec", "cueIds", "text", "tiles", "targets", "noteIds",
+}
+V3_BELL_KEYS = {
+    "id", "tier", "topicHard", "promptCueId", "answerCueId",
+    "promptStartSec", "promptEndSec", "promptText",
+    "answerStartSec", "answerEndSec", "answerText",
+    "choices", "answer", "noteIds",
+}
+
+
+def _v3_tokens(text: str) -> list[str]:
+    return [m.group(0).lower().replace("\u2019", "'") for m in WORD_TOKEN_RE.finditer(text)]
+
+
+def _v3_stem_key(word: str) -> str:
+    return min(_word_forms(word.lower()))
+
+
+def _v3_content_stems(tokens: list[str]) -> set[str]:
+    return {
+        _v3_stem_key(w) for w in tokens
+        if 4 <= len(w) <= 14 and w.isalpha() and w not in V3_CONTENT_STOP
+    }
+
+
+def _v3_clean_cues(numbered: list[tuple[int, float, float, str]],
+                   echo_start: float | None) -> list[dict]:
+    """Strict single-cue clean pool for v3 (start>10s, end<=echo_start, ASCII, no Metta)."""
+    cues: list[dict] = []
+    for idx, a, b, txt in numbered:
+        a = round(float(a), 2)
+        b = round(float(b), 2)
+        if a <= 10.0:
+            continue
+        if not _is_ascii_clean(txt):
+            continue
+        if echo_start is not None and b > float(echo_start) + 1e-6:
+            continue
+        if echo_start is not None and a >= float(echo_start) - 1e-6:
+            continue
+        if b <= a:
+            continue
+        if re.search(r"\bmetta\b", txt, re.IGNORECASE):
+            continue
+        text = re.sub(r"\s+", " ", txt).strip()
+        tokens = _v3_tokens(text)
+        if not tokens:
+            continue
+        cues.append({
+            "idx": idx,
+            "start": a,
+            "end": b,
+            "dur": round(b - a, 2),
+            "text": text,
+            "tokens": tokens,
+        })
+    return cues
+
+
+def _v3_det_shuffle(items: list[str], seed: str) -> list[str]:
+    """Deterministic shuffle: order by sha256(seed|item)."""
+    return sorted(
+        items,
+        key=lambda it: hashlib.sha256(f"{seed}|{it}".encode("utf-8")).hexdigest(),
+    )
+
+
+def _v3_note_ids_for_tokens(tokens: list[str], catalog: dict | None) -> list[str]:
+    if not catalog:
+        return []
+    out: list[str] = []
+    for nid in sorted(catalog):
+        entry = catalog.get(nid)
+        if not isinstance(entry, dict):
+            continue
+        if _note_entry_match(list(tokens), entry) != "none":
+            out.append(nid)
+    return out
+
+
+def _v3_mask_safe(text: str) -> str:
+    masked = V3_NUMDEC_RE.sub("\u00a7", text)
+    return V3_ABBR_RE.sub(lambda m: m.group(0).replace(".", "\u00a7"), masked)
+
+
+def _v3_strip_edges(text: str) -> str:
+    return text.strip().lstrip(V3_QUOTE_CHARS).strip()
+
+
+def _v3_ends_terminal(text: str) -> bool:
+    core = text.rstrip().rstrip(V3_QUOTE_CHARS).rstrip()
+    if core.endswith("...") or core.endswith("\u2026"):
+        return False
+    return core.endswith((".", "?", "!"))
+
+
+def _v3_has_internal_sentence(text: str) -> bool:
+    masked = _v3_mask_safe(text)
+    core = masked.rstrip().rstrip(V3_QUOTE_CHARS).rstrip()
+    if core and core[-1] in ".?!":
+        core = core[:-1]
+    return bool(re.search(r"[.?!]\s+[\"\u201c\u2018]?[A-Z]", core))
+
+
+def _v3_is_complete_sentence(cue: dict) -> bool:
+    text = cue["text"].strip()
+    dur = float(cue["dur"])
+    if dur < 2.0 - 1e-9 or dur > 6.5 + 1e-9:
+        return False
+    wc = len(cue["tokens"])
+    if not (5 <= wc <= 16):
+        return False
+    if len(text) > 95:
+        return False
+    if "\u2014" in text or "\u2013" in text or "--" in text:
+        return False
+    core = _v3_strip_edges(text)
+    if not core or not ("A" <= core[0] <= "Z"):
+        return False
+    if not _v3_ends_terminal(text):
+        return False
+    if cue["tokens"][-1] in V3_SENT_TRAIL:
+        return False
+    if _v3_has_internal_sentence(text):
+        return False
+    return True
+
+
+def _v3_ends_question(text: str) -> bool:
+    core = text.strip().rstrip(V3_QUOTE_CHARS).rstrip()
+    return core.endswith("?")
+
+
+def _v3_starter_bucket(tokens: list[str]) -> str:
+    if tokens and tokens[0] in V3_STARTER_BUCKETS:
+        return tokens[0]
+    return "other"
+
+
+def _v3_bell_bridge_ok(a: dict, b: dict) -> bool:
+    sa = _v3_content_stems(a["tokens"])
+    sb = _v3_content_stems(b["tokens"])
+    if sa & sb:
+        return True
+    if b["tokens"] and b["tokens"][0] in V3_BRIDGE_STARTERS:
+        return True
+    return any(w in V3_ANAPHORA for w in b["tokens"])
+
+
+def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list[dict]:
+    cue_forms: dict[int, set[str]] = {}
+    word_sources: dict[str, set[int]] = defaultdict(set)
+    for c in cues:
+        forms: set[str] = set()
+        for w in c["tokens"]:
+            forms |= set(_word_forms(w))
+            word_sources[w].add(c["idx"])
+        cue_forms[c["idx"]] = forms
+
+    entries: list[dict] = []
+    for cue in cues:
+        dur = round(cue["end"] - cue["start"], 2)
+        if not (3.0 - 1e-9 <= dur <= 5.8 + 1e-9):
+            continue
+        toks = cue["tokens"]
+        if not (8 <= len(toks) <= 18):
+            continue
+        clip_forms = cue_forms[cue["idx"]]
+        targets: list[tuple[int, str]] = []
+        seen_forms: set[str] = set()
+        for pos, w in enumerate(toks):
+            if not (4 <= len(w) <= 14) or not w.isalpha():
+                continue
+            if w in V3_CONTENT_STOP:
+                continue
+            wf = set(_word_forms(w))
+            if wf & seen_forms:
+                continue
+            seen_forms |= wf
+            targets.append((pos, w))
+        if len(targets) < 3:
+            continue
+        picked = targets[:3]
+
+        pool_words: list[str] = []
+        for other in cues:
+            if other["idx"] == cue["idx"]:
+                continue
+            for w in other["tokens"]:
+                if not (4 <= len(w) <= 14) or not w.isalpha():
+                    continue
+                if w in V3_CONTENT_STOP:
+                    continue
+                if set(_word_forms(w)) & clip_forms:
+                    continue
+                pool_words.append(w)
+        pool_words = list(dict.fromkeys(pool_words))
+
+        alts: list[list[str]] = []
+        ok = True
+        for _pos, tw in picked:
+            cand = sorted(
+                [d for d in pool_words if abs(len(d) - len(tw)) <= 2],
+                key=lambda d: (abs(len(d) - len(tw)), d),
+            )
+            if not cand:
+                ok = False
+                break
+            alts.append(cand)
+        if not ok:
+            continue
+
+        combos = 0
+
+        def _count_combos(i: int, chosen: list[str]) -> None:
+            nonlocal combos
+            if combos >= 2:
+                return
+            if i == 3:
+                combos += 1
+                return
+            for d in alts[i]:
+                if d in chosen:
+                    continue
+                _count_combos(i + 1, chosen + [d])
+
+        _count_combos(0, [])
+        if combos < 2:
+            continue
+
+        cand_pairs: list[list[tuple[str, int]]] = []
+        for i, (_pos, tw) in enumerate(picked):
+            opts: list[tuple[str, int]] = []
+            for d in alts[i]:
+                for src in sorted(word_sources.get(d, ())):
+                    if src != cue["idx"]:
+                        opts.append((d, src))
+            opts.sort(key=lambda x: (abs(len(x[0]) - len(tw)), x[0], x[1]))
+            cand_pairs.append(opts)
+
+        chosen_dec: list[str] | None = None
+
+        def _pick_dec(i: int, used_words: set[str], used_cues: set[int], acc: list[str]) -> None:
+            nonlocal chosen_dec
+            if chosen_dec is not None:
+                return
+            if i == 3:
+                chosen_dec = list(acc)
+                return
+            for d, src in cand_pairs[i]:
+                if d in used_words or src in used_cues:
+                    continue
+                acc.append(d)
+                _pick_dec(i + 1, used_words | {d}, used_cues | {src}, acc)
+                acc.pop()
+                if chosen_dec is not None:
+                    return
+
+        _pick_dec(0, set(), {cue["idx"]}, [])
+        if chosen_dec is None:
+            def _pick_words(i: int, used_words: set[str], acc: list[str]) -> None:
+                nonlocal chosen_dec
+                if chosen_dec is not None:
+                    return
+                if i == 3:
+                    chosen_dec = list(acc)
+                    return
+                for d in alts[i]:
+                    if d in used_words:
+                        continue
+                    acc.append(d)
+                    _pick_words(i + 1, used_words | {d}, acc)
+                    acc.pop()
+                    if chosen_dec is not None:
+                        return
+
+            _pick_words(0, set(), [])
+        if chosen_dec is None:
+            continue
+
+        target_words = [w for _pos, w in picked]
+        eid = f"{slug}-p{len(entries) + 1:02d}"
+        tiles = _v3_det_shuffle([w.lower() for w in target_words + chosen_dec], f"{eid}|tiles")
+        entries.append({
+            "id": eid,
+            "startSec": round(float(cue["start"]), 2),
+            "endSec": round(float(cue["end"]), 2),
+            "cueIds": [int(cue["idx"])],
+            "text": cue["text"],
+            "tiles": tiles,
+            "targets": [tiles.index(w) for w in target_words],
+            "noteIds": _v3_note_ids_for_tokens(toks, catalog),
+        })
+    return entries
+
+
+def _v3_bell_decoys(a: dict, b: dict, complete_cues: list[dict]) -> list[dict]:
+    wc_b = len(b["tokens"])
+    bk = _v3_starter_bucket(b["tokens"])
+    out: list[dict] = []
+    for c in complete_cues:
+        if c["idx"] in (a["idx"], b["idx"]):
+            continue
+        if not (c["start"] - b["end"] >= 15.0 - 1e-9 or a["start"] - c["end"] >= 15.0 - 1e-9):
+            continue
+        if abs(len(c["tokens"]) - wc_b) > 0.30 * wc_b + 1e-9:
+            continue
+        if _v3_starter_bucket(c["tokens"]) != bk:
+            continue
+        out.append(c)
+    out.sort(key=lambda c: (abs(len(c["tokens"]) - wc_b), abs(c["start"] - b["end"]), c["idx"]))
+    return out
+
+
+def _v3_topic_hard(a: dict, b: dict, decoys: list[dict]) -> bool:
+    pair_stems = _v3_content_stems(a["tokens"]) | _v3_content_stems(b["tokens"])
+    for d in decoys:
+        for w in d["tokens"]:
+            if w.isalpha() and len(w) >= 4 and _v3_stem_key(w) in pair_stems:
+                return True
+    return False
+
+
+def _v3_bell_entries(slug: str, cues: list[dict],
+                     catalog: dict | None) -> tuple[list[dict], tuple[float, float, float]]:
+    for c in cues:
+        c["_complete"] = _v3_is_complete_sentence(c)
+    complete_cues = [c for c in cues if c["_complete"]]
+    by_idx = {c["idx"]: c for c in cues}
+    records: list[dict] = []
+    for a in cues:
+        if not a["_complete"]:
+            continue
+        b = by_idx.get(a["idx"] + 1)
+        if b is None or not b["_complete"]:
+            continue
+        gap = round(b["start"] - a["end"], 2)
+        if gap < -1e-9 or gap > 1.5 + 1e-9:
+            continue
+        if _v3_ends_question(a["text"]):
+            tier = 1
+        else:
+            if not _v3_bell_bridge_ok(a, b):
+                continue
+            tier = 2
+        decs = _v3_bell_decoys(a, b, complete_cues)
+        if len(decs) < 2:
+            continue
+        records.append({"a": a, "b": b, "tier": tier, "decs": decs, "chosen": decs[:2]})
+
+    def _stats(chosen_list: list[list[dict]]) -> tuple[float, float, float]:
+        n = len(chosen_list)
+        if n == 0:
+            return 0.0, 0.0, 0.0
+        lb = sb = sg = 0.0
+        for rec, ds in zip(records, chosen_list):
+            bw = len(rec["b"]["tokens"])
+            wcs = [bw] + [len(d["tokens"]) for d in ds]
+            mx, mn = max(wcs), min(wcs)
+            if bw == mx:
+                lb += 1.0 / wcs.count(mx)
+            if bw == mn:
+                sb += 1.0 / wcs.count(mn)
+            buckets = [_v3_starter_bucket(rec["b"]["tokens"])] + [
+                _v3_starter_bucket(d["tokens"]) for d in ds
+            ]
+            sg += 1.0 / buckets.count(buckets[0])
+        return lb / n, sb / n, sg / n
+
+    def _violation(lb: float, sb: float, sg: float) -> float:
+        return max(0.0, lb - 0.45) + max(0.0, sb - 0.45) + max(0.0, sg - 0.55)
+
+    chosen_list = [rec["chosen"] for rec in records]
+    lb, sb, sg = _stats(chosen_list)
+    if records and _violation(lb, sb, sg) > 1e-12:
+        cand_pairs: list[list[list[dict]]] = []
+        for rec in records:
+            pool = rec["decs"][:12]
+            bw = len(rec["b"]["tokens"])
+            pairs: list[tuple[tuple, list[dict]]] = []
+            for i in range(len(pool)):
+                for j in range(i + 1, len(pool)):
+                    d1, d2 = pool[i], pool[j]
+                    key = (
+                        max(abs(len(d1["tokens"]) - bw), abs(len(d2["tokens"]) - bw)),
+                        abs(len(d1["tokens"]) - bw) + abs(len(d2["tokens"]) - bw),
+                        abs(d1["start"] - rec["b"]["end"]) + abs(d2["start"] - rec["b"]["end"]),
+                        d1["idx"], d2["idx"],
+                    )
+                    pairs.append((key, [d1, d2]))
+            pairs.sort(key=lambda x: x[0])
+            cand_pairs.append([p[1] for p in pairs])
+        for _pass in range(6):
+            changed = False
+            for idx in range(len(records)):
+                prev_pair = chosen_list[idx]
+                best_pair = prev_pair
+                best_obj = (_violation(lb, sb, sg), lb + sb + sg)
+                for cand in cand_pairs[idx]:
+                    chosen_list[idx] = cand
+                    l2, s2, g2 = _stats(chosen_list)
+                    obj = (_violation(l2, s2, g2), l2 + s2 + g2)
+                    if (obj[0] < best_obj[0] - 1e-12
+                            or (abs(obj[0] - best_obj[0]) <= 1e-12
+                                and obj[1] < best_obj[1] - 1e-12)):
+                        best_obj = obj
+                        best_pair = cand
+                chosen_list[idx] = best_pair
+                if best_pair is not prev_pair:
+                    changed = True
+                records[idx]["chosen"] = best_pair
+                lb, sb, sg = _stats(chosen_list)
+            if not changed:
+                break
+        lb, sb, sg = _stats(chosen_list)
+
+    entries: list[dict] = []
+    for rec, ds in zip(records, chosen_list):
+        a, b = rec["a"], rec["b"]
+        eid = f"{slug}-b{len(entries) + 1:02d}"
+        note_ids = sorted(
+            set(_v3_note_ids_for_tokens(a["tokens"], catalog))
+            | set(_v3_note_ids_for_tokens(b["tokens"], catalog))
+        )
+        entries.append({
+            "id": eid,
+            "tier": rec["tier"],
+            "topicHard": _v3_topic_hard(a, b, ds),
+            "promptCueId": int(a["idx"]),
+            "answerCueId": int(b["idx"]),
+            "promptStartSec": round(float(a["start"]), 2),
+            "promptEndSec": round(float(a["end"]), 2),
+            "promptText": a["text"],
+            "answerStartSec": round(float(b["start"]), 2),
+            "answerEndSec": round(float(b["end"]), 2),
+            "answerText": b["text"],
+            "choices": [b["text"], ds[0]["text"], ds[1]["text"]],
+            "answer": 0,
+            "noteIds": note_ids,
+        })
+    return entries, (lb, sb, sg)
+
+
+def _v3_metrics(v3: dict, cues: list[dict] | None = None) -> dict:
+    press = v3.get("press") if isinstance(v3.get("press"), list) else []
+    bell = v3.get("bell") if isinstance(v3.get("bell"), list) else []
+    lb = sb = sg = 0.0
+    topic_hard = 0
+    cue_sets: list[frozenset[int]] = []
+    for e in bell:
+        if not isinstance(e, dict):
+            continue
+        choices = e.get("choices") if isinstance(e.get("choices"), list) else []
+        wcs = [len(_v3_tokens(str(ch))) for ch in choices]
+        ans = e.get("answer")
+        if wcs and isinstance(ans, int) and 0 <= ans < len(wcs):
+            aw = wcs[ans]
+            mx, mn = max(wcs), min(wcs)
+            if aw == mx:
+                lb += 1.0 / wcs.count(mx)
+            if aw == mn:
+                sb += 1.0 / wcs.count(mn)
+            buckets = [_v3_starter_bucket(_v3_tokens(str(ch))) for ch in choices]
+            sg += 1.0 / buckets.count(buckets[ans])
+        if e.get("topicHard") is True:
+            topic_hard += 1
+        ids = [e.get("promptCueId"), e.get("answerCueId")]
+        if all(isinstance(x, int) and not isinstance(x, bool) for x in ids):
+            cue_sets.append(frozenset(ids))
+    n = len(bell)
+    bell_disjoint = _exact_max_disjoint_cue_sets(cue_sets) if cue_sets else 0
+
+    sweeps: list[float] = []
+    tile_total = 0
+    case_leak = 0
+    for e in press:
+        if not isinstance(e, dict):
+            continue
+        tiles = e.get("tiles") if isinstance(e.get("tiles"), list) else []
+        targets = e.get("targets") if isinstance(e.get("targets"), list) else []
+        for t in tiles:
+            if isinstance(t, str):
+                tile_total += 1
+                if t != t.lower():
+                    case_leak += 1
+        if (len(tiles) == 6 and len(targets) == 3
+                and all(isinstance(i, int) and not isinstance(i, bool) and 0 <= i < 6 for i in targets)
+                and len(set(targets)) == 3):
+            tset = set(targets)
+            vals = [(len(str(tiles[i])), 1 if i in tset else 0) for i in range(6)]
+            valid = fav = 0
+            for sub in itertools.combinations(range(6), 3):
+                chosen = [vals[i][0] for i in sub]
+                rest = [vals[i][0] for i in range(6) if i not in sub]
+                if min(chosen) >= max(rest):
+                    valid += 1
+                    if all(vals[i][1] == 1 for i in sub):
+                        fav += 1
+            sweeps.append(fav / valid if valid else 0.0)
+    return {
+        "press": len(press),
+        "bell": len(bell),
+        "bellDisjoint": bell_disjoint,
+        "topicHard": topic_hard,
+        "longestBias": lb / n if n else 0.0,
+        "shortestBias": sb / n if n else 0.0,
+        "starterBias": sg / n if n else 0.0,
+        "pressSweepAvg": (sum(sweeps) / len(sweeps)) if sweeps else 0.0,
+        "pressSweepMax": max(sweeps) if sweeps else 0.0,
+        "caseShortcut": (case_leak / tile_total) if tile_total else 0.0,
+        "caseLeak": case_leak,
+    }
+
+
+def build_v3(slug: str, cues: list[dict], note_catalog: dict | None,
+             echo_start: float | None) -> tuple[dict, dict]:
+    """Deterministic Press Deck + Closing Bell pack (v3) for one episode."""
+    use_cues = list(cues)
+    if echo_start is not None:
+        use_cues = [c for c in use_cues if float(c["end"]) <= float(echo_start) + 1e-6]
+    press = _v3_press_entries(slug, use_cues, note_catalog)
+    bell, (lb, sb, sg) = _v3_bell_entries(slug, use_cues, note_catalog)
+    payload = {"version": 1, "press": press, "bell": bell}
+    rev = hashlib.sha256(
+        json.dumps(payload, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()[:8]
+    v3 = {"version": 1, "rev": rev, "press": press, "bell": bell}
+    metrics = _v3_metrics(v3, use_cues)
+    metrics["longestBias"] = lb
+    metrics["shortestBias"] = sb
+    metrics["starterBias"] = sg
+    return v3, metrics
+
+
+def validate_v3(v3: dict, slug: str, cues: list[dict], echo_start: float | None,
+                catalog: dict | None = None) -> list[str]:
+    """Entry-level strict validation for v3 (schema, rev, press/bell whitelist)."""
+    errors: list[str] = []
+    where = f"{slug}.v3"
+    if not isinstance(v3, dict):
+        return [f"{where}: missing v3 object"]
+    if v3.get("version") != 1:
+        _err(errors, where, f"version must be 1 (got {v3.get('version')!r})")
+    for key in ("version", "rev", "press", "bell"):
+        if key not in v3:
+            _err(errors, where, f"missing key {key}")
+    press = v3.get("press")
+    bell = v3.get("bell")
+    if not isinstance(press, list):
+        _err(errors, where, "press must be an array")
+        press = []
+    if not isinstance(bell, list):
+        _err(errors, where, "bell must be an array")
+        bell = []
+    expected_rev = hashlib.sha256(
+        json.dumps({"version": 1, "press": press, "bell": bell},
+                   sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    ).hexdigest()[:8]
+    if v3.get("rev") != expected_rev:
+        _err(errors, where, f"rev mismatch: {v3.get('rev')!r} != {expected_rev!r}")
+
+    cue_by_idx = {c["idx"]: c for c in cues}
+    other_cue_words_cache: dict[int, dict[str, set[int]]] = {}
+
+    def _other_words(cue_idx: int) -> dict[str, set[int]]:
+        if cue_idx not in other_cue_words_cache:
+            m: dict[str, set[int]] = defaultdict(set)
+            for oc in cues:
+                if oc["idx"] == cue_idx:
+                    continue
+                for w in oc["tokens"]:
+                    m[w].add(oc["idx"])
+            other_cue_words_cache[cue_idx] = m
+        return other_cue_words_cache[cue_idx]
+
+    seen_press_ids: set[str] = set()
+    for i, e in enumerate(press):
+        pw = f"{where}.press[{i}]"
+        if not isinstance(e, dict):
+            _err(errors, pw, "must be an object")
+            continue
+        if set(e.keys()) != V3_PRESS_KEYS:
+            _err(errors, pw, f"keys must be exactly {sorted(V3_PRESS_KEYS)} (got {sorted(e.keys())})")
+        if "role" in e:
+            _err(errors, pw, "must not contain role field")
+        eid = e.get("id")
+        if not isinstance(eid, str) or not eid.startswith(f"{slug}-p"):
+            _err(errors, pw, f"bad id {eid!r}")
+        elif eid in seen_press_ids:
+            _err(errors, pw, f"duplicate id {eid!r}")
+        else:
+            seen_press_ids.add(eid)
+        cue_ids = e.get("cueIds")
+        if not (isinstance(cue_ids, list) and len(cue_ids) == 1
+                and isinstance(cue_ids[0], int) and not isinstance(cue_ids[0], bool)):
+            _err(errors, pw, "cueIds must be a single-element integer list")
+            continue
+        cue = cue_by_idx.get(cue_ids[0])
+        if cue is None:
+            _err(errors, pw, f"unknown cueId {cue_ids[0]}")
+            continue
+        st, en = e.get("startSec"), e.get("endSec")
+        if not (_is_num(st) and _is_num(en)):
+            _err(errors, pw, "startSec/endSec must be numbers")
+            continue
+        if abs(st - cue["start"]) > 0.011 or abs(en - cue["end"]) > 0.011:
+            _err(errors, pw, f"bounds {st}-{en} do not match cue {cue['start']}-{cue['end']}")
+        dur = round(en - st, 2)
+        if not (3.0 - 1e-9 <= dur <= 5.8 + 1e-9):
+            _err(errors, pw, f"duration {dur:.2f}s outside 3.0-5.8s")
+        if st <= 10.0 + 1e-9:
+            _err(errors, pw, f"startSec {st} must be > 10s")
+        if echo_start is not None and en > float(echo_start) + 1e-6:
+            _err(errors, pw, f"endSec {en} exceeds echo_start_s {echo_start}")
+        text = e.get("text")
+        if not isinstance(text, str) or not text.strip():
+            _err(errors, pw, "text must be non-empty")
+            continue
+        if not _is_ascii_clean(text):
+            _err(errors, pw, "text is not ASCII clean")
+        if re.search(r"\bmetta\b", text, re.IGNORECASE):
+            _err(errors, pw, "text contains Metta")
+        if text != cue["text"]:
+            _err(errors, pw, "text does not match cue text")
+        toks = cue["tokens"]
+        if not (8 <= len(toks) <= 18):
+            _err(errors, pw, f"word count {len(toks)} outside 8-18")
+        tiles = e.get("tiles")
+        targets = e.get("targets")
+        if not (isinstance(tiles, list) and len(tiles) == 6 and all(isinstance(t, str) for t in tiles)):
+            _err(errors, pw, "tiles must be 6 strings")
+            continue
+        if len(set(tiles)) != 6:
+            _err(errors, pw, "tiles must be 6 unique words")
+        for t in tiles:
+            if t != t.lower():
+                _err(errors, pw, f"tile {t!r} must be lowercase")
+            if not (4 <= len(t) <= 14):
+                _err(errors, pw, f"tile {t!r} length outside 4-14")
+            if not t.isalpha():
+                _err(errors, pw, f"tile {t!r} must be alphabetic")
+        if not (isinstance(targets, list) and len(targets) == 3
+                and all(isinstance(x, int) and not isinstance(x, bool) for x in targets)):
+            _err(errors, pw, "targets must be 3 integer indices")
+            continue
+        if len(set(targets)) != 3 or any(not (0 <= x < 6) for x in targets):
+            _err(errors, pw, "targets must be 3 unique indices in 0..5")
+            continue
+        target_words = [tiles[x] for x in targets]
+        positions: list[int] = []
+        for tw in target_words:
+            if not (4 <= len(tw) <= 14) or not tw.isalpha() or tw in V3_CONTENT_STOP:
+                _err(errors, pw, f"target {tw!r} is not a valid content word")
+            if tw in toks:
+                positions.append(toks.index(tw))
+            else:
+                _err(errors, pw, f"target {tw!r} not in cue text")
+        if len(positions) == 3 and positions != sorted(positions):
+            _err(errors, pw, f"targets not in ascending spoken order ({positions})")
+        if len({_v3_stem_key(w) for w in target_words}) != 3:
+            _err(errors, pw, "targets must have 3 distinct stems")
+        clip_forms: set[str] = set()
+        for w in toks:
+            clip_forms |= set(_word_forms(w))
+        decoy_words = [tiles[i] for i in range(6) if i not in set(targets)]
+        for dw in decoy_words:
+            if set(_word_forms(dw)) & clip_forms:
+                _err(errors, pw, f"decoy {dw!r} shares a stem with cue text")
+            if dw in toks:
+                _err(errors, pw, f"decoy {dw!r} appears in cue text")
+        matched = any(
+            all(abs(len(perm[i]) - len(target_words[i])) <= 2 for i in range(3))
+            for perm in itertools.permutations(decoy_words)
+        )
+        if not matched:
+            _err(errors, pw, f"no decoy/target pairing within |len diff| <= 2 "
+                             f"(targets={target_words}, decoys={decoy_words})")
+        other_words = _other_words(cue["idx"])
+        for dw in decoy_words:
+            if dw not in other_words:
+                _err(errors, pw, f"decoy {dw!r} not found in another cue of {slug}")
+        if all(dw in other_words for dw in decoy_words):
+            distinct_cues = any(
+                len(set(combo)) == 3
+                for combo in itertools.product(*[sorted(other_words[dw]) for dw in decoy_words])
+            )
+            if not distinct_cues:
+                _err(errors, pw, "3 decoys cannot be sourced from 3 distinct other cues")
+        alts: list[list[str]] = []
+        for tw in target_words:
+            cand = sorted({
+                w for w in other_words
+                if 4 <= len(w) <= 14 and w.isalpha() and w not in V3_CONTENT_STOP
+                and not (set(_word_forms(w)) & clip_forms)
+                and abs(len(w) - len(tw)) <= 2
+            })
+            alts.append(cand)
+        combos = 0
+
+        def _rec(i: int, chosen: list[str]) -> None:
+            nonlocal combos
+            if combos >= 2:
+                return
+            if i == 3:
+                combos += 1
+                return
+            for d in alts[i]:
+                if d in chosen:
+                    continue
+                _rec(i + 1, chosen + [d])
+
+        _rec(0, [])
+        if combos < 2:
+            _err(errors, pw, f"fewer than 2 distinct decoy combinations (found {combos})")
+        tset = set(targets)
+        vals = [(len(tiles[i]), 1 if i in tset else 0) for i in range(6)]
+        valid = fav = 0
+        for sub in itertools.combinations(range(6), 3):
+            chosen = [vals[i][0] for i in sub]
+            rest = [vals[i][0] for i in range(6) if i not in sub]
+            if min(chosen) >= max(rest):
+                valid += 1
+                if all(vals[i][1] == 1 for i in sub):
+                    fav += 1
+        sweep = fav / valid if valid else 0.0
+        if sweep > 0.05 + 1e-9:
+            _err(errors, pw, f"length-sweep all-3-longest probability {sweep:.4f} exceeds 5%")
+        note_ids = e.get("noteIds")
+        if not isinstance(note_ids, list) or not all(isinstance(x, str) for x in note_ids):
+            _err(errors, pw, "noteIds must be a list of strings")
+        elif catalog is not None:
+            for nid in note_ids:
+                if nid not in catalog:
+                    _err(errors, pw, f"noteIds references unknown note {nid!r}")
+
+    comp_by_idx = {c["idx"]: _v3_is_complete_sentence(c) for c in cues}
+    comp_by_text: dict[str, list[dict]] = defaultdict(list)
+    for c in cues:
+        if comp_by_idx[c["idx"]]:
+            comp_by_text[c["text"]].append(c)
+    seen_bell_ids: set[str] = set()
+    for i, e in enumerate(bell):
+        bw = f"{where}.bell[{i}]"
+        if not isinstance(e, dict):
+            _err(errors, bw, "must be an object")
+            continue
+        if set(e.keys()) != V3_BELL_KEYS:
+            _err(errors, bw, f"keys must be exactly {sorted(V3_BELL_KEYS)} (got {sorted(e.keys())})")
+        eid = e.get("id")
+        if not isinstance(eid, str) or not eid.startswith(f"{slug}-b"):
+            _err(errors, bw, f"bad id {eid!r}")
+        elif eid in seen_bell_ids:
+            _err(errors, bw, f"duplicate id {eid!r}")
+        else:
+            seen_bell_ids.add(eid)
+        tier = e.get("tier")
+        if tier not in (1, 2):
+            _err(errors, bw, f"tier must be 1 or 2 (got {tier!r})")
+        if not isinstance(e.get("topicHard"), bool):
+            _err(errors, bw, "topicHard must be a boolean")
+        p_id, a_id = e.get("promptCueId"), e.get("answerCueId")
+        if not (isinstance(p_id, int) and not isinstance(p_id, bool)
+                and isinstance(a_id, int) and not isinstance(a_id, bool)):
+            _err(errors, bw, "promptCueId/answerCueId must be integers")
+            continue
+        if a_id != p_id + 1:
+            _err(errors, bw, f"answerCueId {a_id} must equal promptCueId + 1 ({p_id + 1})")
+        a = cue_by_idx.get(p_id)
+        b = cue_by_idx.get(a_id)
+        if a is None or b is None:
+            _err(errors, bw, f"unknown prompt/answer cue {p_id}->{a_id}")
+            continue
+        if not comp_by_idx.get(p_id) or not comp_by_idx.get(a_id):
+            _err(errors, bw, "prompt/answer cue fails single-cue complete-sentence whitelist")
+        pst, pen = e.get("promptStartSec"), e.get("promptEndSec")
+        ast, aen = e.get("answerStartSec"), e.get("answerEndSec")
+        if not all(_is_num(x) for x in (pst, pen, ast, aen)):
+            _err(errors, bw, "cue start/end seconds must be numbers")
+            continue
+        if (abs(pst - a["start"]) > 0.011 or abs(pen - a["end"]) > 0.011
+                or abs(ast - b["start"]) > 0.011 or abs(aen - b["end"]) > 0.011):
+            _err(errors, bw, "cue bounds do not match SRT cues")
+        if pst <= 10.0 + 1e-9:
+            _err(errors, bw, f"promptStartSec {pst} must be > 10s")
+        if echo_start is not None and aen > float(echo_start) + 1e-6:
+            _err(errors, bw, f"answerEndSec {aen} exceeds echo_start_s {echo_start}")
+        if e.get("promptText") != a["text"]:
+            _err(errors, bw, "promptText does not match prompt cue")
+        if e.get("answerText") != b["text"]:
+            _err(errors, bw, "answerText does not match answer cue")
+        gap = round(b["start"] - a["end"], 2)
+        if gap < -1e-9 or gap > 1.5 + 1e-9:
+            _err(errors, bw, f"cue gap {gap:.2f}s outside 0-1.5s")
+        if _v3_ends_question(a["text"]):
+            if tier != 1:
+                _err(errors, bw, f"question prompt must be tier 1 (got {tier!r})")
+        else:
+            if tier != 2:
+                _err(errors, bw, f"non-question prompt must be tier 2 (got {tier!r})")
+            elif not _v3_bell_bridge_ok(a, b):
+                _err(errors, bw, "tier-2 pair lacks stem overlap / discourse bridge / anaphora")
+        choices = e.get("choices")
+        answer = e.get("answer")
+        if not (isinstance(choices, list) and len(choices) == 3 and all(isinstance(x, str) for x in choices)):
+            _err(errors, bw, "choices must be 3 strings")
+            continue
+        if not (isinstance(answer, int) and not isinstance(answer, bool) and answer in (0, 1, 2)):
+            _err(errors, bw, f"answer must be 0, 1, or 2 (got {answer!r})")
+            continue
+        if choices[answer] != b["text"]:
+            _err(errors, bw, "choices[answer] must equal answerText")
+        if len(set(choices)) != 3:
+            _err(errors, bw, "choices must be 3 distinct sentences")
+        wc_b = len(b["tokens"])
+        bk = _v3_starter_bucket(b["tokens"])
+        decoy_texts = [choices[j] for j in range(3) if j != answer]
+        decoy_candidates: list[list[dict]] = []
+        for dtxt in decoy_texts:
+            cands = comp_by_text.get(dtxt, [])
+            if not cands:
+                _err(errors, bw, f"decoy {dtxt!r} is not a complete single-cue sentence in {slug}")
+                decoy_candidates.append([])
+                continue
+            valid_c: list[dict] = []
+            for c in cands:
+                if c["idx"] in (p_id, a_id):
+                    continue
+                if not (c["start"] - b["end"] >= 15.0 - 1e-9
+                        or a["start"] - c["end"] >= 15.0 - 1e-9):
+                    continue
+                if abs(len(c["tokens"]) - wc_b) > 0.30 * wc_b + 1e-9:
+                    continue
+                if _v3_starter_bucket(c["tokens"]) != bk:
+                    continue
+                valid_c.append(c)
+            if not valid_c:
+                _err(errors, bw, f"decoy {dtxt!r} violates distance/starter/word-count constraints")
+            decoy_candidates.append(valid_c)
+        if all(decoy_candidates):
+            pair_stems = _v3_content_stems(a["tokens"]) | _v3_content_stems(b["tokens"])
+            any_overlap = any(
+                any(w.isalpha() and len(w) >= 4 and _v3_stem_key(w) in pair_stems for w in c["tokens"])
+                for cands in decoy_candidates for c in cands
+            )
+            if e.get("topicHard") is True and not any_overlap:
+                _err(errors, bw, "topicHard=true but no decoy shares a content-word stem with prompt/answer")
+            if e.get("topicHard") is False and any_overlap:
+                _err(errors, bw, "topicHard=false but a decoy shares a content-word stem with prompt/answer")
+        note_ids = e.get("noteIds")
+        if not isinstance(note_ids, list) or not all(isinstance(x, str) for x in note_ids):
+            _err(errors, bw, "noteIds must be a list of strings")
+        elif catalog is not None:
+            for nid in note_ids:
+                if nid not in catalog:
+                    _err(errors, bw, f"noteIds references unknown note {nid!r}")
+    return errors
+
+
+def validate_v3_gates(v3: dict, slug: str, cues: list[dict] | None = None) -> list[str]:
+    """Permanent pack-level v3 gates (pool minimums, anti-shortcut biases)."""
+    errors: list[str] = []
+    where = f"{slug}.v3"
+    m = _v3_metrics(v3, cues)
+    if m["press"] < 10:
+        _err(errors, where, f"press needs >= 10 clips (got {m['press']})")
+    if m["bell"] < 6:
+        _err(errors, where, f"bell needs >= 6 pairs (got {m['bell']})")
+    if m["bellDisjoint"] < 6:
+        _err(errors, where, f"bellDisjoint needs >= 6 (got {m['bellDisjoint']})")
+    press_cue_ids: set[int] = set()
+    for e in v3.get("press", []) if isinstance(v3.get("press"), list) else []:
+        if isinstance(e, dict) and isinstance(e.get("cueIds"), list):
+            press_cue_ids.update(x for x in e["cueIds"] if isinstance(x, int) and not isinstance(x, bool))
+    if len(press_cue_ids) < 6:
+        _err(errors, where, f"press needs >= 6 non-overlapping single-cue clips (got {len(press_cue_ids)})")
+    if m["longestBias"] > 0.45 + 1e-9:
+        _err(errors, where, f"bell longest-bias {m['longestBias']:.3f} exceeds 45%")
+    if m["shortestBias"] > 0.45 + 1e-9:
+        _err(errors, where, f"bell shortest-bias {m['shortestBias']:.3f} exceeds 45%")
+    if m["starterBias"] > 0.55 + 1e-9:
+        _err(errors, where, f"bell starter-bias {m['starterBias']:.3f} exceeds 55%")
+    if m["pressSweepAvg"] > 0.05 + 1e-9:
+        _err(errors, where, f"press length-sweep avg {m['pressSweepAvg']:.4f} exceeds 5%")
+    if m["pressSweepMax"] > 0.05 + 1e-9:
+        _err(errors, where, f"press length-sweep max {m['pressSweepMax']:.4f} exceeds 5%")
+    if m["caseShortcut"] != 0.0 or m["caseLeak"] != 0:
+        _err(errors, where, f"press case shortcut must be 0% (leaks={m['caseLeak']})")
+    return errors
+
+
+# ---------------------------------------------------------------------------
 # Build orchestration
 # ---------------------------------------------------------------------------
 
@@ -2271,6 +3187,26 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
                 v2_reason = (f"insufficient v2 pools: switch={len(v2.get('switch', []))} "
                              f"court={len(v2.get('court', []))} stealth={len(v2.get('stealth', []))}")
 
+        numbered = parse_srt_numbered(ROOT / ep["srt"])
+        v3_echo_limit = float(echo_start) if echo_start is not None else round(duration - 140.0, 2)
+        v3_cues = _v3_clean_cues(numbered, v3_echo_limit)
+        v3, v3_stats = build_v3(slug, v3_cues, v2_catalog, v3_echo_limit)
+        pack["v3"] = v3
+        v3_errors = validate_v3(v3, slug, v3_cues, v3_echo_limit, catalog=v2_catalog)
+        all_errors.extend(v3_errors)
+        v3_metrics = _v3_metrics(v3, v3_cues)
+        press_ready = bool(v3_metrics["press"] >= 10)
+        bell_ready = bool(v3_metrics["bell"] >= 6 and v3_metrics["bellDisjoint"] >= 6)
+        v3_ready = press_ready and bell_ready
+        if v3_ready:
+            v3_reason = ""
+        elif v3_errors:
+            v3_reason = v3_errors[0]
+        elif not bell_ready:
+            v3_reason = "insufficient_bell_pairs"
+        else:
+            v3_reason = "insufficient_press_clips"
+
         packs[slug] = pack
         manifest_entries.append({
             "number": ep["number"],
@@ -2301,6 +3237,17 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
                 "noteHits": v2_stats.get("noteHits", 0),
                 "reason": v2_reason,
             },
+            "arcadeV3": {
+                "ready": v3_ready,
+                "pressReady": press_ready,
+                "bellReady": bell_ready,
+                "rev": v3.get("rev"),
+                "press": v3_metrics["press"],
+                "bell": v3_metrics["bell"],
+                "bellDisjoint": v3_metrics["bellDisjoint"],
+                "topicHard": v3_metrics["topicHard"],
+                "reason": v3_reason,
+            },
         })
 
     if all_errors:
@@ -2330,6 +3277,9 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
                       f"sniper={m['counts']['sniper']} court={m['counts']['court']} echo={m['counts']['echo']} "
                       f"[v2 switch={av2['switch']} court={av2['court']} stealth={av2['stealth']} "
                       f"noteHits={av2['noteHits']} rev={av2['rev']}] [{tag}]")
+                av3 = m["arcadeV3"]
+                print(f"      v3 press={av3['press']} bell={av3['bell']} disjoint={av3['bellDisjoint']} "
+                      f"topicHard={av3['topicHard']} rev={av3['rev']} ready={av3['ready']}")
 
     return {"manifest": manifest, "packs": packs, "episodes": raw_eps, "manifest_entries": manifest_entries}
 
@@ -2463,6 +3413,7 @@ def check_all(verbose: bool = True) -> list[str]:
         errors.append("manifest episodes must be sorted newest first (number descending)")
 
     v2_meta: dict[str, dict] = {}
+    v3_meta: dict[str, dict] = {}
     dangle_gt0_total = 0
     trailing_dangle_total = 0
     for m in manifest["episodes"]:
@@ -2480,7 +3431,7 @@ def check_all(verbose: bool = True) -> list[str]:
         else:
             for k in ("number", "slug", "title", "shortTitle", "themeTag", "difficulty", "audio",
                       "notesHtml", "duration_s", "echo_start_s", "phrases", "dataFile", "curated",
-                      "counts", "arcadeV2"):
+                      "counts", "arcadeV2", "arcadeV3"):
                 if k not in dm:
                     errors.append(f"{slug}: manifest entry missing {k}")
             if dm.get("counts") != m["counts"]:
@@ -2584,6 +3535,70 @@ def check_all(verbose: bool = True) -> list[str]:
                     if dm.get("arcadeV2") != m.get("arcadeV2"):
                         errors.append(f"{slug}: manifest arcadeV2 mismatch {dm.get('arcadeV2')} vs {m.get('arcadeV2')}")
 
+        # ---- v3 permanent gates + determinism + manifest mirror ----
+        v3 = pack.get("v3")
+        v3_2 = built2["packs"][slug].get("v3")
+        v3_echo_limit = (float(m["echo_start_s"]) if m.get("echo_start_s") is not None
+                         else round(m["duration_s"] - 140.0, 2))
+        v3_cues = (_v3_clean_cues(parse_srt_numbered(ROOT / ep_meta["srt"]), v3_echo_limit)
+                   if ep_meta.get("srt") else [])
+        errors.extend(validate_v3(v3, slug, v3_cues, v3_echo_limit, catalog=v2_catalog))
+        errors.extend(validate_v3_gates(v3, slug, v3_cues))
+        if isinstance(v3, dict):
+            canon1 = json.dumps(v3, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+            canon2 = json.dumps(v3_2, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+            rev3_1 = v3.get("rev")
+            rev3_2 = v3_2.get("rev") if isinstance(v3_2, dict) else None
+            if rev3_1 != rev3_2:
+                errors.append(f"{slug}: non-deterministic v3 rev ({rev3_1!r} vs {rev3_2!r})")
+            if canon1 != canon2:
+                errors.append(f"{slug}: non-deterministic v3 canonical JSON bytes between two builds")
+            if "metta" in json.dumps(v3, ensure_ascii=False).lower():
+                errors.append(f"{slug}: v3 payload still contains Whisper typo 'Metta'")
+            vm3 = _v3_metrics(v3, v3_cues)
+            press_ready = bool(vm3["press"] >= 10)
+            bell_ready = bool(vm3["bell"] >= 6 and vm3["bellDisjoint"] >= 6)
+            v3_ready = press_ready and bell_ready
+            v3_meta[slug] = {
+                **vm3,
+                "pressReady": press_ready,
+                "bellReady": bell_ready,
+                "ready": v3_ready,
+            }
+            if dm:
+                av3 = dm.get("arcadeV3")
+                if not isinstance(av3, dict):
+                    errors.append(f"{slug}: manifest arcadeV3 missing/invalid")
+                else:
+                    for k in ("ready", "pressReady", "bellReady", "rev", "press",
+                              "bell", "bellDisjoint", "topicHard", "reason"):
+                        if k not in av3:
+                            errors.append(f"{slug}: arcadeV3 missing {k}")
+                    if av3.get("rev") != v3.get("rev"):
+                        errors.append(f"{slug}: arcadeV3.rev mismatch {av3.get('rev')!r} vs {v3.get('rev')!r}")
+                    if av3.get("press") != vm3["press"]:
+                        errors.append(f"{slug}: arcadeV3.press mismatch {av3.get('press')!r} vs {vm3['press']}")
+                    if av3.get("bell") != vm3["bell"]:
+                        errors.append(f"{slug}: arcadeV3.bell mismatch {av3.get('bell')!r} vs {vm3['bell']}")
+                    if av3.get("bellDisjoint") != vm3["bellDisjoint"]:
+                        errors.append(f"{slug}: arcadeV3.bellDisjoint mismatch {av3.get('bellDisjoint')!r} vs {vm3['bellDisjoint']}")
+                    if av3.get("topicHard") != vm3["topicHard"]:
+                        errors.append(f"{slug}: arcadeV3.topicHard mismatch {av3.get('topicHard')!r} vs {vm3['topicHard']}")
+                    if av3.get("pressReady") != press_ready:
+                        errors.append(f"{slug}: arcadeV3.pressReady mismatch")
+                    if av3.get("bellReady") != bell_ready:
+                        errors.append(f"{slug}: arcadeV3.bellReady mismatch")
+                    if av3.get("ready") != v3_ready:
+                        errors.append(f"{slug}: arcadeV3.ready mismatch")
+                    if v3_ready and av3.get("reason", "") != "":
+                        errors.append(f"{slug}: ready arcadeV3 must have empty reason")
+                    if not v3_ready and not av3.get("reason"):
+                        errors.append(f"{slug}: not-ready arcadeV3 must carry a reason")
+                    if (m["curated"] or m["number"] <= 9) and not av3.get("ready"):
+                        errors.append(f"{slug}: arcadeV3.ready must be true (reason={av3.get('reason')!r})")
+                    if dm.get("arcadeV3") != m.get("arcadeV3"):
+                        errors.append(f"{slug}: manifest arcadeV3 mismatch {dm.get('arcadeV3')} vs {m.get('arcadeV3')}")
+
     if trailing_dangle_total > 0:
         errors.append(
             f"v2 dangling windows: {trailing_dangle_total} windows end in a function word "
@@ -2629,12 +3644,23 @@ def check_all(verbose: bool = True) -> list[str]:
               f"({gates['ctx_reuse_ratio']:.1%})")
         print(f"[v2] dangling windows across EP01–EP09: dangle_pen>0={dangle_gt0_total}, "
               f"trailing_func_words={trailing_dangle_total} (target 0)")
+        v3_total_press = sum(v3_meta.get(m["slug"], {}).get("press", 0) for m in manifest["episodes"])
+        v3_total_bell = sum(v3_meta.get(m["slug"], {}).get("bell", 0) for m in manifest["episodes"])
+        v3_max_long = max((v3_meta.get(m["slug"], {}).get("longestBias", 0.0) for m in manifest["episodes"]), default=0.0)
+        v3_max_short = max((v3_meta.get(m["slug"], {}).get("shortestBias", 0.0) for m in manifest["episodes"]), default=0.0)
+        v3_max_starter = max((v3_meta.get(m["slug"], {}).get("starterBias", 0.0) for m in manifest["episodes"]), default=0.0)
+        v3_max_sweep = max((v3_meta.get(m["slug"], {}).get("pressSweepMax", 0.0) for m in manifest["episodes"]), default=0.0)
+        print(f"[v3] press={v3_total_press} bell={v3_total_bell} "
+              f"maxBellLongest={v3_max_long:.1%} maxBellShortest={v3_max_short:.1%} "
+              f"maxBellStarter={v3_max_starter:.1%} maxPressSweep={v3_max_sweep:.2%} caseShortcut=0.0%")
         for m in manifest["episodes"]:
             slug = m["slug"]
             e = m["echo_start_s"]
             echo_txt = f"{e:.2f}s" if isinstance(e, (int, float)) else "n/a"
             av2 = m["arcadeV2"]
+            av3 = m["arcadeV3"]
             vm = v2_meta.get(slug, {})
+            vm3 = v3_meta.get(slug, {})
             print(f"  {slug}: curated={m['curated']} | v1={m['counts']['sniper']}/{m['counts']['court']}/{m['counts']['echo']} "
                   f"| dur={m['duration_s']:.2f}s | echo_start={echo_txt} | {m['themeTag']} {m['difficulty']}")
             print(f"        v2 rev={av2['rev']} ready={av2['ready']} switch={av2['switch']} court={av2['court']} "
@@ -2642,6 +3668,12 @@ def check_all(verbose: bool = True) -> list[str]:
                   f"| stealthMax={vm.get('stealth_max', 0):.2f}s "
                   f"courtDisjointPairs={vm.get('max_disjoint', 0)} courtRounds={vm.get('rounds', 0)} "
                   f"dangle>0={vm.get('dangle_gt0', 0)} trailingDangle={vm.get('trailing_dangle', 0)}")
+            print(f"        v3 rev={av3['rev']} ready={av3['ready']} press={av3['press']} bell={av3['bell']} "
+                  f"bellDisjoint={av3['bellDisjoint']} topicHard={av3['topicHard']} "
+                  f"| pressReady={av3['pressReady']} bellReady={av3['bellReady']} "
+                  f"longest={vm3.get('longestBias', 0):.1%} shortest={vm3.get('shortestBias', 0):.1%} "
+                  f"starter={vm3.get('starterBias', 0):.1%} sweepAvg={vm3.get('pressSweepAvg', 0):.2%} "
+                  f"sweepMax={vm3.get('pressSweepMax', 0):.2%} caseShortcut={vm3.get('caseShortcut', 0):.1%}")
     return []
 
 
@@ -2673,6 +3705,27 @@ def self_test_fallback(verbose: bool = True) -> list[str]:
     v2_b, _stats_b = build_v2(fake, duration, notes, echo_start, source=pack)
     if v2_b.get("rev") != v2.get("rev"):
         errors.append(f"ep99: non-deterministic v2 rev ({v2.get('rev')!r} vs {v2_b.get('rev')!r})")
+    # v3 (Press Deck + Closing Bell) on simulated ep99 using ep08 material.
+    v3_echo_limit = float(echo_start) if echo_start is not None else round(duration - 140.0, 2)
+    v3_cues = _v3_clean_cues(parse_srt_numbered(ROOT / src["srt"]), v3_echo_limit)
+    v3, v3_stats = build_v3("ep99", v3_cues, v2_catalog, v3_echo_limit)
+    pack["v3"] = v3
+    errors.extend(validate_v3(v3, "ep99", v3_cues, v3_echo_limit, catalog=v2_catalog))
+    errors.extend(validate_v3_gates(v3, "ep99", v3_cues))
+    v3_b, _v3_stats_b = build_v3("ep99", v3_cues, v2_catalog, v3_echo_limit)
+    canon_a = json.dumps(v3, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    canon_b = json.dumps(v3_b, sort_keys=True, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    if v3_b.get("rev") != v3.get("rev"):
+        errors.append(f"ep99: non-deterministic v3 rev ({v3.get('rev')!r} vs {v3_b.get('rev')!r})")
+    if canon_a != canon_b:
+        errors.append("ep99: non-deterministic v3 canonical JSON bytes between two builds")
+    v3_metrics99 = _v3_metrics(v3, v3_cues)
+    press_ready99 = bool(v3_metrics99["press"] >= 10)
+    bell_ready99 = bool(v3_metrics99["bell"] >= 6 and v3_metrics99["bellDisjoint"] >= 6)
+    if not (press_ready99 and bell_ready99):
+        errors.append(f"ep99: v3 not ready (pressReady={press_ready99}, bellReady={bell_ready99})")
+    if "metta" in json.dumps(v3, ensure_ascii=False).lower():
+        errors.append("ep99: v3 payload contains Whisper typo 'Metta'")
     assert len(pack["sniper"]) == 6 and len(pack["court"]["rounds"]) == 4 and len(pack["echo"]) == 6
     for s in pack["sniper"]:
         assert s["sentence"].count("____") == 1
@@ -2717,6 +3770,12 @@ def self_test_fallback(verbose: bool = True) -> list[str]:
               f"(switch={len(v2.get('switch', []))}, court={len(v2.get('court', []))}, "
               f"stealth={len(v2.get('stealth', []))}, noteHits={v2_stats.get('noteHits')}, "
               f"stealthMax={stealth_max:.2f}s, courtDisjointPairs={max_disjoint}).")
+        print(f"[OK] --self-test-fallback v3 ep99: rev={v3.get('rev')} press={v3_metrics99['press']} "
+              f"bell={v3_metrics99['bell']} bellDisjoint={v3_metrics99['bellDisjoint']} "
+              f"topicHard={v3_metrics99['topicHard']} pressReady={press_ready99} bellReady={bell_ready99} "
+              f"longest={v3_metrics99['longestBias']:.1%} shortest={v3_metrics99['shortestBias']:.1%} "
+              f"starter={v3_metrics99['starterBias']:.1%} sweepAvg={v3_metrics99['pressSweepAvg']:.2%} "
+              f"sweepMax={v3_metrics99['pressSweepMax']:.2%} caseShortcut={v3_metrics99['caseShortcut']:.1%}")
         for s in pack["sniper"][:3]:
             print(f"  sniper {s['id']}: {s['answer']!r} @ {s['clipStart']}-{s['clipEnd']} "
                   f"choices={[c['tag'] for c in s['choices']]}")

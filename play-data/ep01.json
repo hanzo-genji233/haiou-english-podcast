@@ -1069,5 +1069,2043 @@
       "p_c73_c187_television"
     ],
     "starter": "p_c5_c230_point"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "fb3aa665",
+    "press": [
+      {
+        "id": "ep01-p01",
+        "startSec": 74.95,
+        "endSec": 80.37,
+        "cueIds": [
+          12
+        ],
+        "text": "You've got a sofa, a TV, maybe a solid oak cabinet to hold the TV.",
+        "tiles": [
+          "achieve",
+          "sofa",
+          "away",
+          "cabinet",
+          "solid",
+          "aisle"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p02",
+        "startSec": 81.01,
+        "endSec": 85.29,
+        "cueIds": [
+          13
+        ],
+        "text": "And at this point, the screens are so big, you just skip the cabinet entirely.",
+        "tiles": [
+          "away",
+          "achieve",
+          "point",
+          "screens",
+          "aisle",
+          "skip"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p03",
+        "startSec": 85.29,
+        "endSec": 89.57,
+        "cueIds": [
+          14
+        ],
+        "text": "You lean the TV against the wall and honestly just call it the wall.",
+        "tiles": [
+          "wall",
+          "bake",
+          "away",
+          "honestly",
+          "lean",
+          "actively"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p04",
+        "startSec": 112.75,
+        "endSec": 116.69,
+        "cueIds": [
+          20
+        ],
+        "text": "We were pulling from a BBC article that came out on December 23rd, 2026.",
+        "tiles": [
+          "article",
+          "came",
+          "achieve",
+          "pulling",
+          "already",
+          "away"
+        ],
+        "targets": [
+          3,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p05",
+        "startSec": 117.49,
+        "endSec": 123.03,
+        "cueIds": [
+          22
+        ],
+        "text": "Yeah. It explores why TV prices are somehow defying gravity and like beating inflation.",
+        "tiles": [
+          "somehow",
+          "actively",
+          "explores",
+          "prices",
+          "achieve",
+          "actual"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p06",
+        "startSec": 131.65,
+        "endSec": 136.73,
+        "cueIds": [
+          24
+        ],
+        "text": "OK, let's unpack this, starting with the sheer scale of the price drop.",
+        "tiles": [
+          "sheer",
+          "actively",
+          "starting",
+          "aisle",
+          "unpack",
+          "actual"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p07",
+        "startSec": 193.71,
+        "endSec": 198.91,
+        "cueIds": [
+          40
+        ],
+        "text": "So we are paying significantly less money and rocking away with significantly more screen.",
+        "tiles": [
+          "bake",
+          "paying",
+          "significantly",
+          "less",
+          "actual",
+          "manufacturing"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p08",
+        "startSec": 201.37,
+        "endSec": 205.95,
+        "cueIds": [
+          42
+        ],
+        "text": "Now, obviously, this isn't a direct price check on the exact same model year over year.",
+        "tiles": [
+          "obviously",
+          "actual",
+          "direct",
+          "price",
+          "algorithm",
+          "aisle"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p09",
+        "startSec": 222.31,
+        "endSec": 225.79,
+        "cueIds": [
+          48
+        ],
+        "text": "The BBC reporter called up a few independent electronic shops in the United States.",
+        "tiles": [
+          "independent",
+          "actual",
+          "actively",
+          "reporter",
+          "called",
+          "acquisition"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p10",
+        "startSec": 226.23,
+        "endSec": 230.11,
+        "cueIds": [
+          49
+        ],
+        "text": "You know, the classic local businesses with the letters TV glowing on the sign outside.",
+        "tiles": [
+          "achieve",
+          "local",
+          "aisle",
+          "classic",
+          "absolutely",
+          "businesses"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p11",
+        "startSec": 230.29,
+        "endSec": 233.69,
+        "cueIds": [
+          50
+        ],
+        "text": "Oh, yeah, and I imagine they are just feeling the squeeze on this.",
+        "tiles": [
+          "imagine",
+          "feeling",
+          "already",
+          "squeeze",
+          "analogy",
+          "achieve"
+        ],
+        "targets": [
+          0,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p12",
+        "startSec": 234.63,
+        "endSec": 238.17,
+        "cueIds": [
+          52
+        ],
+        "text": "I mean, some of them entirely stop selling televisions.",
+        "tiles": [
+          "achieve",
+          "actively",
+          "away",
+          "selling",
+          "stop",
+          "entirely"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p13",
+        "startSec": 242.27,
+        "endSec": 245.27,
+        "cueIds": [
+          55
+        ],
+        "text": "And the profit margins have just completely vanished.",
+        "tiles": [
+          "completely",
+          "absolutely",
+          "margins",
+          "actual",
+          "achieve",
+          "profit"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p14",
+        "startSec": 270.83,
+        "endSec": 275.23,
+        "cueIds": [
+          65
+        ],
+        "text": "I mean, put on a four-hour historical documentary about the history of the railways,",
+        "tiles": [
+          "achieve",
+          "absolutely",
+          "historical",
+          "acquisition",
+          "history",
+          "documentary"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p15",
+        "startSec": 277.49,
+        "endSec": 281.47,
+        "cueIds": [
+          67
+        ],
+        "text": "Oh, the railway fans listening are definitely going to be sending you angry emails about that one.",
+        "tiles": [
+          "fans",
+          "listening",
+          "away",
+          "railway",
+          "algorithm",
+          "achieve"
+        ],
+        "targets": [
+          3,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p16",
+        "startSec": 299.45,
+        "endSec": 303.91,
+        "cueIds": [
+          73
+        ],
+        "text": "The television is the flashy, exciting item that gets them through the front door.",
+        "tiles": [
+          "actively",
+          "absolutely",
+          "television",
+          "exciting",
+          "flashy",
+          "actual"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p17",
+        "startSec": 321.47,
+        "endSec": 324.97,
+        "cueIds": [
+          76
+        ],
+        "text": "And this brings us to the sheer scale of modern manufacturing.",
+        "tiles": [
+          "actual",
+          "angry",
+          "aisle",
+          "scale",
+          "brings",
+          "sheer"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p18",
+        "startSec": 325.31,
+        "endSec": 330.37,
+        "cueIds": [
+          77
+        ],
+        "text": "Yeah, this is where that BBC piece, they point to Chinese brands like Hisense and TCL.",
+        "tiles": [
+          "chinese",
+          "piece",
+          "point",
+          "aisle",
+          "angry",
+          "achieve"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p19",
+        "startSec": 331.75,
+        "endSec": 336.65,
+        "cueIds": [
+          80
+        ],
+        "text": "I mean, they just poured like billions into these absolutely massive, massive factories.",
+        "tiles": [
+          "affordable",
+          "actual",
+          "billions",
+          "poured",
+          "actively",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p20",
+        "startSec": 341.55,
+        "endSec": 345.97,
+        "cueIds": [
+          84
+        ],
+        "text": "You know, assuming things, they just get cheaper if you make like a whole a lot of them.",
+        "tiles": [
+          "cheaper",
+          "aisle",
+          "whole",
+          "assuming",
+          "achieve",
+          "actively"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p21",
+        "startSec": 361.39,
+        "endSec": 366.33,
+        "cueIds": [
+          95
+        ],
+        "text": "Right. And I spend, let's say, a thousand dollars on a commercial oven to cook my stuff in.",
+        "tiles": [
+          "dollars",
+          "thousand",
+          "actively",
+          "aisle",
+          "achieve",
+          "spend"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p22",
+        "startSec": 366.75,
+        "endSec": 370.77,
+        "cueIds": [
+          96
+        ],
+        "text": "Yeah. And if I only bake like 100 loaves of bread before my business goes under.",
+        "tiles": [
+          "aisle",
+          "loaves",
+          "bread",
+          "away",
+          "actual",
+          "bake"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p23",
+        "startSec": 371.29,
+        "endSec": 375.85,
+        "cueIds": [
+          97
+        ],
+        "text": "Well, I basically have ten dollars of oven cost baked into every single loaf.",
+        "tiles": [
+          "cost",
+          "bars",
+          "achieve",
+          "away",
+          "oven",
+          "dollars"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p24",
+        "startSec": 376.13,
+        "endSec": 379.57,
+        "cueIds": [
+          98
+        ],
+        "text": "Like a ten dollar baseline before you even buy the flour.",
+        "tiles": [
+          "aisle",
+          "baseline",
+          "flour",
+          "actively",
+          "dollar",
+          "actual"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p25",
+        "startSec": 396.03,
+        "endSec": 399.41,
+        "cueIds": [
+          103
+        ],
+        "text": "Right. Just like a TV maker still has to buy the physical glass and plastic.",
+        "tiles": [
+          "actively",
+          "glass",
+          "angry",
+          "maker",
+          "physical",
+          "aisle"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p26",
+        "startSec": 399.79,
+        "endSec": 404.97,
+        "cueIds": [
+          104
+        ],
+        "text": "Yes. But the crushing costs of the factory equipment get spread out so thin, it basically vanishes.",
+        "tiles": [
+          "aisle",
+          "achieve",
+          "factory",
+          "actively",
+          "costs",
+          "crushing"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p27",
+        "startSec": 405.51,
+        "endSec": 409.81,
+        "cueIds": [
+          105
+        ],
+        "text": "But the vulnerability there is finding enough people to buy all that bread.",
+        "tiles": [
+          "actual",
+          "vulnerability",
+          "manufacturing",
+          "achieve",
+          "finding",
+          "enough"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p28",
+        "startSec": 409.81,
+        "endSec": 414.69,
+        "cueIds": [
+          106
+        ],
+        "text": "because an empty factory is just an incredibly expensive way to store heavy machinery.",
+        "tiles": [
+          "aisle",
+          "achieve",
+          "absolutely",
+          "empty",
+          "incredibly",
+          "factory"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p29",
+        "startSec": 416.17,
+        "endSec": 421.37,
+        "cueIds": [
+          108
+        ],
+        "text": "Having a massive domestic market obviously helps these brands achieve that constant churning scale.",
+        "tiles": [
+          "actual",
+          "massive",
+          "already",
+          "domestic",
+          "market",
+          "actively"
+        ],
+        "targets": [
+          1,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p30",
+        "startSec": 421.88,
+        "endSec": 426.24,
+        "cueIds": [
+          109
+        ],
+        "text": "I pulled up Vizio's actual earnings report for the third quarter of 2024.",
+        "tiles": [
+          "actively",
+          "pulled",
+          "almost",
+          "earnings",
+          "aisles",
+          "actual"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p31",
+        "startSec": 426.74,
+        "endSec": 430.04,
+        "cueIds": [
+          110
+        ],
+        "text": "This was released just before Walmart finalized their purchase of the company.",
+        "tiles": [
+          "released",
+          "actively",
+          "achieve",
+          "algorithm",
+          "finalized",
+          "walmart"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p32",
+        "startSec": 430.44,
+        "endSec": 433.7,
+        "cueIds": [
+          111
+        ],
+        "text": "Oh, I always appreciate looking at the raw financials. Give me the breakdown.",
+        "tiles": [
+          "appreciate",
+          "absolutely",
+          "looking",
+          "achieve",
+          "always",
+          "actual"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p33",
+        "startSec": 433.7,
+        "endSec": 436.76,
+        "cueIds": [
+          112
+        ],
+        "text": "Okay, so we look at what they call the device business.",
+        "tiles": [
+          "device",
+          "call",
+          "away",
+          "actual",
+          "bake",
+          "look"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p34",
+        "startSec": 443.6,
+        "endSec": 447.52,
+        "cueIds": [
+          115
+        ],
+        "text": "That segment brought in almost $248 million in sales during that quarter.",
+        "tiles": [
+          "segment",
+          "already",
+          "achieve",
+          "actual",
+          "brought",
+          "almost"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p35",
+        "startSec": 447.94,
+        "endSec": 451.96,
+        "cueIds": [
+          116
+        ],
+        "text": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
+        "tiles": [
+          "billion",
+          "achieve",
+          "quarter",
+          "already",
+          "analogy",
+          "dollars"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p36",
+        "startSec": 452.52,
+        "endSec": 455.64,
+        "cueIds": [
+          117
+        ],
+        "text": "Until you take away the direct cost of manufacturing those goods.",
+        "tiles": [
+          "bars",
+          "take",
+          "bake",
+          "aisle",
+          "away",
+          "until"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p37",
+        "startSec": 456.2,
+        "endSec": 459.46,
+        "cueIds": [
+          118
+        ],
+        "text": "They posted a gross loss of $6.7 million.",
+        "tiles": [
+          "aisle",
+          "gross",
+          "away",
+          "loss",
+          "actual",
+          "posted"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p38",
+        "startSec": 460.2,
+        "endSec": 464.18,
+        "cueIds": [
+          119
+        ],
+        "text": "Wait, a gross loss of almost $7 million?",
+        "tiles": [
+          "wait",
+          "bake",
+          "gross",
+          "away",
+          "aisle",
+          "loss"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p39",
+        "startSec": 472.46,
+        "endSec": 476.2,
+        "cueIds": [
+          124
+        ],
+        "text": "Just putting the physical components into a cardboard box put them in the red.",
+        "tiles": [
+          "components",
+          "putting",
+          "absolutely",
+          "actively",
+          "achieve",
+          "physical"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p40",
+        "startSec": 478.68,
+        "endSec": 482.4,
+        "cueIds": [
+          127
+        ],
+        "text": "that is the device business as a whole for that specific three-month window.",
+        "tiles": [
+          "whole",
+          "business",
+          "aisle",
+          "actively",
+          "device",
+          "actual"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p41",
+        "startSec": 482.92,
+        "endSec": 486.04,
+        "cueIds": [
+          128
+        ],
+        "text": "It doesn't mean they lost money on literally every single model they shipped,",
+        "tiles": [
+          "lost",
+          "away",
+          "aisle",
+          "money",
+          "single",
+          "actual"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p42",
+        "startSec": 501.2,
+        "endSec": 506.44,
+        "cueIds": [
+          134
+        ],
+        "text": "There is another entirely different segment of Vizio's business called Platform Plus.",
+        "tiles": [
+          "achieve",
+          "entirely",
+          "different",
+          "algorithm",
+          "segment",
+          "actively"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p43",
+        "startSec": 508.18,
+        "endSec": 513.34,
+        "cueIds": [
+          136
+        ],
+        "text": "This encompasses the operating system, the data brokering, the cut they take from streaming services,",
+        "tiles": [
+          "encompasses",
+          "acquisition",
+          "system",
+          "algorithm",
+          "actual",
+          "operating"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p44",
+        "startSec": 513.34,
+        "endSec": 517.56,
+        "cueIds": [
+          137
+        ],
+        "text": "and, of course, all the advertising baked into the home screen of a connected smart TV.",
+        "tiles": [
+          "home",
+          "advertising",
+          "baked",
+          "aisle",
+          "away",
+          "acquisition"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p45",
+        "startSec": 518.5,
+        "endSec": 523.72,
+        "cueIds": [
+          139
+        ],
+        "text": "So how did that invisible digital side of the business perform in that exact same quarter?",
+        "tiles": [
+          "algorithm",
+          "achieve",
+          "invisible",
+          "side",
+          "away",
+          "digital"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p46",
+        "startSec": 524.44,
+        "endSec": 528.1,
+        "cueIds": [
+          140
+        ],
+        "text": "It generated nearly $116 million in gross profit.",
+        "tiles": [
+          "achieve",
+          "generated",
+          "nearly",
+          "actual",
+          "million",
+          "algorithm"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p47",
+        "startSec": 528.26,
+        "endSec": 531.96,
+        "cueIds": [
+          141
+        ],
+        "text": "In the exact same three months using the exact same gross metric.",
+        "tiles": [
+          "same",
+          "three",
+          "exact",
+          "aisle",
+          "away",
+          "angry"
+        ],
+        "targets": [
+          2,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p48",
+        "startSec": 543.43,
+        "endSec": 547.05,
+        "cueIds": [
+          145
+        ],
+        "text": "Yeah. And when that news broke, a lot of analysts just scratched their heads.",
+        "tiles": [
+          "analysts",
+          "news",
+          "broke",
+          "actively",
+          "away",
+          "aisle"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p49",
+        "startSec": 549.45,
+        "endSec": 553.43,
+        "cueIds": [
+          147
+        ],
+        "text": "They have massive electronics aisles selling every brand imaginable.",
+        "tiles": [
+          "acquisition",
+          "achieve",
+          "electronics",
+          "actual",
+          "massive",
+          "aisles"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p50",
+        "startSec": 554.35,
+        "endSec": 559.59,
+        "cueIds": [
+          149
+        ],
+        "text": "Why would a grocery and retail giant need to own the manufacturing pipeline of a single TV brand?",
+        "tiles": [
+          "grocery",
+          "actual",
+          "giant",
+          "achieve",
+          "retail",
+          "aisle"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p51",
+        "startSec": 562.53,
+        "endSec": 566.93,
+        "cueIds": [
+          151
+        ],
+        "text": "Walmart paid $2.3 billion to own the software platform and the ad space.",
+        "tiles": [
+          "achieve",
+          "walmart",
+          "billion",
+          "away",
+          "already",
+          "paid"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p52",
+        "startSec": 568.59,
+        "endSec": 574.27,
+        "cueIds": [
+          153
+        ],
+        "text": "In their acquisition announcement, they were incredibly open about using this to rapidly scale their advertising business.",
+        "tiles": [
+          "absolutely",
+          "acquisition",
+          "announcement",
+          "headquarters",
+          "beautifully",
+          "incredibly"
+        ],
+        "targets": [
+          1,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p53",
+        "startSec": 579.69,
+        "endSec": 583.11,
+        "cueIds": [
+          156
+        ],
+        "text": "All right. Imagine you make a brand new breakfast cereal.",
+        "tiles": [
+          "aisle",
+          "brand",
+          "breakfast",
+          "algorithm",
+          "imagine",
+          "achieve"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p54",
+        "startSec": 583.87,
+        "endSec": 587.79,
+        "cueIds": [
+          157
+        ],
+        "text": "A massive retailer like Walmart already sells you premium placement in the physical world.",
+        "tiles": [
+          "retailer",
+          "massive",
+          "walmart",
+          "analogy",
+          "achieve",
+          "actively"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p55",
+        "startSec": 588.17,
+        "endSec": 592.69,
+        "cueIds": [
+          158
+        ],
+        "text": "You pay them to put your new box of cereal right at eye level on grocery aisle four.",
+        "tiles": [
+          "level",
+          "actual",
+          "grocery",
+          "cereal",
+          "angry",
+          "achieve"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p56",
+        "startSec": 594.41,
+        "endSec": 599.43,
+        "cueIds": [
+          160
+        ],
+        "text": "But with Vizio, they can offer you a digital ad spot for that exact same cereal.",
+        "tiles": [
+          "achieve",
+          "angry",
+          "aisle",
+          "digital",
+          "vizio",
+          "offer"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p57",
+        "startSec": 624.17,
+        "endSec": 627.33,
+        "cueIds": [
+          170
+        ],
+        "text": "How did the space on my television become somebody else's billboard to sell?",
+        "tiles": [
+          "become",
+          "actual",
+          "absolutely",
+          "space",
+          "television",
+          "aisle"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p58",
+        "startSec": 657.09,
+        "endSec": 660.85,
+        "cueIds": [
+          180
+        ],
+        "text": "But it has basically become the unspoken cost of entry for affordable hardware.",
+        "tiles": [
+          "unspoken",
+          "actual",
+          "cost",
+          "become",
+          "actively",
+          "away"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p59",
+        "startSec": 661.21,
+        "endSec": 665.55,
+        "cueIds": [
+          181
+        ],
+        "text": "But there is a secondary layer to this ecosystem that frustrates consumers even more.",
+        "tiles": [
+          "aisle",
+          "layer",
+          "algorithm",
+          "apartment",
+          "secondary",
+          "ecosystem"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p60",
+        "startSec": 669.47,
+        "endSec": 673.15,
+        "cueIds": [
+          185
+        ],
+        "text": "it is the data collection powering which ad they decide to show you.",
+        "tiles": [
+          "absolutely",
+          "actively",
+          "powering",
+          "collection",
+          "data",
+          "away"
+        ],
+        "targets": [
+          4,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p61",
+        "startSec": 674.03,
+        "endSec": 679.59,
+        "cueIds": [
+          186
+        ],
+        "text": "I genuinely do not mind seeing a generic car commercial nearly as much as I mind the distinct",
+        "tiles": [
+          "genuinely",
+          "actual",
+          "seeing",
+          "mind",
+          "algorithm",
+          "away"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p62",
+        "startSec": 679.59,
+        "endSec": 684.23,
+        "cueIds": [
+          187
+        ],
+        "text": "feeling that my television is quietly monitoring my viewing habits to build a profile on me.",
+        "tiles": [
+          "television",
+          "absolutely",
+          "achieve",
+          "already",
+          "feeling",
+          "quietly"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p63",
+        "startSec": 684.49,
+        "endSec": 689.25,
+        "cueIds": [
+          188
+        ],
+        "text": "Right. And to be fair to the privacy frameworks on many of these smart systems, you usually have",
+        "tiles": [
+          "achieve",
+          "fair",
+          "away",
+          "frameworks",
+          "privacy",
+          "absolutely"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p64",
+        "startSec": 689.25,
+        "endSec": 693.85,
+        "cueIds": [
+          189
+        ],
+        "text": "the option to dig into the settings and opt out of personalized tracking. Sure. But that is very",
+        "tiles": [
+          "actively",
+          "option",
+          "actual",
+          "personalized",
+          "settings",
+          "announcement"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p65",
+        "startSec": 693.85,
+        "endSec": 699.15,
+        "cueIds": [
+          190
+        ],
+        "text": "different from switching off the ads entirely. So I can spend 20 minutes navigating obscure",
+        "tiles": [
+          "algorithm",
+          "switching",
+          "apartment",
+          "actively",
+          "different",
+          "entirely"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p66",
+        "startSec": 710.99,
+        "endSec": 715.27,
+        "cueIds": [
+          193
+        ],
+        "text": "then there is a very good chance your privacy settings are working beautifully and you are",
+        "tiles": [
+          "privacy",
+          "actively",
+          "achieve",
+          "actual",
+          "chance",
+          "settings"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p67",
+        "startSec": 715.27,
+        "endSec": 720.91,
+        "cueIds": [
+          194
+        ],
+        "text": "receiving purely generic inventory. Or the dog food algorithm knows something about your weekend",
+        "tiles": [
+          "receiving",
+          "actual",
+          "achieve",
+          "apartment",
+          "generic",
+          "purely"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p68",
+        "startSec": 720.91,
+        "endSec": 726.31,
+        "cueIds": [
+          195
+        ],
+        "text": "plans that you haven't realized yet. Wait a minute. Are you getting a dog? Is that why you",
+        "tiles": [
+          "realized",
+          "away",
+          "actively",
+          "aisle",
+          "wait",
+          "plans"
+        ],
+        "targets": [
+          5,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p69",
+        "startSec": 726.31,
+        "endSec": 730.05,
+        "cueIds": [
+          196
+        ],
+        "text": "are suddenly fabricating excuses not to help me carry the TV up the stairs on Saturday?",
+        "tiles": [
+          "acquisition",
+          "suddenly",
+          "actively",
+          "fabricating",
+          "achieve",
+          "excuses"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p70",
+        "startSec": 730.39,
+        "endSec": 734.09,
+        "cueIds": [
+          197
+        ],
+        "text": "Look, I will neither confirm nor deny the puppy rumors at this time.",
+        "tiles": [
+          "already",
+          "neither",
+          "confirm",
+          "away",
+          "achieve",
+          "look"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p71",
+        "startSec": 734.79,
+        "endSec": 739.45,
+        "cueIds": [
+          199
+        ],
+        "text": "But this entire ecosystem brings us to a really fascinating choice for the modern consumer.",
+        "tiles": [
+          "entire",
+          "aisles",
+          "brings",
+          "actual",
+          "ecosystem",
+          "algorithm"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p72",
+        "startSec": 745.93,
+        "endSec": 750.23,
+        "cueIds": [
+          203
+        ],
+        "text": "There are two identical 75-inch televisions sitting side by side.",
+        "tiles": [
+          "sitting",
+          "identical",
+          "televisions",
+          "achieve",
+          "algorithm",
+          "acquisition"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p73",
+        "startSec": 783.03,
+        "endSec": 787.89,
+        "cueIds": [
+          213
+        ],
+        "text": "We get so mesmerized staring at that high-definition tiger in the rain in the showroom.",
+        "tiles": [
+          "aisle",
+          "staring",
+          "achieve",
+          "tiger",
+          "absolutely",
+          "mesmerized"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p74",
+        "startSec": 787.97,
+        "endSec": 793.19,
+        "cueIds": [
+          214
+        ],
+        "text": "We completely forget to test the one interaction we will actually perform every single evening,",
+        "tiles": [
+          "away",
+          "test",
+          "completely",
+          "actual",
+          "absolutely",
+          "forget"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep01-p75",
+        "startSec": 804.75,
+        "endSec": 808.77,
+        "cueIds": [
+          219
+        ],
+        "text": "Yeah. Because at that point, what I'm really buying is a quieter living room.",
+        "tiles": [
+          "aisle",
+          "point",
+          "achieve",
+          "actual",
+          "buying",
+          "quieter"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": [
+          "quieter_living_room"
+        ]
+      },
+      {
+        "id": "ep01-p76",
+        "startSec": 819.81,
+        "endSec": 824.33,
+        "cueIds": [
+          228
+        ],
+        "text": "Because I am going to need that extra $50 to pay a professional to deliver it.",
+        "tiles": [
+          "announcement",
+          "need",
+          "professional",
+          "aisle",
+          "away",
+          "extra"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep01-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 12,
+        "answerCueId": 13,
+        "promptStartSec": 74.95,
+        "promptEndSec": 80.37,
+        "promptText": "You've got a sofa, a TV, maybe a solid oak cabinet to hold the TV.",
+        "answerStartSec": 81.01,
+        "answerEndSec": 85.29,
+        "answerText": "And at this point, the screens are so big, you just skip the cabinet entirely.",
+        "choices": [
+          "And at this point, the screens are so big, you just skip the cabinet entirely.",
+          "And, you know, people casually throw around the phrase economy of scale.",
+          "And this brings us to the sheer scale of modern manufacturing."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b02",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 13,
+        "answerCueId": 14,
+        "promptStartSec": 81.01,
+        "promptEndSec": 85.29,
+        "promptText": "And at this point, the screens are so big, you just skip the cabinet entirely.",
+        "answerStartSec": 85.29,
+        "answerEndSec": 89.57,
+        "answerText": "You lean the TV against the wall and honestly just call it the wall.",
+        "choices": [
+          "You lean the TV against the wall and honestly just call it the wall.",
+          "We were pulling from a BBC article that came out on December 23rd, 2026.",
+          "The BBC reporter called up a few independent electronic shops in the United States."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 62,
+        "answerCueId": 63,
+        "promptStartSec": 264.63,
+        "promptEndSec": 267.11,
+        "promptText": "But you could also buy a mattress.",
+        "answerStartSec": 267.77,
+        "answerEndSec": 269.95,
+        "answerText": "Wait, a mattress and a TV?",
+        "choices": [
+          "Wait, a mattress and a TV?",
+          "No, because the transaction is transparent.",
+          "That is decidedly not what I asked."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b04",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 97,
+        "answerCueId": 98,
+        "promptStartSec": 371.29,
+        "promptEndSec": 375.85,
+        "promptText": "Well, I basically have ten dollars of oven cost baked into every single loaf.",
+        "answerStartSec": 376.13,
+        "answerEndSec": 379.57,
+        "answerText": "Like a ten dollar baseline before you even buy the flour.",
+        "choices": [
+          "Like a ten dollar baseline before you even buy the flour.",
+          "Okay, so we look at what they call the device business.",
+          "Until you take away the direct cost of manufacturing those goods."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 109,
+        "answerCueId": 110,
+        "promptStartSec": 421.88,
+        "promptEndSec": 426.24,
+        "promptText": "I pulled up Vizio's actual earnings report for the third quarter of 2024.",
+        "answerStartSec": 426.74,
+        "answerEndSec": 430.04,
+        "answerText": "This was released just before Walmart finalized their purchase of the company.",
+        "choices": [
+          "This was released just before Walmart finalized their purchase of the company.",
+          "There is another entirely different segment of Vizio's business called Platform Plus.",
+          "In the exact same three months using the exact same gross metric."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b06",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 115,
+        "answerCueId": 116,
+        "promptStartSec": 443.6,
+        "promptEndSec": 447.52,
+        "promptText": "That segment brought in almost $248 million in sales during that quarter.",
+        "answerStartSec": 447.94,
+        "answerEndSec": 451.96,
+        "answerText": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
+        "choices": [
+          "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
+          "You know, the classic local businesses with the letters TV glowing on the sign outside.",
+          "We get so mesmerized staring at that high-definition tiger in the rain in the showroom."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b07",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 116,
+        "answerCueId": 117,
+        "promptStartSec": 447.94,
+        "promptEndSec": 451.96,
+        "promptText": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
+        "answerStartSec": 452.52,
+        "answerEndSec": 455.64,
+        "answerText": "Until you take away the direct cost of manufacturing those goods.",
+        "choices": [
+          "Until you take away the direct cost of manufacturing those goods.",
+          "Like a ten dollar baseline before you even buy the flour.",
+          "Let's pose a final hypothetical for you and for everyone listening."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 117,
+        "answerCueId": 118,
+        "promptStartSec": 452.52,
+        "promptEndSec": 455.64,
+        "promptText": "Until you take away the direct cost of manufacturing those goods.",
+        "answerStartSec": 456.2,
+        "answerEndSec": 459.46,
+        "answerText": "They posted a gross loss of $6.7 million.",
+        "choices": [
+          "They posted a gross loss of $6.7 million.",
+          "They have massive electronics aisles selling every brand imaginable.",
+          "I mean, some of them entirely stop selling televisions."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b09",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 118,
+        "answerCueId": 119,
+        "promptStartSec": 456.2,
+        "promptEndSec": 459.46,
+        "promptText": "They posted a gross loss of $6.7 million.",
+        "answerStartSec": 460.2,
+        "answerEndSec": 464.18,
+        "answerText": "Wait, a gross loss of almost $7 million?",
+        "choices": [
+          "Wait, a gross loss of almost $7 million?",
+          "It looks like a structurally broken business model.",
+          "It generated nearly $116 million in gross profit."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b10",
+        "tier": 1,
+        "topicHard": true,
+        "promptCueId": 139,
+        "answerCueId": 140,
+        "promptStartSec": 518.5,
+        "promptEndSec": 523.72,
+        "promptText": "So how did that invisible digital side of the business perform in that exact same quarter?",
+        "answerStartSec": 524.44,
+        "answerEndSec": 528.1,
+        "answerText": "It generated nearly $116 million in gross profit.",
+        "choices": [
+          "It generated nearly $116 million in gross profit.",
+          "I mean, Walmart already dominates physical retail, right?",
+          "It looks like a structurally broken business model."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b11",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 140,
+        "answerCueId": 141,
+        "promptStartSec": 524.44,
+        "promptEndSec": 528.1,
+        "promptText": "It generated nearly $116 million in gross profit.",
+        "answerStartSec": 528.26,
+        "answerEndSec": 531.96,
+        "answerText": "In the exact same three months using the exact same gross metric.",
+        "choices": [
+          "In the exact same three months using the exact same gross metric.",
+          "There is another entirely different segment of Vizio's business called Platform Plus.",
+          "That segment brought in almost $248 million in sales during that quarter."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b12",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 146,
+        "answerCueId": 147,
+        "promptStartSec": 547.17,
+        "promptEndSec": 549.45,
+        "promptText": "I mean, Walmart already dominates physical retail, right?",
+        "answerStartSec": 549.45,
+        "answerEndSec": 553.43,
+        "answerText": "They have massive electronics aisles selling every brand imaginable.",
+        "choices": [
+          "They have massive electronics aisles selling every brand imaginable.",
+          "They posted a gross loss of $6.7 million.",
+          "I will absolutely pay the extra $50 up front."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b13",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 180,
+        "answerCueId": 181,
+        "promptStartSec": 657.09,
+        "promptEndSec": 660.85,
+        "promptText": "But it has basically become the unspoken cost of entry for affordable hardware.",
+        "answerStartSec": 661.21,
+        "answerEndSec": 665.55,
+        "answerText": "But there is a secondary layer to this ecosystem that frustrates consumers even more.",
+        "choices": [
+          "But there is a secondary layer to this ecosystem that frustrates consumers even more.",
+          "But this entire ecosystem brings us to a really fascinating choice for the modern consumer.",
+          "But the vulnerability there is finding enough people to buy all that bread."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep01-b14",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 234,
+        "answerCueId": 235,
+        "promptStartSec": 835.01,
+        "promptEndSec": 837.49,
+        "promptText": "That is decidedly not what I asked.",
+        "answerStartSec": 838.97,
+        "answerEndSec": 841.77,
+        "answerText": "Do you think that shop in Tyler, Texas sells smaller TVs?",
+        "choices": [
+          "Do you think that shop in Tyler, Texas sells smaller TVs?",
+          "I think a lot of people would take that deal, actually.",
+          "Let's pose a final hypothetical for you and for everyone listening."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
   }
 }

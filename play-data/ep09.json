@@ -1070,5 +1070,1846 @@
       "p_c131_c137_roads"
     ],
     "starter": "p_c117_c119_drivers"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "7cac7d5d",
+    "press": [
+      {
+        "id": "ep09-p01",
+        "startSec": 10.95,
+        "endSec": 16.35,
+        "cueIds": [
+          2
+        ],
+        "text": "I want you to picture your own quiet neighborhood street. Really try to visualize it for a second.",
+        "tiles": [
+          "afterthought",
+          "picture",
+          "neighborhood",
+          "quiet",
+          "adult",
+          "allowed"
+        ],
+        "targets": [
+          1,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p02",
+        "startSec": 17.43,
+        "endSec": 21.03,
+        "cueIds": [
+          4
+        ],
+        "text": "Imagine waking up one morning, you know, you pour your coffee, look out the front window.",
+        "tiles": [
+          "imagine",
+          "allowed",
+          "waking",
+          "already",
+          "absorb",
+          "morning"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p03",
+        "startSec": 28.23,
+        "endSec": 32.05,
+        "cueIds": [
+          7
+        ],
+        "text": "Exactly. But instead, you hear this deafening roar.",
+        "tiles": [
+          "allowed",
+          "able",
+          "exactly",
+          "already",
+          "hear",
+          "instead"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p04",
+        "startSec": 39.47,
+        "endSec": 44.57,
+        "cueIds": [
+          10
+        ],
+        "text": "All day, every day. The ground beneath your kitchen floorboards is like physically shaking.",
+        "tiles": [
+          "ground",
+          "beneath",
+          "kitchen",
+          "allowed",
+          "absorb",
+          "already"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p05",
+        "startSec": 48.07,
+        "endSec": 51.57,
+        "cueIds": [
+          12
+        ],
+        "text": "Take a moment and just ask yourself, how would that change your life overnight?",
+        "tiles": [
+          "moment",
+          "absolute",
+          "yourself",
+          "take",
+          "absorb",
+          "able"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p06",
+        "startSec": 80.73,
+        "endSec": 83.99,
+        "cueIds": [
+          19
+        ],
+        "text": "We are talking about a 50 billion dollar facility.",
+        "tiles": [
+          "absorb",
+          "dollar",
+          "billion",
+          "talking",
+          "allowed",
+          "already"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p07",
+        "startSec": 85.63,
+        "endSec": 90.87,
+        "cueIds": [
+          21
+        ],
+        "text": "Huge. And they placed this massive operation in a small rural area of North Louisiana.",
+        "tiles": [
+          "huge",
+          "placed",
+          "massive",
+          "allowed",
+          "able",
+          "absorb"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p08",
+        "startSec": 90.87,
+        "endSec": 95.05,
+        "cueIds": [
+          22
+        ],
+        "text": "To really grasp that number, I mean, 50 billion dollars is a staggering figure.",
+        "tiles": [
+          "number",
+          "billion",
+          "adult",
+          "absorb",
+          "allowed",
+          "grasp"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p09",
+        "startSec": 95.05,
+        "endSec": 100.71,
+        "cueIds": [
+          23
+        ],
+        "text": "We're looking at a nation state level of investment dropping into a single quiet rural footprint.",
+        "tiles": [
+          "absorb",
+          "adult",
+          "nation",
+          "allowed",
+          "state",
+          "looking"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p10",
+        "startSec": 100.71,
+        "endSec": 105.23,
+        "cueIds": [
+          24
+        ],
+        "text": "Yeah. And, you know, a project of that scale, it brings a massive injection of capital.",
+        "tiles": [
+          "absorb",
+          "scale",
+          "allowed",
+          "brings",
+          "adult",
+          "project"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p11",
+        "startSec": 105.47,
+        "endSec": 111.09,
+        "cueIds": [
+          25
+        ],
+        "text": "It brings generational jobs to areas that, frankly, desperately need economic revitalization.",
+        "tiles": [
+          "able",
+          "absorb",
+          "afterthought",
+          "generational",
+          "brings",
+          "jobs"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p12",
+        "startSec": 135.65,
+        "endSec": 139.69,
+        "cueIds": [
+          31
+        ],
+        "text": "They dug into the hidden local costs of these massive tech infrastructure projects.",
+        "tiles": [
+          "adult",
+          "hidden",
+          "local",
+          "absorb",
+          "agree",
+          "costs"
+        ],
+        "targets": [
+          1,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p13",
+        "startSec": 146.27,
+        "endSec": 151.33,
+        "cueIds": [
+          33
+        ],
+        "text": "and the incredibly complex web of accountability, or maybe the lack of it,",
+        "tiles": [
+          "incredibly",
+          "allowed",
+          "complex",
+          "accountability",
+          "absolutely",
+          "infrastructure"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p14",
+        "startSec": 222.87,
+        "endSec": 226.65,
+        "cueIds": [
+          52
+        ],
+        "text": "And the underlying behavior causing those crashes is severe.",
+        "tiles": [
+          "absolutely",
+          "behavior",
+          "absolute",
+          "causing",
+          "underlying",
+          "allowed"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p15",
+        "startSec": 249.41,
+        "endSec": 254.33,
+        "cueIds": [
+          61
+        ],
+        "text": "But the situation gets incredibly dangerous when you look at the types of vehicles involved here.",
+        "tiles": [
+          "absolutely",
+          "agreement",
+          "able",
+          "incredibly",
+          "situation",
+          "gets"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p16",
+        "startSec": 354.51,
+        "endSec": 358.95,
+        "cueIds": [
+          86
+        ],
+        "text": "Meaning, if a truck veers off the road into her front yard, her children wouldn't stand a chance.",
+        "tiles": [
+          "adult",
+          "truck",
+          "allowed",
+          "veers",
+          "agree",
+          "meaning"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p17",
+        "startSec": 370.11,
+        "endSec": 374.65,
+        "cueIds": [
+          90
+        ],
+        "text": "And regarding how fast these trucks are driving, Erica said, that's all day.",
+        "tiles": [
+          "regarding",
+          "trucks",
+          "fast",
+          "able",
+          "agreement",
+          "absorb"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p18",
+        "startSec": 413.21,
+        "endSec": 418.35,
+        "cueIds": [
+          101
+        ],
+        "text": "The investigation brought in Stephen Lagarde, an instructor at Safe Road Truck Driving School in New Orleans.",
+        "tiles": [
+          "already",
+          "investigation",
+          "brought",
+          "stephen",
+          "allowed",
+          "astonishingly"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p19",
+        "startSec": 418.59,
+        "endSec": 422.09,
+        "cueIds": [
+          102
+        ],
+        "text": "He trains people to actually earn that commercial driver's license, the CDL.",
+        "tiles": [
+          "absolutely",
+          "earn",
+          "commercial",
+          "trains",
+          "able",
+          "absorb"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": [
+          "commercial_drivers_license"
+        ]
+      },
+      {
+        "id": "ep09-p20",
+        "startSec": 425.87,
+        "endSec": 429.83,
+        "cueIds": [
+          104
+        ],
+        "text": "Lagarde explains that his students spend about four weeks just in classroom instruction",
+        "tiles": [
+          "lagarde",
+          "explains",
+          "absorbed",
+          "allowed",
+          "students",
+          "absolute"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p21",
+        "startSec": 429.83,
+        "endSec": 433.47,
+        "cueIds": [
+          105
+        ],
+        "text": "before they are even allowed to get behind the wheel of a semi-truck to practice.",
+        "tiles": [
+          "absolute",
+          "already",
+          "practice",
+          "adult",
+          "wheel",
+          "allowed"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p22",
+        "startSec": 445.73,
+        "endSec": 450.07,
+        "cueIds": [
+          108
+        ],
+        "text": "Because physics is not your friend when you are hauling 40 tons of gravel down a rural road.",
+        "tiles": [
+          "allowed",
+          "already",
+          "absorb",
+          "friend",
+          "physics",
+          "hauling"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p23",
+        "startSec": 461.09,
+        "endSec": 465.13,
+        "cueIds": [
+          111
+        ],
+        "text": "You cannot simply slam on the brakes the way you would in a small sedan.",
+        "tiles": [
+          "action",
+          "simply",
+          "absorb",
+          "cannot",
+          "able",
+          "slam"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p24",
+        "startSec": 474.67,
+        "endSec": 478.93,
+        "cueIds": [
+          115
+        ],
+        "text": "And companies are legally mandated to only hire drivers with that specific commercial license.",
+        "tiles": [
+          "absolute",
+          "agreement",
+          "mandated",
+          "companies",
+          "allowed",
+          "legally"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p25",
+        "startSec": 481.91,
+        "endSec": 486.31,
+        "cueIds": [
+          117
+        ],
+        "text": "I mean, if these companies know they need CDL drivers, why are they hiring people without them?",
+        "tiles": [
+          "allowed",
+          "need",
+          "companies",
+          "drivers",
+          "agreement",
+          "able"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": [
+          "commercial_drivers_license"
+        ]
+      },
+      {
+        "id": "ep09-p26",
+        "startSec": 486.99,
+        "endSec": 490.05,
+        "cueIds": [
+          118
+        ],
+        "text": "It really comes down to incredible economic pressure.",
+        "tiles": [
+          "comes",
+          "economic",
+          "absolutely",
+          "absolute",
+          "incredible",
+          "adult"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p27",
+        "startSec": 490.05,
+        "endSec": 495.01,
+        "cueIds": [
+          119
+        ],
+        "text": "There is currently a significant nationwide shortage of CDL-certified drivers.",
+        "tiles": [
+          "agreement",
+          "currently",
+          "nationwide",
+          "accountable",
+          "absolutely",
+          "significant"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p28",
+        "startSec": 533.09,
+        "endSec": 537.55,
+        "cueIds": [
+          125
+        ],
+        "text": "Yeah. The logical next question for anyone listening is who is supposed to be stopping this?",
+        "tiles": [
+          "absorb",
+          "logical",
+          "question",
+          "anyone",
+          "absolute",
+          "allowed"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p29",
+        "startSec": 547.29,
+        "endSec": 550.73,
+        "cueIds": [
+          129
+        ],
+        "text": "Meta actually did sign contracts with the state's transportation department.",
+        "tiles": [
+          "contracts",
+          "able",
+          "sign",
+          "agreement",
+          "area",
+          "meta"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p30",
+        "startSec": 551.95,
+        "endSec": 556.93,
+        "cueIds": [
+          131
+        ],
+        "text": "Yes, those contracts explicitly required the company to keep the public roads safe during the construction process.",
+        "tiles": [
+          "agreement",
+          "explicitly",
+          "required",
+          "contracts",
+          "absolute",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p31",
+        "startSec": 557.07,
+        "endSec": 560.79,
+        "cueIds": [
+          132
+        ],
+        "text": "So the state transportation department has a contractual mechanism to hold them accountable.",
+        "tiles": [
+          "adult",
+          "absolutely",
+          "state",
+          "accountability",
+          "department",
+          "transportation"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p32",
+        "startSec": 564.35,
+        "endSec": 569.69,
+        "cueIds": [
+          134
+        ],
+        "text": "The head of that state transportation department signed a non-disclosure agreement, an NDA, with Meta.",
+        "tiles": [
+          "able",
+          "state",
+          "adult",
+          "transportation",
+          "head",
+          "accountability"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": [
+          "nondisclosure_agreement"
+        ]
+      },
+      {
+        "id": "ep09-p33",
+        "startSec": 570.05,
+        "endSec": 574.01,
+        "cueIds": [
+          135
+        ],
+        "text": "Wait, hold on. Let's pause on that because that is a massive revelation.",
+        "tiles": [
+          "pause",
+          "hold",
+          "area",
+          "adult",
+          "able",
+          "wait"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p34",
+        "startSec": 575.69,
+        "endSec": 580.65,
+        "cueIds": [
+          137
+        ],
+        "text": "A public state agency responsible for the safety of public roads paid for by taxpayers",
+        "tiles": [
+          "absorb",
+          "state",
+          "public",
+          "adult",
+          "agency",
+          "action"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p35",
+        "startSec": 584.41,
+        "endSec": 588.77,
+        "cueIds": [
+          140
+        ],
+        "text": "And because of that NDA, the state agency would not answer the reporter's questions",
+        "tiles": [
+          "agency",
+          "state",
+          "adult",
+          "action",
+          "answer",
+          "absorb"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": [
+          "nondisclosure_agreement"
+        ]
+      },
+      {
+        "id": "ep09-p36",
+        "startSec": 591.37,
+        "endSec": 594.69,
+        "cueIds": [
+          143
+        ],
+        "text": "They simply issued a statement claiming they haven't found Meta out of compliance.",
+        "tiles": [
+          "statement",
+          "agreement",
+          "simply",
+          "issued",
+          "action",
+          "absorb"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": [
+          "out_of_compliance"
+        ]
+      },
+      {
+        "id": "ep09-p37",
+        "startSec": 596.23,
+        "endSec": 600.19,
+        "cueIds": [
+          145
+        ],
+        "text": "Instead of taking concrete public action, the state agency pointed the finger downward.",
+        "tiles": [
+          "taking",
+          "absolute",
+          "allowed",
+          "concrete",
+          "absorb",
+          "instead"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p38",
+        "startSec": 600.19,
+        "endSec": 603.79,
+        "cueIds": [
+          146
+        ],
+        "text": "They said road safety falls under the jurisdiction of the local parish,",
+        "tiles": [
+          "absorb",
+          "safety",
+          "adult",
+          "able",
+          "falls",
+          "road"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p39",
+        "startSec": 609.73,
+        "endSec": 613.19,
+        "cueIds": [
+          150
+        ],
+        "text": "And is the local sheriff out there pulling all these massive trucks over?",
+        "tiles": [
+          "pulling",
+          "already",
+          "local",
+          "sheriff",
+          "adult",
+          "allowed"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p40",
+        "startSec": 613.51,
+        "endSec": 617.99,
+        "cueIds": [
+          151
+        ],
+        "text": "Well, the local sheriff's office did not respond to requests for comment from the investigators.",
+        "tiles": [
+          "absorb",
+          "adult",
+          "local",
+          "respond",
+          "office",
+          "allowed"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p41",
+        "startSec": 622.19,
+        "endSec": 625.63,
+        "cueIds": [
+          154
+        ],
+        "text": "Everyone is pointing at someone else or hiding behind an NDA.",
+        "tiles": [
+          "everyone",
+          "absolute",
+          "else",
+          "able",
+          "pointing",
+          "absorbed"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": [
+          "nondisclosure_agreement"
+        ]
+      },
+      {
+        "id": "ep09-p42",
+        "startSec": 630.07,
+        "endSec": 634.01,
+        "cueIds": [
+          157
+        ],
+        "text": "because there are two very distinct ways to view who is actually at fault here.",
+        "tiles": [
+          "able",
+          "absolute",
+          "view",
+          "distinct",
+          "fault",
+          "adult"
+        ],
+        "targets": [
+          3,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p43",
+        "startSec": 636.75,
+        "endSec": 640.51,
+        "cueIds": [
+          159
+        ],
+        "text": "John Ballinger, a commercial insurance and risk consultant who was interviewed for the piece,",
+        "tiles": [
+          "john",
+          "commercial",
+          "able",
+          "ballinger",
+          "absolutely",
+          "agreement"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p44",
+        "startSec": 641.17,
+        "endSec": 645.87,
+        "cueIds": [
+          160
+        ],
+        "text": "looks at this data and says these traffic problems were 100 percent foreseeable.",
+        "tiles": [
+          "traffic",
+          "looks",
+          "data",
+          "allowed",
+          "able",
+          "adult"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": [
+          "foreseeable"
+        ]
+      },
+      {
+        "id": "ep09-p45",
+        "startSec": 645.87,
+        "endSec": 649.07,
+        "cueIds": [
+          161
+        ],
+        "text": "And from a risk management perspective, his argument makes sense.",
+        "tiles": [
+          "risk",
+          "absolutely",
+          "management",
+          "accountable",
+          "able",
+          "perspective"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p46",
+        "startSec": 649.63,
+        "endSec": 655.07,
+        "cueIds": [
+          162
+        ],
+        "text": "When you plan a $50 billion construction site, you know you need thousands of trucks to build it.",
+        "tiles": [
+          "able",
+          "allowed",
+          "billion",
+          "construction",
+          "afterthought",
+          "plan"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p47",
+        "startSec": 655.27,
+        "endSec": 658.73,
+        "cueIds": [
+          163
+        ],
+        "text": "Yeah. Ballinger says this should have been dealt with before a single shovel hit the dirt.",
+        "tiles": [
+          "single",
+          "dealt",
+          "agreement",
+          "ballinger",
+          "absorb",
+          "adult"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p48",
+        "startSec": 678.71,
+        "endSec": 682.09,
+        "cueIds": [
+          175
+        ],
+        "text": "So the passenger inside the cabin stays perfectly safe.",
+        "tiles": [
+          "adult",
+          "absorb",
+          "passenger",
+          "agreement",
+          "inside",
+          "cabin"
+        ],
+        "targets": [
+          2,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p49",
+        "startSec": 697.33,
+        "endSec": 700.79,
+        "cueIds": [
+          182
+        ],
+        "text": "And those local hauling companies might hire independent, uncertified truck drivers.",
+        "tiles": [
+          "local",
+          "adult",
+          "hauling",
+          "allowed",
+          "companies",
+          "agreement"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p50",
+        "startSec": 752.77,
+        "endSec": 756.37,
+        "cueIds": [
+          190
+        ],
+        "text": "First, we cannot ignore the economic leverage at play here.",
+        "tiles": [
+          "absolute",
+          "action",
+          "economic",
+          "absorb",
+          "cannot",
+          "ignore"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p51",
+        "startSec": 756.51,
+        "endSec": 760.37,
+        "cueIds": [
+          191
+        ],
+        "text": "A project of this magnitude brings crucial tax revenue to a rural parish.",
+        "tiles": [
+          "allowed",
+          "magnitude",
+          "absorb",
+          "brings",
+          "agreement",
+          "project"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p52",
+        "startSec": 760.95,
+        "endSec": 764.37,
+        "cueIds": [
+          192
+        ],
+        "text": "Local governments are often desperate for this kind of economic revitalization.",
+        "tiles": [
+          "often",
+          "agree",
+          "local",
+          "adult",
+          "governments",
+          "accountable"
+        ],
+        "targets": [
+          2,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p53",
+        "startSec": 769.15,
+        "endSec": 772.91,
+        "cueIds": [
+          195
+        ],
+        "text": "That desperation can lead public officials to agree to things they normally wouldn't,",
+        "tiles": [
+          "lead",
+          "able",
+          "absorb",
+          "accountable",
+          "desperation",
+          "public"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p54",
+        "startSec": 772.91,
+        "endSec": 776.89,
+        "cueIds": [
+          196
+        ],
+        "text": "like, say, signing an NDA about public road safety,",
+        "tiles": [
+          "public",
+          "road",
+          "able",
+          "absorb",
+          "allowed",
+          "signing"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": [
+          "nondisclosure_agreement"
+        ]
+      },
+      {
+        "id": "ep09-p55",
+        "startSec": 777.13,
+        "endSec": 781.37,
+        "cueIds": [
+          197
+        ],
+        "text": "just to ensure the tech giant doesn't take their $50 billion to a neighboring state.",
+        "tiles": [
+          "giant",
+          "able",
+          "tech",
+          "ensure",
+          "absorb",
+          "adult"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p56",
+        "startSec": 785.17,
+        "endSec": 789.71,
+        "cueIds": [
+          200
+        ],
+        "text": "So the local government compromises its own oversight power just to land the deal.",
+        "tiles": [
+          "local",
+          "absolutely",
+          "compromises",
+          "adult",
+          "government",
+          "accountable"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p57",
+        "startSec": 796.29,
+        "endSec": 800.27,
+        "cueIds": [
+          203
+        ],
+        "text": "and that its contractors do enforce strict traffic safety rules.",
+        "tiles": [
+          "strict",
+          "enforce",
+          "allowed",
+          "contractors",
+          "accountable",
+          "absorb"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p58",
+        "startSec": 810.35,
+        "endSec": 813.57,
+        "cueIds": [
+          208
+        ],
+        "text": "is fundamentally a government function, not a corporate one.",
+        "tiles": [
+          "astonishingly",
+          "absolute",
+          "government",
+          "absolutely",
+          "fundamentally",
+          "function"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p59",
+        "startSec": 813.97,
+        "endSec": 817.01,
+        "cueIds": [
+          209
+        ],
+        "text": "Right. I mean, a tech company can't be the police.",
+        "tiles": [
+          "able",
+          "allowed",
+          "tech",
+          "company",
+          "police",
+          "absorb"
+        ],
+        "targets": [
+          2,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p60",
+        "startSec": 818.39,
+        "endSec": 822.01,
+        "cueIds": [
+          211
+        ],
+        "text": "A tech company, no matter how wealthy, cannot legally act as a police force.",
+        "tiles": [
+          "matter",
+          "able",
+          "company",
+          "tech",
+          "allowed",
+          "absorb"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p61",
+        "startSec": 839.17,
+        "endSec": 843.23,
+        "cueIds": [
+          216
+        ],
+        "text": "A rural sheriff's department in Louisiana might only have five or six deputies on a shift.",
+        "tiles": [
+          "agreement",
+          "rural",
+          "department",
+          "louisiana",
+          "absolutely",
+          "adult"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p62",
+        "startSec": 844.49,
+        "endSec": 849.93,
+        "cueIds": [
+          219
+        ],
+        "text": "They physically do not have the manpower to police thousands of incoming heavy commercial vehicles every single day.",
+        "tiles": [
+          "physically",
+          "absolutely",
+          "absorb",
+          "police",
+          "absolute",
+          "manpower"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p63",
+        "startSec": 850.27,
+        "endSec": 853.91,
+        "cueIds": [
+          220
+        ],
+        "text": "Pointing the finger and putting blanket blame on the tech company might feel satisfying,",
+        "tiles": [
+          "absolute",
+          "absorb",
+          "allowed",
+          "putting",
+          "pointing",
+          "finger"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p64",
+        "startSec": 860.17,
+        "endSec": 865.27,
+        "cueIds": [
+          222
+        ],
+        "text": "That's incredibly frustrating, though, because the local government has to have the capacity to do its job,",
+        "tiles": [
+          "local",
+          "adult",
+          "incredibly",
+          "accountable",
+          "absolutely",
+          "frustrating"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p65",
+        "startSec": 895.71,
+        "endSec": 901.43,
+        "cueIds": [
+          231
+        ],
+        "text": "A state transportation department should never be legally allowed to hide public crash data behind corporate secrecy.",
+        "tiles": [
+          "adult",
+          "department",
+          "state",
+          "absolutely",
+          "transportation",
+          "accountability"
+        ],
+        "targets": [
+          2,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p66",
+        "startSec": 902.13,
+        "endSec": 905.47,
+        "cueIds": [
+          232
+        ],
+        "text": "Beyond transparency, there need to be public crash data audits.",
+        "tiles": [
+          "absorb",
+          "need",
+          "public",
+          "afterthought",
+          "able",
+          "transparency"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p67",
+        "startSec": 918.07,
+        "endSec": 922.25,
+        "cueIds": [
+          234
+        ],
+        "text": "It's like we need a completely new kind of treaty between Silicon Valley and rural America.",
+        "tiles": [
+          "completely",
+          "area",
+          "able",
+          "need",
+          "kind",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p68",
+        "startSec": 940.79,
+        "endSec": 946.21,
+        "cueIds": [
+          238
+        ],
+        "text": "We demand massive new data centers for the AI revolution, for endless cloud storage,",
+        "tiles": [
+          "demand",
+          "absorb",
+          "able",
+          "data",
+          "massive",
+          "allowed"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": [
+          "data_center"
+        ]
+      },
+      {
+        "id": "ep09-p69",
+        "startSec": 957.39,
+        "endSec": 961.55,
+        "cueIds": [
+          241
+        ],
+        "text": "to the crumbling physical infrastructure and the basic safety of our present reality?",
+        "tiles": [
+          "infrastructure",
+          "agreement",
+          "crumbling",
+          "absolute",
+          "accountability",
+          "physical"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p70",
+        "startSec": 961.55,
+        "endSec": 966.11,
+        "cueIds": [
+          242
+        ],
+        "text": "It's a good question. We all want smarter AI and faster internet, but at what cost",
+        "tiles": [
+          "question",
+          "absolute",
+          "smarter",
+          "faster",
+          "absorb",
+          "allowed"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep09-p71",
+        "startSec": 966.11,
+        "endSec": 969.45,
+        "cueIds": [
+          243
+        ],
+        "text": "to the everyday people living on the very dirt roads that get us there?",
+        "tiles": [
+          "dirt",
+          "able",
+          "living",
+          "everyday",
+          "absorb",
+          "absolute"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep09-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 11,
+        "answerCueId": 12,
+        "promptStartSec": 45.07,
+        "promptEndSec": 47.39,
+        "promptText": "Smell a diesel exhaust is seeping through your windows.",
+        "answerStartSec": 48.07,
+        "answerEndSec": 51.57,
+        "answerText": "Take a moment and just ask yourself, how would that change your life overnight?",
+        "choices": [
+          "Take a moment and just ask yourself, how would that change your life overnight?",
+          "To really grasp that number, I mean, 50 billion dollars is a staggering figure.",
+          "A tech company, no matter how wealthy, cannot legally act as a police force."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep09-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 90,
+        "answerCueId": 91,
+        "promptStartSec": 370.11,
+        "promptEndSec": 374.65,
+        "promptText": "And regarding how fast these trucks are driving, Erica said, that's all day.",
+        "answerStartSec": 375.11,
+        "answerEndSec": 377.33,
+        "answerText": "And I can guarantee you, he was not going 40.",
+        "choices": [
+          "And I can guarantee you, he was not going 40.",
+          "And from a risk management perspective, his argument makes sense.",
+          "And the underlying behavior causing those crashes is severe."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep09-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 112,
+        "answerCueId": 113,
+        "promptStartSec": 465.99,
+        "promptEndSec": 468.35,
+        "promptText": "Lagarde's quote in the piece really cuts to the heart of the danger.",
+        "answerStartSec": 468.89,
+        "answerEndSec": 473.17,
+        "answerText": "He says, by them not having a CDL just says that they didn't get properly trained.",
+        "choices": [
+          "He says, by them not having a CDL just says that they didn't get properly trained.",
+          "A rural sheriff's department in Louisiana might only have five or six deputies on a shift.",
+          "It's like we need a completely new kind of treaty between Silicon Valley and rural America."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "commercial_drivers_license"
+        ]
+      },
+      {
+        "id": "ep09-b04",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 149,
+        "answerCueId": 150,
+        "promptStartSec": 607.27,
+        "promptEndSec": 609.29,
+        "promptText": "They passed the responsibility down to the local sheriff.",
+        "answerStartSec": 609.73,
+        "answerEndSec": 613.19,
+        "answerText": "And is the local sheriff out there pulling all these massive trucks over?",
+        "choices": [
+          "And is the local sheriff out there pulling all these massive trucks over?",
+          "And regarding how fast these trucks are driving, Erica said, that's all day.",
+          "And companies are legally mandated to only hire drivers with that specific commercial license."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep09-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 178,
+        "answerCueId": 179,
+        "promptStartSec": 685.91,
+        "promptEndSec": 688.83,
+        "promptText": "To build this site, Meta hires a massive prime contractor.",
+        "answerStartSec": 689.57,
+        "answerEndSec": 692.51,
+        "answerText": "That prime contractor hires regional subcontractors.",
+        "choices": [
+          "That prime contractor hires regional subcontractors.",
+          "For Erica, the impact is heartbreaking.",
+          "Her daily reality has completely shifted."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep09-b06",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 179,
+        "answerCueId": 180,
+        "promptStartSec": 689.57,
+        "promptEndSec": 692.51,
+        "promptText": "That prime contractor hires regional subcontractors.",
+        "answerStartSec": 693.15,
+        "answerEndSec": 695.69,
+        "answerText": "Those regional subcontractors hire local hauling companies.",
+        "choices": [
+          "Those regional subcontractors hire local hauling companies.",
+          "What commercial driving actually requires is intense.",
+          "His exact quote is, to me, it's negligent."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep09-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 190,
+        "answerCueId": 191,
+        "promptStartSec": 752.77,
+        "promptEndSec": 756.37,
+        "promptText": "First, we cannot ignore the economic leverage at play here.",
+        "answerStartSec": 756.51,
+        "answerEndSec": 760.37,
+        "answerText": "A project of this magnitude brings crucial tax revenue to a rural parish.",
+        "choices": [
+          "A project of this magnitude brings crucial tax revenue to a rural parish.",
+          "Instead of taking concrete public action, the state agency pointed the finger downward.",
+          "They simply issued a statement claiming they haven't found Meta out of compliance."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep09-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 191,
+        "answerCueId": 192,
+        "promptStartSec": 756.51,
+        "promptEndSec": 760.37,
+        "promptText": "A project of this magnitude brings crucial tax revenue to a rural parish.",
+        "answerStartSec": 760.95,
+        "answerEndSec": 764.37,
+        "answerText": "Local governments are often desperate for this kind of economic revitalization.",
+        "choices": [
+          "Local governments are often desperate for this kind of economic revitalization.",
+          "They cannot pull people over on a public highway for speeding.",
+          "Everyone is pointing at someone else or hiding behind an NDA."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep09-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 211,
+        "answerCueId": 212,
+        "promptStartSec": 818.39,
+        "promptEndSec": 822.01,
+        "promptText": "A tech company, no matter how wealthy, cannot legally act as a police force.",
+        "answerStartSec": 822.01,
+        "answerEndSec": 824.89,
+        "answerText": "They cannot pull people over on a public highway for speeding.",
+        "choices": [
+          "They cannot pull people over on a public highway for speeding.",
+          "Local governments are often desperate for this kind of economic revitalization.",
+          "Everyone is pointing at someone else or hiding behind an NDA."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
   }
 }

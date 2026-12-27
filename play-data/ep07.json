@@ -1067,5 +1067,1676 @@
       "p_c39_c163_customer"
     ],
     "starter": "p_c135_c144_legally"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "6e980bfd",
+    "press": [
+      {
+        "id": "ep07-p01",
+        "startSec": 30.59,
+        "endSec": 35.17,
+        "cueIds": [
+          6
+        ],
+        "text": "Exactly. We are experiencing a high volume of calls at the moment.",
+        "tiles": [
+          "account",
+          "accidentally",
+          "exactly",
+          "away",
+          "high",
+          "experiencing"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p02",
+        "startSec": 49.49,
+        "endSec": 53.61,
+        "cueIds": [
+          12
+        ],
+        "text": "Like, what if you could just type what you wanted and an AI did the calling for you?",
+        "tiles": [
+          "account",
+          "away",
+          "calling",
+          "absurd",
+          "type",
+          "wanted"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p03",
+        "startSec": 63.93,
+        "endSec": 67.47,
+        "cueIds": [
+          16
+        ],
+        "text": "And it shows this isn't some sci-fi fantasy anymore.",
+        "tiles": [
+          "shows",
+          "fantasy",
+          "account",
+          "acted",
+          "anymore",
+          "actions"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p04",
+        "startSec": 77.91,
+        "endSec": 80.91,
+        "cueIds": [
+          19
+        ],
+        "text": "It really is causing a massive systemic shock.",
+        "tiles": [
+          "absolute",
+          "account",
+          "systemic",
+          "causing",
+          "actions",
+          "massive"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p05",
+        "startSec": 88.67,
+        "endSec": 92.63,
+        "cueIds": [
+          22
+        ],
+        "text": "But the infrastructure wasn't built for, you know, infinite machine patients.",
+        "tiles": [
+          "infrastructure",
+          "absolute",
+          "infinite",
+          "built",
+          "conversational",
+          "acted"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p06",
+        "startSec": 109.55,
+        "endSec": 114.07,
+        "cueIds": [
+          27
+        ],
+        "text": "And Meta's AI agent Muse, it was linked to over a thousand calls a month all by itself.",
+        "tiles": [
+          "agent",
+          "away",
+          "linked",
+          "muse",
+          "absurd",
+          "acted"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p07",
+        "startSec": 129.19,
+        "endSec": 133.29,
+        "cueIds": [
+          31
+        ],
+        "text": "So it requires a pretty delicate real-time loop of several advanced technologies.",
+        "tiles": [
+          "requires",
+          "absolute",
+          "adopting",
+          "away",
+          "loop",
+          "delicate"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p08",
+        "startSec": 140.53,
+        "endSec": 143.89,
+        "cueIds": [
+          35
+        ],
+        "text": "So say you type, call my bank and dispute this fee.",
+        "tiles": [
+          "beat",
+          "bear",
+          "away",
+          "call",
+          "bank",
+          "type"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p09",
+        "startSec": 156.95,
+        "endSec": 161.59,
+        "cueIds": [
+          39
+        ],
+        "text": "Okay, so it's turning the customer service rep's voice into a text document on the fly.",
+        "tiles": [
+          "absolute",
+          "actions",
+          "customer",
+          "account",
+          "service",
+          "turning"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p10",
+        "startSec": 192.09,
+        "endSec": 195.51,
+        "cueIds": [
+          45
+        ],
+        "text": "And all while the person on the other end is just sitting there waiting for a reply.",
+        "tiles": [
+          "acted",
+          "waiting",
+          "sitting",
+          "account",
+          "actions",
+          "reply"
+        ],
+        "targets": [
+          2,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p11",
+        "startSec": 200.63,
+        "endSec": 203.71,
+        "cueIds": [
+          48
+        ],
+        "text": "Joe Tidy from the BBC ran two very different experiments.",
+        "tiles": [
+          "according",
+          "association",
+          "experiments",
+          "tidy",
+          "different",
+          "away"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p12",
+        "startSec": 222.63,
+        "endSec": 225.65,
+        "cueIds": [
+          59
+        ],
+        "text": "the user just watches a live transcription scroll by on their screen.",
+        "tiles": [
+          "watches",
+          "user",
+          "away",
+          "live",
+          "bank",
+          "account"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p13",
+        "startSec": 235.23,
+        "endSec": 238.37,
+        "cueIds": [
+          63
+        ],
+        "text": "So Tidy ran his first test, which was a very low stakes scenario.",
+        "tiles": [
+          "away",
+          "bank",
+          "tidy",
+          "test",
+          "absurd",
+          "stakes"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p14",
+        "startSec": 283.31,
+        "endSec": 288.09,
+        "cueIds": [
+          79
+        ],
+        "text": "But the really crucial detail here is what happened after the experiment.",
+        "tiles": [
+          "account",
+          "absurd",
+          "detail",
+          "absolute",
+          "happened",
+          "crucial"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p15",
+        "startSec": 290.61,
+        "endSec": 294.49,
+        "cueIds": [
+          82
+        ],
+        "text": "Joe Tidy called the restaurant back himself and asked the bartender about the interaction.",
+        "tiles": [
+          "absurd",
+          "restaurant",
+          "tidy",
+          "absolutely",
+          "away",
+          "called"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p16",
+        "startSec": 298.49,
+        "endSec": 301.85,
+        "cueIds": [
+          85
+        ],
+        "text": "The bartender was busy, but they noted that they could tell it was an AI.",
+        "tiles": [
+          "away",
+          "bartender",
+          "acted",
+          "according",
+          "noted",
+          "busy"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p17",
+        "startSec": 320.63,
+        "endSec": 324.33,
+        "cueIds": [
+          93
+        ],
+        "text": "The restaurant just wants to distribute information so you will come in and buy food.",
+        "tiles": [
+          "absolutely",
+          "acted",
+          "restaurant",
+          "distribute",
+          "wants",
+          "aggressive"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p18",
+        "startSec": 341.63,
+        "endSec": 345.05,
+        "cueIds": [
+          99
+        ],
+        "text": "Oh, they definitely do. The second test was a high-stakes scenario.",
+        "tiles": [
+          "away",
+          "definitely",
+          "absolute",
+          "test",
+          "scenario",
+          "absolutely"
+        ],
+        "targets": [
+          1,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p19",
+        "startSec": 345.83,
+        "endSec": 349.93,
+        "cueIds": [
+          100
+        ],
+        "text": "Tidy instructed Lucy to call his broadband provider to ask about potential bill increases",
+        "tiles": [
+          "lucy",
+          "instructed",
+          "away",
+          "bank",
+          "tidy",
+          "absolutely"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p20",
+        "startSec": 359.97,
+        "endSec": 364.37,
+        "cueIds": [
+          103
+        ],
+        "text": "and his home address, so Lucy could authenticate his identity with the human call handler.",
+        "tiles": [
+          "away",
+          "home",
+          "bank",
+          "lucy",
+          "address",
+          "account"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p21",
+        "startSec": 366.93,
+        "endSec": 370.77,
+        "cueIds": [
+          105
+        ],
+        "text": "Well, the human call handler felt the exact same way. They quickly realized they were",
+        "tiles": [
+          "handler",
+          "account",
+          "acted",
+          "human",
+          "away",
+          "call"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p22",
+        "startSec": 370.77,
+        "endSec": 375.27,
+        "cueIds": [
+          106
+        ],
+        "text": "speaking to a machine, likely because of that cadence and the processing latency we just",
+        "tiles": [
+          "absolute",
+          "likely",
+          "absurd",
+          "speaking",
+          "account",
+          "machine"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p23",
+        "startSec": 380.91,
+        "endSec": 385.89,
+        "cueIds": [
+          110
+        ],
+        "text": "But when the AI just continued its programmed response instead, the handler got really",
+        "tiles": [
+          "continued",
+          "according",
+          "absolute",
+          "programmed",
+          "response",
+          "aggressive"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p24",
+        "startSec": 385.89,
+        "endSec": 389.39,
+        "cueIds": [
+          111
+        ],
+        "text": "uncomfortable with this delegation of security and just hung up the phone.",
+        "tiles": [
+          "uncomfortable",
+          "accessibility",
+          "absolutely",
+          "security",
+          "absolute",
+          "delegation"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p25",
+        "startSec": 390.43,
+        "endSec": 394.67,
+        "cueIds": [
+          113
+        ],
+        "text": "You know, it's like we've spent decades building a world where your voice and your memory of",
+        "tiles": [
+          "spent",
+          "absolute",
+          "building",
+          "decades",
+          "account",
+          "acted"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p26",
+        "startSec": 402.37,
+        "endSec": 406.19,
+        "cueIds": [
+          117
+        ],
+        "text": "It completely breaks the whole concept of voice as a form of authorization.",
+        "tiles": [
+          "whole",
+          "absolutely",
+          "breaks",
+          "acted",
+          "completely",
+          "absurd"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p27",
+        "startSec": 425.27,
+        "endSec": 430.83,
+        "cueIds": [
+          124
+        ],
+        "text": "Loretta Waders from the U.S. Insurance Information Institute calls it a crisis of identity authorization.",
+        "tiles": [
+          "account",
+          "waders",
+          "loretta",
+          "according",
+          "insurance",
+          "absurd"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p28",
+        "startSec": 440.21,
+        "endSec": 445.77,
+        "cueIds": [
+          126
+        ],
+        "text": "But if my AI knows it and a hacker's AI knows it, verbal proof is totally meaningless now.",
+        "tiles": [
+          "acted",
+          "adopt",
+          "absurd",
+          "proof",
+          "knows",
+          "verbal"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p29",
+        "startSec": 447.29,
+        "endSec": 450.71,
+        "cueIds": [
+          128
+        ],
+        "text": "Which brings us to one of the most alarming things I found in the sources.",
+        "tiles": [
+          "acted",
+          "brings",
+          "found",
+          "absurd",
+          "absolute",
+          "alarming"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p30",
+        "startSec": 477.13,
+        "endSec": 480.35,
+        "cueIds": [
+          134
+        ],
+        "text": "They're basically building an absolute legal firewall around the bank.",
+        "tiles": [
+          "absolute",
+          "advanced",
+          "legal",
+          "adopting",
+          "building",
+          "acted"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p31",
+        "startSec": 480.79,
+        "endSec": 485.45,
+        "cueIds": [
+          135
+        ],
+        "text": "But let me push back on this, because how is this legally or morally fair to the consumer?",
+        "tiles": [
+          "legally",
+          "morally",
+          "account",
+          "away",
+          "actions",
+          "push"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p32",
+        "startSec": 488.57,
+        "endSec": 493.61,
+        "cueIds": [
+          138
+        ],
+        "text": "We know large language models are essentially just predicting the next most likely word in a sentence.",
+        "tiles": [
+          "language",
+          "absolute",
+          "acted",
+          "large",
+          "models",
+          "absurd"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p33",
+        "startSec": 499.63,
+        "endSec": 502.85,
+        "cueIds": [
+          142
+        ],
+        "text": "and it hallucinates and accidentally authorizes a wire transfer",
+        "tiles": [
+          "authenticate",
+          "absolutely",
+          "accidentally",
+          "authorizes",
+          "combinations",
+          "hallucinates"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p34",
+        "startSec": 508.67,
+        "endSec": 512.21,
+        "cueIds": [
+          145
+        ],
+        "text": "According to those new terms. Yes, you absolutely are.",
+        "tiles": [
+          "according",
+          "acted",
+          "absolutely",
+          "terms",
+          "aggressive",
+          "accounted"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p35",
+        "startSec": 514.49,
+        "endSec": 518.93,
+        "cueIds": [
+          147
+        ],
+        "text": "The legal philosophy the banks are adopting here is that your AI is your digital agent.",
+        "tiles": [
+          "banks",
+          "legal",
+          "philosophy",
+          "ahead",
+          "absolutely",
+          "acted"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p36",
+        "startSec": 529.35,
+        "endSec": 532.47,
+        "cueIds": [
+          150
+        ],
+        "text": "Exactly. And this isn't just Wells Fargo doing this.",
+        "tiles": [
+          "adopt",
+          "acted",
+          "wells",
+          "exactly",
+          "fargo",
+          "account"
+        ],
+        "targets": [
+          3,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p37",
+        "startSec": 533.07,
+        "endSec": 537.85,
+        "cueIds": [
+          151
+        ],
+        "text": "HSBC just issued a stark warning to users not to share login details with AI bots.",
+        "tiles": [
+          "hsbc",
+          "away",
+          "issued",
+          "acted",
+          "absurd",
+          "stark"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p38",
+        "startSec": 541.51,
+        "endSec": 545.29,
+        "cueIds": [
+          154
+        ],
+        "text": "The UK Association of British Insurers, the ABI, also stepped in.",
+        "tiles": [
+          "british",
+          "account",
+          "complicated",
+          "insurers",
+          "association",
+          "absolute"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p39",
+        "startSec": 571.37,
+        "endSec": 576.25,
+        "cueIds": [
+          163
+        ],
+        "text": "Because the actual physical infrastructure of customer service seems to be collapsing too.",
+        "tiles": [
+          "physical",
+          "actual",
+          "absolute",
+          "conversational",
+          "infrastructure",
+          "absurd"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p40",
+        "startSec": 578.77,
+        "endSec": 582.03,
+        "cueIds": [
+          165
+        ],
+        "text": "We are looking at a potential system failure of legacy call centers.",
+        "tiles": [
+          "absurd",
+          "looking",
+          "system",
+          "account",
+          "potential",
+          "according"
+        ],
+        "targets": [
+          1,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p41",
+        "startSec": 615.41,
+        "endSec": 620.45,
+        "cueIds": [
+          173
+        ],
+        "text": "So the phone lines were just failing. How many bots are we actually talking about here?",
+        "tiles": [
+          "account",
+          "failing",
+          "adopt",
+          "lines",
+          "phone",
+          "acted"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p42",
+        "startSec": 620.95,
+        "endSec": 626.27,
+        "cueIds": [
+          174
+        ],
+        "text": "Fulton noted that for this specific healthcare firm, bot calls grew to 3% of all their consumer calls.",
+        "tiles": [
+          "acted",
+          "absolute",
+          "fulton",
+          "specific",
+          "noted",
+          "absurd"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p43",
+        "startSec": 628.47,
+        "endSec": 632.55,
+        "cueIds": [
+          177
+        ],
+        "text": "But the truly staggering number is their business-to-business or B2B traffic.",
+        "tiles": [
+          "acted",
+          "number",
+          "truly",
+          "absolutely",
+          "absurd",
+          "staggering"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p44",
+        "startSec": 633.45,
+        "endSec": 637.01,
+        "cueIds": [
+          178
+        ],
+        "text": "AI bots accounted for 20% of all their B2B calls.",
+        "tiles": [
+          "accounted",
+          "bots",
+          "calls",
+          "acted",
+          "according",
+          "away"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p45",
+        "startSec": 668.79,
+        "endSec": 672.59,
+        "cueIds": [
+          193
+        ],
+        "text": "Think about the mental health benefits and the incredible time savings of this tech.",
+        "tiles": [
+          "health",
+          "absolute",
+          "mental",
+          "actual",
+          "benefits",
+          "absurd"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p46",
+        "startSec": 693.25,
+        "endSec": 698.27,
+        "cueIds": [
+          199
+        ],
+        "text": "Right. Legacy phone systems basically rely on human impatience to keep the queues moving.",
+        "tiles": [
+          "absurd",
+          "legacy",
+          "phone",
+          "systems",
+          "acted",
+          "account"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p47",
+        "startSec": 714.89,
+        "endSec": 718.27,
+        "cueIds": [
+          205
+        ],
+        "text": "And the accessibility angle is incredibly important to consider.",
+        "tiles": [
+          "incredibly",
+          "acted",
+          "absolutely",
+          "accessibility",
+          "angle",
+          "authorization"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p48",
+        "startSec": 764.79,
+        "endSec": 768.35,
+        "cueIds": [
+          216
+        ],
+        "text": "And furthermore, the potential for malicious misuse is huge here.",
+        "tiles": [
+          "accounted",
+          "malicious",
+          "potential",
+          "furthermore",
+          "association",
+          "according"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p49",
+        "startSec": 769.11,
+        "endSec": 774.39,
+        "cueIds": [
+          217
+        ],
+        "text": "Pindrop tracked one single bot that called 60 different financial institutions more than 350 times.",
+        "tiles": [
+          "absurd",
+          "tracked",
+          "single",
+          "account",
+          "actions",
+          "pindrop"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p50",
+        "startSec": 778.61,
+        "endSec": 782.23,
+        "cueIds": [
+          220
+        ],
+        "text": "Fraudsters are using these bots as automated probing tools.",
+        "tiles": [
+          "bots",
+          "fraudsters",
+          "away",
+          "acted",
+          "absolutely",
+          "using"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p51",
+        "startSec": 804.77,
+        "endSec": 810.41,
+        "cueIds": [
+          225
+        ],
+        "text": "So handing over your sensitive data to an unregulated AI isn't just a privacy risk for you personally.",
+        "tiles": [
+          "according",
+          "data",
+          "sensitive",
+          "account",
+          "away",
+          "handing"
+        ],
+        "targets": [
+          5,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p52",
+        "startSec": 824.67,
+        "endSec": 827.83,
+        "cueIds": [
+          230
+        ],
+        "text": "They can't let the bots crash the phone lines and expose their security.",
+        "tiles": [
+          "adopt",
+          "phone",
+          "away",
+          "bots",
+          "acted",
+          "crash"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p53",
+        "startSec": 849.31,
+        "endSec": 853.15,
+        "cueIds": [
+          236
+        ],
+        "text": "So instead, they are deploying detection software at the front end.",
+        "tiles": [
+          "account",
+          "detection",
+          "instead",
+          "deploying",
+          "accounted",
+          "according"
+        ],
+        "targets": [
+          2,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p54",
+        "startSec": 856.49,
+        "endSec": 861.07,
+        "cueIds": [
+          238
+        ],
+        "text": "Yes. When a call comes in, the software identifies it as an AI within seconds.",
+        "tiles": [
+          "absolute",
+          "away",
+          "software",
+          "comes",
+          "call",
+          "acted"
+        ],
+        "targets": [
+          4,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p55",
+        "startSec": 861.07,
+        "endSec": 865.53,
+        "cueIds": [
+          239
+        ],
+        "text": "But rather than dropping the call, they route it to a low-priority queue.",
+        "tiles": [
+          "call",
+          "dropping",
+          "absolute",
+          "away",
+          "rather",
+          "absurd"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p56",
+        "startSec": 891.07,
+        "endSec": 894.35,
+        "cueIds": [
+          246
+        ],
+        "text": "The bank's AI detects the digital signature of the incoming AI.",
+        "tiles": [
+          "detects",
+          "according",
+          "signature",
+          "account",
+          "digital",
+          "actions"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p57",
+        "startSec": 894.73,
+        "endSec": 898.69,
+        "cueIds": [
+          247
+        ],
+        "text": "They establish that they are both machines, and then they negotiate the transaction.",
+        "tiles": [
+          "both",
+          "absolute",
+          "establish",
+          "machines",
+          "according",
+          "away"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p58",
+        "startSec": 912.91,
+        "endSec": 916.43,
+        "cueIds": [
+          251
+        ],
+        "text": "But it highlights how transitional this moment in technology is.",
+        "tiles": [
+          "transitional",
+          "absurd",
+          "absolutely",
+          "moment",
+          "accidentally",
+          "highlights"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p59",
+        "startSec": 916.43,
+        "endSec": 921.79,
+        "cueIds": [
+          252
+        ],
+        "text": "We are applying incredibly advanced language models to deeply outdated infrastructure.",
+        "tiles": [
+          "absolutely",
+          "absolute",
+          "advanced",
+          "incredibly",
+          "adopting",
+          "applying"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p60",
+        "startSec": 928.83,
+        "endSec": 933.17,
+        "cueIds": [
+          254
+        ],
+        "text": "We are literally watching human communication evolve in real time.",
+        "tiles": [
+          "acted",
+          "accessibility",
+          "communication",
+          "absolute",
+          "watching",
+          "human"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep07-p61",
+        "startSec": 940.65,
+        "endSec": 945.83,
+        "cueIds": [
+          257
+        ],
+        "text": "Well, since we've spent so much time exploring how language is being used and processed in these scenarios,",
+        "tiles": [
+          "spent",
+          "according",
+          "exploring",
+          "acted",
+          "adopt",
+          "since"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep07-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 31,
+        "answerCueId": 32,
+        "promptStartSec": 129.19,
+        "promptEndSec": 133.29,
+        "promptText": "So it requires a pretty delicate real-time loop of several advanced technologies.",
+        "answerStartSec": 133.59,
+        "answerEndSec": 136.35,
+        "answerText": "And they all have to work together in milliseconds.",
+        "choices": [
+          "And they all have to work together in milliseconds.",
+          "And it shows this isn't some sci-fi fantasy anymore.",
+          "And the accessibility angle is incredibly important to consider."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 34,
+        "answerCueId": 35,
+        "promptStartSec": 137.99,
+        "promptEndSec": 139.99,
+        "promptText": "First, the human user types out their instructions.",
+        "answerStartSec": 140.53,
+        "answerEndSec": 143.89,
+        "answerText": "So say you type, call my bank and dispute this fee.",
+        "choices": [
+          "So say you type, call my bank and dispute this fee.",
+          "So instead, they are deploying detection software at the front end.",
+          "So Tidy ran his first test, which was a very low stakes scenario."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 82,
+        "answerCueId": 83,
+        "promptStartSec": 290.61,
+        "promptEndSec": 294.49,
+        "promptText": "Joe Tidy called the restaurant back himself and asked the bartender about the interaction.",
+        "answerStartSec": 294.89,
+        "answerEndSec": 296.99,
+        "answerText": "And did they know they were talking to a robot?",
+        "choices": [
+          "And did they know they were talking to a robot?",
+          "And furthermore, the potential for malicious misuse is huge here.",
+          "And he instructed the bot to ask about their vegan options."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 128,
+        "answerCueId": 129,
+        "promptStartSec": 447.29,
+        "promptEndSec": 450.71,
+        "promptText": "Which brings us to one of the most alarming things I found in the sources.",
+        "answerStartSec": 450.97,
+        "answerEndSec": 453.05,
+        "answerText": "I was reading the Wired coverage of this.",
+        "choices": [
+          "I was reading the Wired coverage of this.",
+          "If the butler gets the menu, everybody wins.",
+          "I mean, the stakes are virtually zero there."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 161,
+        "answerCueId": 162,
+        "promptStartSec": 564.73,
+        "promptEndSec": 567.71,
+        "promptText": "It is the ultimate buyer beware situation.",
+        "answerStartSec": 568.31,
+        "answerEndSec": 571.27,
+        "answerText": "But the banks aren't just worried about liability, are they?",
+        "choices": [
+          "But the banks aren't just worried about liability, are they?",
+          "But it highlights how transitional this moment in technology is.",
+          "But the truly staggering number is their business-to-business or B2B traffic."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b06",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 162,
+        "answerCueId": 163,
+        "promptStartSec": 568.31,
+        "promptEndSec": 571.27,
+        "promptText": "But the banks aren't just worried about liability, are they?",
+        "answerStartSec": 571.37,
+        "answerEndSec": 576.25,
+        "answerText": "Because the actual physical infrastructure of customer service seems to be collapsing too.",
+        "choices": [
+          "Because the actual physical infrastructure of customer service seems to be collapsing too.",
+          "It completely breaks the whole concept of voice as a form of authorization.",
+          "They can't let the bots crash the phone lines and expose their security."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 184,
+        "answerCueId": 185,
+        "promptStartSec": 651.07,
+        "promptEndSec": 653.17,
+        "promptText": "They didn't know if they were being recorded by a third party.",
+        "answerStartSec": 653.45,
+        "answerEndSec": 656.15,
+        "answerText": "And it dragged out the average handle time for every single call.",
+        "choices": [
+          "And it dragged out the average handle time for every single call.",
+          "And he instructed the bot to ask about their vegan options.",
+          "And furthermore, the potential for malicious misuse is huge here."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b08",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 228,
+        "answerCueId": 229,
+        "promptStartSec": 820.03,
+        "promptEndSec": 822.05,
+        "promptText": "So what on earth is the solution here?",
+        "answerStartSec": 822.41,
+        "answerEndSec": 824.67,
+        "answerText": "The businesses are in a terrible spot.",
+        "choices": [
+          "The businesses are in a terrible spot.",
+          "It is the ultimate buyer beware situation.",
+          "OK, so the system screens the call first."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 229,
+        "answerCueId": 230,
+        "promptStartSec": 822.41,
+        "promptEndSec": 824.67,
+        "promptText": "The businesses are in a terrible spot.",
+        "answerStartSec": 824.67,
+        "answerEndSec": 827.83,
+        "answerText": "They can't let the bots crash the phone lines and expose their security.",
+        "choices": [
+          "They can't let the bots crash the phone lines and expose their security.",
+          "They establish that they are both machines, and then they negotiate the transaction.",
+          "Because the actual physical infrastructure of customer service seems to be collapsing too."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 246,
+        "answerCueId": 247,
+        "promptStartSec": 891.07,
+        "promptEndSec": 894.35,
+        "promptText": "The bank's AI detects the digital signature of the incoming AI.",
+        "answerStartSec": 894.73,
+        "answerEndSec": 898.69,
+        "answerText": "They establish that they are both machines, and then they negotiate the transaction.",
+        "choices": [
+          "They establish that they are both machines, and then they negotiate the transaction.",
+          "They can't let the bots crash the phone lines and expose their security.",
+          "Because the actual physical infrastructure of customer service seems to be collapsing too."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b11",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 250,
+        "answerCueId": 251,
+        "promptStartSec": 910.13,
+        "promptEndSec": 912.53,
+        "promptText": "I know, it sounds ridiculous when you say it like that.",
+        "answerStartSec": 912.91,
+        "answerEndSec": 916.43,
+        "answerText": "But it highlights how transitional this moment in technology is.",
+        "choices": [
+          "But it highlights how transitional this moment in technology is.",
+          "But the banks aren't just worried about liability, are they?",
+          "But the truly staggering number is their business-to-business or B2B traffic."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b12",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 254,
+        "answerCueId": 255,
+        "promptStartSec": 928.83,
+        "promptEndSec": 933.17,
+        "promptText": "We are literally watching human communication evolve in real time.",
+        "answerStartSec": 933.63,
+        "answerEndSec": 937.37,
+        "answerText": "And sometimes that evolution is incredibly messy.",
+        "choices": [
+          "And sometimes that evolution is incredibly messy.",
+          "And the accessibility angle is incredibly important to consider.",
+          "And they all have to work together in milliseconds."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep07-b13",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 255,
+        "answerCueId": 256,
+        "promptStartSec": 933.63,
+        "promptEndSec": 937.37,
+        "promptText": "And sometimes that evolution is incredibly messy.",
+        "answerStartSec": 938.09,
+        "answerEndSec": 940.09,
+        "answerText": "Messy is definitely the right word for it.",
+        "choices": [
+          "Messy is definitely the right word for it.",
+          "That is the reality we are entering, yes.",
+          "OK, so the system screens the call first."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
   }
 }

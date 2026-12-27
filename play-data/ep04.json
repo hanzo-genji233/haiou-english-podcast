@@ -1056,5 +1056,1688 @@
       "p_c72_c87_market"
     ],
     "starter": "p_c112_c142_price"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "66322856",
+    "press": [
+      {
+        "id": "ep04-p01",
+        "startSec": 21.47,
+        "endSec": 26.91,
+        "cueIds": [
+          4
+        ],
+        "text": "Right? You eat the whole thing, you enjoy the ambiance, and then you walk up to the register.",
+        "tiles": [
+          "whole",
+          "apply",
+          "basic",
+          "ambiance",
+          "enjoy",
+          "absolute"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p02",
+        "startSec": 36.05,
+        "endSec": 39.13,
+        "cueIds": [
+          6
+        ],
+        "text": "Yeah, I would probably dispute that charge immediately.",
+        "tiles": [
+          "charge",
+          "alternative",
+          "affairs",
+          "dispute",
+          "absorb",
+          "immediately"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p03",
+        "startSec": 45.55,
+        "endSec": 48.97,
+        "cueIds": [
+          10
+        ],
+        "text": "You just kind of trusted that a steak wouldn't cost the same as a car payment.",
+        "tiles": [
+          "kind",
+          "trusted",
+          "acts",
+          "affairs",
+          "steak",
+          "apply"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p04",
+        "startSec": 68.37,
+        "endSec": 72.57,
+        "cueIds": [
+          17
+        ],
+        "text": "You walk into your friendly neighborhood vet clinic for a routine checkup for your dog or cat.",
+        "tiles": [
+          "accidentally",
+          "absolute",
+          "neighborhood",
+          "acts",
+          "friendly",
+          "walk"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p05",
+        "startSec": 74.71,
+        "endSec": 78.79,
+        "cueIds": [
+          19
+        ],
+        "text": "Right. The vet recommends some blood work, maybe a scan, a new diet plan,",
+        "tiles": [
+          "blood",
+          "recommends",
+          "work",
+          "absolutely",
+          "acts",
+          "apply"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p06",
+        "startSec": 82.93,
+        "endSec": 87.63,
+        "cueIds": [
+          21
+        ],
+        "text": "Then you get to the front desk to check out and boom, there's that surprise vacation bill.",
+        "tiles": [
+          "desk",
+          "check",
+          "acts",
+          "apply",
+          "basic",
+          "front"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p07",
+        "startSec": 89.79,
+        "endSec": 94.17,
+        "cueIds": [
+          23
+        ],
+        "text": "You're suddenly looking at this piece of paper, wondering how a 15-minute consultation",
+        "tiles": [
+          "looking",
+          "suddenly",
+          "absolute",
+          "apply",
+          "piece",
+          "affairs"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p08",
+        "startSec": 94.17,
+        "endSec": 99.21,
+        "cueIds": [
+          24
+        ],
+        "text": "and a tiny vial of blood resulted in a charge that basically rivals a mortgage payment.",
+        "tiles": [
+          "vial",
+          "tiny",
+          "apply",
+          "blood",
+          "adds",
+          "acts"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p09",
+        "startSec": 99.75,
+        "endSec": 103.37,
+        "cueIds": [
+          25
+        ],
+        "text": "And that highly relatable, very expensive dilemma is our focus today.",
+        "tiles": [
+          "absorb",
+          "answering",
+          "according",
+          "highly",
+          "expensive",
+          "relatable"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p10",
+        "startSec": 104.11,
+        "endSec": 108.23,
+        "cueIds": [
+          26
+        ],
+        "text": "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
+        "tiles": [
+          "acts",
+          "welcome",
+          "affairs",
+          "dive",
+          "deep",
+          "adds"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p11",
+        "startSec": 110.73,
+        "endSec": 115.73,
+        "cueIds": [
+          29
+        ],
+        "text": "We're pulling from a recent BBC News report on the UK's Competition and Markets Authority,",
+        "tiles": [
+          "acts",
+          "affairs",
+          "news",
+          "recent",
+          "absorb",
+          "pulling"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p12",
+        "startSec": 116.39,
+        "endSec": 119.43,
+        "cueIds": [
+          30
+        ],
+        "text": "the CMA, and the major reforms that are rolling out.",
+        "tiles": [
+          "major",
+          "rolling",
+          "apply",
+          "reforms",
+          "affairs",
+          "aligned"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p13",
+        "startSec": 155.01,
+        "endSec": 159.99,
+        "cueIds": [
+          40
+        ],
+        "text": "So, I mean, this is not just some niche cottage industry of local animal lovers anymore.",
+        "tiles": [
+          "cottage",
+          "industry",
+          "apply",
+          "absolute",
+          "affairs",
+          "niche"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p14",
+        "startSec": 163.17,
+        "endSec": 167.21,
+        "cueIds": [
+          43
+        ],
+        "text": "But the sheer size of the market isn't actually what triggered the government watchdog.",
+        "tiles": [
+          "sheer",
+          "market",
+          "acts",
+          "apply",
+          "absorb",
+          "size"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p15",
+        "startSec": 210.89,
+        "endSec": 214.57,
+        "cueIds": [
+          56
+        ],
+        "text": "We've seen unprecedented corporate consolidation in this space.",
+        "tiles": [
+          "according",
+          "fundamentally",
+          "seen",
+          "acts",
+          "corporate",
+          "unprecedented"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p16",
+        "startSec": 228.61,
+        "endSec": 232.07,
+        "cueIds": [
+          60
+        ],
+        "text": "And the reason we don't notice is because they don't change the sign on the door.",
+        "tiles": [
+          "absorb",
+          "alarms",
+          "actual",
+          "reason",
+          "notice",
+          "change"
+        ],
+        "targets": [
+          3,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p17",
+        "startSec": 238.77,
+        "endSec": 243.33,
+        "cueIds": [
+          65
+        ],
+        "text": "But behind the scenes, the financial structure, the pricing algorithms, the revenue targets,",
+        "tiles": [
+          "financial",
+          "answering",
+          "absorb",
+          "structure",
+          "scenes",
+          "according"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p18",
+        "startSec": 243.45,
+        "endSec": 246.57,
+        "cueIds": [
+          66
+        ],
+        "text": "all of that is now dictated by a massive corporate network.",
+        "tiles": [
+          "dictated",
+          "absolute",
+          "corporate",
+          "affairs",
+          "massive",
+          "according"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p19",
+        "startSec": 255.27,
+        "endSec": 258.87,
+        "cueIds": [
+          70
+        ],
+        "text": "When in reality, all three could be owned by the exact same parent company.",
+        "tiles": [
+          "owned",
+          "basic",
+          "apply",
+          "affairs",
+          "three",
+          "reality"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p20",
+        "startSec": 259.39,
+        "endSec": 263.87,
+        "cueIds": [
+          72
+        ],
+        "text": "And when a market becomes that consolidated, the normal competitive pressures",
+        "tiles": [
+          "market",
+          "absorb",
+          "consolidated",
+          "becomes",
+          "affairs",
+          "accidentally"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p21",
+        "startSec": 269.77,
+        "endSec": 273.01,
+        "cueIds": [
+          75
+        ],
+        "text": "Does normal competitive pressure even apply to health care?",
+        "tiles": [
+          "normal",
+          "absolute",
+          "alternative",
+          "pressure",
+          "absorb",
+          "competitive"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p22",
+        "startSec": 273.63,
+        "endSec": 277.63,
+        "cueIds": [
+          76
+        ],
+        "text": "I mean, if my dog is suddenly lethargic and won't eat, I am terrified.",
+        "tiles": [
+          "suddenly",
+          "absolute",
+          "lethargic",
+          "terrified",
+          "answering",
+          "according"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p23",
+        "startSec": 287.23,
+        "endSec": 290.45,
+        "cueIds": [
+          81
+        ],
+        "text": "I just hand the vet my credit card and say, you know, please just fix my dog.",
+        "tiles": [
+          "hand",
+          "adds",
+          "absorb",
+          "acts",
+          "credit",
+          "card"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p24",
+        "startSec": 291.07,
+        "endSec": 294.47,
+        "cueIds": [
+          82
+        ],
+        "text": "You're describing a market with highly inelastic demand.",
+        "tiles": [
+          "absorb",
+          "market",
+          "highly",
+          "describing",
+          "absolutely",
+          "actual"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p25",
+        "startSec": 294.47,
+        "endSec": 297.75,
+        "cueIds": [
+          83
+        ],
+        "text": "The consumer is essentially held hostage by emotion and urgency.",
+        "tiles": [
+          "essentially",
+          "alternative",
+          "held",
+          "consumer",
+          "absolute",
+          "acts"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p26",
+        "startSec": 298.45,
+        "endSec": 301.53,
+        "cueIds": [
+          84
+        ],
+        "text": "So the free market is practically broken in this scenario.",
+        "tiles": [
+          "practically",
+          "acts",
+          "alternative",
+          "market",
+          "free",
+          "absorb"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p27",
+        "startSec": 311.57,
+        "endSec": 315.85,
+        "cueIds": [
+          87
+        ],
+        "text": "There's no invisible hand to guide the market when the buyer is operating purely on panic.",
+        "tiles": [
+          "acts",
+          "according",
+          "hand",
+          "apply",
+          "guide",
+          "invisible"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p28",
+        "startSec": 328.81,
+        "endSec": 333.65,
+        "cueIds": [
+          92
+        ],
+        "text": "Right, because you simply aren't going to haggle over an emergency x-ray while your cat is hyperventilating.",
+        "tiles": [
+          "actual",
+          "emergency",
+          "according",
+          "simply",
+          "absorb",
+          "haggle"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p29",
+        "startSec": 344.35,
+        "endSec": 349.77,
+        "cueIds": [
+          95
+        ],
+        "text": "So if the natural market forces fail, the regulator basically mandates transparency.",
+        "tiles": [
+          "market",
+          "natural",
+          "actual",
+          "absorb",
+          "affairs",
+          "forces"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p30",
+        "startSec": 353.33,
+        "endSec": 358.19,
+        "cueIds": [
+          97
+        ],
+        "text": "Well, the CMA is forcing these businesses to finally put that restaurant menu on the wall.",
+        "tiles": [
+          "absolutely",
+          "businesses",
+          "affairs",
+          "finally",
+          "aligned",
+          "forcing"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p31",
+        "startSec": 360.61,
+        "endSec": 364.45,
+        "cueIds": [
+          99
+        ],
+        "text": "For large vet chains, which they define as businesses with 15 or more practices,",
+        "tiles": [
+          "absorb",
+          "chains",
+          "apply",
+          "actual",
+          "large",
+          "define"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p32",
+        "startSec": 364.95,
+        "endSec": 368.31,
+        "cueIds": [
+          100
+        ],
+        "text": "they must now publish clear price lists for common treatments.",
+        "tiles": [
+          "publish",
+          "apply",
+          "basic",
+          "price",
+          "affairs",
+          "clear"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p33",
+        "startSec": 386.75,
+        "endSec": 389.99,
+        "cueIds": [
+          107
+        ],
+        "text": "While the smaller clinics have until March to get their systems updated.",
+        "tiles": [
+          "smaller",
+          "apply",
+          "aligned",
+          "clinics",
+          "affairs",
+          "until"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p34",
+        "startSec": 397.21,
+        "endSec": 401.59,
+        "cueIds": [
+          109
+        ],
+        "text": "That really jumped out at me because it's such a, well, such a sensitive topic.",
+        "tiles": [
+          "absorb",
+          "sensitive",
+          "topic",
+          "jumped",
+          "according",
+          "apply"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p35",
+        "startSec": 412.07,
+        "endSec": 415.63,
+        "cueIds": [
+          112
+        ],
+        "text": "Right. And the potential for price opacity and exploitation there is massive.",
+        "tiles": [
+          "apply",
+          "affairs",
+          "price",
+          "opacity",
+          "according",
+          "potential"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p36",
+        "startSec": 436.93,
+        "endSec": 442.59,
+        "cueIds": [
+          116
+        ],
+        "text": "Absolutely. Removing financial confusion when someone is grieving is just baseline decency.",
+        "tiles": [
+          "accelerate",
+          "financial",
+          "removing",
+          "absolutely",
+          "according",
+          "absolute"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p37",
+        "startSec": 470.19,
+        "endSec": 474.29,
+        "cueIds": [
+          122
+        ],
+        "text": "Capping the fee for the physical prescription, that is a really interesting strategy.",
+        "tiles": [
+          "capping",
+          "absolute",
+          "accidentally",
+          "physical",
+          "prescription",
+          "affairs"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p38",
+        "startSec": 514.03,
+        "endSec": 519.21,
+        "cueIds": [
+          133
+        ],
+        "text": "True. But the mechanism of this regulation doesn't actually require every single pet owner to shop around.",
+        "tiles": [
+          "acts",
+          "regulation",
+          "mechanism",
+          "true",
+          "according",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p39",
+        "startSec": 537.47,
+        "endSec": 540.59,
+        "cueIds": [
+          139
+        ],
+        "text": "They are forced to lower their in-house markup to stop the bleeding.",
+        "tiles": [
+          "forced",
+          "markup",
+          "actual",
+          "absorb",
+          "apply",
+          "lower"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p40",
+        "startSec": 543.71,
+        "endSec": 547.41,
+        "cueIds": [
+          141
+        ],
+        "text": "forces the primary vendors to lower their in-house prices to stay competitive.",
+        "tiles": [
+          "absorb",
+          "vendors",
+          "primary",
+          "forces",
+          "aligned",
+          "affairs"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p41",
+        "startSec": 547.95,
+        "endSec": 551.49,
+        "cueIds": [
+          142
+        ],
+        "text": "So it acts as an artificial price regulator for everyone,",
+        "tiles": [
+          "acts",
+          "artificial",
+          "absolutely",
+          "adds",
+          "apply",
+          "price"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p42",
+        "startSec": 555.87,
+        "endSec": 559.73,
+        "cueIds": [
+          145
+        ],
+        "text": "But this brings us to a massive friction point in the BBC report.",
+        "tiles": [
+          "absolute",
+          "affairs",
+          "brings",
+          "massive",
+          "friction",
+          "absorb"
+        ],
+        "targets": [
+          2,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p43",
+        "startSec": 559.73,
+        "endSec": 563.35,
+        "cueIds": [
+          146
+        ],
+        "text": "While the intention of these rules is obviously to protect the consumer,",
+        "tiles": [
+          "intention",
+          "obviously",
+          "according",
+          "answering",
+          "apply",
+          "rules"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p44",
+        "startSec": 594.87,
+        "endSec": 599.79,
+        "cueIds": [
+          164
+        ],
+        "text": "and an IT team to seamlessly update the website with price lists across the whole country.",
+        "tiles": [
+          "absorb",
+          "team",
+          "seamlessly",
+          "acts",
+          "update",
+          "absolutely"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p45",
+        "startSec": 600.95,
+        "endSec": 604.09,
+        "cueIds": [
+          166
+        ],
+        "text": "But the independent local vet with two exam rooms,",
+        "tiles": [
+          "alternative",
+          "apply",
+          "local",
+          "acts",
+          "independent",
+          "exam"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p46",
+        "startSec": 610.85,
+        "endSec": 615.63,
+        "cueIds": [
+          170
+        ],
+        "text": "So the corporate chains can effortlessly absorb the cost of compliance through their economies of scale.",
+        "tiles": [
+          "accidentally",
+          "according",
+          "corporate",
+          "actual",
+          "effortlessly",
+          "chains"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p47",
+        "startSec": 617.85,
+        "endSec": 620.85,
+        "cueIds": [
+          172
+        ],
+        "text": "They either have to eat into their already thin margins",
+        "tiles": [
+          "either",
+          "thin",
+          "already",
+          "acts",
+          "absorb",
+          "affairs"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p48",
+        "startSec": 620.85,
+        "endSec": 624.27,
+        "cueIds": [
+          173
+        ],
+        "text": "or they have to raise their prices even more to cover the administrative time.",
+        "tiles": [
+          "absorb",
+          "cover",
+          "apply",
+          "prices",
+          "basic",
+          "raise"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p49",
+        "startSec": 632.27,
+        "endSec": 636.41,
+        "cueIds": [
+          175
+        ],
+        "text": "It's like trying to regulate a mega supermarket's supply chain.",
+        "tiles": [
+          "absolute",
+          "absorb",
+          "trying",
+          "mega",
+          "acts",
+          "regulate"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p50",
+        "startSec": 680.81,
+        "endSec": 685.83,
+        "cueIds": [
+          185
+        ],
+        "text": "You'd think so, but they aren't. The BVA has stated that most practices are actually already",
+        "tiles": [
+          "according",
+          "practices",
+          "already",
+          "absorb",
+          "affairs",
+          "stated"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p51",
+        "startSec": 685.83,
+        "endSec": 690.69,
+        "cueIds": [
+          186
+        ],
+        "text": "complying with the CMA's new measures. Really? So they aren't pushing back on the price lists?",
+        "tiles": [
+          "affairs",
+          "pushing",
+          "measures",
+          "absolute",
+          "according",
+          "complying"
+        ],
+        "targets": [
+          5,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p52",
+        "startSec": 690.69,
+        "endSec": 696.29,
+        "cueIds": [
+          187
+        ],
+        "text": "Not mainly. The BVA's senior vice president, Dr. Rob Williams, pointed out that the real benefit",
+        "tiles": [
+          "vice",
+          "senior",
+          "actual",
+          "acts",
+          "absorb",
+          "mainly"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p53",
+        "startSec": 732.71,
+        "endSec": 736.87,
+        "cueIds": [
+          196
+        ],
+        "text": "Right. But it does not possess the legal framework to regulate veterinary businesses.",
+        "tiles": [
+          "framework",
+          "apply",
+          "legal",
+          "according",
+          "affairs",
+          "possess"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p54",
+        "startSec": 753.73,
+        "endSec": 758.49,
+        "cueIds": [
+          200
+        ],
+        "text": "And the individual vet feels pressured to keep their job, so they start overprescribing dental work.",
+        "tiles": [
+          "absolutely",
+          "feels",
+          "individual",
+          "according",
+          "pressured",
+          "apply"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p55",
+        "startSec": 759.11,
+        "endSec": 764.73,
+        "cueIds": [
+          201
+        ],
+        "text": "If the regulator investigates, they can only penalize the individual vet who yielded to the pressure.",
+        "tiles": [
+          "penalize",
+          "investigates",
+          "according",
+          "regulator",
+          "absolute",
+          "accidentally"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p56",
+        "startSec": 795.43,
+        "endSec": 798.45,
+        "cueIds": [
+          209
+        ],
+        "text": "then capping prescription fees is just plain whack-a-mole.",
+        "tiles": [
+          "affairs",
+          "fees",
+          "prescription",
+          "acts",
+          "accidentally",
+          "capping"
+        ],
+        "targets": [
+          5,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p57",
+        "startSec": 801.17,
+        "endSec": 804.65,
+        "cueIds": [
+          211
+        ],
+        "text": "when everyone acknowledges it is just fundamentally broken?",
+        "tiles": [
+          "fundamentally",
+          "consolidation",
+          "absolute",
+          "acknowledges",
+          "accidentally",
+          "everyone"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p58",
+        "startSec": 807.39,
+        "endSec": 811.69,
+        "cueIds": [
+          213
+        ],
+        "text": "Juliet Ensor from the CMA explicitly stated that the 60-year-old legislation is,",
+        "tiles": [
+          "apply",
+          "ensor",
+          "explicitly",
+          "juliet",
+          "absolutely",
+          "absorb"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p59",
+        "startSec": 814.25,
+        "endSec": 819.61,
+        "cueIds": [
+          215
+        ],
+        "text": "So the regulatory watchdog and the veterinarians themselves are actually entirely aligned on this.",
+        "tiles": [
+          "consolidation",
+          "absolute",
+          "absolutely",
+          "watchdog",
+          "regulatory",
+          "veterinarians"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p60",
+        "startSec": 831.83,
+        "endSec": 837.49,
+        "cueIds": [
+          219
+        ],
+        "text": "The Department for Environment, Food, and Rural Affairs, DEFRA, is stepping in to push wider reforms.",
+        "tiles": [
+          "department",
+          "environment",
+          "absolutely",
+          "acts",
+          "alternative",
+          "food"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p61",
+        "startSec": 839.31,
+        "endSec": 843.15,
+        "cueIds": [
+          221
+        ],
+        "text": "Yeah, they're working on a white paper to modernize veterinary regulation entirely.",
+        "tiles": [
+          "working",
+          "affairs",
+          "white",
+          "basic",
+          "apply",
+          "paper"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p62",
+        "startSec": 849.37,
+        "endSec": 852.91,
+        "cueIds": [
+          223
+        ],
+        "text": "DEFRA is promising direct oversight and accountability for the businesses themselves.",
+        "tiles": [
+          "direct",
+          "apply",
+          "absorb",
+          "promising",
+          "according",
+          "defra"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p63",
+        "startSec": 852.91,
+        "endSec": 857.75,
+        "cueIds": [
+          224
+        ],
+        "text": "So if a corporate policy violates ethical care, the corporation faces the penalty.",
+        "tiles": [
+          "corporate",
+          "according",
+          "policy",
+          "absorb",
+          "violates",
+          "absolute"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p64",
+        "startSec": 895.51,
+        "endSec": 901.07,
+        "cueIds": [
+          232
+        ],
+        "text": "And it highlights the intense tension between corporate efficiency and independent, localized care.",
+        "tiles": [
+          "tension",
+          "highlights",
+          "absolutely",
+          "intense",
+          "affairs",
+          "aligned"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep04-p65",
+        "startSec": 931.63,
+        "endSec": 936.09,
+        "cueIds": [
+          239
+        ],
+        "text": "Until the businesses themselves are regulated, the structural loopholes remain wide open.",
+        "tiles": [
+          "accelerate",
+          "absolutely",
+          "themselves",
+          "until",
+          "businesses",
+          "apply"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep04-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 25,
+        "answerCueId": 26,
+        "promptStartSec": 99.75,
+        "promptEndSec": 103.37,
+        "promptText": "And that highly relatable, very expensive dilemma is our focus today.",
+        "answerStartSec": 104.11,
+        "answerEndSec": 108.23,
+        "answerText": "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
+        "choices": [
+          "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
+          "When in reality, all three could be owned by the exact same parent company.",
+          "I mean, if my dog is suddenly lethargic and won't eat, I am terrified."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b02",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 40,
+        "answerCueId": 41,
+        "promptStartSec": 155.01,
+        "promptEndSec": 159.99,
+        "promptText": "So, I mean, this is not just some niche cottage industry of local animal lovers anymore.",
+        "answerStartSec": 160.13,
+        "answerEndSec": 162.17,
+        "answerText": "This is a massive economic engine.",
+        "choices": [
+          "This is a massive economic engine.",
+          "Most people will absolutely choose convenience.",
+          "Behavioral economics entirely supports your skepticism there."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 43,
+        "answerCueId": 44,
+        "promptStartSec": 163.17,
+        "promptEndSec": 167.21,
+        "promptText": "But the sheer size of the market isn't actually what triggered the government watchdog.",
+        "answerStartSec": 167.31,
+        "answerEndSec": 169.31,
+        "answerText": "It was the trajectory of the costs.",
+        "choices": [
+          "It was the trajectory of the costs.",
+          "Behavioral economics entirely supports your skepticism there.",
+          "We've seen unprecedented corporate consolidation in this space."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b04",
+        "tier": 1,
+        "topicHard": true,
+        "promptCueId": 75,
+        "answerCueId": 76,
+        "promptStartSec": 269.77,
+        "promptEndSec": 273.01,
+        "promptText": "Does normal competitive pressure even apply to health care?",
+        "answerStartSec": 273.63,
+        "answerEndSec": 277.63,
+        "answerText": "I mean, if my dog is suddenly lethargic and won't eat, I am terrified.",
+        "choices": [
+          "I mean, if my dog is suddenly lethargic and won't eat, I am terrified.",
+          "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
+          "Let's run a hypothetical to see how that actually plays out on the ground."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b05",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 83,
+        "answerCueId": 84,
+        "promptStartSec": 294.47,
+        "promptEndSec": 297.75,
+        "promptText": "The consumer is essentially held hostage by emotion and urgency.",
+        "answerStartSec": 298.45,
+        "answerEndSec": 301.53,
+        "answerText": "So the free market is practically broken in this scenario.",
+        "choices": [
+          "So the free market is practically broken in this scenario.",
+          "So if the natural market forces fail, the regulator basically mandates transparency.",
+          "So the illusion of choice remains completely intact."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b06",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 104,
+        "answerCueId": 105,
+        "promptStartSec": 379.81,
+        "promptEndSec": 382.33,
+        "promptText": "And the timeline on this is immediate, right?",
+        "answerStartSec": 382.43,
+        "answerEndSec": 385.33,
+        "answerText": "The large chains had to comply as of this past Wednesday.",
+        "choices": [
+          "The large chains had to comply as of this past Wednesday.",
+          "DEFRA is promising direct oversight and accountability for the businesses themselves.",
+          "What are the actual new rules of the game here?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 158,
+        "answerCueId": 159,
+        "promptStartSec": 583.37,
+        "promptEndSec": 585.75,
+        "promptText": "Yeah, that is a mountain of ongoing paperwork.",
+        "answerStartSec": 586.15,
+        "answerEndSec": 588.43,
+        "answerText": "And who is actually a quick to handle that paperwork?",
+        "choices": [
+          "And who is actually a quick to handle that paperwork?",
+          "And movement is happening beyond just the CMA, too.",
+          "And that highly relatable, very expensive dilemma is our focus today."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 223,
+        "answerCueId": 224,
+        "promptStartSec": 849.37,
+        "promptEndSec": 852.91,
+        "promptText": "DEFRA is promising direct oversight and accountability for the businesses themselves.",
+        "answerStartSec": 852.91,
+        "answerEndSec": 857.75,
+        "answerText": "So if a corporate policy violates ethical care, the corporation faces the penalty.",
+        "choices": [
+          "So if a corporate policy violates ethical care, the corporation faces the penalty.",
+          "So if the natural market forces fail, the regulator basically mandates transparency.",
+          "So the free market is practically broken in this scenario."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep04-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 239,
+        "answerCueId": 240,
+        "promptStartSec": 931.63,
+        "promptEndSec": 936.09,
+        "promptText": "Until the businesses themselves are regulated, the structural loopholes remain wide open.",
+        "answerStartSec": 936.87,
+        "answerEndSec": 939.35,
+        "answerText": "It really changes how you look at that final bill at the front desk.",
+        "choices": [
+          "It really changes how you look at that final bill at the front desk.",
+          "Let's run a hypothetical to see how that actually plays out on the ground.",
+          "I mean, if my dog is suddenly lethargic and won't eat, I am terrified."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
   }
 }

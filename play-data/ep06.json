@@ -1074,5 +1074,2367 @@
       "p_c146_c229_supermarket"
     ],
     "starter": "p_c53_c191_known"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "fbb5f1ae",
+    "press": [
+      {
+        "id": "ep06-p01",
+        "startSec": 53.91,
+        "endSec": 57.13,
+        "cueIds": [
+          10
+        ],
+        "text": "And the price tag hanging above it. One single penny.",
+        "tiles": [
+          "price",
+          "align",
+          "abbott",
+          "single",
+          "hanging",
+          "abandon"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p02",
+        "startSec": 63.21,
+        "endSec": 68.09,
+        "cueIds": [
+          14
+        ],
+        "text": "Like someone messed up the database or there's a complete glitch in the store's pricing system.",
+        "tiles": [
+          "abbott",
+          "actively",
+          "messed",
+          "database",
+          "anchored",
+          "complete"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p03",
+        "startSec": 73.87,
+        "endSec": 78.53,
+        "cueIds": [
+          17
+        ],
+        "text": "A single penny is literally cheaper than the plastic bag you put the vegetables in.",
+        "tiles": [
+          "align",
+          "abbott",
+          "single",
+          "abandon",
+          "cheaper",
+          "penny"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p04",
+        "startSec": 80.11,
+        "endSec": 84.15,
+        "cueIds": [
+          19
+        ],
+        "text": "It actually costs the government more to manufacture a small metal coin",
+        "tiles": [
+          "agriculture",
+          "costs",
+          "manufacture",
+          "government",
+          "align",
+          "absolutely"
+        ],
+        "targets": [
+          1,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p05",
+        "startSec": 87.73,
+        "endSec": 92.51,
+        "cueIds": [
+          21
+        ],
+        "text": "grew in the dirt, watered, harvested, washed, packaged, and shipped.",
+        "tiles": [
+          "abandon",
+          "aldi",
+          "dirt",
+          "watered",
+          "grew",
+          "acts"
+        ],
+        "targets": [
+          4,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p06",
+        "startSec": 94.51,
+        "endSec": 97.87,
+        "cueIds": [
+          23
+        ],
+        "text": "Right. We drop pennies on the sidewalk and do not even bother to pick them up.",
+        "tiles": [
+          "sidewalk",
+          "acts",
+          "abandon",
+          "pennies",
+          "drop",
+          "actively"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p07",
+        "startSec": 97.87,
+        "endSec": 101.89,
+        "cueIds": [
+          24
+        ],
+        "text": "Yet here, that same exact coin buys a whole bag of food.",
+        "tiles": [
+          "acts",
+          "align",
+          "exact",
+          "coin",
+          "aldi",
+          "same"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p08",
+        "startSec": 112.03,
+        "endSec": 116.81,
+        "cueIds": [
+          27
+        ],
+        "text": "Well, here is where the story shifts from just, you know, a thought experiment to reality.",
+        "tiles": [
+          "thought",
+          "story",
+          "shifts",
+          "abbott",
+          "align",
+          "abandon"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p09",
+        "startSec": 117.01,
+        "endSec": 121.05,
+        "cueIds": [
+          28
+        ],
+        "text": "Because this is not some hypothetical scenario, and it is definitely not a glitch.",
+        "tiles": [
+          "absolutely",
+          "scenario",
+          "hypothetical",
+          "definitely",
+          "acknowledges",
+          "actively"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p10",
+        "startSec": 127.45,
+        "endSec": 132.33,
+        "cueIds": [
+          30
+        ],
+        "text": "like Morrisons, Aldi, and Lidl, they are running exactly this promotion.",
+        "tiles": [
+          "aldi",
+          "asks",
+          "morrisons",
+          "lidl",
+          "acts",
+          "absorbing"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p11",
+        "startSec": 145.13,
+        "endSec": 148.13,
+        "cueIds": [
+          37
+        ],
+        "text": "it is virtually free food for the consumer, right?",
+        "tiles": [
+          "aldi",
+          "virtually",
+          "absorbing",
+          "free",
+          "acts",
+          "food"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p12",
+        "startSec": 148.13,
+        "endSec": 152.53,
+        "cueIds": [
+          38
+        ],
+        "text": "At a time when household expenses are basically peaking for the year.",
+        "tiles": [
+          "expenses",
+          "absorbing",
+          "actively",
+          "abandon",
+          "household",
+          "peaking"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p13",
+        "startSec": 159.19,
+        "endSec": 162.49,
+        "cueIds": [
+          43
+        ],
+        "text": "In fact, local British farmers are absolutely furious about the situation.",
+        "tiles": [
+          "abandon",
+          "local",
+          "british",
+          "fact",
+          "align",
+          "acts"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p14",
+        "startSec": 163.43,
+        "endSec": 167.25,
+        "cueIds": [
+          44
+        ],
+        "text": "So our mission for today's deep dive is to unpack this exact phenomenon.",
+        "tiles": [
+          "aldi",
+          "dive",
+          "acts",
+          "mission",
+          "abandon",
+          "deep"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p15",
+        "startSec": 167.91,
+        "endSec": 173.01,
+        "cueIds": [
+          45
+        ],
+        "text": "We are going to look at why these unbelievable holiday deals have agricultural workers so angry.",
+        "tiles": [
+          "acts",
+          "acknowledges",
+          "unbelievable",
+          "holiday",
+          "abandon",
+          "look"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p16",
+        "startSec": 173.01,
+        "endSec": 177.71,
+        "cueIds": [
+          46
+        ],
+        "text": "And we're going to explore the hidden tensions behind the price tag on our food.",
+        "tiles": [
+          "explore",
+          "actively",
+          "tensions",
+          "abandon",
+          "hidden",
+          "abbott"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p17",
+        "startSec": 192.61,
+        "endSec": 197.27,
+        "cueIds": [
+          50
+        ],
+        "text": "Exactly. And selling a heavy bag of carrots for a penny is a guaranteed financial loss.",
+        "tiles": [
+          "affairs",
+          "exactly",
+          "heavy",
+          "align",
+          "selling",
+          "abandon"
+        ],
+        "targets": [
+          1,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p18",
+        "startSec": 197.97,
+        "endSec": 202.81,
+        "cueIds": [
+          51
+        ],
+        "text": "My first thought when reading the sources was that corporate math sometimes just feels like magic.",
+        "tiles": [
+          "affairs",
+          "thought",
+          "abandon",
+          "reading",
+          "analogy",
+          "sources"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p19",
+        "startSec": 203.13,
+        "endSec": 207.69,
+        "cueIds": [
+          52
+        ],
+        "text": "Like, how do supermarkets manage to practically give away food without going completely bankrupt?",
+        "tiles": [
+          "practically",
+          "agriculture",
+          "abbott",
+          "supermarkets",
+          "acknowledges",
+          "manage"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p20",
+        "startSec": 208.61,
+        "endSec": 212.57,
+        "cueIds": [
+          53
+        ],
+        "text": "Well, the mechanism driving this is a retail strategy known as a loss leader.",
+        "tiles": [
+          "mechanism",
+          "retail",
+          "abandon",
+          "absorbing",
+          "abbott",
+          "driving"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": [
+          "loss_leader"
+        ]
+      },
+      {
+        "id": "ep06-p21",
+        "startSec": 222.41,
+        "endSec": 225.75,
+        "cueIds": [
+          57
+        ],
+        "text": "They know full well they are losing money on that specific bag of potatoes.",
+        "tiles": [
+          "full",
+          "align",
+          "abbott",
+          "money",
+          "acts",
+          "losing"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p22",
+        "startSec": 233.69,
+        "endSec": 238.69,
+        "cueIds": [
+          62
+        ],
+        "text": "It leads you, the shopper, into their store instead of, say, a competitor's store down the street.",
+        "tiles": [
+          "shopper",
+          "anger",
+          "align",
+          "leads",
+          "store",
+          "abandon"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p23",
+        "startSec": 239.41,
+        "endSec": 242.89,
+        "cueIds": [
+          63
+        ],
+        "text": "Oh, that makes perfect sense when you look at the whole shopping cart.",
+        "tiles": [
+          "perfect",
+          "sense",
+          "look",
+          "align",
+          "acts",
+          "abandon"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p24",
+        "startSec": 254.13,
+        "endSec": 258.01,
+        "cueIds": [
+          66
+        ],
+        "text": "Yep, and suddenly the store has made its money back on the wine and the turkey.",
+        "tiles": [
+          "store",
+          "anger",
+          "align",
+          "suddenly",
+          "actively",
+          "money"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p25",
+        "startSec": 262.61,
+        "endSec": 267.51,
+        "cueIds": [
+          69
+        ],
+        "text": "They sacrifice the profit margin on the vegetables to secure your overall holiday shopping basket.",
+        "tiles": [
+          "abbott",
+          "absorbing",
+          "profit",
+          "sacrifice",
+          "margin",
+          "absorb"
+        ],
+        "targets": [
+          3,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p26",
+        "startSec": 268.77,
+        "endSec": 273.45,
+        "cueIds": [
+          71
+        ],
+        "text": "But what is crucial to understand from our research is how the supermarkets are defending this practice.",
+        "tiles": [
+          "actively",
+          "understand",
+          "abandon",
+          "research",
+          "crucial",
+          "absolutely"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p27",
+        "startSec": 277.93,
+        "endSec": 281.89,
+        "cueIds": [
+          74
+        ],
+        "text": "They know people might assume they are forcing the farmers to absorb this massive discount.",
+        "tiles": [
+          "affairs",
+          "forcing",
+          "assume",
+          "farmers",
+          "abandon",
+          "abbott"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p28",
+        "startSec": 281.89,
+        "endSec": 286.61,
+        "cueIds": [
+          75
+        ],
+        "text": "I was actually looking at the public relations statements from Lidl, Aldi, and Morrisons,",
+        "tiles": [
+          "looking",
+          "public",
+          "abbott",
+          "relations",
+          "abandon",
+          "absorbing"
+        ],
+        "targets": [
+          0,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p29",
+        "startSec": 286.71,
+        "endSec": 290.79,
+        "cueIds": [
+          76
+        ],
+        "text": "and they are essentially building a united corporate front here.",
+        "tiles": [
+          "united",
+          "essentially",
+          "agriculture",
+          "abbott",
+          "actively",
+          "building"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p30",
+        "startSec": 291.59,
+        "endSec": 295.45,
+        "cueIds": [
+          78
+        ],
+        "text": "They all use slightly different wording, but they are making the exact same claim.",
+        "tiles": [
+          "wording",
+          "slightly",
+          "abandon",
+          "absorbing",
+          "actively",
+          "different"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p31",
+        "startSec": 298.45,
+        "endSec": 302.09,
+        "cueIds": [
+          80
+        ],
+        "text": "They're basically saying, you know, we are taking the financial hit ourselves.",
+        "tiles": [
+          "ourselves",
+          "financial",
+          "advocates",
+          "taking",
+          "absorbing",
+          "abbott"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p32",
+        "startSec": 302.87,
+        "endSec": 306.79,
+        "cueIds": [
+          81
+        ],
+        "text": "Let's examine the specifics of those claims because the phrasing is very deliberate.",
+        "tiles": [
+          "examine",
+          "absorbing",
+          "abandon",
+          "specifics",
+          "abbott",
+          "claims"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p33",
+        "startSec": 318.37,
+        "endSec": 323.47,
+        "cueIds": [
+          85
+        ],
+        "text": "Right. By that, they mean the promotional discount has zero cost impact on their suppliers.",
+        "tiles": [
+          "agriculture",
+          "discount",
+          "promotional",
+          "zero",
+          "acts",
+          "actively"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p34",
+        "startSec": 324.13,
+        "endSec": 328.15,
+        "cueIds": [
+          86
+        ],
+        "text": "The farmer gets paid their contracted rate, whether the carrot sells for a pound or a penny.",
+        "tiles": [
+          "aldi",
+          "paid",
+          "abbott",
+          "farmer",
+          "gets",
+          "acts"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p35",
+        "startSec": 328.67,
+        "endSec": 331.99,
+        "cueIds": [
+          87
+        ],
+        "text": "Well, Aldi and Morrisons released nearly identical assurances.",
+        "tiles": [
+          "absorbing",
+          "acts",
+          "released",
+          "actively",
+          "morrisons",
+          "aldi"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p36",
+        "startSec": 338.97,
+        "endSec": 344.43,
+        "cueIds": [
+          90
+        ],
+        "text": "Yeah. And they also pointed out they have committed five billion pounds to British farming through long-term contracts.",
+        "tiles": [
+          "pointed",
+          "acts",
+          "committed",
+          "absorbing",
+          "abandon",
+          "five"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p37",
+        "startSec": 355.01,
+        "endSec": 359.03,
+        "cueIds": [
+          93
+        ],
+        "text": "Lidl also introduced a sustainability argument into their defense, which I found interesting.",
+        "tiles": [
+          "acts",
+          "introduced",
+          "absolutely",
+          "intentionally",
+          "sustainability",
+          "lidl"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p38",
+        "startSec": 372.13,
+        "endSec": 377.71,
+        "cueIds": [
+          97
+        ],
+        "text": "Well, in agriculture, vegetables do not grow uniformly, right? Some are small, some are strangely shaped.",
+        "tiles": [
+          "grow",
+          "absolutely",
+          "acts",
+          "celebrating",
+          "vegetables",
+          "agriculture"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p39",
+        "startSec": 482.89,
+        "endSec": 486.63,
+        "cueIds": [
+          122
+        ],
+        "text": "And Russell's specific operation is as hands-on as it gets.",
+        "tiles": [
+          "acts",
+          "specific",
+          "operation",
+          "gets",
+          "actively",
+          "absorbing"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p40",
+        "startSec": 491.93,
+        "endSec": 495.73,
+        "cueIds": [
+          127
+        ],
+        "text": "And he sells them directly to the public from a trailer parked right there on his farm.",
+        "tiles": [
+          "actively",
+          "directly",
+          "align",
+          "public",
+          "sells",
+          "abbott"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p41",
+        "startSec": 504.17,
+        "endSec": 509.85,
+        "cueIds": [
+          129
+        ],
+        "text": "Normally, during the Christmas season, Russell says his farm is so busy they haven't got time to breathe.",
+        "tiles": [
+          "abbott",
+          "christmas",
+          "absorbing",
+          "normally",
+          "season",
+          "actively"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p42",
+        "startSec": 510.19,
+        "endSec": 514.49,
+        "cueIds": [
+          130
+        ],
+        "text": "It is the crucial peak season that sustains their business for the rest of the year.",
+        "tiles": [
+          "season",
+          "crucial",
+          "peak",
+          "abandon",
+          "abbott",
+          "acts"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p43",
+        "startSec": 536.39,
+        "endSec": 540.11,
+        "cueIds": [
+          138
+        ],
+        "text": "You know, I was thinking about how to visualize this economic squeeze for our listeners.",
+        "tiles": [
+          "absorbing",
+          "visualize",
+          "anchored",
+          "thinking",
+          "actively",
+          "economic"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p44",
+        "startSec": 547.97,
+        "endSec": 551.59,
+        "cueIds": [
+          140
+        ],
+        "text": "They announced they are covering the cost themselves to spread holiday cheer.",
+        "tiles": [
+          "acts",
+          "covering",
+          "announced",
+          "actively",
+          "absorbing",
+          "cost"
+        ],
+        "targets": [
+          2,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p45",
+        "startSec": 552.11,
+        "endSec": 556.25,
+        "cueIds": [
+          141
+        ],
+        "text": "Well, the independent family-owned cafe right next door is going to get completely ghosted.",
+        "tiles": [
+          "cafe",
+          "door",
+          "acts",
+          "independent",
+          "aldi",
+          "agriculture"
+        ],
+        "targets": [
+          3,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p46",
+        "startSec": 577.69,
+        "endSec": 581.93,
+        "cueIds": [
+          146
+        ],
+        "text": "Right. A supermarket can lose money on carrots because they sell thousands of other items.",
+        "tiles": [
+          "money",
+          "supermarket",
+          "align",
+          "acts",
+          "agriculture",
+          "lose"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p47",
+        "startSec": 588.89,
+        "endSec": 593.37,
+        "cueIds": [
+          148
+        ],
+        "text": "The sources actually quote Russell directly on this, and his words are incredibly heavy.",
+        "tiles": [
+          "sources",
+          "russell",
+          "abandon",
+          "affairs",
+          "quote",
+          "align"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p48",
+        "startSec": 603.13,
+        "endSec": 608.89,
+        "cueIds": [
+          154
+        ],
+        "text": "And he explicitly states that what these massive supermarkets are doing is destroying the small guy.",
+        "tiles": [
+          "states",
+          "abbott",
+          "massive",
+          "absolutely",
+          "explicitly",
+          "abandon"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p49",
+        "startSec": 609.75,
+        "endSec": 614.07,
+        "cueIds": [
+          155
+        ],
+        "text": "It is worth noting, though, that Russell also demonstrates a lot of empathy in his interview.",
+        "tiles": [
+          "noting",
+          "abandon",
+          "abbott",
+          "align",
+          "russell",
+          "worth"
+        ],
+        "targets": [
+          5,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p50",
+        "startSec": 624.77,
+        "endSec": 627.99,
+        "cueIds": [
+          160
+        ],
+        "text": "But his ultimate warning is about the psychological impact on society.",
+        "tiles": [
+          "actively",
+          "abandon",
+          "ultimate",
+          "warning",
+          "intentionally",
+          "psychological"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p51",
+        "startSec": 628.69,
+        "endSec": 632.43,
+        "cueIds": [
+          161
+        ],
+        "text": "He argues that pricing food this way is giving the wrong message to people.",
+        "tiles": [
+          "abandon",
+          "abbott",
+          "acts",
+          "food",
+          "pricing",
+          "argues"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p52",
+        "startSec": 632.43,
+        "endSec": 636.77,
+        "cueIds": [
+          162
+        ],
+        "text": "He says people are starting to think vegetables are inherently cheap to produce.",
+        "tiles": [
+          "inherently",
+          "affordable",
+          "absolutely",
+          "actively",
+          "starting",
+          "vegetables"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p53",
+        "startSec": 637.37,
+        "endSec": 640.97,
+        "cueIds": [
+          163
+        ],
+        "text": "Look, I have to be honest here and step into the shoes of the consumer for a moment.",
+        "tiles": [
+          "honest",
+          "acts",
+          "abbott",
+          "look",
+          "aldi",
+          "step"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p54",
+        "startSec": 656.15,
+        "endSec": 659.57,
+        "cueIds": [
+          168
+        ],
+        "text": "I care about putting a decent holiday dinner on the table without going into debt.",
+        "tiles": [
+          "care",
+          "putting",
+          "abandon",
+          "acts",
+          "abbott",
+          "decent"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p55",
+        "startSec": 659.57,
+        "endSec": 665.05,
+        "cueIds": [
+          169
+        ],
+        "text": "when times are tough, affordable food is a vital necessity, not just a nice bonus.",
+        "tiles": [
+          "food",
+          "align",
+          "absolutely",
+          "affordable",
+          "acts",
+          "tough"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p56",
+        "startSec": 665.61,
+        "endSec": 670.69,
+        "cueIds": [
+          170
+        ],
+        "text": "The pressure on household budgets is a verified, intense economic factor. I mean,",
+        "tiles": [
+          "abandon",
+          "budgets",
+          "actively",
+          "household",
+          "absorbing",
+          "pressure"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p57",
+        "startSec": 684.31,
+        "endSec": 689.03,
+        "cueIds": [
+          174
+        ],
+        "text": "Jim Bligh, who is the Director of Corporate Affairs at the BRC, stated that supermarkets",
+        "tiles": [
+          "bligh",
+          "absorbing",
+          "director",
+          "align",
+          "corporate",
+          "actively"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p58",
+        "startSec": 689.03,
+        "endSec": 693.05,
+        "cueIds": [
+          175
+        ],
+        "text": "are doing everything they can to keep Christmas affordable for families under pressure.",
+        "tiles": [
+          "acts",
+          "keep",
+          "absorbing",
+          "affordable",
+          "christmas",
+          "absolutely"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p59",
+        "startSec": 693.77,
+        "endSec": 697.21,
+        "cueIds": [
+          176
+        ],
+        "text": "Offering outstanding value is not an intentional threat to British farming.",
+        "tiles": [
+          "offering",
+          "agriculture",
+          "outstanding",
+          "actively",
+          "value",
+          "align"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p60",
+        "startSec": 700.47,
+        "endSec": 703.61,
+        "cueIds": [
+          178
+        ],
+        "text": "That perspective aligns perfectly with the supermarket's defense, right?",
+        "tiles": [
+          "abbott",
+          "agriculture",
+          "perspective",
+          "perfectly",
+          "aligns",
+          "absorbing"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p61",
+        "startSec": 703.67,
+        "endSec": 707.13,
+        "cueIds": [
+          179
+        ],
+        "text": "That they are absorbing the losses for the greater good of the consumer.",
+        "tiles": [
+          "greater",
+          "absorbing",
+          "abandon",
+          "losses",
+          "abbott",
+          "advocates"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p62",
+        "startSec": 711.23,
+        "endSec": 715.51,
+        "cueIds": [
+          182
+        ],
+        "text": "He basically says that at a time when household budgets are stretched to the breaking point,",
+        "tiles": [
+          "advocates",
+          "stretched",
+          "absorbing",
+          "budgets",
+          "abandon",
+          "household"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p63",
+        "startSec": 751.41,
+        "endSec": 757.09,
+        "cueIds": [
+          189
+        ],
+        "text": "We can turn to James Houghton, who runs the Pumpkin Patch Farm Shop in Scarisbrick, Lancashire.",
+        "tiles": [
+          "houghton",
+          "actively",
+          "james",
+          "align",
+          "acts",
+          "turn"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p64",
+        "startSec": 759.97,
+        "endSec": 763.63,
+        "cueIds": [
+          191
+        ],
+        "text": "He points out a psychological phenomenon known as the anchoring effect.",
+        "tiles": [
+          "phenomenon",
+          "points",
+          "psychological",
+          "abbott",
+          "intentionally",
+          "absolutely"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p65",
+        "startSec": 772.15,
+        "endSec": 775.29,
+        "cueIds": [
+          196
+        ],
+        "text": "The problem, as Houghton calls it, is the knock-on effect.",
+        "tiles": [
+          "problem",
+          "align",
+          "calls",
+          "abandon",
+          "houghton",
+          "actively"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p66",
+        "startSec": 778.51,
+        "endSec": 782.21,
+        "cueIds": [
+          198
+        ],
+        "text": "Shoppers start expecting these bargain basement prices all year round.",
+        "tiles": [
+          "expecting",
+          "absorbing",
+          "align",
+          "shoppers",
+          "start",
+          "actively"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p67",
+        "startSec": 787.57,
+        "endSec": 790.63,
+        "cueIds": [
+          201
+        ],
+        "text": "I am going to feel like I am being completely overcharged",
+        "tiles": [
+          "overcharged",
+          "acts",
+          "feel",
+          "agriculture",
+          "absolutely",
+          "completely"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p68",
+        "startSec": 790.63,
+        "endSec": 794.45,
+        "cueIds": [
+          202
+        ],
+        "text": "when the local farmer asks for two pounds for the same vegetables in March.",
+        "tiles": [
+          "acts",
+          "align",
+          "farmer",
+          "local",
+          "abbott",
+          "asks"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p69",
+        "startSec": 814.51,
+        "endSec": 817.81,
+        "cueIds": [
+          208
+        ],
+        "text": "And in farming, input costs are everything required to produce a crop.",
+        "tiles": [
+          "anger",
+          "abandon",
+          "farming",
+          "costs",
+          "input",
+          "align"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p70",
+        "startSec": 819.35,
+        "endSec": 822.35,
+        "cueIds": [
+          210
+        ],
+        "text": "Well, the price of fertilizer for the soil has surged.",
+        "tiles": [
+          "align",
+          "soil",
+          "absolutely",
+          "fertilizer",
+          "price",
+          "acts"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p71",
+        "startSec": 833.83,
+        "endSec": 838.39,
+        "cueIds": [
+          215
+        ],
+        "text": "A supermarket executive can change a digital price tag to one penny in a single second,",
+        "tiles": [
+          "executive",
+          "agriculture",
+          "supermarket",
+          "change",
+          "abbott",
+          "absorbing"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p72",
+        "startSec": 838.57,
+        "endSec": 843.17,
+        "cueIds": [
+          216
+        ],
+        "text": "but a farmer still has to spend 70 days watering, tending, and harvesting that crop.",
+        "tiles": [
+          "spend",
+          "days",
+          "acts",
+          "abbott",
+          "align",
+          "farmer"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p73",
+        "startSec": 843.69,
+        "endSec": 848.03,
+        "cueIds": [
+          217
+        ],
+        "text": "That is exactly the biological reality crashing into retail economics.",
+        "tiles": [
+          "reality",
+          "abandon",
+          "biological",
+          "exactly",
+          "affairs",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p74",
+        "startSec": 848.87,
+        "endSec": 853.79,
+        "cueIds": [
+          218
+        ],
+        "text": "Houghton bluntly states that because of this squeeze between artificially low retail expectations",
+        "tiles": [
+          "bluntly",
+          "abandon",
+          "states",
+          "actively",
+          "abbott",
+          "houghton"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p75",
+        "startSec": 853.79,
+        "endSec": 858.77,
+        "cueIds": [
+          219
+        ],
+        "text": "and high mechanical input costs, we've seen farmers just pack it in.",
+        "tiles": [
+          "high",
+          "mechanical",
+          "absolutely",
+          "acts",
+          "align",
+          "input"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": [
+          "pack_it_in"
+        ]
+      },
+      {
+        "id": "ep06-p76",
+        "startSec": 860.85,
+        "endSec": 864.83,
+        "cueIds": [
+          221
+        ],
+        "text": "Yes. There is a hard limit to how far an independent business can be squeezed",
+        "tiles": [
+          "align",
+          "limit",
+          "independent",
+          "hard",
+          "acts",
+          "agriculture"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p77",
+        "startSec": 867.19,
+        "endSec": 871.49,
+        "cueIds": [
+          223
+        ],
+        "text": "And when local farmers quit, that creates a real threat to a country's domestic food security.",
+        "tiles": [
+          "abandon",
+          "quit",
+          "align",
+          "farmers",
+          "local",
+          "acts"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p78",
+        "startSec": 880.51,
+        "endSec": 885.37,
+        "cueIds": [
+          226
+        ],
+        "text": "He's the supply chain director at Riverford Organic Farmers, a Devon-based company that",
+        "tiles": [
+          "chain",
+          "supply",
+          "align",
+          "director",
+          "abbott",
+          "actively"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p79",
+        "startSec": 889.27,
+        "endSec": 893.57,
+        "cueIds": [
+          229
+        ],
+        "text": "King argues that these extreme supermarket offers warp the consumer's sense of what",
+        "tiles": [
+          "argues",
+          "abbott",
+          "king",
+          "abandon",
+          "extreme",
+          "acts"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p80",
+        "startSec": 898.33,
+        "endSec": 901.83,
+        "cueIds": [
+          233
+        ],
+        "text": "It basically removes the consumer completely from the reality of nature and labor.",
+        "tiles": [
+          "consumer",
+          "completely",
+          "abandon",
+          "removes",
+          "actively",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p81",
+        "startSec": 906.01,
+        "endSec": 910.07,
+        "cueIds": [
+          235
+        ],
+        "text": "He states that if we want a sustainable food system where farms of all sizes can thrive,",
+        "tiles": [
+          "states",
+          "sustainable",
+          "abbott",
+          "agriculture",
+          "food",
+          "acts"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p82",
+        "startSec": 910.63,
+        "endSec": 914.39,
+        "cueIds": [
+          236
+        ],
+        "text": "the price of fresh vegetables has to reflect the true cost of what it takes to grow them.",
+        "tiles": [
+          "align",
+          "absolutely",
+          "fresh",
+          "price",
+          "anger",
+          "vegetables"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p83",
+        "startSec": 920.89,
+        "endSec": 924.73,
+        "cueIds": [
+          240
+        ],
+        "text": "The National Farmers Union, the NFU, officially weighed in on this as well,",
+        "tiles": [
+          "national",
+          "abandon",
+          "farmers",
+          "align",
+          "actively",
+          "union"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p84",
+        "startSec": 928.75,
+        "endSec": 933.23,
+        "cueIds": [
+          243
+        ],
+        "text": "They warn that these cheap sales risk completely distorting the public's perception of what",
+        "tiles": [
+          "warn",
+          "cheap",
+          "align",
+          "acts",
+          "sales",
+          "anger"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p85",
+        "startSec": 933.23,
+        "endSec": 936.73,
+        "cueIds": [
+          244
+        ],
+        "text": "food production actually requires in terms of labor and resources.",
+        "tiles": [
+          "food",
+          "requires",
+          "acts",
+          "production",
+          "actively",
+          "absolutely"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p86",
+        "startSec": 939.83,
+        "endSec": 944.29,
+        "cueIds": [
+          246
+        ],
+        "text": "It really does. On one hand, you have the immediate, tangible financial relief for",
+        "tiles": [
+          "actively",
+          "tangible",
+          "immediate",
+          "absorbing",
+          "acts",
+          "hand"
+        ],
+        "targets": [
+          5,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p87",
+        "startSec": 944.29,
+        "endSec": 947.41,
+        "cueIds": [
+          247
+        ],
+        "text": "families who just want to celebrate a holiday without financial anxiety.",
+        "tiles": [
+          "families",
+          "abandon",
+          "absorbing",
+          "holiday",
+          "celebrate",
+          "actively"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p88",
+        "startSec": 948.59,
+        "endSec": 953.49,
+        "cueIds": [
+          249
+        ],
+        "text": "It is. But on the other hand, you have the long-term survival of local agriculture and",
+        "tiles": [
+          "survival",
+          "actively",
+          "acts",
+          "hand",
+          "local",
+          "align"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p89",
+        "startSec": 953.49,
+        "endSec": 957.45,
+        "cueIds": [
+          250
+        ],
+        "text": "the dangerous disconnect between the public and the reality of food production.",
+        "tiles": [
+          "abbott",
+          "public",
+          "absorbing",
+          "disconnect",
+          "dangerous",
+          "absolutely"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep06-p90",
+        "startSec": 957.77,
+        "endSec": 961.35,
+        "cueIds": [
+          251
+        ],
+        "text": "It definitely makes you view a simple price tag in a completely different light.",
+        "tiles": [
+          "absolutely",
+          "view",
+          "abbott",
+          "acts",
+          "simple",
+          "definitely"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep06-b01",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 15,
+        "answerCueId": 16,
+        "promptStartSec": 68.09,
+        "promptEndSec": 70.19,
+        "promptText": "It sounds completely impossible, right?",
+        "answerStartSec": 70.19,
+        "answerEndSec": 73.49,
+        "answerText": "I mean, think about the physical reality of that for a second.",
+        "choices": [
+          "I mean, think about the physical reality of that for a second.",
+          "Yet here, that same exact coin buys a whole bag of food.",
+          "At a time when household expenses are basically peaking for the year."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 27,
+        "answerCueId": 28,
+        "promptStartSec": 112.03,
+        "promptEndSec": 116.81,
+        "promptText": "Well, here is where the story shifts from just, you know, a thought experiment to reality.",
+        "answerStartSec": 117.01,
+        "answerEndSec": 121.05,
+        "answerText": "Because this is not some hypothetical scenario, and it is definitely not a glitch.",
+        "choices": [
+          "Because this is not some hypothetical scenario, and it is definitely not a glitch.",
+          "They know full well they are losing money on that specific bag of potatoes.",
+          "They all use slightly different wording, but they are making the exact same claim."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 60,
+        "answerCueId": 61,
+        "promptStartSec": 228.55,
+        "promptEndSec": 230.79,
+        "promptText": "Because the strategy relies on human behavior.",
+        "answerStartSec": 231.61,
+        "answerEndSec": 233.69,
+        "answerText": "That incredibly low price acts as a magnet.",
+        "choices": [
+          "That incredibly low price acts as a magnet.",
+          "That makes total sense from a behavioral standpoint.",
+          "They insist they are not shortchanging their contracted growers."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 66,
+        "answerCueId": 67,
+        "promptStartSec": 254.13,
+        "promptEndSec": 258.01,
+        "promptText": "Yep, and suddenly the store has made its money back on the wine and the turkey.",
+        "answerStartSec": 258.37,
+        "answerEndSec": 260.67,
+        "answerText": "And the loss on the carrots is entirely covered.",
+        "choices": [
+          "And the loss on the carrots is entirely covered.",
+          "And Russell's specific operation is as hands-on as it gets.",
+          "And the contract farmers are getting paid their normal negotiated rate."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 78,
+        "answerCueId": 79,
+        "promptStartSec": 291.59,
+        "promptEndSec": 295.45,
+        "promptText": "They all use slightly different wording, but they are making the exact same claim.",
+        "answerStartSec": 295.57,
+        "answerEndSec": 298.07,
+        "answerText": "They insist they are not shortchanging their contracted growers.",
+        "choices": [
+          "They insist they are not shortchanging their contracted growers.",
+          "That analogy perfectly illustrates the mechanism at work here.",
+          "That perspective aligns perfectly with the supermarket's defense, right?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b06",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 80,
+        "answerCueId": 81,
+        "promptStartSec": 298.45,
+        "promptEndSec": 302.09,
+        "promptText": "They're basically saying, you know, we are taking the financial hit ourselves.",
+        "answerStartSec": 302.87,
+        "answerEndSec": 306.79,
+        "answerText": "Let's examine the specifics of those claims because the phrasing is very deliberate.",
+        "choices": [
+          "Let's examine the specifics of those claims because the phrasing is very deliberate.",
+          "Lidl also introduced a sustainability argument into their defense, which I found interesting.",
+          "He says people are starting to think vegetables are inherently cheap to produce."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 104,
+        "answerCueId": 105,
+        "promptStartSec": 408.27,
+        "promptEndSec": 411.25,
+        "promptText": "And the contract farmers are getting paid their normal negotiated rate.",
+        "answerStartSec": 411.37,
+        "answerEndSec": 413.73,
+        "answerText": "This sounds like a total win-win-win scenario.",
+        "choices": [
+          "This sounds like a total win-win-win scenario.",
+          "Because the strategy relies on human behavior.",
+          "It is a lifeline to British families."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 135,
+        "answerCueId": 136,
+        "promptStartSec": 529.11,
+        "promptEndSec": 531.75,
+        "promptText": "And the few who did show up were mostly just buying potatoes.",
+        "answerStartSec": 532.23,
+        "answerEndSec": 535.01,
+        "answerText": "You cannot build a business on selling a few straight potatoes.",
+        "choices": [
+          "You cannot build a business on selling a few straight potatoes.",
+          "Offering outstanding value is not an intentional threat to British farming.",
+          "It's hard to argue with that when people are genuinely struggling."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 140,
+        "answerCueId": 141,
+        "promptStartSec": 547.97,
+        "promptEndSec": 551.59,
+        "promptText": "They announced they are covering the cost themselves to spread holiday cheer.",
+        "answerStartSec": 552.11,
+        "answerEndSec": 556.25,
+        "answerText": "Well, the independent family-owned cafe right next door is going to get completely ghosted.",
+        "choices": [
+          "Well, the independent family-owned cafe right next door is going to get completely ghosted.",
+          "Well, the mechanism driving this is a retail strategy known as a loss leader.",
+          "Well, here is where the story shifts from just, you know, a thought experiment to reality."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 160,
+        "answerCueId": 161,
+        "promptStartSec": 624.77,
+        "promptEndSec": 627.99,
+        "promptText": "But his ultimate warning is about the psychological impact on society.",
+        "answerStartSec": 628.69,
+        "answerEndSec": 632.43,
+        "answerText": "He argues that pricing food this way is giving the wrong message to people.",
+        "choices": [
+          "He argues that pricing food this way is giving the wrong message to people.",
+          "The sources actually quote Russell directly on this, and his words are incredibly heavy.",
+          "It definitely makes you view a simple price tag in a completely different light."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b11",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 176,
+        "answerCueId": 177,
+        "promptStartSec": 693.77,
+        "promptEndSec": 697.21,
+        "promptText": "Offering outstanding value is not an intentional threat to British farming.",
+        "answerStartSec": 697.39,
+        "answerEndSec": 699.77,
+        "answerText": "It is a lifeline to British families.",
+        "choices": [
+          "It is a lifeline to British families.",
+          "It completely distorts my understanding of value.",
+          "This sounds like a total win-win-win scenario."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b12",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 177,
+        "answerCueId": 178,
+        "promptStartSec": 697.39,
+        "promptEndSec": 699.77,
+        "promptText": "It is a lifeline to British families.",
+        "answerStartSec": 700.47,
+        "answerEndSec": 703.61,
+        "answerText": "That perspective aligns perfectly with the supermarket's defense, right?",
+        "choices": [
+          "That perspective aligns perfectly with the supermarket's defense, right?",
+          "That analogy perfectly illustrates the mechanism at work here.",
+          "This psychological distortion is further echoed by Luke King."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b13",
+        "tier": 1,
+        "topicHard": true,
+        "promptCueId": 178,
+        "answerCueId": 179,
+        "promptStartSec": 700.47,
+        "promptEndSec": 703.61,
+        "promptText": "That perspective aligns perfectly with the supermarket's defense, right?",
+        "answerStartSec": 703.67,
+        "answerEndSec": 707.13,
+        "answerText": "That they are absorbing the losses for the greater good of the consumer.",
+        "choices": [
+          "That they are absorbing the losses for the greater good of the consumer.",
+          "He says people are starting to think vegetables are inherently cheap to produce.",
+          "It basically removes the consumer completely from the reality of nature and labor."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep06-b14",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 198,
+        "answerCueId": 199,
+        "promptStartSec": 778.51,
+        "promptEndSec": 782.21,
+        "promptText": "Shoppers start expecting these bargain basement prices all year round.",
+        "answerStartSec": 782.33,
+        "answerEndSec": 784.63,
+        "answerText": "That makes total sense from a behavioral standpoint.",
+        "choices": [
+          "That makes total sense from a behavioral standpoint.",
+          "That incredibly low price acts as a magnet.",
+          "That perspective aligns perfectly with the supermarket's defense, right?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
   }
 }
