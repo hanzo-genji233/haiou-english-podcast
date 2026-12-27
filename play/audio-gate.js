@@ -227,3 +227,21 @@ export function play(src, { startSec: start, endSec: end }, opts = {}) {
   else audio.onloadedmetadata = seek
 }
 export const getMeter = () => meter
+
+export const audioSrc = (obj) => obj?.gameAudio || obj?.audio || ''
+const ranges = new Set()
+export function prefetch(src, { startSec, endSec }, kbps = 64) {
+  if (!src || !Number.isFinite(startSec) || !(endSec > startSec)) return
+  const startByte = Math.max(0, Math.floor((startSec - 1) * (kbps * 125)))
+  const endByte =
+    startByte +
+    Math.min(163840, Math.ceil((endSec - startSec + 2) * (kbps * 125)))
+  const Range = 'bytes=' + startByte + '-' + endByte,
+    key = src + Range
+  if (ranges.has(key)) return
+  if (ranges.size >= 64) ranges.delete(ranges.values().next().value)
+  ranges.add(key)
+  fetch(src, { headers: { Range } })
+    .then((r) => (r.status === 206 ? r.arrayBuffer() : r.body?.cancel()))
+    .catch(() => {})
+}

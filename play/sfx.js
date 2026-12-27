@@ -18,7 +18,15 @@ export function unlock() {
   return ctx
 }
 
-function tone(hz, duration, type = 'sine', delay = 0, end = hz, volume = 0.45) {
+function tone(
+  hz,
+  duration,
+  type = 'sine',
+  delay = 0,
+  end = hz,
+  volume = 0.45,
+  fm = 0,
+) {
   if (!bus || muted || ctx.state !== 'running') return
   const osc = ctx.createOscillator(),
     gain = ctx.createGain()
@@ -26,6 +34,15 @@ function tone(hz, duration, type = 'sine', delay = 0, end = hz, volume = 0.45) {
   osc.type = type
   osc.frequency.setValueAtTime(hz, t)
   osc.frequency.exponentialRampToValueAtTime(end, t + duration)
+  if (fm) {
+    const m = ctx.createOscillator(),
+      v = ctx.createGain()
+    m.frequency.value = 23
+    v.gain.value = fm
+    m.connect(v).connect(osc.frequency)
+    m.start(t)
+    m.stop(t + duration)
+  }
   gain.gain.setValueAtTime(0, t)
   gain.gain.linearRampToValueAtTime(volume, t + 0.006)
   gain.gain.exponentialRampToValueAtTime(0.0001, t + duration)
@@ -77,4 +94,74 @@ export function feverChime() {
 export function rankReveal(rank) {
   accent(150, 0.25, 70)
   accent({ S: 920, A: 770, B: 620, C: 460 }[rank], 0.3, undefined, 0.12)
+}
+function play(fn) {
+  const note = (
+    hz,
+    offset,
+    duration,
+    vol = 0.055,
+    type = 'sine',
+    end = hz,
+    fm = 0,
+  ) => tone(hz, duration, type, offset, end, vol * 3, fm)
+  const arp = (root, steps, delay = 0.065, type = 'triangle') =>
+    steps.forEach((s, i) => {
+      const f = root * 2 ** (s / 12)
+      note(f, i * delay, 0.39, 0.065, type)
+      note(f * 2.01, i * delay, 0.15, 0.019)
+    })
+  try {
+    fn(note, arp)
+  } catch {}
+}
+export const {
+  combo,
+  scoreTick,
+  objection,
+  crit,
+  wrong,
+  tileLock,
+  chirp,
+  feed,
+  fanfare,
+} = {
+  combo(n) {
+    play((t, a) => {
+      const f = [523, 587, 659, 784, 880, 1047][Math.max(0, Math.min(5, n - 1))]
+      a(f, [0, 7, 12], 0.032)
+      if (n >= 5) t(f * 3, 0.1, 0.32, 0.026)
+    })
+  },
+  scoreTick: () => play((t) => t(1660, 0, 0.047, 0.035, 'triangle', 800)),
+  objection: () =>
+    play((t) => {
+      t(330, 0, 0.11, 0.17, 'triangle', 76)
+      t(142, 0, 0.56, 0.16, 'sine', 34)
+      t(900, 0, 0.042, 0.045, 'square', 170)
+    }),
+  crit: () =>
+    play((t, a) => {
+      t(2430, 0, 0.41)
+      t(3372, 0, 0.28, 0.025)
+      a(660, [0, 4, 7, 12])
+    }),
+  wrong: () => play((t) => t(148, 0, 0.23, 0.038, 'sawtooth', 89)),
+  tileLock: (i) =>
+    play((t, a) => a(330 * 2 ** (i / 6), [0, 4, 7, 12], 0.055, 'sine')),
+  chirp: () =>
+    play((t) => {
+      t(790, 0, 0.17, 0.07, 'sine', 1760, 75)
+      t(1450, 0.12, 0.26, 0.05, 'sine', 730, 90)
+    }),
+  feed: () =>
+    play((t, a) => {
+      ;[0, 0.044, 0.09].forEach((s) => t(490, s, 0.048, 0.033, 'square', 88))
+      a(620, [0, 5, 12], 0.083)
+    }),
+  fanfare: () =>
+    play((t, a) => {
+      a(392, [0, 7, 12, 16, 19, 24], 0.098)
+      a(196, [0, 12, 19], 0.19, 'sawtooth')
+    }),
 }

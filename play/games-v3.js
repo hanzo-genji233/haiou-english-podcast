@@ -1,7 +1,27 @@
+import { lookupVocab } from './tts.js'
+function gloss(container, clip) {
+  for (const i of clip.targets) {
+    const word = clip.tiles[i]
+    lookupVocab(word).then((v) => {
+      if (v && container.isConnected)
+        container.insertAdjacentHTML(
+          'beforeend',
+          '<div>' + esc([word, v.p, v.zh].join(' ')) + '</div>',
+        )
+    })
+  }
+}
 import { btn, esc } from './scenes.js'
 import * as gate from './audio-gate.js'
 import * as fx from './sfx.js'
-import { state, save, settle, v3Hit, recordV3Rank } from './store.js'
+import {
+  state,
+  save,
+  settle,
+  v3Hit,
+  recordAnswer,
+  recordV3Rank,
+} from './store.js'
 
 export const gamesV3 = {
   press: ['凌晨头版台', '听出三个词，赶印头版'],
@@ -107,6 +127,7 @@ export function midnight(ep, id, home, carry) {
     index = 0,
     score = 0,
     replayLeft = !press,
+    slowReplay = false,
     miss,
     draftOne = [],
     phase,
@@ -156,7 +177,10 @@ export function midnight(ep, id, home, carry) {
       if (a === 'print')
         enabled = phase === 'play' && selected.length === 3 && unlocked
       if (a === 'repeat')
-        enabled = phase === 'play' && replayLeft && complete != null
+        enabled =
+          phase === 'play' &&
+          (replayLeft || (press && !replayed)) &&
+          complete != null
       if (a === 'listen') enabled = canListen
       if (a === 'again') enabled = phase === 'end'
       b.disabled = gate.paused() || !enabled
@@ -165,6 +189,11 @@ export function midnight(ep, id, home, carry) {
   document.addEventListener('gatepause', controls)
   document.onkeydown = (e) => {
     if (e.target.matches('input,textarea,[contenteditable]') || e.repeat) return
+    if (e.ctrlKey || e.altKey || e.metaKey) return
+    if (press && /^[1-6]$/.test(e.key))
+      return action('pick' + (Number(e.key) - 1))?.click()
+    if (press && e.key.toLowerCase() === 'r')
+      return action(review ? 'listen' : 'repeat')?.click()
     if (
       e.code === 'Space' ||
       (e.key === 'Enter' && phase === 'play' && press)
@@ -217,6 +246,7 @@ export function midnight(ep, id, home, carry) {
     if (phase !== 'play') return
     if (a === 'repeat') {
       started = false
+      slowReplay = replayLeft
       replayed = true
       replayLeft = false
       return play()
@@ -238,6 +268,11 @@ export function midnight(ep, id, home, carry) {
   function start() {
     gate.stop()
     q = deck[index]
+    if (deck[index + 1])
+      gate.prefetch(
+        gate.audioSrc(ep),
+        press ? deck[index + 1] : prompt(deck[index + 1]),
+      )
     history[q.id] = Date.now()
     if (!index) history.first = q.id
     save()
@@ -257,11 +292,7 @@ export function midnight(ep, id, home, carry) {
     const speed = press ? (has('motor') ? 1.15 : 1) : rates[index]
     const repeat = btn(
       'repeat',
-      replayLeft
-        ? '复听 0.85×'
-        : press && !has('mag')
-          ? '🔒 放大镜'
-          : '复听已用',
+      replayLeft ? '复听 0.85×' : press ? '复听 R' : '复听已用',
       '',
       true,
     )
@@ -297,8 +328,7 @@ export function midnight(ep, id, home, carry) {
           ? '可按印版 ↵ 锁定，原声继续播放'
           : '已过六成 · 选满 3 词即可印版'
     } else if (press) {
-      feedback.textContent =
-        `已选 ${selected.length}/3 · ${unlocked ? '选满可印版' : '六成后可印版'}`
+      feedback.textContent = `已选 ${selected.length}/3 · ${unlocked ? '选满可印版' : '六成后可印版'}`
     }
   }
   function unlock() {
@@ -313,13 +343,21 @@ export function midnight(ep, id, home, carry) {
   }
   function play() {
     const clip = press ? q : prompt(q),
-      rate = replayed ? 0.85 : press ? (has('motor') ? 1.15 : 1) : rates[index]
+      rate = replayed
+        ? slowReplay
+          ? 0.85
+          : 1
+        : press
+          ? has('motor')
+            ? 1.15
+            : 1
+          : rates[index]
     $('.signal i').style.width = '0%'
     const feedback = $('.feedback')
     feedback.textContent = '正在接线…'
     $('.machine b').textContent = rate.toFixed(2) + '×'
     controls()
-    gate.play(ep.audio, clip, {
+    gate.play(gate.audioSrc(ep), clip, {
       rate,
       first: !replayed,
       earlyUnlockRatio: 0.6,
@@ -327,7 +365,9 @@ export function midnight(ep, id, home, carry) {
         if (started) return
         started = true
         feedback.textContent = replayed
-          ? '慢速复听'
+          ? slowReplay
+            ? '慢速复听'
+            : '原速复听'
           : press
             ? '选 3 个词 · 可撤选'
             : '听原声 · 六成后亮牌'
@@ -409,6 +449,7 @@ export function midnight(ep, id, home, carry) {
         : count === 2
           ? 80
           : 0
+    recordAnswer(count === 3)
     if (count === 3) v3Hit(run, { slug, en: q.text, ...q })
     else
       miss = {
@@ -442,6 +483,7 @@ export function midnight(ep, id, home, carry) {
     })
     later(900, () => {
       $('.feedback').textContent = '命中 ' + count + '/3 · 已出报'
+      gloss($('.feedback'), q)
       if (index % 2 === 0) {
         $('.actions').innerHTML = btn('next', '下一段 →', 'primary')
         controls()
@@ -483,6 +525,7 @@ export function midnight(ep, id, home, carry) {
     phase = 'decision'
     gate.stop()
     controls()
+    recordAnswer(n === q.answer)
     if (n !== q.answer) return finish(false)
     v3Hit(run, { slug, en: q.promptText + ' ' + q.answerText, ...pair(q) })
     score = pots[index]
@@ -555,6 +598,7 @@ export function midnight(ep, id, home, carry) {
     const transcript = $('.transcript')
     if (press) {
       transcript.innerHTML = '<b>' + esc(review.text) + '</b>'
+      gloss(transcript, review)
       if (!win)
         transcript.innerHTML +=
           '<p>' +
@@ -610,7 +654,7 @@ export function midnight(ep, id, home, carry) {
       later(250, () => {
         if (token === playback && connecting) note.textContent = '正在接回原声'
       })
-    gate.play(ep.audio, press ? review : pair(review), {
+    gate.play(gate.audioSrc(ep), press ? review : pair(review), {
       rate: press && miss && score < quotas[edition] ? 0.85 : 1,
       onPlaying() {
         connecting = false
