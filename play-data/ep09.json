@@ -1073,7 +1073,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "7cac7d5d",
+    "rev": "6bfc667e",
     "press": [
       {
         "id": "ep09-p01",
@@ -1084,17 +1084,17 @@
         ],
         "text": "I want you to picture your own quiet neighborhood street. Really try to visualize it for a second.",
         "tiles": [
-          "afterthought",
           "picture",
           "neighborhood",
+          "sleepy",
           "quiet",
-          "adult",
-          "allowed"
+          "storage",
+          "percentage"
         ],
         "targets": [
-          1,
+          0,
           3,
-          2
+          1
         ],
         "noteIds": []
       },
@@ -1107,17 +1107,17 @@
         ],
         "text": "Imagine waking up one morning, you know, you pour your coffee, look out the front window.",
         "tiles": [
+          "crucial",
           "imagine",
-          "allowed",
           "waking",
-          "already",
-          "absorb",
-          "morning"
+          "wealthy",
+          "morning",
+          "hiring"
         ],
         "targets": [
-          0,
+          1,
           2,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1130,15 +1130,15 @@
         ],
         "text": "Exactly. But instead, you hear this deafening roar.",
         "tiles": [
-          "allowed",
-          "able",
+          "careful",
+          "jobs",
+          "pointed",
           "exactly",
-          "already",
           "hear",
           "instead"
         ],
         "targets": [
-          2,
+          3,
           5,
           4
         ],
@@ -1154,16 +1154,16 @@
         "text": "All day, every day. The ground beneath your kitchen floorboards is like physically shaking.",
         "tiles": [
           "ground",
+          "routine",
           "beneath",
+          "jarring",
           "kitchen",
-          "allowed",
-          "absorb",
-          "already"
+          "talking"
         ],
         "targets": [
           0,
-          1,
-          2
+          2,
+          4
         ],
         "noteIds": []
       },
@@ -1177,16 +1177,16 @@
         "text": "Take a moment and just ask yourself, how would that change your life overnight?",
         "tiles": [
           "moment",
-          "absolute",
           "yourself",
           "take",
-          "absorb",
-          "able"
+          "hidden",
+          "home",
+          "pressures"
         ],
         "targets": [
-          3,
+          2,
           0,
-          2
+          1
         ],
         "noteIds": []
       },
@@ -1199,12 +1199,12 @@
         ],
         "text": "We are talking about a 50 billion dollar facility.",
         "tiles": [
-          "absorb",
+          "island",
           "dollar",
           "billion",
           "talking",
-          "allowed",
-          "already"
+          "distances",
+          "dump"
         ],
         "targets": [
           3,
@@ -1223,16 +1223,16 @@
         "text": "Huge. And they placed this massive operation in a small rural area of North Louisiana.",
         "tiles": [
           "huge",
+          "spike",
+          "perfectly",
           "placed",
           "massive",
-          "allowed",
-          "able",
-          "absorb"
+          "agency"
         ],
         "targets": [
           0,
-          1,
-          2
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -1247,13 +1247,13 @@
         "tiles": [
           "number",
           "billion",
-          "adult",
-          "absorb",
-          "allowed",
-          "grasp"
+          "holly",
+          "passenger",
+          "grasp",
+          "ground"
         ],
         "targets": [
-          5,
+          4,
           0,
           1
         ],
@@ -1268,16 +1268,16 @@
         ],
         "text": "We're looking at a nation state level of investment dropping into a single quiet rural footprint.",
         "tiles": [
-          "absorb",
-          "adult",
           "nation",
-          "allowed",
+          "dealing",
+          "strict",
+          "keeps",
           "state",
           "looking"
         ],
         "targets": [
           5,
-          2,
+          0,
           4
         ],
         "noteIds": []
@@ -1291,17 +1291,17 @@
         ],
         "text": "Yeah. And, you know, a project of that scale, it brings a massive injection of capital.",
         "tiles": [
-          "absorb",
           "scale",
-          "allowed",
           "brings",
-          "adult",
+          "final",
+          "claiming",
+          "safe",
           "project"
         ],
         "targets": [
           5,
-          1,
-          3
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -1314,16 +1314,16 @@
         ],
         "text": "It brings generational jobs to areas that, frankly, desperately need economic revitalization.",
         "tiles": [
-          "able",
-          "absorb",
-          "afterthought",
+          "market",
+          "dive",
           "generational",
+          "specialized",
           "brings",
           "jobs"
         ],
         "targets": [
           4,
-          3,
+          2,
           5
         ],
         "noteIds": []
@@ -1337,17 +1337,17 @@
         ],
         "text": "They dug into the hidden local costs of these massive tech infrastructure projects.",
         "tiles": [
-          "adult",
+          "area",
           "hidden",
           "local",
-          "absorb",
-          "agree",
-          "costs"
+          "benders",
+          "costs",
+          "rules"
         ],
         "targets": [
           1,
           2,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1361,16 +1361,16 @@
         "text": "and the incredibly complex web of accountability, or maybe the lack of it,",
         "tiles": [
           "incredibly",
-          "allowed",
+          "officers",
           "complex",
+          "distribution",
           "accountability",
-          "absolutely",
-          "infrastructure"
+          "operation"
         ],
         "targets": [
           0,
           2,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -1383,17 +1383,17 @@
         ],
         "text": "And the underlying behavior causing those crashes is severe.",
         "tiles": [
-          "absolutely",
+          "state",
           "behavior",
-          "absolute",
           "causing",
           "underlying",
-          "allowed"
+          "terrifying",
+          "weight"
         ],
         "targets": [
-          4,
+          3,
           1,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1406,9 +1406,9 @@
         ],
         "text": "But the situation gets incredibly dangerous when you look at the types of vehicles involved here.",
         "tiles": [
-          "absolutely",
-          "agreement",
-          "able",
+          "processing",
+          "residents",
+          "start",
           "incredibly",
           "situation",
           "gets"
@@ -1429,11 +1429,11 @@
         ],
         "text": "Meaning, if a truck veers off the road into her front yard, her children wouldn't stand a chance.",
         "tiles": [
-          "adult",
+          "binding",
           "truck",
-          "allowed",
+          "shift",
           "veers",
-          "agree",
+          "ensure",
           "meaning"
         ],
         "targets": [
@@ -1453,16 +1453,16 @@
         "text": "And regarding how fast these trucks are driving, Erica said, that's all day.",
         "tiles": [
           "regarding",
+          "sources",
           "trucks",
           "fast",
-          "able",
-          "agreement",
-          "absorb"
+          "shovel",
+          "break"
         ],
         "targets": [
           0,
-          2,
-          1
+          3,
+          2
         ],
         "noteIds": []
       },
@@ -1475,17 +1475,17 @@
         ],
         "text": "The investigation brought in Stephen Lagarde, an instructor at Safe Road Truck Driving School in New Orleans.",
         "tiles": [
-          "already",
+          "obtained",
+          "technically",
+          "diesel",
           "investigation",
           "brought",
-          "stephen",
-          "allowed",
-          "astonishingly"
+          "stephen"
         ],
         "targets": [
-          1,
-          2,
-          3
+          3,
+          4,
+          5
         ],
         "noteIds": []
       },
@@ -1498,12 +1498,12 @@
         ],
         "text": "He trains people to actually earn that commercial driver's license, the CDL.",
         "tiles": [
-          "absolutely",
+          "pounds",
           "earn",
           "commercial",
           "trains",
-          "able",
-          "absorb"
+          "traveling",
+          "pulling"
         ],
         "targets": [
           3,
@@ -1523,17 +1523,17 @@
         ],
         "text": "Lagarde explains that his students spend about four weeks just in classroom instruction",
         "tiles": [
+          "future",
           "lagarde",
           "explains",
-          "absorbed",
-          "allowed",
-          "students",
-          "absolute"
+          "everyone",
+          "dropping",
+          "students"
         ],
         "targets": [
-          0,
           1,
-          4
+          2,
+          5
         ],
         "noteIds": []
       },
@@ -1546,17 +1546,17 @@
         ],
         "text": "before they are even allowed to get behind the wheel of a semi-truck to practice.",
         "tiles": [
-          "absolute",
-          "already",
+          "roads",
+          "companies",
+          "shoulder",
           "practice",
-          "adult",
           "wheel",
           "allowed"
         ],
         "targets": [
           5,
           4,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -1569,16 +1569,16 @@
         ],
         "text": "Because physics is not your friend when you are hauling 40 tons of gravel down a rural road.",
         "tiles": [
-          "allowed",
-          "already",
-          "absorb",
+          "cannot",
+          "sizes",
           "friend",
           "physics",
+          "creates",
           "hauling"
         ],
         "targets": [
-          4,
           3,
+          2,
           5
         ],
         "noteIds": []
@@ -1592,17 +1592,17 @@
         ],
         "text": "You cannot simply slam on the brakes the way you would in a small sedan.",
         "tiles": [
-          "action",
+          "fair",
           "simply",
-          "absorb",
           "cannot",
-          "able",
-          "slam"
+          "slam",
+          "normal",
+          "pressure"
         ],
         "targets": [
-          3,
+          2,
           1,
-          5
+          3
         ],
         "noteIds": []
       },
@@ -1615,17 +1615,17 @@
         ],
         "text": "And companies are legally mandated to only hire drivers with that specific commercial license.",
         "tiles": [
-          "absolute",
-          "agreement",
           "mandated",
           "companies",
-          "allowed",
+          "records",
+          "shortly",
+          "overnight",
           "legally"
         ],
         "targets": [
-          3,
+          1,
           5,
-          2
+          0
         ],
         "noteIds": []
       },
@@ -1638,17 +1638,17 @@
         ],
         "text": "I mean, if these companies know they need CDL drivers, why are they hiring people without them?",
         "tiles": [
-          "allowed",
+          "parish",
           "need",
+          "asphalt",
           "companies",
           "drivers",
-          "agreement",
-          "able"
+          "money"
         ],
         "targets": [
-          2,
+          3,
           1,
-          3
+          4
         ],
         "noteIds": [
           "commercial_drivers_license"
@@ -1663,17 +1663,17 @@
         ],
         "text": "It really comes down to incredible economic pressure.",
         "tiles": [
+          "industrial",
           "comes",
           "economic",
-          "absolutely",
-          "absolute",
           "incredible",
-          "adult"
+          "faster",
+          "dollars"
         ],
         "targets": [
-          0,
-          4,
-          1
+          1,
+          3,
+          2
         ],
         "noteIds": []
       },
@@ -1686,15 +1686,15 @@
         ],
         "text": "There is currently a significant nationwide shortage of CDL-certified drivers.",
         "tiles": [
-          "agreement",
           "currently",
+          "statistic",
           "nationwide",
-          "accountable",
-          "absolutely",
+          "contractor",
+          "exhaust",
           "significant"
         ],
         "targets": [
-          1,
+          0,
           5,
           2
         ],
@@ -1709,17 +1709,17 @@
         ],
         "text": "Yeah. The logical next question for anyone listening is who is supposed to be stopping this?",
         "tiles": [
-          "absorb",
           "logical",
           "question",
           "anyone",
-          "absolute",
-          "allowed"
+          "commercial",
+          "four",
+          "breakdown"
         ],
         "targets": [
+          0,
           1,
-          2,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1732,17 +1732,17 @@
         ],
         "text": "Meta actually did sign contracts with the state's transportation department.",
         "tiles": [
+          "areas",
           "contracts",
-          "able",
           "sign",
-          "agreement",
-          "area",
-          "meta"
+          "interesting",
+          "meta",
+          "move"
         ],
         "targets": [
-          5,
+          4,
           2,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -1755,15 +1755,15 @@
         ],
         "text": "Yes, those contracts explicitly required the company to keep the public roads safe during the construction process.",
         "tiles": [
-          "agreement",
+          "insurance",
           "explicitly",
           "required",
-          "contracts",
-          "absolute",
-          "absolutely"
+          "newsroom",
+          "zooming",
+          "contracts"
         ],
         "targets": [
-          3,
+          5,
           1,
           2
         ],
@@ -1778,17 +1778,17 @@
         ],
         "text": "So the state transportation department has a contractual mechanism to hold them accountable.",
         "tiles": [
-          "adult",
-          "absolutely",
+          "investigation",
+          "requests",
           "state",
-          "accountability",
           "department",
-          "transportation"
+          "transportation",
+          "putting"
         ],
         "targets": [
           2,
-          5,
-          4
+          4,
+          3
         ],
         "noteIds": []
       },
@@ -1801,12 +1801,12 @@
         ],
         "text": "The head of that state transportation department signed a non-disclosure agreement, an NDA, with Meta.",
         "tiles": [
-          "able",
+          "costs",
           "state",
-          "adult",
+          "small",
           "transportation",
           "head",
-          "accountability"
+          "infrastructure"
         ],
         "targets": [
           4,
@@ -1827,15 +1827,15 @@
         "text": "Wait, hold on. Let's pause on that because that is a massive revelation.",
         "tiles": [
           "pause",
+          "clearly",
           "hold",
-          "area",
-          "adult",
-          "able",
+          "chain",
+          "assume",
           "wait"
         ],
         "targets": [
           5,
-          1,
+          2,
           0
         ],
         "noteIds": []
@@ -1849,17 +1849,17 @@
         ],
         "text": "A public state agency responsible for the safety of public roads paid for by taxpayers",
         "tiles": [
-          "absorb",
           "state",
           "public",
-          "adult",
+          "calls",
           "agency",
-          "action"
+          "dollar",
+          "sense"
         ],
         "targets": [
-          2,
           1,
-          4
+          0,
+          3
         ],
         "noteIds": []
       },
@@ -1873,14 +1873,14 @@
         "text": "And because of that NDA, the state agency would not answer the reporter's questions",
         "tiles": [
           "agency",
+          "designed",
           "state",
-          "adult",
-          "action",
+          "sedan",
           "answer",
-          "absorb"
+          "features"
         ],
         "targets": [
-          1,
+          2,
           0,
           4
         ],
@@ -1898,15 +1898,15 @@
         "text": "They simply issued a statement claiming they haven't found Meta out of compliance.",
         "tiles": [
           "statement",
-          "agreement",
+          "certified",
+          "seeping",
           "simply",
           "issued",
-          "action",
-          "absorb"
+          "properly"
         ],
         "targets": [
-          2,
           3,
+          4,
           0
         ],
         "noteIds": [
@@ -1923,16 +1923,16 @@
         "text": "Instead of taking concrete public action, the state agency pointed the finger downward.",
         "tiles": [
           "taking",
-          "absolute",
-          "allowed",
+          "leverage",
           "concrete",
-          "absorb",
+          "genuinely",
+          "physics",
           "instead"
         ],
         "targets": [
           5,
           0,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1945,17 +1945,17 @@
         ],
         "text": "They said road safety falls under the jurisdiction of the local parish,",
         "tiles": [
-          "absorb",
           "safety",
-          "adult",
-          "able",
           "falls",
+          "meta",
+          "blind",
+          "matters",
           "road"
         ],
         "targets": [
           5,
-          1,
-          4
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -1969,15 +1969,15 @@
         "text": "And is the local sheriff out there pulling all these massive trucks over?",
         "tiles": [
           "pulling",
-          "already",
+          "reality",
+          "signed",
           "local",
-          "sheriff",
-          "adult",
-          "allowed"
+          "picture",
+          "sheriff"
         ],
         "targets": [
-          2,
           3,
+          5,
           0
         ],
         "noteIds": []
@@ -1991,15 +1991,15 @@
         ],
         "text": "Well, the local sheriff's office did not respond to requests for comment from the investigators.",
         "tiles": [
-          "absorb",
-          "adult",
           "local",
+          "cloud",
+          "listening",
           "respond",
           "office",
-          "allowed"
+          "life"
         ],
         "targets": [
-          2,
+          0,
           4,
           3
         ],
@@ -2014,15 +2014,15 @@
         ],
         "text": "Everyone is pointing at someone else or hiding behind an NDA.",
         "tiles": [
+          "fully",
           "everyone",
-          "absolute",
           "else",
-          "able",
+          "magically",
           "pointing",
-          "absorbed"
+          "trucks"
         ],
         "targets": [
-          0,
+          1,
           4,
           2
         ],
@@ -2039,17 +2039,17 @@
         ],
         "text": "because there are two very distinct ways to view who is actually at fault here.",
         "tiles": [
-          "able",
-          "absolute",
           "view",
           "distinct",
           "fault",
-          "adult"
+          "statement",
+          "tech",
+          "office"
         ],
         "targets": [
-          3,
-          2,
-          4
+          1,
+          0,
+          2
         ],
         "noteIds": []
       },
@@ -2064,14 +2064,14 @@
         "tiles": [
           "john",
           "commercial",
-          "able",
           "ballinger",
-          "absolutely",
-          "agreement"
+          "feels",
+          "suggests",
+          "traffic"
         ],
         "targets": [
           0,
-          3,
+          2,
           1
         ],
         "noteIds": []
@@ -2085,17 +2085,17 @@
         ],
         "text": "looks at this data and says these traffic problems were 100 percent foreseeable.",
         "tiles": [
+          "orleans",
           "traffic",
           "looks",
           "data",
-          "allowed",
-          "able",
-          "adult"
+          "hold",
+          "extra"
         ],
         "targets": [
-          1,
           2,
-          0
+          3,
+          1
         ],
         "noteIds": [
           "foreseeable"
@@ -2111,16 +2111,16 @@
         "text": "And from a risk management perspective, his argument makes sense.",
         "tiles": [
           "risk",
-          "absolutely",
+          "nuisance",
           "management",
-          "accountable",
-          "able",
-          "perspective"
+          "floorboards",
+          "perspective",
+          "homes"
         ],
         "targets": [
           0,
           2,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -2133,17 +2133,17 @@
         ],
         "text": "When you plan a $50 billion construction site, you know you need thousands of trucks to build it.",
         "tiles": [
-          "able",
-          "allowed",
           "billion",
           "construction",
-          "afterthought",
+          "three",
+          "algorithms",
+          "vehicles",
           "plan"
         ],
         "targets": [
           5,
-          2,
-          3
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -2158,10 +2158,10 @@
         "tiles": [
           "single",
           "dealt",
-          "agreement",
+          "profit",
           "ballinger",
-          "absorb",
-          "adult"
+          "smarter",
+          "signing"
         ],
         "targets": [
           3,
@@ -2179,17 +2179,17 @@
         ],
         "text": "So the passenger inside the cabin stays perfectly safe.",
         "tiles": [
-          "adult",
-          "absorb",
           "passenger",
-          "agreement",
           "inside",
-          "cabin"
+          "called",
+          "drivers",
+          "cabin",
+          "quiet"
         ],
         "targets": [
-          2,
-          4,
-          5
+          0,
+          1,
+          4
         ],
         "noteIds": []
       },
@@ -2203,16 +2203,16 @@
         "text": "And those local hauling companies might hire independent, uncertified truck drivers.",
         "tiles": [
           "local",
-          "adult",
+          "failing",
           "hauling",
-          "allowed",
           "companies",
-          "agreement"
+          "safety",
+          "question"
         ],
         "targets": [
           0,
           2,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -2225,17 +2225,17 @@
         ],
         "text": "First, we cannot ignore the economic leverage at play here.",
         "tiles": [
-          "absolute",
-          "action",
+          "road",
           "economic",
-          "absorb",
           "cannot",
-          "ignore"
+          "ignore",
+          "brings",
+          "building"
         ],
         "targets": [
-          4,
-          5,
-          2
+          2,
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -2248,16 +2248,16 @@
         ],
         "text": "A project of this magnitude brings crucial tax revenue to a rural parish.",
         "tiles": [
-          "allowed",
+          "blame",
+          "injection",
           "magnitude",
-          "absorb",
           "brings",
-          "agreement",
+          "advocate",
           "project"
         ],
         "targets": [
           5,
-          1,
+          2,
           3
         ],
         "noteIds": []
@@ -2272,15 +2272,15 @@
         "text": "Local governments are often desperate for this kind of economic revitalization.",
         "tiles": [
           "often",
-          "agree",
+          "clarifies",
           "local",
-          "adult",
-          "governments",
-          "accountable"
+          "hiding",
+          "damage",
+          "governments"
         ],
         "targets": [
           2,
-          4,
+          5,
           0
         ],
         "noteIds": []
@@ -2295,9 +2295,9 @@
         "text": "That desperation can lead public officials to agree to things they normally wouldn't,",
         "tiles": [
           "lead",
-          "able",
-          "absorb",
-          "accountable",
+          "total",
+          "visualize",
+          "drive",
           "desperation",
           "public"
         ],
@@ -2319,13 +2319,13 @@
         "tiles": [
           "public",
           "road",
-          "able",
-          "absorb",
-          "allowed",
-          "signing"
+          "roof",
+          "signing",
+          "street",
+          "limits"
         ],
         "targets": [
-          5,
+          3,
           0,
           1
         ],
@@ -2342,17 +2342,17 @@
         ],
         "text": "just to ensure the tech giant doesn't take their $50 billion to a neighboring state.",
         "tiles": [
+          "land",
           "giant",
-          "able",
           "tech",
-          "ensure",
-          "absorb",
-          "adult"
+          "kind",
+          "revenue",
+          "ensure"
         ],
         "targets": [
-          3,
+          5,
           2,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -2366,16 +2366,16 @@
         "text": "So the local government compromises its own oversight power just to land the deal.",
         "tiles": [
           "local",
-          "absolutely",
+          "specifically",
+          "vehicle",
+          "experiment",
           "compromises",
-          "adult",
-          "government",
-          "accountable"
+          "government"
         ],
         "targets": [
           0,
-          4,
-          2
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -2390,13 +2390,13 @@
         "tiles": [
           "strict",
           "enforce",
-          "allowed",
+          "sometimes",
+          "frankly",
           "contractors",
-          "accountable",
-          "absorb"
+          "rational"
         ],
         "targets": [
-          3,
+          4,
           1,
           0
         ],
@@ -2411,16 +2411,16 @@
         ],
         "text": "is fundamentally a government function, not a corporate one.",
         "tiles": [
-          "astonishingly",
-          "absolute",
+          "henderson",
+          "change",
+          "catastrophic",
           "government",
-          "absolutely",
           "fundamentally",
           "function"
         ],
         "targets": [
           4,
-          2,
+          3,
           5
         ],
         "noteIds": []
@@ -2434,17 +2434,17 @@
         ],
         "text": "Right. I mean, a tech company can't be the police.",
         "tiles": [
-          "able",
-          "allowed",
+          "train",
+          "turning",
           "tech",
           "company",
-          "police",
-          "absorb"
+          "shop",
+          "police"
         ],
         "targets": [
           2,
           3,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -2458,15 +2458,15 @@
         "text": "A tech company, no matter how wealthy, cannot legally act as a police force.",
         "tiles": [
           "matter",
-          "able",
           "company",
           "tech",
-          "allowed",
-          "absorb"
+          "analogy",
+          "half",
+          "concrete"
         ],
         "targets": [
-          3,
           2,
+          1,
           0
         ],
         "noteIds": []
@@ -2480,17 +2480,17 @@
         ],
         "text": "A rural sheriff's department in Louisiana might only have five or six deputies on a shift.",
         "tiles": [
-          "agreement",
+          "lead",
+          "enforcement",
+          "learning",
           "rural",
           "department",
-          "louisiana",
-          "absolutely",
-          "adult"
+          "louisiana"
         ],
         "targets": [
-          1,
-          2,
-          3
+          3,
+          4,
+          5
         ],
         "noteIds": []
       },
@@ -2504,10 +2504,10 @@
         "text": "They physically do not have the manpower to police thousands of incoming heavy commercial vehicles every single day.",
         "tiles": [
           "physically",
-          "absolutely",
-          "absorb",
+          "word",
+          "frustrating",
           "police",
-          "absolute",
+          "window",
           "manpower"
         ],
         "targets": [
@@ -2526,17 +2526,17 @@
         ],
         "text": "Pointing the finger and putting blanket blame on the tech company might feel satisfying,",
         "tiles": [
-          "absolute",
-          "absorb",
-          "allowed",
+          "regular",
+          "daily",
           "putting",
           "pointing",
-          "finger"
+          "finger",
+          "unpack"
         ],
         "targets": [
+          3,
           4,
-          5,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -2550,10 +2550,10 @@
         "text": "That's incredibly frustrating, though, because the local government has to have the capacity to do its job,",
         "tiles": [
           "local",
-          "adult",
+          "deeply",
           "incredibly",
-          "accountable",
-          "absolutely",
+          "mechanism",
+          "neighboring",
           "frustrating"
         ],
         "targets": [
@@ -2572,16 +2572,16 @@
         ],
         "text": "A state transportation department should never be legally allowed to hide public crash data behind corporate secrecy.",
         "tiles": [
-          "adult",
+          "subcontractors",
           "department",
           "state",
-          "absolutely",
           "transportation",
-          "accountability"
+          "check",
+          "realities"
         ],
         "targets": [
           2,
-          4,
+          3,
           1
         ],
         "noteIds": []
@@ -2595,11 +2595,11 @@
         ],
         "text": "Beyond transparency, there need to be public crash data audits.",
         "tiles": [
-          "absorb",
+          "absolutely",
           "need",
           "public",
-          "afterthought",
-          "able",
+          "takes",
+          "getting",
           "transparency"
         ],
         "targets": [
@@ -2619,11 +2619,11 @@
         "text": "It's like we need a completely new kind of treaty between Silicon Valley and rural America.",
         "tiles": [
           "completely",
-          "area",
-          "able",
+          "gulf",
+          "department",
           "need",
           "kind",
-          "absolutely"
+          "types"
         ],
         "targets": [
           3,
@@ -2641,15 +2641,15 @@
         ],
         "text": "We demand massive new data centers for the AI revolution, for endless cloud storage,",
         "tiles": [
+          "valid",
           "demand",
-          "absorb",
-          "able",
+          "children",
           "data",
           "massive",
-          "allowed"
+          "scale"
         ],
         "targets": [
-          0,
+          1,
           4,
           3
         ],
@@ -2667,15 +2667,15 @@
         "text": "to the crumbling physical infrastructure and the basic safety of our present reality?",
         "tiles": [
           "infrastructure",
-          "agreement",
+          "consequences",
           "crumbling",
-          "absolute",
-          "accountability",
-          "physical"
+          "potholes",
+          "physical",
+          "record"
         ],
         "targets": [
           2,
-          5,
+          4,
           0
         ],
         "noteIds": []
@@ -2689,17 +2689,17 @@
         ],
         "text": "It's a good question. We all want smarter AI and faster internet, but at what cost",
         "tiles": [
+          "local",
+          "introduces",
           "question",
-          "absolute",
+          "sample",
           "smarter",
-          "faster",
-          "absorb",
-          "allowed"
+          "faster"
         ],
         "targets": [
-          0,
           2,
-          3
+          4,
+          5
         ],
         "noteIds": []
       },
@@ -2713,15 +2713,15 @@
         "text": "to the everyday people living on the very dirt roads that get us there?",
         "tiles": [
           "dirt",
-          "able",
+          "giant",
+          "playing",
           "living",
-          "everyday",
-          "absorb",
-          "absolute"
+          "today",
+          "everyday"
         ],
         "targets": [
+          5,
           3,
-          2,
           0
         ],
         "noteIds": []
@@ -2731,7 +2731,7 @@
       {
         "id": "ep09-b01",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 11,
         "answerCueId": 12,
         "promptStartSec": 45.07,
@@ -2742,8 +2742,8 @@
         "answerText": "Take a moment and just ask yourself, how would that change your life overnight?",
         "choices": [
           "Take a moment and just ask yourself, how would that change your life overnight?",
-          "To really grasp that number, I mean, 50 billion dollars is a staggering figure.",
-          "A tech company, no matter how wealthy, cannot legally act as a police force."
+          "Imagine waking up one morning, you know, you pour your coffee, look out the front window.",
+          "That's the word I would use with what you described."
         ],
         "answer": 0,
         "noteIds": []
@@ -2751,7 +2751,7 @@
       {
         "id": "ep09-b02",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 90,
         "answerCueId": 91,
         "promptStartSec": 370.11,
@@ -2762,8 +2762,8 @@
         "answerText": "And I can guarantee you, he was not going 40.",
         "choices": [
           "And I can guarantee you, he was not going 40.",
-          "And from a risk management perspective, his argument makes sense.",
-          "And the underlying behavior causing those crashes is severe."
+          "And the underlying behavior causing those crashes is severe.",
+          "And those local hauling companies might hire independent, uncertified truck drivers."
         ],
         "answer": 0,
         "noteIds": []
@@ -2783,7 +2783,7 @@
         "choices": [
           "He says, by them not having a CDL just says that they didn't get properly trained.",
           "A rural sheriff's department in Louisiana might only have five or six deputies on a shift.",
-          "It's like we need a completely new kind of treaty between Silicon Valley and rural America."
+          "It fundamentally alters your reality, your sense of safety and just your entire daily routine."
         ],
         "answer": 0,
         "noteIds": [
@@ -2804,8 +2804,8 @@
         "answerText": "And is the local sheriff out there pulling all these massive trucks over?",
         "choices": [
           "And is the local sheriff out there pulling all these massive trucks over?",
-          "And regarding how fast these trucks are driving, Erica said, that's all day.",
-          "And companies are legally mandated to only hire drivers with that specific commercial license."
+          "And companies are legally mandated to only hire drivers with that specific commercial license.",
+          "And those local hauling companies might hire independent, uncertified truck drivers."
         ],
         "answer": 0,
         "noteIds": []
@@ -2825,7 +2825,7 @@
         "choices": [
           "That prime contractor hires regional subcontractors.",
           "For Erica, the impact is heartbreaking.",
-          "Her daily reality has completely shifted."
+          "What commercial driving actually requires is intense."
         ],
         "answer": 0,
         "noteIds": []
@@ -2844,8 +2844,8 @@
         "answerText": "Those regional subcontractors hire local hauling companies.",
         "choices": [
           "Those regional subcontractors hire local hauling companies.",
-          "What commercial driving actually requires is intense.",
-          "His exact quote is, to me, it's negligent."
+          "His exact quote is, to me, it's negligent.",
+          "For Erica, the impact is heartbreaking."
         ],
         "answer": 0,
         "noteIds": []
@@ -2853,7 +2853,7 @@
       {
         "id": "ep09-b07",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 190,
         "answerCueId": 191,
         "promptStartSec": 752.77,
@@ -2864,8 +2864,8 @@
         "answerText": "A project of this magnitude brings crucial tax revenue to a rural parish.",
         "choices": [
           "A project of this magnitude brings crucial tax revenue to a rural parish.",
-          "Instead of taking concrete public action, the state agency pointed the finger downward.",
-          "They simply issued a statement claiming they haven't found Meta out of compliance."
+          "A tech company, no matter how wealthy, cannot legally act as a police force.",
+          "Who is the adult in the room keeping the public safe here?"
         ],
         "answer": 0,
         "noteIds": []
@@ -2884,8 +2884,8 @@
         "answerText": "Local governments are often desperate for this kind of economic revitalization.",
         "choices": [
           "Local governments are often desperate for this kind of economic revitalization.",
-          "They cannot pull people over on a public highway for speeding.",
-          "Everyone is pointing at someone else or hiding behind an NDA."
+          "She told the reporters she no longer lets her kids play outside.",
+          "We are talking about a 50 billion dollar facility."
         ],
         "answer": 0,
         "noteIds": []
@@ -2893,7 +2893,7 @@
       {
         "id": "ep09-b09",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 211,
         "answerCueId": 212,
         "promptStartSec": 818.39,
@@ -2904,8 +2904,8 @@
         "answerText": "They cannot pull people over on a public highway for speeding.",
         "choices": [
           "They cannot pull people over on a public highway for speeding.",
-          "Local governments are often desperate for this kind of economic revitalization.",
-          "Everyone is pointing at someone else or hiding behind an NDA."
+          "The current system is clearly failing her and her children.",
+          "Who is the adult in the room keeping the public safe here?"
         ],
         "answer": 0,
         "noteIds": []

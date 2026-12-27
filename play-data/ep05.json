@@ -1076,7 +1076,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "1330adbd",
+    "rev": "f9f80940",
     "press": [
       {
         "id": "ep05-p01",
@@ -1090,9 +1090,9 @@
           "love",
           "dropping",
           "child",
-          "absolute",
-          "allow",
-          "acts"
+          "definition",
+          "used",
+          "buying"
         ],
         "targets": [
           0,
@@ -1111,10 +1111,10 @@
         "text": "You know, you watch it to escape reality, not to actually reflect it.",
         "tiles": [
           "escape",
-          "accept",
-          "allow",
+          "nope",
+          "mentioned",
           "reality",
-          "alimony",
+          "help",
           "watch"
         ],
         "targets": [
@@ -1133,17 +1133,17 @@
         ],
         "text": "Right. And specifically for one of the world's most critical artificial intelligence supply chains.",
         "tiles": [
-          "absolute",
-          "absolutely",
+          "contributed",
           "critical",
           "artificial",
           "specifically",
-          "aggressively"
+          "president",
+          "analogy"
         ],
         "targets": [
-          4,
-          2,
-          3
+          3,
+          1,
+          2
         ],
         "noteIds": []
       },
@@ -1156,17 +1156,17 @@
         ],
         "text": "Yeah, and raising huge questions about the stability of the tech industry itself.",
         "tiles": [
-          "acts",
-          "absurdity",
+          "table",
           "raising",
           "questions",
+          "lower",
           "huge",
-          "alimony"
+          "supreme"
         ],
         "targets": [
-          2,
+          1,
           4,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1179,16 +1179,16 @@
         ],
         "text": "Yeah, nine years. The local media over there has dubbed it the divorce of the century.",
         "tiles": [
-          "alone",
-          "acts",
-          "allow",
+          "legally",
+          "states",
           "years",
           "nine",
+          "mission",
           "local"
         ],
         "targets": [
-          4,
           3,
+          2,
           5
         ],
         "noteIds": []
@@ -1202,16 +1202,16 @@
         ],
         "text": "So the key players here are SK Group Chairman Chae Tae-won and his ex-wife, Rose Soyoung.",
         "tiles": [
-          "allow",
-          "absolute",
+          "glad",
+          "corporate",
+          "framework",
           "group",
-          "alimony",
           "chairman",
           "players"
         ],
         "targets": [
           5,
-          2,
+          3,
           4
         ],
         "noteIds": []
@@ -1225,16 +1225,16 @@
         ],
         "text": "For those of us doing the currency conversion, that is roughly 706 million U.S. dollars.",
         "tiles": [
+          "weakened",
           "conversion",
-          "alimony",
           "currency",
-          "absolutely",
+          "proves",
           "roughly",
-          "absolute"
+          "efforts"
         ],
         "targets": [
           2,
-          0,
+          1,
           4
         ],
         "noteIds": []
@@ -1248,17 +1248,17 @@
         ],
         "text": "And that represents exactly one-third of their marital assets.",
         "tiles": [
+          "property",
           "marital",
-          "analogy",
-          "alimony",
-          "absolutely",
+          "looking",
+          "total",
           "represents",
           "exactly"
         ],
         "targets": [
           4,
           5,
-          0
+          1
         ],
         "noteIds": [
           "marital_assets"
@@ -1273,16 +1273,16 @@
         ],
         "text": "You are fundamentally restructuring a massive concentration of capital.",
         "tiles": [
-          "destabilizing",
-          "alimony",
           "fundamentally",
-          "conglomerates",
+          "fiction",
           "restructuring",
+          "interesting",
+          "simultaneously",
           "massive"
         ],
         "targets": [
+          0,
           2,
-          4,
           5
         ],
         "noteIds": []
@@ -1296,17 +1296,17 @@
         ],
         "text": "And in this case, that capital is the absolute bedrock of a corporate empire.",
         "tiles": [
+          "wild",
+          "found",
           "absolute",
-          "alimony",
-          "accounts",
-          "acts",
           "case",
-          "capital"
+          "capital",
+          "takeovers"
         ],
         "targets": [
+          3,
           4,
-          5,
-          0
+          2
         ],
         "noteIds": []
       },
@@ -1319,16 +1319,16 @@
         ],
         "text": "Because before we can even begin to understand how a $706 million payout is calculated.",
         "tiles": [
-          "allow",
-          "absolutely",
+          "emphasize",
+          "historically",
           "million",
+          "trying",
           "understand",
-          "begin",
-          "alimony"
+          "begin"
         ],
         "targets": [
+          5,
           4,
-          3,
           2
         ],
         "noteIds": []
@@ -1343,14 +1343,14 @@
         "text": "Or how a 35-year marriage unravels to this point.",
         "tiles": [
           "unravels",
-          "accounts",
+          "shockwaves",
+          "fuel",
           "marriage",
-          "allow",
-          "absolute",
+          "stability",
           "point"
         ],
         "targets": [
-          2,
+          3,
           0,
           5
         ],
@@ -1366,14 +1366,14 @@
         "text": "What blows my mind is that this AI memory titan wasn't bred in Silicon Valley.",
         "tiles": [
           "mind",
-          "acts",
-          "allow",
+          "making",
           "blows",
-          "accept",
+          "pounds",
+          "sort",
           "memory"
         ],
         "targets": [
-          3,
+          2,
           0,
           5
         ],
@@ -1388,17 +1388,17 @@
         ],
         "text": "I mean, if you look at SK Group's origins back in 1953, they were making textiles.",
         "tiles": [
-          "accept",
           "look",
-          "acts",
           "making",
+          "boasts",
           "origins",
-          "alimony"
+          "walk",
+          "mistakes"
         ],
         "targets": [
-          1,
-          4,
-          3
+          0,
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -1411,17 +1411,17 @@
         ],
         "text": "But because they had that government backing and massive capital, they could aggressively diversify.",
         "tiles": [
+          "immense",
           "backing",
           "government",
           "massive",
-          "alimony",
-          "absolutely",
-          "analogy"
+          "staying",
+          "remaining"
         ],
         "targets": [
+          2,
           1,
-          0,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -1434,17 +1434,17 @@
         ],
         "text": "Exactly. They moved into telecommunications. They moved into energy.",
         "tiles": [
+          "logic",
           "energy",
+          "generate",
           "moved",
-          "alimony",
-          "allow",
           "exactly",
-          "accept"
+          "deep"
         ],
         "targets": [
           4,
-          1,
-          0
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -1457,12 +1457,12 @@
         ],
         "text": "And eventually, they acquired a semiconductor company that would become SK Hynix.",
         "tiles": [
-          "absolutely",
-          "absolute",
+          "narrative",
+          "acknowledge",
           "semiconductor",
           "eventually",
           "acquired",
-          "concentration"
+          "suspense"
         ],
         "targets": [
           3,
@@ -1480,17 +1480,17 @@
         ],
         "text": "They aren't staying in one lane. They are basically buying the highway.",
         "tiles": [
-          "alimony",
-          "acts",
+          "fathered",
           "buying",
+          "century",
+          "veil",
           "lane",
-          "staying",
-          "accept"
+          "staying"
         ],
         "targets": [
+          5,
           4,
-          3,
-          2
+          1
         ],
         "noteIds": []
       },
@@ -1504,15 +1504,15 @@
         "text": "And their specific dominance comes down to a technology called high bandwidth memory or HBM.",
         "tiles": [
           "comes",
+          "active",
+          "suddenly",
           "specific",
-          "absolute",
-          "dominance",
-          "absurdity",
-          "allow"
+          "keys",
+          "dominance"
         ],
         "targets": [
-          1,
           3,
+          5,
           0
         ],
         "noteIds": []
@@ -1526,17 +1526,17 @@
         ],
         "text": "But they're so fast that standard memory chips can't feed them data quickly enough.",
         "tiles": [
-          "acts",
           "fast",
           "standard",
-          "accept",
-          "absolute",
-          "memory"
+          "appeal",
+          "risk",
+          "memory",
+          "impacted"
         ],
         "targets": [
+          0,
           1,
-          2,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1550,15 +1550,15 @@
         "text": "but equipping it with a fuel line the size of a drinking straw.",
         "tiles": [
           "line",
+          "easily",
+          "pause",
           "fuel",
-          "away",
-          "absurdity",
-          "equipping",
-          "acts"
+          "fundamental",
+          "equipping"
         ],
         "targets": [
-          4,
-          1,
+          5,
+          3,
           0
         ],
         "noteIds": []
@@ -1573,16 +1573,16 @@
         "text": "Okay, so SK Hynix essentially invented a bigger fuel line for NVIDIA's race car.",
         "tiles": [
           "essentially",
-          "acknowledge",
+          "rebuild",
+          "especially",
           "invented",
-          "absolute",
-          "allow",
-          "hynix"
+          "hynix",
+          "cannot"
         ],
         "targets": [
-          5,
+          4,
           0,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -1596,16 +1596,16 @@
         "text": "SK Hynix figured out how to vertically stack memory chips on top of each other,",
         "tiles": [
           "hynix",
+          "stunning",
+          "elements",
+          "hand",
           "vertically",
-          "absolutely",
-          "figured",
-          "allow",
-          "alimony"
+          "figured"
         ],
         "targets": [
           0,
-          3,
-          1
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -1618,17 +1618,17 @@
         ],
         "text": "And they cornered the market on this specific HBM technology early on.",
         "tiles": [
+          "separate",
+          "liquid",
           "specific",
-          "accept",
-          "accounts",
-          "absolute",
           "cornered",
-          "market"
+          "market",
+          "usually"
         ],
         "targets": [
+          3,
           4,
-          5,
-          0
+          2
         ],
         "noteIds": []
       },
@@ -1642,14 +1642,14 @@
         "text": "SK Group is just completely riding the current AI boom.",
         "tiles": [
           "riding",
-          "allow",
+          "energy",
           "completely",
-          "absolutely",
           "group",
-          "accept"
+          "official",
+          "regarding"
         ],
         "targets": [
-          4,
+          3,
           2,
           0
         ],
@@ -1664,17 +1664,17 @@
         ],
         "text": "I mean, SK Hynix even made a record-setting debut on the U.S. stock market in July.",
         "tiles": [
-          "apply",
+          "forced",
+          "meets",
           "hynix",
+          "supply",
           "stock",
-          "allow",
-          "alone",
           "debut"
         ],
         "targets": [
-          1,
+          2,
           5,
-          2
+          4
         ],
         "noteIds": []
       },
@@ -1689,14 +1689,14 @@
         "tiles": [
           "taewon",
           "sprawling",
-          "alimony",
-          "accept",
+          "huge",
           "sitting",
-          "absurdity"
+          "served",
+          "obligation"
         ],
         "targets": [
           0,
-          4,
+          3,
           1
         ],
         "noteIds": []
@@ -1710,17 +1710,17 @@
         ],
         "text": "Right. Inheriting a chable is almost like inheriting a small kingdom.",
         "tiles": [
-          "acting",
+          "industry",
+          "jenga",
           "almost",
-          "absolutely",
+          "office",
           "inheriting",
-          "chable",
-          "accept"
+          "chable"
         ],
         "targets": [
-          3,
           4,
-          1
+          5,
+          2
         ],
         "noteIds": []
       },
@@ -1733,17 +1733,17 @@
         ],
         "text": "The monarch's personal family dynamics don't just affect them, they directly control the national economy.",
         "tiles": [
-          "absolute",
-          "accept",
-          "accounts",
+          "financial",
+          "marital",
           "dynamics",
+          "artificial",
           "family",
           "personal"
         ],
         "targets": [
           5,
           4,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1756,17 +1756,17 @@
         ],
         "text": "It's about holding corporate control through something called cross-shareholding.",
         "tiles": [
-          "analogy",
+          "scandal",
           "corporate",
           "holding",
-          "absurdity",
-          "alimony",
-          "control"
+          "dismissed",
+          "control",
+          "avoid"
         ],
         "targets": [
           2,
           1,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1780,16 +1780,16 @@
         "text": "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
         "tiles": [
           "specific",
+          "pivot",
           "holding",
-          "alimony",
-          "allow",
-          "jenga",
-          "absolute"
+          "ripples",
+          "sorry",
+          "jenga"
         ],
         "targets": [
-          1,
+          2,
           0,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -1802,17 +1802,17 @@
         ],
         "text": "Exactly. The moment he sells those shares, his voting power drops.",
         "tiles": [
-          "accept",
-          "alimony",
-          "allow",
+          "divorces",
+          "passed",
           "moment",
           "exactly",
-          "sells"
+          "sells",
+          "nervous"
         ],
         "targets": [
-          4,
           3,
-          5
+          2,
+          4
         ],
         "noteIds": []
       },
@@ -1825,17 +1825,17 @@
         ],
         "text": "Suddenly, the complex web of cross-shareholding is weakened,",
         "tiles": [
+          "textiles",
+          "illegal",
           "suddenly",
           "weakened",
-          "absolute",
-          "accounts",
-          "alimony",
+          "couple",
           "complex"
         ],
         "targets": [
-          0,
+          2,
           5,
-          1
+          3
         ],
         "noteIds": []
       },
@@ -1848,17 +1848,17 @@
         ],
         "text": "and the entire conglomerate becomes vulnerable to hostile takeovers by activist investors or rival firms.",
         "tiles": [
-          "alimony",
-          "accept",
+          "intertwined",
           "becomes",
           "conglomerate",
-          "aggressively",
-          "entire"
+          "fast",
+          "entire",
+          "designed"
         ],
         "targets": [
-          5,
-          3,
-          2
+          4,
+          2,
+          1
         ],
         "noteIds": []
       },
@@ -1871,17 +1871,17 @@
         ],
         "text": "a personal divorce settlement suddenly becomes a matter of international supply chain security.",
         "tiles": [
+          "quick",
           "personal",
           "settlement",
-          "alimony",
-          "absolute",
-          "divorce",
-          "absolutely"
+          "dramas",
+          "decisions",
+          "divorce"
         ],
         "targets": [
-          0,
-          4,
-          1
+          1,
+          5,
+          2
         ],
         "noteIds": []
       },
@@ -1894,17 +1894,17 @@
         ],
         "text": "I mean, a server farm in California training the next generation of AI",
         "tiles": [
+          "judgment",
           "farm",
-          "accept",
-          "acts",
           "california",
-          "absolutely",
+          "stark",
+          "matter",
           "server"
         ],
         "targets": [
           5,
-          0,
-          3
+          1,
+          2
         ],
         "noteIds": []
       },
@@ -1917,17 +1917,17 @@
         ],
         "text": "might theoretically be impacted by the dilution of voting rights",
         "tiles": [
-          "accounts",
-          "absolute",
-          "concentration",
+          "estimated",
+          "intelligence",
           "theoretically",
           "dilution",
+          "competing",
           "impacted"
         ],
         "targets": [
-          3,
+          2,
           5,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -1940,17 +1940,17 @@
         ],
         "text": "But if the stakes for global tech dominance are this high,",
         "tiles": [
-          "accept",
-          "acts",
+          "court",
+          "booms",
           "stakes",
+          "pipeline",
           "tech",
-          "global",
-          "acting"
+          "global"
         ],
         "targets": [
           2,
-          4,
-          3
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -1963,17 +1963,17 @@
         ],
         "text": "how did the keys to the kingdom end up on trial in the first place?",
         "tiles": [
-          "acts",
+          "tension",
+          "hostile",
           "kingdom",
           "keys",
-          "allow",
-          "alimony",
-          "trial"
+          "trial",
+          "today"
         ],
         "targets": [
+          3,
           2,
-          1,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1986,17 +1986,17 @@
         ],
         "text": "For decades, they were viewed as the ultimate power couple in South Korean high society.",
         "tiles": [
-          "alimony",
           "ultimate",
           "viewed",
-          "accept",
-          "absolute",
-          "decades"
+          "soyoung",
+          "devote",
+          "decades",
+          "clearly"
         ],
         "targets": [
-          5,
-          2,
-          1
+          4,
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -2009,17 +2009,17 @@
         ],
         "text": "and it didn't center on child custody or alimony in the traditional sense.",
         "tiles": [
+          "evidence",
+          "number",
           "custody",
           "center",
           "child",
-          "analogy",
-          "accept",
-          "allow"
+          "same"
         ],
         "targets": [
-          1,
-          2,
-          0
+          3,
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -2032,16 +2032,16 @@
         ],
         "text": "Right. Specifically, Roe's legal team argued that Che's company shares",
         "tiles": [
+          "preservation",
           "legal",
           "specifically",
-          "allow",
           "team",
-          "aggressively",
-          "acts"
+          "almost",
+          "market"
         ],
         "targets": [
+          2,
           1,
-          0,
           3
         ],
         "noteIds": []
@@ -2056,16 +2056,16 @@
         "text": "the baseline legal assumption is that inherited wealth is walled off.",
         "tiles": [
           "baseline",
-          "absolutely",
+          "ruled",
+          "recall",
           "assumption",
-          "legal",
-          "allow",
-          "absolute"
+          "multiple",
+          "legal"
         ],
         "targets": [
           0,
-          3,
-          2
+          5,
+          3
         ],
         "noteIds": []
       },
@@ -2079,16 +2079,16 @@
         "text": "assets passed down from a family rather than earned during the course of the marriage",
         "tiles": [
           "passed",
-          "accept",
-          "active",
-          "acting",
+          "forget",
+          "capital",
           "family",
-          "assets"
+          "assets",
+          "perfect"
         ],
         "targets": [
-          5,
+          4,
           0,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -2102,15 +2102,15 @@
         "text": "his primary defense was that these corporate shares were his alone,",
         "tiles": [
           "corporate",
-          "absurdity",
-          "alimony",
+          "supportive",
           "primary",
           "defense",
-          "analogy"
+          "stacked",
+          "vacation"
         ],
         "targets": [
+          2,
           3,
-          4,
           0
         ],
         "noteIds": []
@@ -2124,17 +2124,17 @@
         ],
         "text": "Because inherited corporate shares usually have an ironclad legal wall around them.",
         "tiles": [
-          "absurdity",
+          "genius",
+          "brought",
+          "economy",
           "shares",
-          "accept",
-          "accessory",
           "corporate",
           "inherited"
         ],
         "targets": [
           5,
           4,
-          1
+          3
         ],
         "noteIds": []
       },
@@ -2147,17 +2147,17 @@
         ],
         "text": "They're deliberately structured by estate lawyers to avoid this exact scenario.",
         "tiles": [
+          "shareholders",
           "deliberately",
-          "accept",
           "structured",
-          "aggressively",
-          "absolutely",
-          "estate"
+          "strictly",
+          "estate",
+          "markets"
         ],
         "targets": [
-          0,
+          1,
           2,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -2170,16 +2170,16 @@
         ],
         "text": "Rose's team didn't just argue that she was a supportive spouse at home managing the household.",
         "tiles": [
-          "allow",
-          "absolutely",
           "argue",
+          "child",
           "team",
-          "acts",
+          "true",
+          "diversify",
           "supportive"
         ],
         "targets": [
-          3,
           2,
+          0,
           5
         ],
         "noteIds": []
@@ -2193,17 +2193,17 @@
         ],
         "text": "They argued something much bigger, bridging directly into an astonishing historical connection.",
         "tiles": [
-          "accept",
           "argued",
           "bridging",
-          "absolute",
-          "acting",
+          "mega",
+          "settlement",
+          "piece",
           "bigger"
         ],
         "targets": [
-          1,
+          0,
           5,
-          2
+          1
         ],
         "noteIds": []
       },
@@ -2216,16 +2216,16 @@
         ],
         "text": "We mentioned earlier that Ro So-young is the daughter of a former head of state.",
         "tiles": [
-          "alimony",
+          "married",
           "daughter",
-          "absurdity",
-          "absolute",
           "mentioned",
-          "earlier"
+          "value",
+          "earlier",
+          "entitled"
         ],
         "targets": [
+          2,
           4,
-          5,
           1
         ],
         "noteIds": []
@@ -2239,17 +2239,17 @@
         ],
         "text": "Her father is Ro Tae-woo, who served as the president of South Korea from 1988 to 1993.",
         "tiles": [
+          "backing",
           "father",
+          "crisis",
           "served",
-          "absurdity",
-          "acting",
-          "president",
-          "accept"
+          "unpack",
+          "president"
         ],
         "targets": [
-          0,
           1,
-          4
+          3,
+          5
         ],
         "noteIds": []
       },
@@ -2262,16 +2262,16 @@
         ],
         "text": "And we aren't talking about a small family loan to get a business off the ground.",
         "tiles": [
-          "allow",
+          "enough",
           "family",
-          "alimony",
           "small",
-          "accept",
+          "rather",
+          "centered",
           "talking"
         ],
         "targets": [
           5,
-          3,
+          2,
           1
         ],
         "noteIds": []
@@ -2285,17 +2285,17 @@
         ],
         "text": "It was a bombshell ruling that completely validated her claim to the corporate shares at the time.",
         "tiles": [
-          "absurdity",
-          "accept",
-          "absolutely",
+          "connect",
           "completely",
+          "generally",
           "ruling",
+          "refusing",
           "bombshell"
         ],
         "targets": [
           5,
-          4,
-          3
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -2309,14 +2309,14 @@
         "text": "The Supreme Court ruled that a slush fund is, by definition, illegally obtained money.",
         "tiles": [
           "court",
-          "alimony",
           "supreme",
-          "allow",
+          "profits",
+          "super",
           "ruled",
-          "alone"
+          "kingdom"
         ],
         "targets": [
-          2,
+          1,
           0,
           4
         ],
@@ -2331,16 +2331,16 @@
         ],
         "text": "the family court judge isn't going to help them split the profits of the restaurant.",
         "tiles": [
-          "accept",
-          "allow",
           "court",
-          "alone",
+          "figure",
+          "smart",
+          "asset",
           "family",
           "judge"
         ],
         "targets": [
           4,
-          2,
+          0,
           5
         ],
         "noteIds": []
@@ -2355,15 +2355,15 @@
         "text": "Doing so would essentially make the court an accessory to laundering stolen money.",
         "tiles": [
           "accessory",
+          "pulling",
           "essentially",
-          "allow",
-          "acknowledge",
-          "court",
-          "absurdity"
+          "successfully",
+          "studying",
+          "court"
         ],
         "targets": [
-          1,
-          4,
+          2,
+          5,
           0
         ],
         "noteIds": []
@@ -2378,16 +2378,16 @@
         "text": "So the South Korean Supreme Court applied that exact same logic to the president's secret 1991 slush fund.",
         "tiles": [
           "korean",
-          "alimony",
-          "allow",
+          "unrelated",
+          "lawyers",
+          "empire",
           "supreme",
-          "accept",
           "south"
         ],
         "targets": [
           5,
           0,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -2401,15 +2401,15 @@
         "text": "But by ruling on that, they avoid legitimizing illegal funds within the framework of family law.",
         "tiles": [
           "legitimizing",
-          "allow",
           "avoid",
           "ruling",
-          "aggressively",
-          "accept"
+          "draws",
+          "certain",
+          "billionaire"
         ],
         "targets": [
-          3,
           2,
+          1,
           0
         ],
         "noteIds": []
@@ -2423,16 +2423,16 @@
         ],
         "text": "The court had to acknowledge the spouse's family contribution to the business",
         "tiles": [
-          "accept",
+          "record",
           "family",
           "court",
-          "allow",
-          "approaching",
-          "acknowledge"
+          "acknowledge",
+          "mechanisms",
+          "lawyer"
         ],
         "targets": [
           2,
-          5,
+          3,
           1
         ],
         "noteIds": []
@@ -2446,17 +2446,17 @@
         ],
         "text": "while simultaneously refusing to give legal weight to the proceeds of a crime.",
         "tiles": [
-          "absolute",
-          "centralization",
-          "acts",
+          "insulated",
           "simultaneously",
           "refusing",
-          "give"
+          "give",
+          "former",
+          "partnerships"
         ],
         "targets": [
-          3,
-          4,
-          5
+          1,
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -2470,11 +2470,11 @@
         "text": "the $1.38 trillion won payout suddenly evaporates.",
         "tiles": [
           "suddenly",
-          "accept",
+          "sitting",
           "trillion",
           "payout",
-          "accounts",
-          "absolute"
+          "dropping",
+          "core"
         ],
         "targets": [
           2,
@@ -2493,16 +2493,16 @@
         "text": "Which is how we arrive at the final settlement that came down this week.",
         "tiles": [
           "final",
-          "accept",
+          "powerful",
+          "crucial",
           "settlement",
-          "absolutely",
-          "allow",
+          "saga",
           "arrive"
         ],
         "targets": [
           5,
           0,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -2516,16 +2516,16 @@
         "text": "On Thursday, the Supreme Court finally brought this nine-year legal saga to a close.",
         "tiles": [
           "supreme",
-          "absolute",
-          "alimony",
+          "give",
           "thursday",
           "court",
-          "allow"
+          "practice",
+          "joint"
         ],
         "targets": [
-          3,
+          2,
           0,
-          4
+          3
         ],
         "noteIds": [
           "legal_saga"
@@ -2540,17 +2540,17 @@
         ],
         "text": "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
         "tiles": [
+          "keeping",
+          "model",
           "july",
-          "accept",
+          "dollars",
           "upheld",
-          "lower",
-          "allow",
-          "acts"
+          "lower"
         ],
         "targets": [
-          2,
-          3,
-          0
+          4,
+          5,
+          2
         ],
         "noteIds": []
       },
@@ -2565,13 +2565,13 @@
         "tiles": [
           "world",
           "corporate",
-          "allow",
+          "branching",
+          "assets",
           "aftermath",
-          "absurdity",
-          "accessory"
+          "investors"
         ],
         "targets": [
-          3,
+          4,
           1,
           0
         ],
@@ -2586,17 +2586,17 @@
         ],
         "text": "Very. But they did forward a statement from Che's personal lawyers.",
         "tiles": [
+          "fastest",
+          "central",
           "statement",
-          "absurdity",
           "personal",
           "forward",
-          "absolute",
-          "alimony"
+          "industries"
         ],
         "targets": [
-          3,
-          0,
-          2
+          4,
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -2609,10 +2609,10 @@
         ],
         "text": "I have the means to pay it without liquidating my core voting shares.",
         "tiles": [
-          "acknowledge",
+          "trial",
           "means",
-          "allow",
-          "acts",
+          "finally",
+          "political",
           "core",
           "liquidating"
         ],
@@ -2632,17 +2632,17 @@
         ],
         "text": "And my focus remains entirely on keeping SK Group strong.",
         "tiles": [
-          "alimony",
-          "allow",
           "focus",
           "entirely",
+          "payout",
           "remains",
-          "absolute"
+          "absolute",
+          "trigger"
         ],
         "targets": [
-          2,
-          4,
-          3
+          0,
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -2655,17 +2655,17 @@
         ],
         "text": "It acts as the ultimate stress test for the entire Chable system.",
         "tiles": [
-          "absolute",
+          "division",
           "ultimate",
+          "sell",
           "stress",
-          "accept",
-          "acts",
-          "away"
+          "fund",
+          "acts"
         ],
         "targets": [
-          4,
+          5,
           1,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -2678,16 +2678,16 @@
         ],
         "text": "These conglomerates were built on the idea of centralized family control",
         "tiles": [
-          "acts",
-          "concentration",
+          "implications",
           "built",
-          "allow",
+          "korea",
+          "human",
           "conglomerates",
           "idea"
         ],
         "targets": [
           4,
-          2,
+          1,
           5
         ],
         "noteIds": []
@@ -2701,16 +2701,16 @@
         ],
         "text": "Some financial analysts argue that courts must strictly apply family law,",
         "tiles": [
-          "absurdity",
           "financial",
           "analysts",
-          "allow",
+          "aftermath",
+          "robs",
           "argue",
-          "absolute"
+          "sparks"
         ],
         "targets": [
+          0,
           1,
-          2,
           4
         ],
         "noteIds": []
@@ -2724,16 +2724,16 @@
         ],
         "text": "While others argue that when a company is so critical to national security and global tech,",
         "tiles": [
-          "accept",
-          "alimony",
-          "allow",
+          "reasoning",
           "argue",
           "others",
+          "looked",
+          "state",
           "company"
         ],
         "targets": [
-          4,
-          3,
+          2,
+          1,
           5
         ],
         "noteIds": []
@@ -2747,17 +2747,17 @@
         ],
         "text": "the mechanisms for wealth division need to be modernized",
         "tiles": [
+          "failing",
           "division",
-          "accept",
-          "absolute",
+          "legitimate",
+          "monolith",
           "wealth",
-          "absolutely",
           "mechanisms"
         ],
         "targets": [
           5,
-          3,
-          0
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -2772,14 +2772,14 @@
         "tiles": [
           "single",
           "payout",
-          "accept",
-          "acting",
+          "courtroom",
           "divorce",
-          "alimony"
+          "bridging",
+          "message"
         ],
         "targets": [
           0,
-          4,
+          3,
           1
         ],
         "noteIds": []
@@ -2794,16 +2794,16 @@
         "text": "especially as the founders of these massive tech empires continue to age",
         "tiles": [
           "founders",
+          "proceeds",
+          "tangible",
           "massive",
           "especially",
-          "absolutely",
-          "absolute",
-          "alimony"
+          "unravels"
         ],
         "targets": [
-          2,
+          4,
           0,
-          1
+          3
         ],
         "noteIds": []
       },
@@ -2816,11 +2816,11 @@
         ],
         "text": "It highlights the sheer absurdity and the stark reality",
         "tiles": [
-          "accessory",
+          "gave",
           "absurdity",
           "highlights",
-          "absolutely",
-          "allow",
+          "explored",
+          "analysts",
           "sheer"
         ],
         "targets": [
@@ -2839,17 +2839,17 @@
         ],
         "text": "that a deeply personal failing, an infidelity inside one single family",
         "tiles": [
-          "alimony",
-          "accept",
-          "absolute",
           "personal",
+          "wheel",
+          "apply",
           "failing",
-          "deeply"
+          "deeply",
+          "stranger"
         ],
         "targets": [
-          5,
-          3,
-          4
+          4,
+          0,
+          3
         ],
         "noteIds": []
       },
@@ -2862,16 +2862,16 @@
         ],
         "text": "could hypothetically ripple out to affect the supply of AI chips globally.",
         "tiles": [
-          "centralization",
+          "together",
+          "grow",
+          "macroeconomics",
           "ripple",
-          "accept",
-          "acting",
           "affect",
           "hypothetically"
         ],
         "targets": [
           5,
-          1,
+          3,
           4
         ],
         "noteIds": []
@@ -2885,17 +2885,17 @@
         ],
         "text": "And that is exactly why you, the listener, should care about this.",
         "tiles": [
-          "acts",
           "care",
+          "currently",
+          "current",
           "listener",
           "exactly",
-          "alimony",
-          "absolute"
+          "bred"
         ],
         "targets": [
+          4,
           3,
-          2,
-          1
+          0
         ],
         "noteIds": []
       },
@@ -2908,16 +2908,16 @@
         ],
         "text": "This deep dive proves that behind all that sterile technology, there are deeply human dramas driving the wheel.",
         "tiles": [
-          "accept",
           "dive",
-          "acts",
-          "away",
           "deep",
+          "trillion",
+          "world",
+          "adding",
           "proves"
         ],
         "targets": [
-          4,
           1,
+          0,
           5
         ],
         "noteIds": []
@@ -2938,8 +2938,8 @@
         "answerText": "You know, you watch it to escape reality, not to actually reflect it.",
         "choices": [
           "You know, you watch it to escape reality, not to actually reflect it.",
-          "Because they had to look at the fundamental nature of that slush fund.",
-          "Doing so would essentially make the court an accessory to laundering stolen money."
+          "I have the means to pay it without liquidating my core voting shares.",
+          "It acts as the ultimate stress test for the entire Chable system."
         ],
         "answer": 0,
         "noteIds": []
@@ -2959,7 +2959,7 @@
         "choices": [
           "And we are talking about a massive household here.",
           "And that represents exactly one-third of their marital assets.",
-          "And that argument was an incredibly steep uphill battle."
+          "And this is where the plot goes full political thriller."
         ],
         "answer": 0,
         "noteIds": []
@@ -2978,8 +2978,8 @@
         "answerText": "And that represents exactly one-third of their marital assets.",
         "choices": [
           "And that represents exactly one-third of their marital assets.",
-          "And we are talking about a massive household here.",
-          "And that argument was an incredibly steep uphill battle."
+          "And that argument was an incredibly steep uphill battle.",
+          "And my focus remains entirely on keeping SK Group strong."
         ],
         "answer": 0,
         "noteIds": [
@@ -2989,7 +2989,7 @@
       {
         "id": "ep05-b04",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 36,
         "answerCueId": 37,
         "promptStartSec": 167.65,
@@ -3001,7 +3001,7 @@
         "choices": [
           "And in this case, that capital is the absolute bedrock of a corporate empire.",
           "And their specific dominance comes down to a technology called high bandwidth memory or HBM.",
-          "And you know, the aftermath in the corporate world has been incredibly swift."
+          "And that is exactly why you, the listener, should care about this."
         ],
         "answer": 0,
         "noteIds": []
@@ -3021,7 +3021,7 @@
         "choices": [
           "Or how a 35-year marriage unravels to this point.",
           "It's well, it's designed to be larger than life.",
-          "I mean, it is just built for maximum drama."
+          "It's about holding corporate control through something called cross-shareholding."
         ],
         "answer": 0,
         "noteIds": []
@@ -3029,7 +3029,7 @@
       {
         "id": "ep05-b06",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 44,
         "answerCueId": 45,
         "promptStartSec": 194.01,
@@ -3040,8 +3040,8 @@
         "answerText": "I mean, if you look at SK Group's origins back in 1953, they were making textiles.",
         "choices": [
           "I mean, if you look at SK Group's origins back in 1953, they were making textiles.",
-          "For those of us doing the currency conversion, that is roughly 706 million U.S. dollars.",
-          "Rose's team didn't just argue that she was a supportive spouse at home managing the household."
+          "You know, you watch it to escape reality, not to actually reflect it.",
+          "Because they had to look at the fundamental nature of that slush fund."
         ],
         "answer": 0,
         "noteIds": []
@@ -3060,8 +3060,8 @@
         "answerText": "That structural setup makes a lot of sense.",
         "choices": [
           "That structural setup makes a lot of sense.",
-          "How did this family orchestrate that massive pivot?",
-          "The legal dispute officially dates back to 2017."
+          "It's a remarkably complex tightrope to walk.",
+          "He inherited the leadership of SK Group from his father."
         ],
         "answer": 0,
         "noteIds": []
@@ -3069,7 +3069,7 @@
       {
         "id": "ep05-b08",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 65,
         "answerCueId": 66,
         "promptStartSec": 278.75,
@@ -3081,7 +3081,7 @@
         "choices": [
           "And their specific dominance comes down to a technology called high bandwidth memory or HBM.",
           "And in this case, that capital is the absolute bedrock of a corporate empire.",
-          "And we aren't talking about a small family loan to get a business off the ground."
+          "And eventually, they acquired a semiconductor company that would become SK Hynix."
         ],
         "answer": 0,
         "noteIds": []
@@ -3089,7 +3089,7 @@
       {
         "id": "ep05-b09",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 105,
         "answerCueId": 106,
         "promptStartSec": 422.97,
@@ -3100,8 +3100,8 @@
         "answerText": "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
         "choices": [
           "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
-          "For decades, they were viewed as the ultimate power couple in South Korean high society.",
-          "We mentioned earlier that Ro So-young is the daughter of a former head of state."
+          "We mentioned earlier that Ro So-young is the daughter of a former head of state.",
+          "Because inherited corporate shares usually have an ironclad legal wall around them."
         ],
         "answer": 0,
         "noteIds": []
@@ -3120,8 +3120,8 @@
         "answerText": "For decades, they were viewed as the ultimate power couple in South Korean high society.",
         "choices": [
           "For decades, they were viewed as the ultimate power couple in South Korean high society.",
-          "It's like holding the one specific Jenga piece at the bottom of a massive tower.",
-          "We mentioned earlier that Ro So-young is the daughter of a former head of state."
+          "What blows my mind is that this AI memory titan wasn't bred in Silicon Valley.",
+          "For those of us doing the currency conversion, that is roughly 706 million U.S. dollars."
         ],
         "answer": 0,
         "noteIds": []
@@ -3140,8 +3140,8 @@
         "answerText": "They argued something much bigger, bridging directly into an astonishing historical connection.",
         "choices": [
           "They argued something much bigger, bridging directly into an astonishing historical connection.",
-          "Because inherited corporate shares usually have an ironclad legal wall around them.",
-          "I mean, it's a very forward-looking, let's get back to business message."
+          "They're deliberately structured by estate lawyers to avoid this exact scenario.",
+          "We invite you to practice your active recall right now."
         ],
         "answer": 0,
         "noteIds": []
@@ -3160,8 +3160,8 @@
         "answerText": "And this is where the plot goes full political thriller.",
         "choices": [
           "And this is where the plot goes full political thriller.",
-          "And my focus remains entirely on keeping SK Group strong.",
-          "And that argument was an incredibly steep uphill battle."
+          "And we are talking about a massive household here.",
+          "And you know, the aftermath in the corporate world has been incredibly swift."
         ],
         "answer": 0,
         "noteIds": []
@@ -3180,8 +3180,8 @@
         "answerText": "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
         "choices": [
           "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
-          "I have the means to pay it without liquidating my core voting shares.",
-          "Doing so would essentially make the court an accessory to laundering stolen money."
+          "The Supreme Court ruled that a slush fund is, by definition, illegally obtained money.",
+          "The statement is essentially telling shareholders, I accept the ruling."
         ],
         "answer": 0,
         "noteIds": [
@@ -3202,8 +3202,8 @@
         "answerText": "That statement is heavily engineered to calm the markets.",
         "choices": [
           "That statement is heavily engineered to calm the markets.",
-          "It's about holding corporate control through something called cross-shareholding.",
-          "Or how a 35-year marriage unravels to this point."
+          "You are fundamentally restructuring a massive concentration of capital.",
+          "How did this family orchestrate that massive pivot?"
         ],
         "answer": 0,
         "noteIds": []
@@ -3222,8 +3222,8 @@
         "answerText": "I have the means to pay it without liquidating my core voting shares.",
         "choices": [
           "I have the means to pay it without liquidating my core voting shares.",
-          "They upheld the lower court's July ruling, which completely dismissed Che's final appeal.",
-          "Doing so would essentially make the court an accessory to laundering stolen money."
+          "Okay, so SK Hynix essentially invented a bigger fuel line for NVIDIA's race car.",
+          "It's like holding the one specific Jenga piece at the bottom of a massive tower."
         ],
         "answer": 0,
         "noteIds": []
@@ -3242,8 +3242,8 @@
         "answerText": "And my focus remains entirely on keeping SK Group strong.",
         "choices": [
           "And my focus remains entirely on keeping SK Group strong.",
-          "And this is where the plot goes full political thriller.",
-          "And that argument was an incredibly steep uphill battle."
+          "And that argument was an incredibly steep uphill battle.",
+          "And over the course of their marriage, they had three children together."
         ],
         "answer": 0,
         "noteIds": []

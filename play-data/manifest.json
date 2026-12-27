@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-27T11:24:11+08:00",
+  "generatedAt": "2026-12-27T11:44:07+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
@@ -43,11 +43,11 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "7cac7d5d",
+        "rev": "6bfc667e",
         "press": 71,
         "bell": 9,
         "bellDisjoint": 7,
-        "topicHard": 1,
+        "topicHard": 5,
         "reason": ""
       }
     },
@@ -88,7 +88,7 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "8a2d7357",
+        "rev": "8a578583",
         "press": 65,
         "bell": 6,
         "bellDisjoint": 6,
@@ -133,11 +133,11 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "6e980bfd",
+        "rev": "34228f60",
         "press": 61,
         "bell": 13,
         "bellDisjoint": 10,
-        "topicHard": 1,
+        "topicHard": 3,
         "reason": ""
       }
     },
@@ -178,11 +178,11 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "fbb5f1ae",
+        "rev": "3f7570ab",
         "press": 90,
         "bell": 14,
         "bellDisjoint": 13,
-        "topicHard": 3,
+        "topicHard": 4,
         "reason": ""
       }
     },
@@ -223,11 +223,11 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "1330adbd",
+        "rev": "f9f80940",
         "press": 80,
         "bell": 16,
         "bellDisjoint": 14,
-        "topicHard": 3,
+        "topicHard": 5,
         "reason": ""
       }
     },
@@ -268,11 +268,11 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "66322856",
+        "rev": "07ce674b",
         "press": 65,
         "bell": 9,
         "bellDisjoint": 9,
-        "topicHard": 3,
+        "topicHard": 2,
         "reason": ""
       }
     },
@@ -313,7 +313,7 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "f645e40a",
+        "rev": "ffe44838",
         "press": 44,
         "bell": 10,
         "bellDisjoint": 9,
@@ -358,11 +358,11 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "b31810a1",
+        "rev": "24f2f1fc",
         "press": 107,
         "bell": 21,
         "bellDisjoint": 17,
-        "topicHard": 4,
+        "topicHard": 3,
         "reason": ""
       }
     },
@@ -403,11 +403,11 @@
         "ready": true,
         "pressReady": true,
         "bellReady": true,
-        "rev": "fb3aa665",
+        "rev": "7faea240",
         "press": 76,
         "bell": 14,
         "bellDisjoint": 10,
-        "topicHard": 7,
+        "topicHard": 5,
         "reason": ""
       }
     }

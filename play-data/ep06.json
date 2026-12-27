@@ -1077,7 +1077,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "fbb5f1ae",
+    "rev": "3f7570ab",
     "press": [
       {
         "id": "ep06-p01",
@@ -1088,15 +1088,15 @@
         ],
         "text": "And the price tag hanging above it. One single penny.",
         "tiles": [
+          "systemic",
           "price",
-          "align",
-          "abbott",
+          "immediate",
           "single",
           "hanging",
-          "abandon"
+          "budgets"
         ],
         "targets": [
-          0,
+          1,
           4,
           3
         ],
@@ -1111,16 +1111,16 @@
         ],
         "text": "Like someone messed up the database or there's a complete glitch in the store's pricing system.",
         "tiles": [
-          "abbott",
-          "actively",
           "messed",
           "database",
-          "anchored",
+          "affordable",
+          "production",
+          "expenses",
           "complete"
         ],
         "targets": [
-          2,
-          3,
+          0,
+          1,
           5
         ],
         "noteIds": []
@@ -1134,10 +1134,10 @@
         ],
         "text": "A single penny is literally cheaper than the plastic bag you put the vegetables in.",
         "tiles": [
-          "align",
-          "abbott",
+          "driving",
+          "watering",
           "single",
-          "abandon",
+          "story",
           "cheaper",
           "penny"
         ],
@@ -1157,12 +1157,12 @@
         ],
         "text": "It actually costs the government more to manufacture a small metal coin",
         "tiles": [
-          "agriculture",
+          "automatic",
           "costs",
           "manufacture",
           "government",
-          "align",
-          "absolutely"
+          "calls",
+          "sidewalk"
         ],
         "targets": [
           1,
@@ -1180,17 +1180,17 @@
         ],
         "text": "grew in the dirt, watered, harvested, washed, packaged, and shipped.",
         "tiles": [
-          "abandon",
-          "aldi",
+          "march",
           "dirt",
+          "potatoes",
+          "short",
           "watered",
-          "grew",
-          "acts"
+          "grew"
         ],
         "targets": [
-          4,
-          2,
-          3
+          5,
+          1,
+          4
         ],
         "noteIds": []
       },
@@ -1203,17 +1203,17 @@
         ],
         "text": "Right. We drop pennies on the sidewalk and do not even bother to pick them up.",
         "tiles": [
+          "simply",
           "sidewalk",
-          "acts",
-          "abandon",
+          "committed",
+          "absorbing",
           "pennies",
-          "drop",
-          "actively"
+          "drop"
         ],
         "targets": [
+          5,
           4,
-          3,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -1227,16 +1227,16 @@
         "text": "Yet here, that same exact coin buys a whole bag of food.",
         "tiles": [
           "acts",
-          "align",
+          "order",
+          "middle",
           "exact",
           "coin",
-          "aldi",
           "same"
         ],
         "targets": [
           5,
-          2,
-          3
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -1249,17 +1249,17 @@
         ],
         "text": "Well, here is where the story shifts from just, you know, a thought experiment to reality.",
         "tiles": [
+          "normal",
           "thought",
+          "bearing",
           "story",
           "shifts",
-          "abbott",
-          "align",
-          "abandon"
+          "claim"
         ],
         "targets": [
-          1,
-          2,
-          0
+          3,
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -1272,12 +1272,12 @@
         ],
         "text": "Because this is not some hypothetical scenario, and it is definitely not a glitch.",
         "tiles": [
-          "absolutely",
+          "intense",
           "scenario",
           "hypothetical",
           "definitely",
-          "acknowledges",
-          "actively"
+          "friction",
+          "scarisbrick"
         ],
         "targets": [
           2,
@@ -1296,16 +1296,16 @@
         "text": "like Morrisons, Aldi, and Lidl, they are running exactly this promotion.",
         "tiles": [
           "aldi",
-          "asks",
           "morrisons",
           "lidl",
-          "acts",
-          "absorbing"
+          "mile",
+          "math",
+          "himself"
         ],
         "targets": [
-          2,
+          1,
           0,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1318,16 +1318,16 @@
         ],
         "text": "it is virtually free food for the consumer, right?",
         "tiles": [
-          "aldi",
           "virtually",
-          "absorbing",
           "free",
-          "acts",
+          "zero",
+          "profit",
+          "contracts",
           "food"
         ],
         "targets": [
+          0,
           1,
-          3,
           5
         ],
         "noteIds": []
@@ -1341,16 +1341,16 @@
         ],
         "text": "At a time when household expenses are basically peaking for the year.",
         "tiles": [
+          "operation",
           "expenses",
-          "absorbing",
-          "actively",
-          "abandon",
+          "dinner",
+          "perfect",
           "household",
           "peaking"
         ],
         "targets": [
           4,
-          0,
+          1,
           5
         ],
         "noteIds": []
@@ -1364,17 +1364,17 @@
         ],
         "text": "In fact, local British farmers are absolutely furious about the situation.",
         "tiles": [
-          "abandon",
           "local",
           "british",
           "fact",
-          "align",
-          "acts"
+          "bligh",
+          "near",
+          "ground"
         ],
         "targets": [
-          3,
-          1,
-          2
+          2,
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -1387,11 +1387,11 @@
         ],
         "text": "So our mission for today's deep dive is to unpack this exact phenomenon.",
         "tiles": [
-          "aldi",
+          "true",
           "dive",
-          "acts",
+          "natural",
           "mission",
-          "abandon",
+          "anger",
           "deep"
         ],
         "targets": [
@@ -1410,17 +1410,17 @@
         ],
         "text": "We are going to look at why these unbelievable holiday deals have agricultural workers so angry.",
         "tiles": [
-          "acts",
-          "acknowledges",
           "unbelievable",
           "holiday",
-          "abandon",
-          "look"
+          "patch",
+          "behavior",
+          "look",
+          "altogether"
         ],
         "targets": [
-          5,
-          2,
-          3
+          4,
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -1433,16 +1433,16 @@
         ],
         "text": "And we're going to explore the hidden tensions behind the price tag on our food.",
         "tiles": [
+          "light",
           "explore",
-          "actively",
           "tensions",
-          "abandon",
           "hidden",
-          "abbott"
+          "growing",
+          "core"
         ],
         "targets": [
-          0,
-          4,
+          1,
+          3,
           2
         ],
         "noteIds": []
@@ -1456,17 +1456,17 @@
         ],
         "text": "Exactly. And selling a heavy bag of carrots for a penny is a guaranteed financial loss.",
         "tiles": [
-          "affairs",
           "exactly",
           "heavy",
-          "align",
+          "making",
           "selling",
-          "abandon"
+          "rest",
+          "economic"
         ],
         "targets": [
-          1,
-          4,
-          2
+          0,
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -1479,17 +1479,17 @@
         ],
         "text": "My first thought when reading the sources was that corporate math sometimes just feels like magic.",
         "tiles": [
-          "affairs",
+          "worth",
           "thought",
-          "abandon",
           "reading",
-          "analogy",
-          "sources"
+          "sources",
+          "sacrifice",
+          "subsidize"
         ],
         "targets": [
           1,
-          3,
-          5
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -1503,14 +1503,14 @@
         "text": "Like, how do supermarkets manage to practically give away food without going completely bankrupt?",
         "tiles": [
           "practically",
-          "agriculture",
-          "abbott",
+          "sustainable",
           "supermarkets",
-          "acknowledges",
+          "economics",
+          "offers",
           "manage"
         ],
         "targets": [
-          3,
+          2,
           5,
           0
         ],
@@ -1525,17 +1525,17 @@
         ],
         "text": "Well, the mechanism driving this is a retail strategy known as a loss leader.",
         "tiles": [
+          "looks",
           "mechanism",
+          "expense",
           "retail",
-          "abandon",
-          "absorbing",
-          "abbott",
+          "cafe",
           "driving"
         ],
         "targets": [
-          0,
+          1,
           5,
-          1
+          3
         ],
         "noteIds": [
           "loss_leader"
@@ -1551,10 +1551,10 @@
         "text": "They know full well they are losing money on that specific bag of potatoes.",
         "tiles": [
           "full",
-          "align",
-          "abbott",
+          "puts",
+          "stated",
           "money",
-          "acts",
+          "debt",
           "losing"
         ],
         "targets": [
@@ -1574,16 +1574,16 @@
         "text": "It leads you, the shopper, into their store instead of, say, a competitor's store down the street.",
         "tiles": [
           "shopper",
-          "anger",
-          "align",
+          "items",
+          "offering",
           "leads",
-          "store",
-          "abandon"
+          "spread",
+          "store"
         ],
         "targets": [
           3,
           0,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -1598,15 +1598,15 @@
         "tiles": [
           "perfect",
           "sense",
+          "gladly",
           "look",
-          "align",
-          "acts",
-          "abandon"
+          "lose",
+          "anyone"
         ],
         "targets": [
           0,
           1,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -1619,16 +1619,16 @@
         ],
         "text": "Yep, and suddenly the store has made its money back on the wine and the turkey.",
         "tiles": [
+          "local",
           "store",
-          "anger",
-          "align",
           "suddenly",
-          "actively",
+          "anxiety",
+          "negotiate",
           "money"
         ],
         "targets": [
-          3,
-          0,
+          2,
+          1,
           5
         ],
         "noteIds": []
@@ -1642,17 +1642,17 @@
         ],
         "text": "They sacrifice the profit margin on the vegetables to secure your overall holiday shopping basket.",
         "tiles": [
-          "abbott",
-          "absorbing",
+          "digital",
+          "highly",
+          "grow",
           "profit",
           "sacrifice",
-          "margin",
-          "absorb"
+          "margin"
         ],
         "targets": [
+          4,
           3,
-          2,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -1665,17 +1665,17 @@
         ],
         "text": "But what is crucial to understand from our research is how the supermarkets are defending this practice.",
         "tiles": [
-          "actively",
           "understand",
-          "abandon",
           "research",
+          "tensions",
+          "livelihood",
           "crucial",
-          "absolutely"
+          "sitting"
         ],
         "targets": [
           4,
-          1,
-          3
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -1688,17 +1688,17 @@
         ],
         "text": "They know people might assume they are forcing the farmers to absorb this massive discount.",
         "tiles": [
-          "affairs",
+          "paper",
           "forcing",
           "assume",
+          "guessing",
           "farmers",
-          "abandon",
-          "abbott"
+          "section"
         ],
         "targets": [
           2,
           1,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -1713,10 +1713,10 @@
         "tiles": [
           "looking",
           "public",
-          "abbott",
+          "forcing",
           "relations",
-          "abandon",
-          "absorbing"
+          "possible",
+          "mission"
         ],
         "targets": [
           0,
@@ -1735,14 +1735,14 @@
         "text": "and they are essentially building a united corporate front here.",
         "tiles": [
           "united",
+          "door",
           "essentially",
-          "agriculture",
-          "abbott",
-          "actively",
+          "plastic",
+          "important",
           "building"
         ],
         "targets": [
-          1,
+          2,
           5,
           0
         ],
@@ -1759,9 +1759,9 @@
         "tiles": [
           "wording",
           "slightly",
-          "abandon",
-          "absorbing",
-          "actively",
+          "sells",
+          "research",
+          "household",
           "different"
         ],
         "targets": [
@@ -1782,13 +1782,13 @@
         "tiles": [
           "ourselves",
           "financial",
-          "advocates",
           "taking",
-          "absorbing",
-          "abbott"
+          "fair",
+          "government",
+          "soaring"
         ],
         "targets": [
-          3,
+          2,
           1,
           0
         ],
@@ -1804,16 +1804,16 @@
         "text": "Let's examine the specifics of those claims because the phrasing is very deliberate.",
         "tiles": [
           "examine",
-          "absorbing",
-          "abandon",
           "specifics",
-          "abbott",
-          "claims"
+          "community",
+          "claims",
+          "reserves",
+          "size"
         ],
         "targets": [
           0,
-          3,
-          5
+          1,
+          3
         ],
         "noteIds": []
       },
@@ -1826,17 +1826,17 @@
         ],
         "text": "Right. By that, they mean the promotional discount has zero cost impact on their suppliers.",
         "tiles": [
-          "agriculture",
           "discount",
+          "catching",
+          "practically",
           "promotional",
-          "zero",
-          "acts",
-          "actively"
+          "cheer",
+          "zero"
         ],
         "targets": [
-          2,
-          1,
-          3
+          3,
+          0,
+          5
         ],
         "noteIds": []
       },
@@ -1849,16 +1849,16 @@
         ],
         "text": "The farmer gets paid their contracted rate, whether the carrot sells for a pound or a penny.",
         "tiles": [
-          "aldi",
+          "pence",
           "paid",
-          "abbott",
+          "checkout",
+          "quit",
           "farmer",
-          "gets",
-          "acts"
+          "gets"
         ],
         "targets": [
-          3,
           4,
+          5,
           1
         ],
         "noteIds": []
@@ -1872,17 +1872,17 @@
         ],
         "text": "Well, Aldi and Morrisons released nearly identical assurances.",
         "tiles": [
-          "absorbing",
-          "acts",
           "released",
-          "actively",
+          "fundamental",
           "morrisons",
-          "aldi"
+          "aldi",
+          "virtually",
+          "word"
         ],
         "targets": [
-          5,
-          4,
-          2
+          3,
+          2,
+          0
         ],
         "noteIds": []
       },
@@ -1896,16 +1896,16 @@
         "text": "Yeah. And they also pointed out they have committed five billion pounds to British farming through long-term contracts.",
         "tiles": [
           "pointed",
-          "acts",
+          "sales",
+          "states",
           "committed",
-          "absorbing",
-          "abandon",
-          "five"
+          "five",
+          "inexpensive"
         ],
         "targets": [
           0,
-          2,
-          5
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -1918,16 +1918,16 @@
         ],
         "text": "Lidl also introduced a sustainability argument into their defense, which I found interesting.",
         "tiles": [
-          "acts",
+          "received",
+          "skyrocketing",
           "introduced",
-          "absolutely",
-          "intentionally",
+          "image",
           "sustainability",
           "lidl"
         ],
         "targets": [
           5,
-          1,
+          2,
           4
         ],
         "noteIds": []
@@ -1942,9 +1942,9 @@
         "text": "Well, in agriculture, vegetables do not grow uniformly, right? Some are small, some are strangely shaped.",
         "tiles": [
           "grow",
-          "absolutely",
-          "acts",
-          "celebrating",
+          "penny",
+          "struggling",
+          "lifeline",
           "vegetables",
           "agriculture"
         ],
@@ -1964,15 +1964,15 @@
         ],
         "text": "And Russell's specific operation is as hands-on as it gets.",
         "tiles": [
-          "acts",
           "specific",
+          "chains",
           "operation",
           "gets",
-          "actively",
-          "absorbing"
+          "promise",
+          "question"
         ],
         "targets": [
-          1,
+          0,
           2,
           3
         ],
@@ -1987,17 +1987,17 @@
         ],
         "text": "And he sells them directly to the public from a trailer parked right there on his farm.",
         "tiles": [
-          "actively",
+          "farmers",
+          "nice",
           "directly",
-          "align",
+          "harvesting",
           "public",
-          "sells",
-          "abbott"
+          "sells"
         ],
         "targets": [
-          4,
-          1,
-          3
+          5,
+          2,
+          4
         ],
         "noteIds": []
       },
@@ -2010,16 +2010,16 @@
         ],
         "text": "Normally, during the Christmas season, Russell says his farm is so busy they haven't got time to breathe.",
         "tiles": [
-          "abbott",
+          "corner",
+          "financial",
           "christmas",
-          "absorbing",
           "normally",
           "season",
-          "actively"
+          "overcharged"
         ],
         "targets": [
           3,
-          1,
+          2,
           4
         ],
         "noteIds": []
@@ -2033,17 +2033,17 @@
         ],
         "text": "It is the crucial peak season that sustains their business for the rest of the year.",
         "tiles": [
+          "taking",
           "season",
           "crucial",
           "peak",
-          "abandon",
-          "abbott",
-          "acts"
+          "waste",
+          "sound"
         ],
         "targets": [
-          1,
           2,
-          0
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -2056,16 +2056,16 @@
         ],
         "text": "You know, I was thinking about how to visualize this economic squeeze for our listeners.",
         "tiles": [
-          "absorbing",
           "visualize",
-          "anchored",
+          "giving",
           "thinking",
-          "actively",
+          "challenges",
+          "houghton",
           "economic"
         ],
         "targets": [
-          3,
-          1,
+          2,
+          0,
           5
         ],
         "noteIds": []
@@ -2079,17 +2079,17 @@
         ],
         "text": "They announced they are covering the cost themselves to spread holiday cheer.",
         "tiles": [
-          "acts",
           "covering",
           "announced",
-          "actively",
-          "absorbing",
-          "cost"
+          "distortion",
+          "cost",
+          "change",
+          "sell"
         ],
         "targets": [
-          2,
           1,
-          5
+          0,
+          3
         ],
         "noteIds": []
       },
@@ -2104,13 +2104,13 @@
         "tiles": [
           "cafe",
           "door",
-          "acts",
+          "warp",
+          "essential",
           "independent",
-          "aldi",
-          "agriculture"
+          "hard"
         ],
         "targets": [
-          3,
+          4,
           0,
           1
         ],
@@ -2127,9 +2127,9 @@
         "tiles": [
           "money",
           "supermarket",
-          "align",
-          "acts",
-          "agriculture",
+          "promotions",
+          "massive",
+          "takes",
           "lose"
         ],
         "targets": [
@@ -2148,17 +2148,17 @@
         ],
         "text": "The sources actually quote Russell directly on this, and his words are incredibly heavy.",
         "tiles": [
+          "wallet",
           "sources",
+          "tough",
+          "ghosted",
           "russell",
-          "abandon",
-          "affairs",
-          "quote",
-          "align"
+          "quote"
         ],
         "targets": [
-          0,
-          4,
-          1
+          1,
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -2171,16 +2171,16 @@
         ],
         "text": "And he explicitly states that what these massive supermarkets are doing is destroying the small guy.",
         "tiles": [
+          "reading",
           "states",
-          "abbott",
           "massive",
-          "absolutely",
-          "explicitly",
-          "abandon"
+          "rough",
+          "ethically",
+          "explicitly"
         ],
         "targets": [
-          4,
-          0,
+          5,
+          1,
           2
         ],
         "noteIds": []
@@ -2194,16 +2194,16 @@
         ],
         "text": "It is worth noting, though, that Russell also demonstrates a lot of empathy in his interview.",
         "tiles": [
+          "breaking",
+          "ones",
           "noting",
-          "abandon",
-          "abbott",
-          "align",
+          "spend",
           "russell",
           "worth"
         ],
         "targets": [
           5,
-          0,
+          2,
           4
         ],
         "noteIds": []
@@ -2217,15 +2217,15 @@
         ],
         "text": "But his ultimate warning is about the psychological impact on society.",
         "tiles": [
-          "actively",
-          "abandon",
+          "celebrate",
           "ultimate",
+          "reflect",
           "warning",
-          "intentionally",
+          "frustration",
           "psychological"
         ],
         "targets": [
-          2,
+          1,
           3,
           5
         ],
@@ -2240,17 +2240,17 @@
         ],
         "text": "He argues that pricing food this way is giving the wrong message to people.",
         "tiles": [
-          "abandon",
-          "abbott",
-          "acts",
           "food",
+          "strong",
           "pricing",
-          "argues"
+          "argues",
+          "british",
+          "accept"
         ],
         "targets": [
-          5,
-          4,
-          3
+          3,
+          2,
+          0
         ],
         "noteIds": []
       },
@@ -2263,17 +2263,17 @@
         ],
         "text": "He says people are starting to think vegetables are inherently cheap to produce.",
         "tiles": [
+          "strategy",
           "inherently",
-          "affordable",
-          "absolutely",
-          "actively",
+          "ourselves",
+          "director",
           "starting",
           "vegetables"
         ],
         "targets": [
           4,
           5,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -2286,16 +2286,16 @@
         ],
         "text": "Look, I have to be honest here and step into the shoes of the consumer for a moment.",
         "tiles": [
+          "squeezed",
           "honest",
-          "acts",
-          "abbott",
+          "luke",
+          "aware",
           "look",
-          "aldi",
           "step"
         ],
         "targets": [
-          3,
-          0,
+          4,
+          1,
           5
         ],
         "noteIds": []
@@ -2309,16 +2309,16 @@
         ],
         "text": "I care about putting a decent holiday dinner on the table without going into debt.",
         "tiles": [
+          "rural",
+          "aligns",
           "care",
           "putting",
-          "abandon",
-          "acts",
-          "abbott",
+          "living",
           "decent"
         ],
         "targets": [
-          0,
-          1,
+          2,
+          3,
           5
         ],
         "noteIds": []
@@ -2332,17 +2332,17 @@
         ],
         "text": "when times are tough, affordable food is a vital necessity, not just a nice bonus.",
         "tiles": [
+          "reference",
           "food",
-          "align",
-          "absolutely",
+          "pivot",
           "affordable",
-          "acts",
-          "tough"
+          "tough",
+          "mince"
         ],
         "targets": [
-          5,
+          4,
           3,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -2355,17 +2355,17 @@
         ],
         "text": "The pressure on household budgets is a verified, intense economic factor. I mean,",
         "tiles": [
-          "abandon",
           "budgets",
-          "actively",
           "household",
-          "absorbing",
+          "running",
+          "grasp",
+          "december",
           "pressure"
         ],
         "targets": [
           5,
-          3,
-          1
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -2379,16 +2379,16 @@
         "text": "Jim Bligh, who is the Director of Corporate Affairs at the BRC, stated that supermarkets",
         "tiles": [
           "bligh",
-          "absorbing",
           "director",
-          "align",
+          "analogy",
           "corporate",
-          "actively"
+          "company",
+          "decisions"
         ],
         "targets": [
           0,
-          2,
-          4
+          1,
+          3
         ],
         "noteIds": []
       },
@@ -2401,17 +2401,17 @@
         ],
         "text": "are doing everything they can to keep Christmas affordable for families under pressure.",
         "tiles": [
-          "acts",
+          "actively",
           "keep",
-          "absorbing",
+          "five",
+          "suddenly",
           "affordable",
-          "christmas",
-          "absolutely"
+          "christmas"
         ],
         "targets": [
           1,
-          4,
-          3
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -2425,16 +2425,16 @@
         "text": "Offering outstanding value is not an intentional threat to British farming.",
         "tiles": [
           "offering",
-          "agriculture",
           "outstanding",
-          "actively",
+          "life",
           "value",
-          "align"
+          "survive",
+          "anchoring"
         ],
         "targets": [
           0,
-          2,
-          4
+          1,
+          3
         ],
         "noteIds": []
       },
@@ -2447,17 +2447,17 @@
         ],
         "text": "That perspective aligns perfectly with the supermarket's defense, right?",
         "tiles": [
-          "abbott",
-          "agriculture",
           "perspective",
           "perfectly",
           "aligns",
-          "absorbing"
+          "james",
+          "discounts",
+          "sliding"
         ],
         "targets": [
+          0,
           2,
-          4,
-          3
+          1
         ],
         "noteIds": []
       },
@@ -2471,15 +2471,15 @@
         "text": "That they are absorbing the losses for the greater good of the consumer.",
         "tiles": [
           "greater",
+          "traditional",
           "absorbing",
-          "abandon",
+          "decent",
           "losses",
-          "abbott",
-          "advocates"
+          "wording"
         ],
         "targets": [
-          1,
-          3,
+          2,
+          4,
           0
         ],
         "noteIds": []
@@ -2493,17 +2493,17 @@
         ],
         "text": "He basically says that at a time when household budgets are stretched to the breaking point,",
         "tiles": [
-          "advocates",
+          "nationwide",
+          "coming",
           "stretched",
-          "absorbing",
+          "agriculture",
           "budgets",
-          "abandon",
           "household"
         ],
         "targets": [
           5,
-          3,
-          1
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -2517,15 +2517,15 @@
         "text": "We can turn to James Houghton, who runs the Pumpkin Patch Farm Shop in Scarisbrick, Lancashire.",
         "tiles": [
           "houghton",
-          "actively",
+          "heavy",
+          "national",
           "james",
-          "align",
-          "acts",
-          "turn"
+          "turn",
+          "ever"
         ],
         "targets": [
-          5,
-          2,
+          4,
+          3,
           0
         ],
         "noteIds": []
@@ -2539,17 +2539,17 @@
         ],
         "text": "He points out a psychological phenomenon known as the anchoring effect.",
         "tiles": [
+          "profound",
           "phenomenon",
           "points",
+          "abandon",
           "psychological",
-          "abbott",
-          "intentionally",
-          "absolutely"
+          "intentionally"
         ],
         "targets": [
-          1,
           2,
-          0
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -2562,17 +2562,17 @@
         ],
         "text": "The problem, as Houghton calls it, is the knock-on effect.",
         "tiles": [
+          "fields",
           "problem",
-          "align",
+          "entire",
           "calls",
-          "abandon",
-          "houghton",
-          "actively"
+          "pointed",
+          "houghton"
         ],
         "targets": [
-          0,
-          4,
-          2
+          1,
+          5,
+          3
         ],
         "noteIds": []
       },
@@ -2585,17 +2585,17 @@
         ],
         "text": "Shoppers start expecting these bargain basement prices all year round.",
         "tiles": [
+          "distorts",
           "expecting",
-          "absorbing",
-          "align",
+          "effect",
+          "vegetables",
           "shoppers",
-          "start",
-          "actively"
+          "start"
         ],
         "targets": [
-          3,
           4,
-          0
+          5,
+          1
         ],
         "noteIds": []
       },
@@ -2609,14 +2609,14 @@
         "text": "I am going to feel like I am being completely overcharged",
         "tiles": [
           "overcharged",
-          "acts",
+          "promotion",
+          "deciding",
           "feel",
-          "agriculture",
-          "absolutely",
+          "trying",
           "completely"
         ],
         "targets": [
-          2,
+          3,
           5,
           0
         ],
@@ -2631,16 +2631,16 @@
         ],
         "text": "when the local farmer asks for two pounds for the same vegetables in March.",
         "tiles": [
-          "acts",
-          "align",
+          "walking",
           "farmer",
+          "ultimate",
+          "whole",
           "local",
-          "abbott",
           "asks"
         ],
         "targets": [
-          3,
-          2,
+          4,
+          1,
           5
         ],
         "noteIds": []
@@ -2654,17 +2654,17 @@
         ],
         "text": "And in farming, input costs are everything required to produce a crop.",
         "tiles": [
-          "anger",
-          "abandon",
           "farming",
           "costs",
+          "feels",
+          "changed",
           "input",
-          "align"
+          "bags"
         ],
         "targets": [
-          2,
+          0,
           4,
-          3
+          1
         ],
         "noteIds": []
       },
@@ -2677,17 +2677,17 @@
         ],
         "text": "Well, the price of fertilizer for the soil has surged.",
         "tiles": [
-          "align",
           "soil",
-          "absolutely",
+          "unbelievable",
+          "carrots",
+          "hand",
           "fertilizer",
-          "price",
-          "acts"
+          "price"
         ],
         "targets": [
+          5,
           4,
-          3,
-          1
+          0
         ],
         "noteIds": []
       },
@@ -2700,17 +2700,17 @@
         ],
         "text": "A supermarket executive can change a digital price tag to one penny in a single second,",
         "tiles": [
+          "public",
           "executive",
-          "agriculture",
+          "population",
           "supermarket",
           "change",
-          "abbott",
-          "absorbing"
+          "extreme"
         ],
         "targets": [
-          2,
-          0,
-          3
+          3,
+          1,
+          4
         ],
         "noteIds": []
       },
@@ -2725,13 +2725,13 @@
         "tiles": [
           "spend",
           "days",
-          "acts",
-          "abbott",
-          "align",
-          "farmer"
+          "packed",
+          "farmer",
+          "counter",
+          "washed"
         ],
         "targets": [
-          5,
+          3,
           0,
           1
         ],
@@ -2746,17 +2746,17 @@
         ],
         "text": "That is exactly the biological reality crashing into retail economics.",
         "tiles": [
+          "england",
           "reality",
-          "abandon",
           "biological",
           "exactly",
-          "affairs",
-          "absolutely"
+          "raising",
+          "straight"
         ],
         "targets": [
           3,
           2,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -2770,16 +2770,16 @@
         "text": "Houghton bluntly states that because of this squeeze between artificially low retail expectations",
         "tiles": [
           "bluntly",
-          "abandon",
           "states",
-          "actively",
-          "abbott",
+          "table",
+          "different",
+          "kids",
           "houghton"
         ],
         "targets": [
           5,
           0,
-          2
+          1
         ],
         "noteIds": []
       },
@@ -2793,15 +2793,15 @@
         "text": "and high mechanical input costs, we've seen farmers just pack it in.",
         "tiles": [
           "high",
+          "free",
+          "putting",
+          "mechanics",
           "mechanical",
-          "absolutely",
-          "acts",
-          "align",
           "input"
         ],
         "targets": [
           0,
-          1,
+          4,
           5
         ],
         "noteIds": [
@@ -2817,15 +2817,15 @@
         ],
         "text": "Yes. There is a hard limit to how far an independent business can be squeezed",
         "tiles": [
-          "align",
+          "vanish",
           "limit",
           "independent",
+          "fertilizer",
           "hard",
-          "acts",
-          "agriculture"
+          "product"
         ],
         "targets": [
-          3,
+          4,
           1,
           2
         ],
@@ -2840,16 +2840,16 @@
         ],
         "text": "And when local farmers quit, that creates a real threat to a country's domestic food security.",
         "tiles": [
-          "abandon",
+          "growers",
           "quit",
-          "align",
           "farmers",
           "local",
-          "acts"
+          "front",
+          "angry"
         ],
         "targets": [
-          4,
           3,
+          2,
           1
         ],
         "noteIds": []
@@ -2863,16 +2863,16 @@
         ],
         "text": "He's the supply chain director at Riverford Organic Farmers, a Devon-based company that",
         "tiles": [
+          "advocates",
           "chain",
           "supply",
-          "align",
           "director",
-          "abbott",
-          "actively"
+          "requires",
+          "peak"
         ],
         "targets": [
+          2,
           1,
-          0,
           3
         ],
         "noteIds": []
@@ -2887,14 +2887,14 @@
         "text": "King argues that these extreme supermarket offers warp the consumer's sense of what",
         "tiles": [
           "argues",
-          "abbott",
           "king",
-          "abandon",
+          "further",
+          "placed",
           "extreme",
-          "acts"
+          "chain"
         ],
         "targets": [
-          2,
+          1,
           0,
           4
         ],
@@ -2911,10 +2911,10 @@
         "tiles": [
           "consumer",
           "completely",
-          "abandon",
+          "parent",
           "removes",
-          "actively",
-          "absolutely"
+          "countryside",
+          "plates"
         ],
         "targets": [
           3,
@@ -2932,16 +2932,16 @@
         ],
         "text": "He states that if we want a sustainable food system where farms of all sizes can thrive,",
         "tiles": [
+          "squeeze",
           "states",
           "sustainable",
-          "abbott",
-          "agriculture",
+          "assume",
           "food",
-          "acts"
+          "embracing"
         ],
         "targets": [
-          0,
           1,
+          2,
           4
         ],
         "noteIds": []
@@ -2955,16 +2955,16 @@
         ],
         "text": "the price of fresh vegetables has to reflect the true cost of what it takes to grow them.",
         "tiles": [
-          "align",
-          "absolutely",
+          "asks",
           "fresh",
+          "thrilled",
+          "cold",
           "price",
-          "anger",
           "vegetables"
         ],
         "targets": [
-          3,
-          2,
+          4,
+          1,
           5
         ],
         "noteIds": []
@@ -2979,16 +2979,16 @@
         "text": "The National Farmers Union, the NFU, officially weighed in on this as well,",
         "tiles": [
           "national",
-          "abandon",
+          "coin",
           "farmers",
-          "align",
-          "actively",
-          "union"
+          "union",
+          "tangible",
+          "wealth"
         ],
         "targets": [
           0,
           2,
-          5
+          3
         ],
         "noteIds": []
       },
@@ -3001,17 +3001,17 @@
         ],
         "text": "They warn that these cheap sales risk completely distorting the public's perception of what",
         "tiles": [
+          "rather",
           "warn",
           "cheap",
-          "align",
-          "acts",
           "sales",
-          "anger"
+          "farmer",
+          "real"
         ],
         "targets": [
-          0,
           1,
-          4
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -3024,17 +3024,17 @@
         ],
         "text": "food production actually requires in terms of labor and resources.",
         "tiles": [
+          "listening",
           "food",
           "requires",
-          "acts",
-          "production",
-          "actively",
-          "absolutely"
+          "absorb",
+          "threat",
+          "production"
         ],
         "targets": [
-          0,
-          3,
-          1
+          1,
+          5,
+          2
         ],
         "noteIds": []
       },
@@ -3047,17 +3047,17 @@
         ],
         "text": "It really does. On one hand, you have the immediate, tangible financial relief for",
         "tiles": [
-          "actively",
           "tangible",
           "immediate",
-          "absorbing",
-          "acts",
+          "strangely",
+          "sense",
+          "scenario",
           "hand"
         ],
         "targets": [
           5,
-          2,
-          1
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -3070,17 +3070,17 @@
         ],
         "text": "families who just want to celebrate a holiday without financial anxiety.",
         "tiles": [
+          "christmas",
           "families",
-          "abandon",
-          "absorbing",
           "holiday",
+          "looking",
           "celebrate",
-          "actively"
+          "abbott"
         ],
         "targets": [
-          0,
+          1,
           4,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -3094,16 +3094,16 @@
         "text": "It is. But on the other hand, you have the long-term survival of local agriculture and",
         "tiles": [
           "survival",
-          "actively",
-          "acts",
+          "eight",
+          "ensuring",
+          "clash",
           "hand",
-          "local",
-          "align"
+          "local"
         ],
         "targets": [
-          3,
+          4,
           0,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -3116,17 +3116,17 @@
         ],
         "text": "the dangerous disconnect between the public and the reality of food production.",
         "tiles": [
-          "abbott",
+          "morrisons",
+          "contract",
           "public",
-          "absorbing",
           "disconnect",
-          "dangerous",
-          "absolutely"
+          "rely",
+          "dangerous"
         ],
         "targets": [
-          4,
+          5,
           3,
-          1
+          2
         ],
         "noteIds": []
       },
@@ -3139,17 +3139,17 @@
         ],
         "text": "It definitely makes you view a simple price tag in a completely different light.",
         "tiles": [
-          "absolutely",
           "view",
-          "abbott",
-          "acts",
+          "amount",
+          "sources",
           "simple",
-          "definitely"
+          "definitely",
+          "executive"
         ],
         "targets": [
-          5,
-          1,
-          4
+          4,
+          0,
+          3
         ],
         "noteIds": []
       }
@@ -3158,7 +3158,7 @@
       {
         "id": "ep06-b01",
         "tier": 1,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 15,
         "answerCueId": 16,
         "promptStartSec": 68.09,
@@ -3169,8 +3169,8 @@
         "answerText": "I mean, think about the physical reality of that for a second.",
         "choices": [
           "I mean, think about the physical reality of that for a second.",
-          "Yet here, that same exact coin buys a whole bag of food.",
-          "At a time when household expenses are basically peaking for the year."
+          "It definitely makes you view a simple price tag in a completely different light.",
+          "This psychological distortion is further echoed by Luke King."
         ],
         "answer": 0,
         "noteIds": []
@@ -3189,8 +3189,8 @@
         "answerText": "Because this is not some hypothetical scenario, and it is definitely not a glitch.",
         "choices": [
           "Because this is not some hypothetical scenario, and it is definitely not a glitch.",
-          "They know full well they are losing money on that specific bag of potatoes.",
-          "They all use slightly different wording, but they are making the exact same claim."
+          "He argues that pricing food this way is giving the wrong message to people.",
+          "That they are absorbing the losses for the greater good of the consumer."
         ],
         "answer": 0,
         "noteIds": []
@@ -3209,8 +3209,8 @@
         "answerText": "That incredibly low price acts as a magnet.",
         "choices": [
           "That incredibly low price acts as a magnet.",
-          "That makes total sense from a behavioral standpoint.",
-          "They insist they are not shortchanging their contracted growers."
+          "They insist they are not shortchanging their contracted growers.",
+          "Why is anyone out in the countryside angry about this?"
         ],
         "answer": 0,
         "noteIds": []
@@ -3230,7 +3230,7 @@
         "choices": [
           "And the loss on the carrots is entirely covered.",
           "And Russell's specific operation is as hands-on as it gets.",
-          "And the contract farmers are getting paid their normal negotiated rate."
+          "And Bligh's final point is really compelling."
         ],
         "answer": 0,
         "noteIds": []
@@ -3249,8 +3249,8 @@
         "answerText": "They insist they are not shortchanging their contracted growers.",
         "choices": [
           "They insist they are not shortchanging their contracted growers.",
-          "That analogy perfectly illustrates the mechanism at work here.",
-          "That perspective aligns perfectly with the supermarket's defense, right?"
+          "Because the strategy relies on human behavior.",
+          "It completely distorts my understanding of value."
         ],
         "answer": 0,
         "noteIds": []
@@ -3269,8 +3269,8 @@
         "answerText": "Let's examine the specifics of those claims because the phrasing is very deliberate.",
         "choices": [
           "Let's examine the specifics of those claims because the phrasing is very deliberate.",
-          "Lidl also introduced a sustainability argument into their defense, which I found interesting.",
-          "He says people are starting to think vegetables are inherently cheap to produce."
+          "The sources actually quote Russell directly on this, and his words are incredibly heavy.",
+          "You cannot build a business on selling a few straight potatoes."
         ],
         "answer": 0,
         "noteIds": []
@@ -3278,7 +3278,7 @@
       {
         "id": "ep06-b07",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 104,
         "answerCueId": 105,
         "promptStartSec": 408.27,
@@ -3289,8 +3289,8 @@
         "answerText": "This sounds like a total win-win-win scenario.",
         "choices": [
           "This sounds like a total win-win-win scenario.",
-          "Because the strategy relies on human behavior.",
-          "It is a lifeline to British families."
+          "That makes total sense from a behavioral standpoint.",
+          "That perspective aligns perfectly with the supermarket's defense, right?"
         ],
         "answer": 0,
         "noteIds": []
@@ -3298,7 +3298,7 @@
       {
         "id": "ep06-b08",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 135,
         "answerCueId": 136,
         "promptStartSec": 529.11,
@@ -3309,8 +3309,8 @@
         "answerText": "You cannot build a business on selling a few straight potatoes.",
         "choices": [
           "You cannot build a business on selling a few straight potatoes.",
-          "Offering outstanding value is not an intentional threat to British farming.",
-          "It's hard to argue with that when people are genuinely struggling."
+          "It basically removes the consumer completely from the reality of nature and labor.",
+          "They know full well they are losing money on that specific bag of potatoes."
         ],
         "answer": 0,
         "noteIds": []
@@ -3330,7 +3330,7 @@
         "choices": [
           "Well, the independent family-owned cafe right next door is going to get completely ghosted.",
           "Well, the mechanism driving this is a retail strategy known as a loss leader.",
-          "Well, here is where the story shifts from just, you know, a thought experiment to reality."
+          "Well, the price of fertilizer for the soil has surged."
         ],
         "answer": 0,
         "noteIds": []
@@ -3349,8 +3349,8 @@
         "answerText": "He argues that pricing food this way is giving the wrong message to people.",
         "choices": [
           "He argues that pricing food this way is giving the wrong message to people.",
-          "The sources actually quote Russell directly on this, and his words are incredibly heavy.",
-          "It definitely makes you view a simple price tag in a completely different light."
+          "They all use slightly different wording, but they are making the exact same claim.",
+          "They announced they are covering the cost themselves to spread holiday cheer."
         ],
         "answer": 0,
         "noteIds": []
@@ -3358,7 +3358,7 @@
       {
         "id": "ep06-b11",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 176,
         "answerCueId": 177,
         "promptStartSec": 693.77,
@@ -3369,8 +3369,8 @@
         "answerText": "It is a lifeline to British families.",
         "choices": [
           "It is a lifeline to British families.",
-          "It completely distorts my understanding of value.",
-          "This sounds like a total win-win-win scenario."
+          "It sounds completely impossible, right?",
+          "Wait, like literally one cent?"
         ],
         "answer": 0,
         "noteIds": []
@@ -3378,7 +3378,7 @@
       {
         "id": "ep06-b12",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 177,
         "answerCueId": 178,
         "promptStartSec": 697.39,
@@ -3389,8 +3389,8 @@
         "answerText": "That perspective aligns perfectly with the supermarket's defense, right?",
         "choices": [
           "That perspective aligns perfectly with the supermarket's defense, right?",
-          "That analogy perfectly illustrates the mechanism at work here.",
-          "This psychological distortion is further echoed by Luke King."
+          "The problem, as Houghton calls it, is the knock-on effect.",
+          "That incredibly low price acts as a magnet."
         ],
         "answer": 0,
         "noteIds": []
@@ -3398,7 +3398,7 @@
       {
         "id": "ep06-b13",
         "tier": 1,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 178,
         "answerCueId": 179,
         "promptStartSec": 700.47,
@@ -3409,8 +3409,8 @@
         "answerText": "That they are absorbing the losses for the greater good of the consumer.",
         "choices": [
           "That they are absorbing the losses for the greater good of the consumer.",
-          "He says people are starting to think vegetables are inherently cheap to produce.",
-          "It basically removes the consumer completely from the reality of nature and labor."
+          "Shoppers start expecting these bargain basement prices all year round.",
+          "It is worth noting, though, that Russell also demonstrates a lot of empathy in his interview."
         ],
         "answer": 0,
         "noteIds": []
@@ -3418,7 +3418,7 @@
       {
         "id": "ep06-b14",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 198,
         "answerCueId": 199,
         "promptStartSec": 778.51,
@@ -3429,8 +3429,8 @@
         "answerText": "That makes total sense from a behavioral standpoint.",
         "choices": [
           "That makes total sense from a behavioral standpoint.",
-          "That incredibly low price acts as a magnet.",
-          "That perspective aligns perfectly with the supermarket's defense, right?"
+          "This sounds like a total win-win-win scenario.",
+          "The friction lies just outside of those automatic sliding doors."
         ],
         "answer": 0,
         "noteIds": []

@@ -1070,7 +1070,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "6e980bfd",
+    "rev": "34228f60",
     "press": [
       {
         "id": "ep07-p01",
@@ -1081,15 +1081,15 @@
         ],
         "text": "Exactly. We are experiencing a high volume of calls at the moment.",
         "tiles": [
-          "account",
-          "accidentally",
+          "highlights",
+          "computers",
+          "zero",
           "exactly",
-          "away",
           "high",
           "experiencing"
         ],
         "targets": [
-          2,
+          3,
           5,
           4
         ],
@@ -1104,17 +1104,17 @@
         ],
         "text": "Like, what if you could just type what you wanted and an AI did the calling for you?",
         "tiles": [
-          "account",
-          "away",
+          "feeds",
+          "systemic",
+          "barbecue",
           "calling",
-          "absurd",
           "type",
           "wanted"
         ],
         "targets": [
           4,
           5,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -1129,15 +1129,15 @@
         "tiles": [
           "shows",
           "fantasy",
-          "account",
-          "acted",
+          "imagine",
           "anymore",
-          "actions"
+          "gets",
+          "watching"
         ],
         "targets": [
           0,
           1,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -1150,17 +1150,17 @@
         ],
         "text": "It really is causing a massive systemic shock.",
         "tiles": [
-          "absolute",
-          "account",
           "systemic",
           "causing",
-          "actions",
-          "massive"
+          "massive",
+          "consider",
+          "knows",
+          "banking"
         ],
         "targets": [
-          3,
-          5,
-          2
+          1,
+          2,
+          0
         ],
         "noteIds": []
       },
@@ -1174,16 +1174,16 @@
         "text": "But the infrastructure wasn't built for, you know, infinite machine patients.",
         "tiles": [
           "infrastructure",
-          "absolute",
           "infinite",
           "built",
-          "conversational",
-          "acted"
+          "corporations",
+          "keys",
+          "business"
         ],
         "targets": [
           0,
-          3,
-          2
+          2,
+          1
         ],
         "noteIds": []
       },
@@ -1197,11 +1197,11 @@
         "text": "And Meta's AI agent Muse, it was linked to over a thousand calls a month all by itself.",
         "tiles": [
           "agent",
-          "away",
+          "life",
           "linked",
           "muse",
-          "absurd",
-          "acted"
+          "mistakes",
+          "wants"
         ],
         "targets": [
           0,
@@ -1219,17 +1219,17 @@
         ],
         "text": "So it requires a pretty delicate real-time loop of several advanced technologies.",
         "tiles": [
+          "healthcare",
           "requires",
-          "absolute",
-          "adopting",
-          "away",
+          "document",
           "loop",
+          "user",
           "delicate"
         ],
         "targets": [
-          0,
+          1,
           5,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -1242,17 +1242,17 @@
         ],
         "text": "So say you type, call my bank and dispute this fee.",
         "tiles": [
-          "beat",
-          "bear",
-          "away",
+          "grew",
           "call",
           "bank",
-          "type"
+          "type",
+          "polite",
+          "happen"
         ],
         "targets": [
-          5,
           3,
-          4
+          1,
+          2
         ],
         "noteIds": []
       },
@@ -1265,17 +1265,17 @@
         ],
         "text": "Okay, so it's turning the customer service rep's voice into a text document on the fly.",
         "tiles": [
-          "absolute",
-          "actions",
           "customer",
-          "account",
+          "identifies",
+          "scale",
           "service",
+          "happening",
           "turning"
         ],
         "targets": [
           5,
-          2,
-          4
+          0,
+          3
         ],
         "noteIds": []
       },
@@ -1288,17 +1288,17 @@
         ],
         "text": "And all while the person on the other end is just sitting there waiting for a reply.",
         "tiles": [
-          "acted",
+          "wrap",
           "waiting",
           "sitting",
-          "account",
-          "actions",
-          "reply"
+          "continued",
+          "reply",
+          "worried"
         ],
         "targets": [
           2,
           1,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1311,17 +1311,17 @@
         ],
         "text": "Joe Tidy from the BBC ran two very different experiments.",
         "tiles": [
-          "according",
-          "association",
           "experiments",
+          "fair",
+          "anxiety",
+          "realizing",
           "tidy",
-          "different",
-          "away"
+          "different"
         ],
         "targets": [
-          3,
           4,
-          2
+          5,
+          0
         ],
         "noteIds": []
       },
@@ -1336,15 +1336,15 @@
         "tiles": [
           "watches",
           "user",
-          "away",
+          "talking",
+          "update",
           "live",
-          "bank",
-          "account"
+          "sends"
         ],
         "targets": [
           1,
           0,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -1357,16 +1357,16 @@
         ],
         "text": "So Tidy ran his first test, which was a very low stakes scenario.",
         "tiles": [
-          "away",
-          "bank",
+          "bots",
           "tidy",
           "test",
-          "absurd",
+          "broken",
+          "machine",
           "stakes"
         ],
         "targets": [
+          1,
           2,
-          3,
           5
         ],
         "noteIds": []
@@ -1380,10 +1380,10 @@
         ],
         "text": "But the really crucial detail here is what happened after the experiment.",
         "tiles": [
-          "account",
-          "absurd",
+          "wanted",
+          "automatic",
           "detail",
-          "absolute",
+          "staggering",
           "happened",
           "crucial"
         ],
@@ -1403,15 +1403,15 @@
         ],
         "text": "Joe Tidy called the restaurant back himself and asked the bartender about the interaction.",
         "tiles": [
-          "absurd",
+          "loop",
           "restaurant",
+          "authenticate",
           "tidy",
-          "absolutely",
-          "away",
+          "deeply",
           "called"
         ],
         "targets": [
-          2,
+          3,
           5,
           1
         ],
@@ -1426,17 +1426,17 @@
         ],
         "text": "The bartender was busy, but they noted that they could tell it was an AI.",
         "tiles": [
-          "away",
+          "systems",
           "bartender",
-          "acted",
-          "according",
+          "tools",
           "noted",
-          "busy"
+          "busy",
+          "audio"
         ],
         "targets": [
           1,
-          5,
-          4
+          4,
+          3
         ],
         "noteIds": []
       },
@@ -1449,12 +1449,12 @@
         ],
         "text": "The restaurant just wants to distribute information so you will come in and buy food.",
         "tiles": [
-          "absolutely",
-          "acted",
+          "large",
+          "revealing",
           "restaurant",
           "distribute",
           "wants",
-          "aggressive"
+          "evolution"
         ],
         "targets": [
           2,
@@ -1472,16 +1472,16 @@
         ],
         "text": "Oh, they definitely do. The second test was a high-stakes scenario.",
         "tiles": [
-          "away",
+          "information",
           "definitely",
-          "absolute",
           "test",
+          "single",
           "scenario",
-          "absolutely"
+          "recreated"
         ],
         "targets": [
           1,
-          3,
+          2,
           4
         ],
         "noteIds": []
@@ -1495,17 +1495,17 @@
         ],
         "text": "Tidy instructed Lucy to call his broadband provider to ask about potential bill increases",
         "tiles": [
+          "passwords",
+          "entire",
           "lucy",
           "instructed",
-          "away",
-          "bank",
-          "tidy",
-          "absolutely"
+          "panic",
+          "tidy"
         ],
         "targets": [
-          4,
-          1,
-          0
+          5,
+          3,
+          2
         ],
         "noteIds": []
       },
@@ -1518,17 +1518,17 @@
         ],
         "text": "and his home address, so Lucy could authenticate his identity with the human call handler.",
         "tiles": [
-          "away",
+          "quietly",
+          "save",
           "home",
-          "bank",
+          "slang",
           "lucy",
-          "address",
-          "account"
+          "address"
         ],
         "targets": [
-          1,
-          4,
-          3
+          2,
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -1541,17 +1541,17 @@
         ],
         "text": "Well, the human call handler felt the exact same way. They quickly realized they were",
         "tiles": [
+          "model",
           "handler",
-          "account",
-          "acted",
+          "wild",
           "human",
-          "away",
+          "kept",
           "call"
         ],
         "targets": [
           3,
           5,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -1564,15 +1564,15 @@
         ],
         "text": "speaking to a machine, likely because of that cadence and the processing latency we just",
         "tiles": [
-          "absolute",
+          "look",
           "likely",
-          "absurd",
           "speaking",
-          "account",
+          "advocate",
+          "connects",
           "machine"
         ],
         "targets": [
-          3,
+          2,
           5,
           1
         ],
@@ -1588,16 +1588,16 @@
         "text": "But when the AI just continued its programmed response instead, the handler got really",
         "tiles": [
           "continued",
-          "according",
-          "absolute",
+          "reading",
           "programmed",
           "response",
-          "aggressive"
+          "potential",
+          "infinite"
         ],
         "targets": [
           0,
-          3,
-          4
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -1611,16 +1611,16 @@
         "text": "uncomfortable with this delegation of security and just hung up the phone.",
         "tiles": [
           "uncomfortable",
-          "accessibility",
-          "absolutely",
+          "generate",
           "security",
-          "absolute",
-          "delegation"
+          "historically",
+          "delegation",
+          "transcribe"
         ],
         "targets": [
           0,
-          5,
-          3
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -1634,11 +1634,11 @@
         "text": "You know, it's like we've spent decades building a world where your voice and your memory of",
         "tiles": [
           "spent",
-          "absolute",
+          "risk",
           "building",
           "decades",
-          "account",
-          "acted"
+          "collapse",
+          "startups"
         ],
         "targets": [
           0,
@@ -1657,15 +1657,15 @@
         "text": "It completely breaks the whole concept of voice as a form of authorization.",
         "tiles": [
           "whole",
-          "absolutely",
           "breaks",
-          "acted",
           "completely",
-          "absurd"
+          "british",
+          "ping",
+          "translating"
         ],
         "targets": [
-          4,
           2,
+          1,
           0
         ],
         "noteIds": []
@@ -1679,12 +1679,12 @@
         ],
         "text": "Loretta Waders from the U.S. Insurance Information Institute calls it a crisis of identity authorization.",
         "tiles": [
-          "account",
+          "check",
           "waders",
           "loretta",
-          "according",
+          "world",
           "insurance",
-          "absurd"
+          "obligation"
         ],
         "targets": [
           2,
@@ -1702,17 +1702,17 @@
         ],
         "text": "But if my AI knows it and a hacker's AI knows it, verbal proof is totally meaningless now.",
         "tiles": [
-          "acted",
-          "adopt",
-          "absurd",
+          "clogged",
+          "harsh",
           "proof",
           "knows",
+          "hours",
           "verbal"
         ],
         "targets": [
-          4,
+          3,
           5,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1725,15 +1725,15 @@
         ],
         "text": "Which brings us to one of the most alarming things I found in the sources.",
         "tiles": [
-          "acted",
           "brings",
+          "conditions",
           "found",
-          "absurd",
-          "absolute",
+          "ahead",
+          "kind",
           "alarming"
         ],
         "targets": [
-          1,
+          0,
           5,
           2
         ],
@@ -1749,16 +1749,16 @@
         "text": "They're basically building an absolute legal firewall around the bank.",
         "tiles": [
           "absolute",
-          "advanced",
+          "viable",
+          "mentioned",
           "legal",
-          "adopting",
-          "building",
-          "acted"
+          "anyone",
+          "building"
         ],
         "targets": [
-          4,
+          5,
           0,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -1771,17 +1771,17 @@
         ],
         "text": "But let me push back on this, because how is this legally or morally fair to the consumer?",
         "tiles": [
+          "plugin",
+          "based",
           "legally",
           "morally",
-          "account",
-          "away",
-          "actions",
+          "mental",
           "push"
         ],
         "targets": [
           5,
-          0,
-          1
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -1794,17 +1794,17 @@
         ],
         "text": "We know large language models are essentially just predicting the next most likely word in a sentence.",
         "tiles": [
+          "market",
           "language",
-          "absolute",
-          "acted",
           "large",
-          "models",
-          "absurd"
+          "identity",
+          "tell",
+          "models"
         ],
         "targets": [
-          3,
-          0,
-          4
+          2,
+          1,
+          5
         ],
         "noteIds": []
       },
@@ -1817,17 +1817,17 @@
         ],
         "text": "and it hallucinates and accidentally authorizes a wire transfer",
         "tiles": [
-          "authenticate",
-          "absolutely",
+          "unregulated",
           "accidentally",
           "authorizes",
-          "combinations",
-          "hallucinates"
+          "hallucinates",
+          "completely",
+          "software"
         ],
         "targets": [
-          5,
-          2,
-          3
+          3,
+          1,
+          2
         ],
         "noteIds": []
       },
@@ -1840,17 +1840,17 @@
         ],
         "text": "According to those new terms. Yes, you absolutely are.",
         "tiles": [
+          "invented",
+          "commons",
           "according",
-          "acted",
           "absolutely",
-          "terms",
-          "aggressive",
-          "accounted"
+          "actions",
+          "terms"
         ],
         "targets": [
-          0,
-          3,
-          2
+          2,
+          5,
+          3
         ],
         "noteIds": []
       },
@@ -1863,17 +1863,17 @@
         ],
         "text": "The legal philosophy the banks are adopting here is that your AI is your digital agent.",
         "tiles": [
+          "awkwardly",
           "banks",
           "legal",
           "philosophy",
-          "ahead",
-          "absolutely",
-          "acted"
+          "taking",
+          "food"
         ],
         "targets": [
-          1,
           2,
-          0
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -1886,16 +1886,16 @@
         ],
         "text": "Exactly. And this isn't just Wells Fargo doing this.",
         "tiles": [
-          "adopt",
-          "acted",
+          "text",
           "wells",
+          "never",
           "exactly",
           "fargo",
-          "account"
+          "fragile"
         ],
         "targets": [
           3,
-          2,
+          1,
           4
         ],
         "noteIds": []
@@ -1909,16 +1909,16 @@
         ],
         "text": "HSBC just issued a stark warning to users not to share login details with AI bots.",
         "tiles": [
+          "deep",
+          "cadence",
           "hsbc",
-          "away",
           "issued",
-          "acted",
-          "absurd",
+          "analogy",
           "stark"
         ],
         "targets": [
-          0,
           2,
+          3,
           5
         ],
         "noteIds": []
@@ -1932,16 +1932,16 @@
         ],
         "text": "The UK Association of British Insurers, the ABI, also stepped in.",
         "tiles": [
+          "quick",
+          "recognition",
           "british",
-          "account",
-          "complicated",
           "insurers",
           "association",
-          "absolute"
+          "intent"
         ],
         "targets": [
           4,
-          0,
+          2,
           3
         ],
         "noteIds": []
@@ -1957,10 +1957,10 @@
         "tiles": [
           "physical",
           "actual",
-          "absolute",
-          "conversational",
+          "reason",
+          "dispute",
           "infrastructure",
-          "absurd"
+          "hallucinations"
         ],
         "targets": [
           1,
@@ -1978,17 +1978,17 @@
         ],
         "text": "We are looking at a potential system failure of legacy call centers.",
         "tiles": [
-          "absurd",
           "looking",
           "system",
-          "account",
+          "causing",
           "potential",
-          "according"
+          "personally",
+          "lines"
         ],
         "targets": [
-          1,
-          4,
-          2
+          0,
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -2001,17 +2001,17 @@
         ],
         "text": "So the phone lines were just failing. How many bots are we actually talking about here?",
         "tiles": [
-          "account",
           "failing",
-          "adopt",
+          "repeat",
           "lines",
           "phone",
-          "acted"
+          "attack",
+          "delay"
         ],
         "targets": [
-          4,
           3,
-          1
+          2,
+          0
         ],
         "noteIds": []
       },
@@ -2024,12 +2024,12 @@
         ],
         "text": "Fulton noted that for this specific healthcare firm, bot calls grew to 3% of all their consumer calls.",
         "tiles": [
-          "acted",
-          "absolute",
+          "voice",
+          "tech",
           "fulton",
           "specific",
           "noted",
-          "absurd"
+          "malicious"
         ],
         "targets": [
           2,
@@ -2047,11 +2047,11 @@
         ],
         "text": "But the truly staggering number is their business-to-business or B2B traffic.",
         "tiles": [
-          "acted",
+          "micro",
           "number",
           "truly",
-          "absolutely",
-          "absurd",
+          "average",
+          "establish",
           "staggering"
         ],
         "targets": [
@@ -2071,16 +2071,16 @@
         "text": "AI bots accounted for 20% of all their B2B calls.",
         "tiles": [
           "accounted",
+          "screens",
           "bots",
           "calls",
-          "acted",
-          "according",
-          "away"
+          "firm",
+          "cases"
         ],
         "targets": [
-          1,
+          2,
           0,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -2093,17 +2093,17 @@
         ],
         "text": "Think about the mental health benefits and the incredible time savings of this tech.",
         "tiles": [
+          "menu",
           "health",
-          "absolute",
+          "simple",
           "mental",
-          "actual",
-          "benefits",
-          "absurd"
+          "different",
+          "benefits"
         ],
         "targets": [
-          2,
-          0,
-          4
+          3,
+          1,
+          5
         ],
         "noteIds": []
       },
@@ -2116,12 +2116,12 @@
         ],
         "text": "Right. Legacy phone systems basically rely on human impatience to keep the queues moving.",
         "tiles": [
-          "absurd",
+          "provider",
           "legacy",
           "phone",
           "systems",
-          "acted",
-          "account"
+          "playing",
+          "point"
         ],
         "targets": [
           1,
@@ -2139,17 +2139,17 @@
         ],
         "text": "And the accessibility angle is incredibly important to consider.",
         "tiles": [
+          "character",
           "incredibly",
-          "acted",
-          "absolutely",
+          "infrastructure",
           "accessibility",
           "angle",
-          "authorization"
+          "severe"
         ],
         "targets": [
           3,
           4,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -2162,17 +2162,17 @@
         ],
         "text": "And furthermore, the potential for malicious misuse is huge here.",
         "tiles": [
-          "accounted",
           "malicious",
           "potential",
           "furthermore",
-          "association",
-          "according"
+          "exactly",
+          "hallucinates",
+          "officer"
         ],
         "targets": [
-          3,
           2,
-          1
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -2185,15 +2185,15 @@
         ],
         "text": "Pindrop tracked one single bot that called 60 different financial institutions more than 350 times.",
         "tiles": [
-          "absurd",
+          "phrasing",
           "tracked",
           "single",
-          "account",
-          "actions",
-          "pindrop"
+          "daily",
+          "pindrop",
+          "concept"
         ],
         "targets": [
-          5,
+          4,
           1,
           2
         ],
@@ -2208,17 +2208,17 @@
         ],
         "text": "Fraudsters are using these bots as automated probing tools.",
         "tiles": [
+          "love",
           "bots",
+          "queues",
           "fraudsters",
-          "away",
-          "acted",
-          "absolutely",
+          "recorded",
           "using"
         ],
         "targets": [
-          1,
+          3,
           5,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -2231,17 +2231,17 @@
         ],
         "text": "So handing over your sensitive data to an unregulated AI isn't just a privacy risk for you personally.",
         "tiles": [
-          "according",
+          "breaks",
+          "details",
           "data",
           "sensitive",
-          "account",
-          "away",
+          "exploring",
           "handing"
         ],
         "targets": [
           5,
-          2,
-          1
+          3,
+          2
         ],
         "noteIds": []
       },
@@ -2254,16 +2254,16 @@
         ],
         "text": "They can't let the bots crash the phone lines and expose their security.",
         "tiles": [
-          "adopt",
+          "govern",
           "phone",
-          "away",
           "bots",
-          "acted",
-          "crash"
+          "account",
+          "crash",
+          "sloppy"
         ],
         "targets": [
-          3,
-          5,
+          2,
+          4,
           1
         ],
         "noteIds": []
@@ -2277,16 +2277,16 @@
         ],
         "text": "So instead, they are deploying detection software at the front end.",
         "tiles": [
-          "account",
+          "quickly",
           "detection",
+          "internet",
           "instead",
           "deploying",
-          "accounted",
-          "according"
+          "picture"
         ],
         "targets": [
-          2,
           3,
+          4,
           1
         ],
         "noteIds": []
@@ -2300,17 +2300,17 @@
         ],
         "text": "Yes. When a call comes in, the software identifies it as an AI within seconds.",
         "tiles": [
-          "absolute",
-          "away",
           "software",
+          "maiden",
           "comes",
+          "stark",
           "call",
-          "acted"
+          "caller"
         ],
         "targets": [
           4,
-          3,
-          2
+          2,
+          0
         ],
         "noteIds": []
       },
@@ -2324,15 +2324,15 @@
         "text": "But rather than dropping the call, they route it to a low-priority queue.",
         "tiles": [
           "call",
+          "asking",
           "dropping",
-          "absolute",
-          "away",
-          "rather",
-          "absurd"
+          "dive",
+          "processes",
+          "rather"
         ],
         "targets": [
-          4,
-          1,
+          5,
+          2,
           0
         ],
         "noteIds": []
@@ -2347,16 +2347,16 @@
         "text": "The bank's AI detects the digital signature of the incoming AI.",
         "tiles": [
           "detects",
-          "according",
           "signature",
-          "account",
-          "digital",
-          "actions"
+          "taken",
+          "negotiate",
+          "security",
+          "digital"
         ],
         "targets": [
           0,
-          4,
-          2
+          5,
+          1
         ],
         "noteIds": []
       },
@@ -2370,11 +2370,11 @@
         "text": "They establish that they are both machines, and then they negotiate the transaction.",
         "tiles": [
           "both",
-          "absolute",
+          "honestly",
           "establish",
           "machines",
-          "according",
-          "away"
+          "authorizes",
+          "types"
         ],
         "targets": [
           2,
@@ -2393,16 +2393,16 @@
         "text": "But it highlights how transitional this moment in technology is.",
         "tiles": [
           "transitional",
-          "absurd",
-          "absolutely",
+          "home",
           "moment",
-          "accidentally",
+          "understand",
+          "impatience",
           "highlights"
         ],
         "targets": [
           5,
           0,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -2415,17 +2415,17 @@
         ],
         "text": "We are applying incredibly advanced language models to deeply outdated infrastructure.",
         "tiles": [
-          "absolutely",
-          "absolute",
           "advanced",
+          "errand",
           "incredibly",
-          "adopting",
-          "applying"
+          "applying",
+          "tragedy",
+          "legitimate"
         ],
         "targets": [
-          5,
           3,
-          2
+          2,
+          0
         ],
         "noteIds": []
       },
@@ -2438,15 +2438,15 @@
         ],
         "text": "We are literally watching human communication evolve in real time.",
         "tiles": [
-          "acted",
-          "accessibility",
+          "sectors",
+          "legacy",
           "communication",
-          "absolute",
           "watching",
+          "institutions",
           "human"
         ],
         "targets": [
-          4,
+          3,
           5,
           2
         ],
@@ -2461,17 +2461,17 @@
         ],
         "text": "Well, since we've spent so much time exploring how language is being used and processed in these scenarios,",
         "tiles": [
+          "context",
           "spent",
-          "according",
+          "tool",
+          "patterns",
           "exploring",
-          "acted",
-          "adopt",
           "since"
         ],
         "targets": [
           5,
-          0,
-          2
+          1,
+          4
         ],
         "noteIds": []
       }
@@ -2492,7 +2492,7 @@
         "choices": [
           "And they all have to work together in milliseconds.",
           "And it shows this isn't some sci-fi fantasy anymore.",
-          "And the accessibility angle is incredibly important to consider."
+          "And sometimes that evolution is incredibly messy."
         ],
         "answer": 0,
         "noteIds": []
@@ -2511,8 +2511,8 @@
         "answerText": "So say you type, call my bank and dispute this fee.",
         "choices": [
           "So say you type, call my bank and dispute this fee.",
-          "So instead, they are deploying detection software at the front end.",
-          "So Tidy ran his first test, which was a very low stakes scenario."
+          "So you bear the liability for its hallucinations?",
+          "So what on earth is the solution here?"
         ],
         "answer": 0,
         "noteIds": []
@@ -2520,7 +2520,7 @@
       {
         "id": "ep07-b03",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 82,
         "answerCueId": 83,
         "promptStartSec": 290.61,
@@ -2531,8 +2531,8 @@
         "answerText": "And did they know they were talking to a robot?",
         "choices": [
           "And did they know they were talking to a robot?",
-          "And furthermore, the potential for malicious misuse is huge here.",
-          "And he instructed the bot to ask about their vegan options."
+          "And he instructed the bot to ask about their vegan options.",
+          "And it dragged out the average handle time for every single call."
         ],
         "answer": 0,
         "noteIds": []
@@ -2551,8 +2551,8 @@
         "answerText": "I was reading the Wired coverage of this.",
         "choices": [
           "I was reading the Wired coverage of this.",
-          "If the butler gets the menu, everybody wins.",
-          "I mean, the stakes are virtually zero there."
+          "It is the ultimate buyer beware situation.",
+          "They're basically building an absolute legal firewall around the bank."
         ],
         "answer": 0,
         "noteIds": []
@@ -2572,7 +2572,7 @@
         "choices": [
           "But the banks aren't just worried about liability, are they?",
           "But it highlights how transitional this moment in technology is.",
-          "But the truly staggering number is their business-to-business or B2B traffic."
+          "But rather than dropping the call, they route it to a low-priority queue."
         ],
         "answer": 0,
         "noteIds": []
@@ -2591,8 +2591,8 @@
         "answerText": "Because the actual physical infrastructure of customer service seems to be collapsing too.",
         "choices": [
           "Because the actual physical infrastructure of customer service seems to be collapsing too.",
-          "It completely breaks the whole concept of voice as a form of authorization.",
-          "They can't let the bots crash the phone lines and expose their security."
+          "They didn't know if they were being recorded by a third party.",
+          "I know, it sounds ridiculous when you say it like that."
         ],
         "answer": 0,
         "noteIds": []
@@ -2611,8 +2611,8 @@
         "answerText": "And it dragged out the average handle time for every single call.",
         "choices": [
           "And it dragged out the average handle time for every single call.",
-          "And he instructed the bot to ask about their vegan options.",
-          "And furthermore, the potential for malicious misuse is huge here."
+          "And furthermore, the potential for malicious misuse is huge here.",
+          "And did they know they were talking to a robot?"
         ],
         "answer": 0,
         "noteIds": []
@@ -2631,8 +2631,8 @@
         "answerText": "The businesses are in a terrible spot.",
         "choices": [
           "The businesses are in a terrible spot.",
-          "It is the ultimate buyer beware situation.",
-          "OK, so the system screens the call first."
+          "That is the reality we are entering, yes.",
+          "I mean, the stakes are virtually zero there."
         ],
         "answer": 0,
         "noteIds": []
@@ -2640,7 +2640,7 @@
       {
         "id": "ep07-b09",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 229,
         "answerCueId": 230,
         "promptStartSec": 822.41,
@@ -2651,8 +2651,8 @@
         "answerText": "They can't let the bots crash the phone lines and expose their security.",
         "choices": [
           "They can't let the bots crash the phone lines and expose their security.",
-          "They establish that they are both machines, and then they negotiate the transaction.",
-          "Because the actual physical infrastructure of customer service seems to be collapsing too."
+          "We are looking at a potential system failure of legacy call centers.",
+          "HSBC just issued a stark warning to users not to share login details with AI bots."
         ],
         "answer": 0,
         "noteIds": []
@@ -2671,8 +2671,8 @@
         "answerText": "They establish that they are both machines, and then they negotiate the transaction.",
         "choices": [
           "They establish that they are both machines, and then they negotiate the transaction.",
-          "They can't let the bots crash the phone lines and expose their security.",
-          "Because the actual physical infrastructure of customer service seems to be collapsing too."
+          "That audio to text to audio loop takes a beat.",
+          "Okay, so it's turning the customer service rep's voice into a text document on the fly."
         ],
         "answer": 0,
         "noteIds": []
@@ -2691,8 +2691,8 @@
         "answerText": "But it highlights how transitional this moment in technology is.",
         "choices": [
           "But it highlights how transitional this moment in technology is.",
-          "But the banks aren't just worried about liability, are they?",
-          "But the truly staggering number is their business-to-business or B2B traffic."
+          "But the truly staggering number is their business-to-business or B2B traffic.",
+          "But the funny thing is, the bartender didn't care at all."
         ],
         "answer": 0,
         "noteIds": []
@@ -2731,8 +2731,8 @@
         "answerText": "Messy is definitely the right word for it.",
         "choices": [
           "Messy is definitely the right word for it.",
-          "That is the reality we are entering, yes.",
-          "OK, so the system screens the call first."
+          "If the butler gets the menu, everybody wins.",
+          "The businesses are in a terrible spot."
         ],
         "answer": 0,
         "noteIds": []

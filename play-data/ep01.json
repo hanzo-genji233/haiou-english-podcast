@@ -1072,7 +1072,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "fb3aa665",
+    "rev": "7faea240",
     "press": [
       {
         "id": "ep01-p01",
@@ -1083,17 +1083,17 @@
         ],
         "text": "You've got a sofa, a TV, maybe a solid oak cabinet to hold the TV.",
         "tiles": [
-          "achieve",
           "sofa",
-          "away",
+          "step",
           "cabinet",
+          "glass",
           "solid",
-          "aisle"
+          "baseline"
         ],
         "targets": [
-          1,
+          0,
           4,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1107,16 +1107,16 @@
         "text": "And at this point, the screens are so big, you just skip the cabinet entirely.",
         "tiles": [
           "away",
-          "achieve",
+          "profit",
           "point",
           "screens",
-          "aisle",
-          "skip"
+          "skip",
+          "rapidly"
         ],
         "targets": [
           2,
           3,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1130,16 +1130,16 @@
         "text": "You lean the TV against the wall and honestly just call it the wall.",
         "tiles": [
           "wall",
-          "bake",
-          "away",
+          "increased",
+          "starts",
+          "data",
           "honestly",
-          "lean",
-          "actively"
+          "lean"
         ],
         "targets": [
-          4,
+          5,
           0,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -1154,13 +1154,13 @@
         "tiles": [
           "article",
           "came",
-          "achieve",
+          "found",
+          "earnings",
           "pulling",
-          "already",
-          "away"
+          "kicker"
         ],
         "targets": [
-          3,
+          4,
           0,
           1
         ],
@@ -1175,17 +1175,17 @@
         ],
         "text": "Yeah. It explores why TV prices are somehow defying gravity and like beating inflation.",
         "tiles": [
+          "meaning",
           "somehow",
-          "actively",
+          "buying",
           "explores",
-          "prices",
-          "achieve",
-          "actual"
+          "stock",
+          "prices"
         ],
         "targets": [
-          2,
           3,
-          0
+          5,
+          1
         ],
         "noteIds": []
       },
@@ -1199,15 +1199,15 @@
         "text": "OK, let's unpack this, starting with the sheer scale of the price drop.",
         "tiles": [
           "sheer",
-          "actively",
           "starting",
-          "aisle",
+          "build",
           "unpack",
-          "actual"
+          "neither",
+          "cabinet"
         ],
         "targets": [
-          4,
-          2,
+          3,
+          1,
           0
         ],
         "noteIds": []
@@ -1221,12 +1221,12 @@
         ],
         "text": "So we are paying significantly less money and rocking away with significantly more screen.",
         "tiles": [
-          "bake",
+          "practically",
           "paying",
           "significantly",
           "less",
-          "actual",
-          "manufacturing"
+          "shelf",
+          "standing"
         ],
         "targets": [
           1,
@@ -1245,16 +1245,16 @@
         "text": "Now, obviously, this isn't a direct price check on the exact same model year over year.",
         "tiles": [
           "obviously",
-          "actual",
+          "excuses",
+          "percent",
+          "feel",
           "direct",
-          "price",
-          "algorithm",
-          "aisle"
+          "price"
         ],
         "targets": [
           0,
-          2,
-          3
+          4,
+          5
         ],
         "noteIds": []
       },
@@ -1267,17 +1267,17 @@
         ],
         "text": "The BBC reporter called up a few independent electronic shops in the United States.",
         "tiles": [
+          "always",
           "independent",
-          "actual",
-          "actively",
+          "analysts",
           "reporter",
-          "called",
-          "acquisition"
+          "generated",
+          "called"
         ],
         "targets": [
           3,
-          4,
-          0
+          5,
+          1
         ],
         "noteIds": []
       },
@@ -1290,16 +1290,16 @@
         ],
         "text": "You know, the classic local businesses with the letters TV glowing on the sign outside.",
         "tiles": [
-          "achieve",
           "local",
-          "aisle",
+          "television",
           "classic",
-          "absolutely",
+          "counters",
+          "true",
           "businesses"
         ],
         "targets": [
-          3,
-          1,
+          2,
+          0,
           5
         ],
         "noteIds": []
@@ -1314,15 +1314,15 @@
         "text": "Oh, yeah, and I imagine they are just feeling the squeeze on this.",
         "tiles": [
           "imagine",
+          "instinct",
           "feeling",
-          "already",
           "squeeze",
-          "analogy",
-          "achieve"
+          "sense",
+          "puzzle"
         ],
         "targets": [
           0,
-          1,
+          2,
           3
         ],
         "noteIds": []
@@ -1336,17 +1336,17 @@
         ],
         "text": "I mean, some of them entirely stop selling televisions.",
         "tiles": [
-          "achieve",
-          "actively",
-          "away",
+          "consumers",
+          "hear",
           "selling",
+          "resources",
           "stop",
           "entirely"
         ],
         "targets": [
           5,
           4,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1359,17 +1359,17 @@
         ],
         "text": "And the profit margins have just completely vanished.",
         "tiles": [
+          "placement",
           "completely",
-          "absolutely",
+          "staring",
           "margins",
-          "actual",
-          "achieve",
-          "profit"
+          "profit",
+          "agreeing"
         ],
         "targets": [
-          5,
-          2,
-          0
+          4,
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -1382,17 +1382,17 @@
         ],
         "text": "I mean, put on a four-hour historical documentary about the history of the railways,",
         "tiles": [
-          "achieve",
-          "absolutely",
+          "minute",
+          "willpower",
           "historical",
-          "acquisition",
           "history",
-          "documentary"
+          "documentary",
+          "transaction"
         ],
         "targets": [
           2,
-          5,
-          4
+          4,
+          3
         ],
         "noteIds": []
       },
@@ -1407,13 +1407,13 @@
         "tiles": [
           "fans",
           "listening",
-          "away",
           "railway",
-          "algorithm",
-          "achieve"
+          "item",
+          "confirm",
+          "glowing"
         ],
         "targets": [
-          3,
+          2,
           0,
           1
         ],
@@ -1428,15 +1428,15 @@
         ],
         "text": "The television is the flashy, exciting item that gets them through the front door.",
         "tiles": [
-          "actively",
-          "absolutely",
+          "skepticism",
           "television",
+          "modern",
           "exciting",
           "flashy",
-          "actual"
+          "click"
         ],
         "targets": [
-          2,
+          1,
           4,
           3
         ],
@@ -1451,17 +1451,17 @@
         ],
         "text": "And this brings us to the sheer scale of modern manufacturing.",
         "tiles": [
-          "actual",
-          "angry",
-          "aisle",
           "scale",
+          "unpack",
+          "casually",
           "brings",
-          "sheer"
+          "sheer",
+          "plus"
         ],
         "targets": [
+          3,
           4,
-          5,
-          3
+          0
         ],
         "noteIds": []
       },
@@ -1477,9 +1477,9 @@
           "chinese",
           "piece",
           "point",
-          "aisle",
-          "angry",
-          "achieve"
+          "margins",
+          "digital",
+          "purchase"
         ],
         "targets": [
           1,
@@ -1497,15 +1497,15 @@
         ],
         "text": "I mean, they just poured like billions into these absolutely massive, massive factories.",
         "tiles": [
-          "affordable",
-          "actual",
+          "credit",
+          "commercial",
           "billions",
+          "inflation",
           "poured",
-          "actively",
           "absolutely"
         ],
         "targets": [
-          3,
+          4,
           2,
           5
         ],
@@ -1521,16 +1521,16 @@
         "text": "You know, assuming things, they just get cheaper if you make like a whole a lot of them.",
         "tiles": [
           "cheaper",
-          "aisle",
           "whole",
           "assuming",
-          "achieve",
-          "actively"
+          "whatever",
+          "retailers",
+          "wait"
         ],
         "targets": [
-          3,
+          2,
           0,
-          2
+          1
         ],
         "noteIds": []
       },
@@ -1545,13 +1545,13 @@
         "tiles": [
           "dollars",
           "thousand",
-          "actively",
-          "aisle",
-          "achieve",
-          "spend"
+          "help",
+          "sales",
+          "spend",
+          "shipped"
         ],
         "targets": [
-          5,
+          4,
           1,
           0
         ],
@@ -1566,16 +1566,16 @@
         ],
         "text": "Yeah. And if I only bake like 100 loaves of bread before my business goes under.",
         "tiles": [
-          "aisle",
           "loaves",
+          "flights",
           "bread",
-          "away",
-          "actual",
+          "phrase",
+          "oven",
           "bake"
         ],
         "targets": [
           5,
-          1,
+          0,
           2
         ],
         "noteIds": []
@@ -1590,15 +1590,15 @@
         "text": "Well, I basically have ten dollars of oven cost baked into every single loaf.",
         "tiles": [
           "cost",
-          "bars",
-          "achieve",
-          "away",
+          "powerful",
           "oven",
-          "dollars"
+          "dollars",
+          "given",
+          "purely"
         ],
         "targets": [
-          5,
-          4,
+          3,
+          2,
           0
         ],
         "noteIds": []
@@ -1612,17 +1612,17 @@
         ],
         "text": "Like a ten dollar baseline before you even buy the flour.",
         "tiles": [
-          "aisle",
+          "fell",
+          "receiving",
           "baseline",
           "flour",
-          "actively",
           "dollar",
-          "actual"
+          "throw"
         ],
         "targets": [
           4,
-          1,
-          2
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -1635,12 +1635,12 @@
         ],
         "text": "Right. Just like a TV maker still has to buy the physical glass and plastic.",
         "tiles": [
-          "actively",
+          "washing",
           "glass",
-          "angry",
+          "quarter",
           "maker",
           "physical",
-          "aisle"
+          "mattress"
         ],
         "targets": [
           3,
@@ -1658,10 +1658,10 @@
         ],
         "text": "Yes. But the crushing costs of the factory equipment get spread out so thin, it basically vanishes.",
         "tiles": [
-          "aisle",
-          "achieve",
+          "looking",
+          "seriously",
           "factory",
-          "actively",
+          "brought",
           "costs",
           "crushing"
         ],
@@ -1681,17 +1681,17 @@
         ],
         "text": "But the vulnerability there is finding enough people to buy all that bread.",
         "tiles": [
-          "actual",
           "vulnerability",
-          "manufacturing",
-          "achieve",
+          "nothing",
+          "announcement",
           "finding",
-          "enough"
+          "enough",
+          "extremely"
         ],
         "targets": [
-          1,
-          4,
-          5
+          0,
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -1704,15 +1704,15 @@
         ],
         "text": "because an empty factory is just an incredibly expensive way to store heavy machinery.",
         "tiles": [
-          "aisle",
-          "achieve",
-          "absolutely",
+          "headquarters",
+          "movie",
           "empty",
+          "local",
           "incredibly",
           "factory"
         ],
         "targets": [
-          3,
+          2,
           5,
           4
         ],
@@ -1727,12 +1727,12 @@
         ],
         "text": "Having a massive domestic market obviously helps these brands achieve that constant churning scale.",
         "tiles": [
-          "actual",
+          "deeply",
           "massive",
-          "already",
+          "forget",
           "domestic",
           "market",
-          "actively"
+          "honestly"
         ],
         "targets": [
           1,
@@ -1750,17 +1750,17 @@
         ],
         "text": "I pulled up Vizio's actual earnings report for the third quarter of 2024.",
         "tiles": [
-          "actively",
           "pulled",
-          "almost",
           "earnings",
-          "aisles",
-          "actual"
+          "exactly",
+          "outside",
+          "actual",
+          "high"
         ],
         "targets": [
-          1,
-          5,
-          3
+          0,
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -1774,16 +1774,16 @@
         "text": "This was released just before Walmart finalized their purchase of the company.",
         "tiles": [
           "released",
-          "actively",
-          "achieve",
-          "algorithm",
+          "gross",
+          "evolution",
           "finalized",
+          "generic",
           "walmart"
         ],
         "targets": [
           0,
           5,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -1797,16 +1797,16 @@
         "text": "Oh, I always appreciate looking at the raw financials. Give me the breakdown.",
         "tiles": [
           "appreciate",
-          "absolutely",
           "looking",
-          "achieve",
-          "always",
-          "actual"
+          "choice",
+          "running",
+          "breakfast",
+          "always"
         ],
         "targets": [
-          4,
+          5,
           0,
-          2
+          1
         ],
         "noteIds": []
       },
@@ -1819,17 +1819,17 @@
         ],
         "text": "Okay, so we look at what they call the device business.",
         "tiles": [
+          "bunch",
           "device",
           "call",
-          "away",
-          "actual",
-          "bake",
+          "single",
+          "fans",
           "look"
         ],
         "targets": [
           5,
-          1,
-          0
+          2,
+          1
         ],
         "noteIds": []
       },
@@ -1842,17 +1842,17 @@
         ],
         "text": "That segment brought in almost $248 million in sales during that quarter.",
         "tiles": [
+          "gets",
           "segment",
-          "already",
-          "achieve",
-          "actual",
+          "picking",
           "brought",
-          "almost"
+          "almost",
+          "brand"
         ],
         "targets": [
-          0,
-          4,
-          5
+          1,
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -1866,10 +1866,10 @@
         "text": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
         "tiles": [
           "billion",
-          "achieve",
+          "crushing",
           "quarter",
-          "already",
-          "analogy",
+          "released",
+          "flashy",
           "dollars"
         ],
         "targets": [
@@ -1888,17 +1888,17 @@
         ],
         "text": "Until you take away the direct cost of manufacturing those goods.",
         "tiles": [
-          "bars",
+          "knows",
           "take",
-          "bake",
-          "aisle",
+          "tiny",
           "away",
-          "until"
+          "until",
+          "global"
         ],
         "targets": [
-          5,
+          4,
           1,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -1911,17 +1911,17 @@
         ],
         "text": "They posted a gross loss of $6.7 million.",
         "tiles": [
-          "aisle",
+          "railway",
+          "fight",
           "gross",
-          "away",
+          "maintain",
           "loss",
-          "actual",
           "posted"
         ],
         "targets": [
           5,
-          1,
-          3
+          2,
+          4
         ],
         "noteIds": []
       },
@@ -1935,16 +1935,16 @@
         "text": "Wait, a gross loss of almost $7 million?",
         "tiles": [
           "wait",
-          "bake",
+          "list",
           "gross",
-          "away",
-          "aisle",
-          "loss"
+          "bought",
+          "loss",
+          "kind"
         ],
         "targets": [
           0,
           2,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1958,14 +1958,14 @@
         "text": "Just putting the physical components into a cardboard box put them in the red.",
         "tiles": [
           "components",
+          "decidedly",
           "putting",
-          "absolutely",
-          "actively",
-          "achieve",
+          "flawless",
+          "services",
           "physical"
         ],
         "targets": [
-          1,
+          2,
           5,
           0
         ],
@@ -1982,10 +1982,10 @@
         "tiles": [
           "whole",
           "business",
-          "aisle",
-          "actively",
+          "obscure",
+          "start",
           "device",
-          "actual"
+          "inventory"
         ],
         "targets": [
           4,
@@ -2003,17 +2003,17 @@
         ],
         "text": "It doesn't mean they lost money on literally every single model they shipped,",
         "tiles": [
+          "option",
+          "roughly",
           "lost",
-          "away",
-          "aisle",
           "money",
-          "single",
-          "actual"
+          "sound",
+          "single"
         ],
         "targets": [
-          0,
+          2,
           3,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -2026,15 +2026,15 @@
         ],
         "text": "There is another entirely different segment of Vizio's business called Platform Plus.",
         "tiles": [
-          "achieve",
           "entirely",
+          "poured",
           "different",
-          "algorithm",
+          "somewhat",
           "segment",
-          "actively"
+          "asked"
         ],
         "targets": [
-          1,
+          0,
           2,
           4
         ],
@@ -2050,16 +2050,16 @@
         "text": "This encompasses the operating system, the data brokering, the cut they take from streaming services,",
         "tiles": [
           "encompasses",
-          "acquisition",
+          "pulling",
+          "bake",
           "system",
-          "algorithm",
-          "actual",
+          "beautifully",
           "operating"
         ],
         "targets": [
           0,
           5,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -2073,15 +2073,15 @@
         "text": "and, of course, all the advertising baked into the home screen of a connected smart TV.",
         "tiles": [
           "home",
+          "vizio",
           "advertising",
+          "size",
           "baked",
-          "aisle",
-          "away",
-          "acquisition"
+          "willingly"
         ],
         "targets": [
-          1,
           2,
+          4,
           0
         ],
         "noteIds": []
@@ -2095,17 +2095,17 @@
         ],
         "text": "So how did that invisible digital side of the business perform in that exact same quarter?",
         "tiles": [
-          "algorithm",
-          "achieve",
+          "kitchen",
           "invisible",
+          "hours",
+          "cardboard",
           "side",
-          "away",
           "digital"
         ],
         "targets": [
-          2,
+          1,
           5,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -2118,17 +2118,17 @@
         ],
         "text": "It generated nearly $116 million in gross profit.",
         "tiles": [
-          "achieve",
+          "process",
+          "quietly",
+          "components",
           "generated",
           "nearly",
-          "actual",
-          "million",
-          "algorithm"
+          "million"
         ],
         "targets": [
-          1,
-          2,
-          4
+          3,
+          4,
+          5
         ],
         "noteIds": []
       },
@@ -2144,9 +2144,9 @@
           "same",
           "three",
           "exact",
-          "aisle",
-          "away",
-          "angry"
+          "filings",
+          "sells",
+          "scale"
         ],
         "targets": [
           2,
@@ -2167,9 +2167,9 @@
           "analysts",
           "news",
           "broke",
-          "actively",
-          "away",
-          "aisle"
+          "catch",
+          "leader",
+          "historical"
         ],
         "targets": [
           1,
@@ -2187,16 +2187,16 @@
         ],
         "text": "They have massive electronics aisles selling every brand imaginable.",
         "tiles": [
-          "acquisition",
+          "spend",
           "achieve",
+          "completely",
           "electronics",
-          "actual",
           "massive",
           "aisles"
         ],
         "targets": [
           4,
-          2,
+          3,
           5
         ],
         "noteIds": []
@@ -2211,11 +2211,11 @@
         "text": "Why would a grocery and retail giant need to own the manufacturing pipeline of a single TV brand?",
         "tiles": [
           "grocery",
-          "actual",
+          "economics",
           "giant",
-          "achieve",
+          "chance",
           "retail",
-          "aisle"
+          "pose"
         ],
         "targets": [
           0,
@@ -2233,17 +2233,17 @@
         ],
         "text": "Walmart paid $2.3 billion to own the software platform and the ad space.",
         "tiles": [
-          "achieve",
           "walmart",
           "billion",
-          "away",
-          "already",
-          "paid"
+          "measure",
+          "paid",
+          "today",
+          "entire"
         ],
         "targets": [
-          1,
-          5,
-          2
+          0,
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -2256,11 +2256,11 @@
         ],
         "text": "In their acquisition announcement, they were incredibly open about using this to rapidly scale their advertising business.",
         "tiles": [
-          "absolutely",
+          "logistics",
           "acquisition",
           "announcement",
-          "headquarters",
-          "beautifully",
+          "highlighted",
+          "vulnerability",
           "incredibly"
         ],
         "targets": [
@@ -2279,15 +2279,15 @@
         ],
         "text": "All right. Imagine you make a brand new breakfast cereal.",
         "tiles": [
-          "aisle",
+          "consider",
           "brand",
           "breakfast",
-          "algorithm",
-          "imagine",
-          "achieve"
+          "fair",
+          "welcome",
+          "imagine"
         ],
         "targets": [
-          4,
+          5,
           1,
           2
         ],
@@ -2303,16 +2303,16 @@
         "text": "A massive retailer like Walmart already sells you premium placement in the physical world.",
         "tiles": [
           "retailer",
+          "obviously",
           "massive",
           "walmart",
-          "analogy",
-          "achieve",
-          "actively"
+          "actual",
+          "costs"
         ],
         "targets": [
-          1,
+          2,
           0,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -2325,16 +2325,16 @@
         ],
         "text": "You pay them to put your new box of cereal right at eye level on grocery aisle four.",
         "tiles": [
+          "connected",
           "level",
-          "actual",
           "grocery",
+          "wall",
           "cereal",
-          "angry",
-          "achieve"
+          "sell"
         ],
         "targets": [
-          3,
-          0,
+          4,
+          1,
           2
         ],
         "noteIds": []
@@ -2348,17 +2348,17 @@
         ],
         "text": "But with Vizio, they can offer you a digital ad spot for that exact same cereal.",
         "tiles": [
-          "achieve",
-          "angry",
-          "aisle",
+          "price",
           "digital",
           "vizio",
-          "offer"
+          "aisles",
+          "offer",
+          "become"
         ],
         "targets": [
+          2,
           4,
-          5,
-          3
+          1
         ],
         "noteIds": []
       },
@@ -2372,11 +2372,11 @@
         "text": "How did the space on my television become somebody else's billboard to sell?",
         "tiles": [
           "become",
-          "actual",
-          "absolutely",
+          "deliver",
+          "hidden",
           "space",
           "television",
-          "aisle"
+          "advertising"
         ],
         "targets": [
           3,
@@ -2394,17 +2394,17 @@
         ],
         "text": "But it has basically become the unspoken cost of entry for affordable hardware.",
         "tiles": [
+          "broke",
+          "offer",
           "unspoken",
-          "actual",
           "cost",
           "become",
-          "actively",
-          "away"
+          "consumer"
         ],
         "targets": [
-          3,
-          0,
-          2
+          4,
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -2417,10 +2417,10 @@
         ],
         "text": "But there is a secondary layer to this ecosystem that frustrates consumers even more.",
         "tiles": [
-          "aisle",
+          "furniture",
           "layer",
-          "algorithm",
-          "apartment",
+          "straight",
+          "console",
           "secondary",
           "ecosystem"
         ],
@@ -2440,16 +2440,16 @@
         ],
         "text": "it is the data collection powering which ad they decide to show you.",
         "tiles": [
-          "absolutely",
-          "actively",
+          "settings",
+          "display",
           "powering",
+          "need",
           "collection",
-          "data",
-          "away"
+          "data"
         ],
         "targets": [
+          5,
           4,
-          3,
           2
         ],
         "noteIds": []
@@ -2463,17 +2463,17 @@
         ],
         "text": "I genuinely do not mind seeing a generic car commercial nearly as much as I mind the distinct",
         "tiles": [
+          "habits",
           "genuinely",
-          "actual",
+          "receipt",
+          "world",
           "seeing",
-          "mind",
-          "algorithm",
-          "away"
+          "mind"
         ],
         "targets": [
-          0,
-          3,
-          2
+          1,
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -2487,14 +2487,14 @@
         "text": "feeling that my television is quietly monitoring my viewing habits to build a profile on me.",
         "tiles": [
           "television",
-          "absolutely",
-          "achieve",
-          "already",
+          "interaction",
+          "solid",
           "feeling",
+          "factory",
           "quietly"
         ],
         "targets": [
-          4,
+          3,
           0,
           5
         ],
@@ -2509,17 +2509,17 @@
         ],
         "text": "Right. And to be fair to the privacy frameworks on many of these smart systems, you usually have",
         "tiles": [
-          "achieve",
+          "room",
           "fair",
-          "away",
           "frameworks",
-          "privacy",
-          "absolutely"
+          "mystery",
+          "scrolling",
+          "privacy"
         ],
         "targets": [
           1,
-          4,
-          3
+          5,
+          2
         ],
         "noteIds": []
       },
@@ -2532,17 +2532,17 @@
         ],
         "text": "the option to dig into the settings and opt out of personalized tracking. Sure. But that is very",
         "tiles": [
-          "actively",
           "option",
-          "actual",
           "personalized",
-          "settings",
-          "announcement"
+          "pricing",
+          "uncomfortable",
+          "loaves",
+          "settings"
         ],
         "targets": [
-          1,
-          4,
-          3
+          0,
+          5,
+          1
         ],
         "noteIds": []
       },
@@ -2555,17 +2555,17 @@
         ],
         "text": "different from switching off the ads entirely. So I can spend 20 minutes navigating obscure",
         "tiles": [
-          "algorithm",
           "switching",
-          "apartment",
-          "actively",
+          "financial",
+          "everyone",
           "different",
-          "entirely"
+          "entirely",
+          "sandwich"
         ],
         "targets": [
-          4,
-          1,
-          5
+          3,
+          0,
+          4
         ],
         "noteIds": []
       },
@@ -2578,16 +2578,16 @@
         ],
         "text": "then there is a very good chance your privacy settings are working beautifully and you are",
         "tiles": [
+          "suddenly",
+          "final",
           "privacy",
-          "actively",
-          "achieve",
-          "actual",
           "chance",
+          "brokering",
           "settings"
         ],
         "targets": [
-          4,
-          0,
+          3,
+          2,
           5
         ],
         "noteIds": []
@@ -2602,16 +2602,16 @@
         "text": "receiving purely generic inventory. Or the dog food algorithm knows something about your weekend",
         "tiles": [
           "receiving",
-          "actual",
-          "achieve",
-          "apartment",
+          "screen",
           "generic",
-          "purely"
+          "telling",
+          "purely",
+          "dollar"
         ],
         "targets": [
           0,
-          5,
-          4
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -2625,16 +2625,16 @@
         "text": "plans that you haven't realized yet. Wait a minute. Are you getting a dog? Is that why you",
         "tiles": [
           "realized",
-          "away",
-          "actively",
-          "aisle",
+          "dominates",
           "wait",
-          "plans"
+          "menu",
+          "plans",
+          "empty"
         ],
         "targets": [
-          5,
+          4,
           0,
-          4
+          2
         ],
         "noteIds": []
       },
@@ -2647,16 +2647,16 @@
         ],
         "text": "are suddenly fabricating excuses not to help me carry the TV up the stairs on Saturday?",
         "tiles": [
-          "acquisition",
+          "ratios",
           "suddenly",
-          "actively",
+          "purchased",
+          "compared",
           "fabricating",
-          "achieve",
           "excuses"
         ],
         "targets": [
           1,
-          3,
+          4,
           5
         ],
         "noteIds": []
@@ -2670,15 +2670,15 @@
         ],
         "text": "Look, I will neither confirm nor deny the puppy rumors at this time.",
         "tiles": [
-          "already",
+          "working",
           "neither",
           "confirm",
-          "away",
-          "achieve",
-          "look"
+          "look",
+          "walking",
+          "report"
         ],
         "targets": [
-          5,
+          3,
           1,
           2
         ],
@@ -2694,16 +2694,16 @@
         "text": "But this entire ecosystem brings us to a really fascinating choice for the modern consumer.",
         "tiles": [
           "entire",
-          "aisles",
+          "million",
+          "absolutely",
           "brings",
-          "actual",
           "ecosystem",
-          "algorithm"
+          "texas"
         ],
         "targets": [
           0,
           4,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -2719,9 +2719,9 @@
           "sitting",
           "identical",
           "televisions",
-          "achieve",
-          "algorithm",
-          "acquisition"
+          "transparent",
+          "united",
+          "technology"
         ],
         "targets": [
           1,
@@ -2739,16 +2739,16 @@
         ],
         "text": "We get so mesmerized staring at that high-definition tiger in the rain in the showroom.",
         "tiles": [
-          "aisle",
           "staring",
-          "achieve",
+          "financials",
+          "loaf",
           "tiger",
-          "absolutely",
+          "usually",
           "mesmerized"
         ],
         "targets": [
           5,
-          1,
+          0,
           3
         ],
         "noteIds": []
@@ -2762,17 +2762,17 @@
         ],
         "text": "We completely forget to test the one interaction we will actually perform every single evening,",
         "tiles": [
-          "away",
+          "press",
+          "appreciate",
           "test",
           "completely",
-          "actual",
-          "absolutely",
+          "hisense",
           "forget"
         ],
         "targets": [
-          2,
+          3,
           5,
-          1
+          2
         ],
         "noteIds": []
       },
@@ -2785,15 +2785,15 @@
         ],
         "text": "Yeah. Because at that point, what I'm really buying is a quieter living room.",
         "tiles": [
-          "aisle",
           "point",
-          "achieve",
-          "actual",
+          "direct",
+          "came",
+          "algorithm",
           "buying",
           "quieter"
         ],
         "targets": [
-          1,
+          0,
           4,
           5
         ],
@@ -2810,17 +2810,17 @@
         ],
         "text": "Because I am going to need that extra $50 to pay a professional to deliver it.",
         "tiles": [
-          "announcement",
           "need",
           "professional",
-          "aisle",
-          "away",
-          "extra"
+          "extra",
+          "collection",
+          "profile",
+          "same"
         ],
         "targets": [
-          1,
-          5,
-          2
+          0,
+          2,
+          1
         ],
         "noteIds": []
       }
@@ -2849,7 +2849,7 @@
       {
         "id": "ep01-b02",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 13,
         "answerCueId": 14,
         "promptStartSec": 81.01,
@@ -2860,8 +2860,8 @@
         "answerText": "You lean the TV against the wall and honestly just call it the wall.",
         "choices": [
           "You lean the TV against the wall and honestly just call it the wall.",
-          "We were pulling from a BBC article that came out on December 23rd, 2026.",
-          "The BBC reporter called up a few independent electronic shops in the United States."
+          "Just putting the physical components into a cardboard box put them in the red.",
+          "OK, let's unpack this, starting with the sheer scale of the price drop."
         ],
         "answer": 0,
         "noteIds": []
@@ -2889,7 +2889,7 @@
       {
         "id": "ep01-b04",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 97,
         "answerCueId": 98,
         "promptStartSec": 371.29,
@@ -2901,7 +2901,7 @@
         "choices": [
           "Like a ten dollar baseline before you even buy the flour.",
           "Okay, so we look at what they call the device business.",
-          "Until you take away the direct cost of manufacturing those goods."
+          "A massive retailer like Walmart already sells you premium placement in the physical world."
         ],
         "answer": 0,
         "noteIds": []
@@ -2920,8 +2920,8 @@
         "answerText": "This was released just before Walmart finalized their purchase of the company.",
         "choices": [
           "This was released just before Walmart finalized their purchase of the company.",
-          "There is another entirely different segment of Vizio's business called Platform Plus.",
-          "In the exact same three months using the exact same gross metric."
+          "Like a ten dollar baseline before you even buy the flour.",
+          "I have to ask you point blank, and I want an honest answer."
         ],
         "answer": 0,
         "noteIds": []
@@ -2929,7 +2929,7 @@
       {
         "id": "ep01-b06",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 115,
         "answerCueId": 116,
         "promptStartSec": 443.6,
@@ -2940,8 +2940,8 @@
         "answerText": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
         "choices": [
           "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
-          "You know, the classic local businesses with the letters TV glowing on the sign outside.",
-          "We get so mesmerized staring at that high-definition tiger in the rain in the showroom."
+          "Because I am going to need that extra $50 to pay a professional to deliver it.",
+          "There is another entirely different segment of Vizio's business called Platform Plus."
         ],
         "answer": 0,
         "noteIds": []
@@ -2949,7 +2949,7 @@
       {
         "id": "ep01-b07",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 116,
         "answerCueId": 117,
         "promptStartSec": 447.94,
@@ -2960,8 +2960,8 @@
         "answerText": "Until you take away the direct cost of manufacturing those goods.",
         "choices": [
           "Until you take away the direct cost of manufacturing those goods.",
-          "Like a ten dollar baseline before you even buy the flour.",
-          "Let's pose a final hypothetical for you and for everyone listening."
+          "There are two identical 75-inch televisions sitting side by side.",
+          "I mean, some of them entirely stop selling televisions."
         ],
         "answer": 0,
         "noteIds": []
@@ -2969,7 +2969,7 @@
       {
         "id": "ep01-b08",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 117,
         "answerCueId": 118,
         "promptStartSec": 452.52,
@@ -2980,8 +2980,8 @@
         "answerText": "They posted a gross loss of $6.7 million.",
         "choices": [
           "They posted a gross loss of $6.7 million.",
-          "They have massive electronics aisles selling every brand imaginable.",
-          "I mean, some of them entirely stop selling televisions."
+          "Did you actually measure the staircase in your building?",
+          "Ooh, I will happily take a food analogy in return."
         ],
         "answer": 0,
         "noteIds": []
@@ -3000,8 +3000,8 @@
         "answerText": "Wait, a gross loss of almost $7 million?",
         "choices": [
           "Wait, a gross loss of almost $7 million?",
-          "It looks like a structurally broken business model.",
-          "It generated nearly $116 million in gross profit."
+          "They have massive electronics aisles selling every brand imaginable.",
+          "Wait, a mattress and a TV?"
         ],
         "answer": 0,
         "noteIds": []
@@ -3021,7 +3021,7 @@
         "choices": [
           "It generated nearly $116 million in gross profit.",
           "I mean, Walmart already dominates physical retail, right?",
-          "It looks like a structurally broken business model."
+          "They posted a gross loss of $6.7 million."
         ],
         "answer": 0,
         "noteIds": []
@@ -3029,7 +3029,7 @@
       {
         "id": "ep01-b11",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 140,
         "answerCueId": 141,
         "promptStartSec": 524.44,
@@ -3040,8 +3040,8 @@
         "answerText": "In the exact same three months using the exact same gross metric.",
         "choices": [
           "In the exact same three months using the exact same gross metric.",
-          "There is another entirely different segment of Vizio's business called Platform Plus.",
-          "That segment brought in almost $248 million in sales during that quarter."
+          "Until you take away the direct cost of manufacturing those goods.",
+          "We were pulling from a BBC article that came out on December 23rd, 2026."
         ],
         "answer": 0,
         "noteIds": []
@@ -3060,8 +3060,8 @@
         "answerText": "They have massive electronics aisles selling every brand imaginable.",
         "choices": [
           "They have massive electronics aisles selling every brand imaginable.",
-          "They posted a gross loss of $6.7 million.",
-          "I will absolutely pay the extra $50 up front."
+          "I will absolutely pay the extra $50 up front.",
+          "It generated nearly $116 million in gross profit."
         ],
         "answer": 0,
         "noteIds": []
@@ -3081,7 +3081,7 @@
         "choices": [
           "But there is a secondary layer to this ecosystem that frustrates consumers even more.",
           "But this entire ecosystem brings us to a really fascinating choice for the modern consumer.",
-          "But the vulnerability there is finding enough people to buy all that bread."
+          "But with Vizio, they can offer you a digital ad spot for that exact same cereal."
         ],
         "answer": 0,
         "noteIds": []
@@ -3100,8 +3100,8 @@
         "answerText": "Do you think that shop in Tyler, Texas sells smaller TVs?",
         "choices": [
           "Do you think that shop in Tyler, Texas sells smaller TVs?",
-          "I think a lot of people would take that deal, actually.",
-          "Let's pose a final hypothetical for you and for everyone listening."
+          "Wait, a gross loss of almost $7 million?",
+          "The television is the flashy, exciting item that gets them through the front door."
         ],
         "answer": 0,
         "noteIds": []
