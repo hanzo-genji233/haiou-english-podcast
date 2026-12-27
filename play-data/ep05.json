@@ -515,7 +515,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "b899e98b",
+    "rev": "bb00a3bc",
     "clips": {
       "c111_111": {
         "startSec": 446.23,
@@ -847,7 +847,7 @@
         ],
         "windows": [
           "team didn't just argue",
-          "while others argue that"
+          "others argue that when"
         ],
         "noteIds": [
           null,
@@ -903,8 +903,8 @@
           "c140_140"
         ],
         "windows": [
-          "of their marital assets",
-          "legally considered joint marital"
+          "one-third of their marital assets",
+          "be legally considered joint marital"
         ],
         "noteIds": [
           "marital_assets",
@@ -960,7 +960,7 @@
           "c86_86"
         ],
         "windows": [
-          "sk group started in",
+          "group started in textiles",
           "leadership of sk group"
         ],
         "noteIds": [

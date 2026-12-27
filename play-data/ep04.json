@@ -517,7 +517,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "3c41b5ad",
+    "rev": "b4593847",
     "clips": {
       "c112_112": {
         "startSec": 412.07,
@@ -773,7 +773,7 @@
         ],
         "windows": [
           "lower their in-house prices",
-          "to raise their prices"
+          "raise their prices even"
         ],
         "noteIds": [
           null,
@@ -848,7 +848,7 @@
           "c196_196"
         ],
         "windows": [
-          "like trying to regulate",
+          "regulate a mega supermarket's",
           "legal framework to regulate"
         ],
         "noteIds": [
@@ -867,8 +867,8 @@
           "c76_76"
         ],
         "windows": [
-          "you're suddenly looking at",
-          "my dog is suddenly"
+          "suddenly looking at this piece",
+          "if my dog is suddenly"
         ],
         "noteIds": [
           null,
@@ -905,8 +905,8 @@
           "c233_233"
         ],
         "windows": [
-          "66 of the market",
-          "the market recognizes that"
+          "over 66 of the market",
+          "market recognizes that you love"
         ],
         "noteIds": [
           null,
@@ -944,7 +944,7 @@
         ],
         "windows": [
           "when a market becomes",
-          "to guide the market"
+          "guide the market when"
         ],
         "noteIds": [
           null,
@@ -962,8 +962,8 @@
           "c146_146"
         ],
         "windows": [
-          "the consumer is essentially",
-          "to protect the consumer"
+          "the consumer is essentially held",
+          "obviously to protect the consumer"
         ],
         "noteIds": [
           null,
@@ -1025,8 +1025,8 @@
       "p_c25_c82_highly",
       "p_c141_c173_prices",
       "p_c99_c223_businesses",
-      "p_c83_c146_consumer",
       "p_c66_c230_massive",
+      "p_c83_c146_consumer",
       "p_c23_c76_suddenly"
     ],
     "court": [
@@ -1041,8 +1041,8 @@
       "p_c25_c82_highly",
       "p_c141_c173_prices",
       "p_c99_c223_businesses",
-      "p_c83_c146_consumer",
       "p_c66_c230_massive",
+      "p_c83_c146_consumer",
       "p_c23_c76_suddenly"
     ],
     "stealth": [

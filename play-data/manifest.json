@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-27T10:17:18+08:00",
+  "generatedAt": "2026-12-27T10:39:05+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
@@ -31,12 +31,12 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "2f3aa6b6",
+        "rev": "29d2a633",
         "starter": "p_c117_c119_drivers",
         "switch": 14,
         "court": 14,
         "stealth": 8,
-        "noteHits": 3,
+        "noteHits": 2,
         "reason": ""
       }
     },
@@ -65,7 +65,7 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "da85b78e",
+        "rev": "493fe950",
         "starter": "p_c64_c277_letter",
         "switch": 14,
         "court": 14,
@@ -99,8 +99,8 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "1cc167e1",
-        "starter": "p_c165_c216_potential",
+        "rev": "cb2f4870",
+        "starter": "p_c135_c144_legally",
         "switch": 14,
         "court": 14,
         "stealth": 8,
@@ -133,8 +133,8 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "c4e4db93",
-        "starter": "p_c219_c226_farmers",
+        "rev": "6cbfe9f2",
+        "starter": "p_c53_c191_known",
         "switch": 14,
         "court": 14,
         "stealth": 8,
@@ -167,7 +167,7 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "b899e98b",
+        "rev": "bb00a3bc",
         "starter": "p_c133_c222_legal",
         "switch": 14,
         "court": 14,
@@ -201,7 +201,7 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "3c41b5ad",
+        "rev": "b4593847",
         "starter": "p_c112_c142_price",
         "switch": 14,
         "court": 14,
@@ -235,7 +235,7 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "afdbba98",
+        "rev": "ab941780",
         "starter": "p_c161_c163_control",
         "switch": 14,
         "court": 14,
@@ -269,7 +269,7 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "c0f6a620",
+        "rev": "b6ca2b89",
         "starter": "p_c55_c201_fundamentally",
         "switch": 14,
         "court": 14,
@@ -303,7 +303,7 @@
       },
       "arcadeV2": {
         "ready": true,
-        "rev": "6ab3719f",
+        "rev": "3e0f854c",
         "starter": "p_c5_c230_point",
         "switch": 14,
         "court": 14,

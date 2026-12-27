@@ -518,7 +518,7 @@
   ],
   "v2": {
     "version": 2,
-    "rev": "2f3aa6b6",
+    "rev": "29d2a633",
     "clips": {
       "c102_102": {
         "startSec": 418.59,
@@ -544,6 +544,14 @@
         ],
         "text": "There is currently a significant nationwide shortage of CDL-certified drivers."
       },
+      "c125_125": {
+        "startSec": 533.09,
+        "endSec": 537.55,
+        "cueIds": [
+          125
+        ],
+        "text": "Yeah. The logical next question for anyone listening is who is supposed to be stopping this?"
+      },
       "c131_131": {
         "startSec": 551.95,
         "endSec": 556.93,
@@ -551,14 +559,6 @@
           131
         ],
         "text": "Yes, those contracts explicitly required the company to keep the public roads safe during the construction process."
-      },
-      "c133_133": {
-        "startSec": 561.09,
-        "endSec": 563.81,
-        "cueIds": [
-          133
-        ],
-        "text": "They do. But that is where the story takes a sharp turn."
       },
       "c135_135": {
         "startSec": 570.05,
@@ -664,14 +664,6 @@
         ],
         "text": "So the local government compromises its own oversight power just to land the deal."
       },
-      "c202_202": {
-        "startSec": 791.67,
-        "endSec": 796.29,
-        "cueIds": [
-          202
-        ],
-        "text": "Furthermore, in a statement, Metta explicitly stated it takes residents' concerns seriously"
-      },
       "c203_203": {
         "startSec": 796.29,
         "endSec": 800.27,
@@ -679,22 +671,6 @@
           203
         ],
         "text": "and that its contractors do enforce strict traffic safety rules."
-      },
-      "c205_205": {
-        "startSec": 800.95,
-        "endSec": 804.09,
-        "cueIds": [
-          205
-        ],
-        "text": "The core issue might not be a failure of Metta's corporate policy,"
-      },
-      "c208_208": {
-        "startSec": 810.35,
-        "endSec": 813.57,
-        "cueIds": [
-          208
-        ],
-        "text": "is fundamentally a government function, not a corporate one."
       },
       "c211_211": {
         "startSec": 818.39,
@@ -704,6 +680,14 @@
         ],
         "text": "A tech company, no matter how wealthy, cannot legally act as a police force."
       },
+      "c216_216": {
+        "startSec": 839.17,
+        "endSec": 843.23,
+        "cueIds": [
+          216
+        ],
+        "text": "A rural sheriff's department in Louisiana might only have five or six deputies on a shift."
+      },
       "c223_223": {
         "startSec": 865.35,
         "endSec": 868.09,
@@ -711,6 +695,22 @@
           223
         ],
         "text": "but the corporate giant creates a footprint that makes that job impossible."
+      },
+      "c234_234": {
+        "startSec": 918.07,
+        "endSec": 922.25,
+        "cueIds": [
+          234
+        ],
+        "text": "It's like we need a completely new kind of treaty between Silicon Valley and rural America."
+      },
+      "c242_242": {
+        "startSec": 961.55,
+        "endSec": 966.11,
+        "cueIds": [
+          242
+        ],
+        "text": "It's a good question. We all want smarter AI and faster internet, but at what cost"
       },
       "c31_31": {
         "startSec": 135.65,
@@ -757,12 +757,6 @@
         "zh": "保密协议",
         "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
         "example": "The head of that state transportation department signed a non-disclosure agreement, an NDA, with Meta."
-      },
-      "take_residents_concerns_seriously": {
-        "en": "take residents' concerns seriously",
-        "zh": "认真对待居民的担忧",
-        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
-        "example": "Furthermore, in a statement, Metta explicitly stated it takes residents' concerns seriously"
       }
     },
     "pairs": {
@@ -804,6 +798,25 @@
           "exact"
         ]
       },
+      "p_c125_c242_question": {
+        "anchor": "question",
+        "clipIds": [
+          "c125_125",
+          "c242_242"
+        ],
+        "windows": [
+          "the logical next question",
+          "it's a good question"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
       "p_c131_c137_roads": {
         "anchor": "roads",
         "clipIds": [
@@ -823,25 +836,6 @@
           "none"
         ]
       },
-      "p_c133_c202_takes": {
-        "anchor": "takes",
-        "clipIds": [
-          "c133_133",
-          "c202_202"
-        ],
-        "windows": [
-          "where the story takes",
-          "takes residents concerns seriously"
-        ],
-        "noteIds": [
-          null,
-          "take_residents_concerns_seriously"
-        ],
-        "match": [
-          "none",
-          "inflected"
-        ]
-      },
       "p_c140_c197_state": {
         "anchor": "state",
         "clipIds": [
@@ -849,8 +843,8 @@
           "c197_197"
         ],
         "windows": [
-          "that nda the state",
-          "to a neighboring state"
+          "that nda the state agency",
+          "billion to a neighboring state"
         ],
         "noteIds": [
           "nondisclosure_agreement",
@@ -956,15 +950,15 @@
           "none"
         ]
       },
-      "p_c205_c208_corporate": {
-        "anchor": "corporate",
+      "p_c216_c234_rural": {
+        "anchor": "rural",
         "clipIds": [
-          "c205_205",
-          "c208_208"
+          "c216_216",
+          "c234_234"
         ],
         "windows": [
-          "failure of metta's corporate",
-          "function not a corporate"
+          "a rural sheriff's department",
+          "silicon valley and rural"
         ],
         "noteIds": [
           null,
@@ -1038,42 +1032,42 @@
       "p_c196_c203_safety",
       "p_c140_c197_state",
       "p_c102_c159_commercial",
-      "p_c133_c202_takes",
       "p_c150_c182_local",
       "p_c190_c211_cannot",
       "p_c75_c156_investigation",
       "p_c131_c137_roads",
       "p_c151_c200_local",
       "p_c34_c50_small",
-      "p_c205_c208_corporate",
       "p_c31_c135_massive",
-      "p_c199_c223_creates"
+      "p_c199_c223_creates",
+      "p_c125_c242_question",
+      "p_c216_c234_rural"
     ],
     "court": [
       "p_c117_c119_drivers",
       "p_c196_c203_safety",
       "p_c140_c197_state",
       "p_c102_c159_commercial",
-      "p_c133_c202_takes",
       "p_c150_c182_local",
       "p_c190_c211_cannot",
       "p_c75_c156_investigation",
       "p_c131_c137_roads",
       "p_c151_c200_local",
       "p_c34_c50_small",
-      "p_c205_c208_corporate",
       "p_c31_c135_massive",
-      "p_c199_c223_creates"
+      "p_c199_c223_creates",
+      "p_c125_c242_question",
+      "p_c216_c234_rural"
     ],
     "stealth": [
       "p_c117_c119_drivers",
       "p_c196_c203_safety",
       "p_c140_c197_state",
       "p_c102_c159_commercial",
-      "p_c133_c202_takes",
       "p_c150_c182_local",
       "p_c190_c211_cannot",
-      "p_c75_c156_investigation"
+      "p_c75_c156_investigation",
+      "p_c131_c137_roads"
     ],
     "starter": "p_c117_c119_drivers"
   }
