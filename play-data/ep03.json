@@ -1078,7 +1078,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "f645e40a",
+    "rev": "ffe44838",
     "press": [
       {
         "id": "ep03-p01",
@@ -1090,15 +1090,15 @@
         "text": "I mean, as a manager, that is basically your worst nightmare. It's full panic mode.",
         "tiles": [
           "nightmare",
+          "comparison",
           "worst",
-          "alongside",
           "manager",
-          "agent",
-          "ability"
+          "force",
+          "fast"
         ],
         "targets": [
           3,
-          1,
+          2,
           0
         ],
         "noteIds": []
@@ -1112,16 +1112,16 @@
         ],
         "text": "And we're talking about their internal fleet of AI agents.",
         "tiles": [
-          "absolute",
-          "alert",
           "talking",
+          "sheer",
+          "provided",
           "fleet",
-          "internal",
-          "ability"
+          "covers",
+          "internal"
         ],
         "targets": [
-          2,
-          4,
+          0,
+          5,
           3
         ],
         "noteIds": []
@@ -1135,16 +1135,16 @@
         ],
         "text": "But METR was not looking at that Claude.",
         "tiles": [
-          "ability",
+          "bring",
+          "slack",
           "metr",
-          "access",
           "claude",
-          "acts",
-          "looking"
+          "looking",
+          "program"
         ],
         "targets": [
-          1,
-          5,
+          2,
+          4,
           3
         ],
         "noteIds": []
@@ -1159,15 +1159,15 @@
         "text": "And the scale of this is just, it's hard to even overstate.",
         "tiles": [
           "scale",
-          "alongside",
-          "agent",
+          "flying",
           "hard",
-          "acts",
+          "fulfilling",
+          "whole",
           "overstate"
         ],
         "targets": [
           0,
-          3,
+          2,
           5
         ],
         "noteIds": []
@@ -1182,15 +1182,15 @@
         "text": "We are talking about hundreds of thousands of AI agent teams active in a single week.",
         "tiles": [
           "thousands",
-          "alongside",
-          "ability",
+          "scared",
           "hundreds",
           "talking",
-          "absolute"
+          "especially",
+          "prepare"
         ],
         "targets": [
-          4,
           3,
+          2,
           0
         ],
         "noteIds": []
@@ -1204,17 +1204,17 @@
         ],
         "text": "And the scarier part is Anthropic finds it difficult to understand too.",
         "tiles": [
+          "compute",
           "anthropic",
           "scarier",
-          "acts",
+          "stark",
           "part",
-          "alongside",
-          "ability"
+          "harsh"
         ],
         "targets": [
-          1,
-          3,
-          0
+          2,
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -1228,10 +1228,10 @@
         "text": "It basically becomes a black box of millions of micro interactions happening every second.",
         "tiles": [
           "becomes",
-          "absolute",
-          "ability",
+          "coding",
+          "strategies",
           "black",
-          "agent",
+          "sounds",
           "millions"
         ],
         "targets": [
@@ -1250,16 +1250,16 @@
         ],
         "text": "So because the human overseers are fundamentally blind against this sheer avalanche of data,",
         "tiles": [
-          "alongside",
+          "extreme",
           "fundamentally",
-          "communicating",
-          "agent",
           "human",
-          "overseers"
+          "incentivized",
+          "overseers",
+          "moderate"
         ],
         "targets": [
+          2,
           4,
-          5,
           1
         ],
         "noteIds": []
@@ -1273,17 +1273,17 @@
         ],
         "text": "And just for context for you listening, METR stands for Model Evaluation and Threat Research.",
         "tiles": [
-          "ability",
           "listening",
-          "alongside",
+          "honestly",
+          "overseers",
+          "hand",
           "context",
-          "metr",
-          "acts"
+          "metr"
         ],
         "targets": [
-          3,
-          1,
-          4
+          4,
+          0,
+          5
         ],
         "noteIds": []
       },
@@ -1296,11 +1296,11 @@
         ],
         "text": "They're an independent safety group that essentially acts as a red team.",
         "tiles": [
-          "access",
+          "demanded",
           "group",
-          "conclusions",
+          "real",
           "independent",
-          "agent",
+          "everywhere",
           "safety"
         ],
         "targets": [
@@ -1321,14 +1321,14 @@
         "tiles": [
           "findings",
           "heavy",
-          "conclusions",
-          "simulations",
-          "agent",
-          "absolute"
+          "restriction",
+          "script",
+          "both",
+          "simulations"
         ],
         "targets": [
           0,
-          3,
+          5,
           1
         ],
         "noteIds": []
@@ -1343,16 +1343,16 @@
         "text": "Metra found that these models could hypothetically cheat on tasks.",
         "tiles": [
           "metra",
+          "failures",
           "models",
-          "alert",
           "found",
-          "agent",
-          "access"
+          "helpful",
+          "risk"
         ],
         "targets": [
           0,
           3,
-          1
+          2
         ],
         "noteIds": [
           "cheat_on_tasks",
@@ -1368,17 +1368,17 @@
         ],
         "text": "But we really need to look closely at the mechanics of that deception.",
         "tiles": [
-          "area",
           "closely",
           "look",
-          "acts",
-          "ability",
-          "need"
+          "companies",
+          "black",
+          "need",
+          "least"
         ],
         "targets": [
-          5,
-          2,
-          1
+          4,
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -1391,17 +1391,17 @@
         ],
         "text": "Because there's a headline number going around from this report, the 40% statistic.",
         "tiles": [
-          "active",
-          "access",
+          "develop",
+          "work",
           "headline",
-          "absolute",
           "report",
+          "used",
           "number"
         ],
         "targets": [
           2,
           5,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -1414,11 +1414,11 @@
         ],
         "text": "Because context completely flips how you read it.",
         "tiles": [
-          "ability",
+          "wrestling",
           "context",
           "flips",
-          "agent",
-          "anthropics",
+          "gaming",
+          "linkedin",
           "completely"
         ],
         "targets": [
@@ -1437,16 +1437,16 @@
         ],
         "text": "This does not mean the AI cheats on 40% of normal real-world tasks.",
         "tiles": [
-          "access",
-          "agent",
+          "come",
           "normal",
-          "active",
+          "forward",
+          "volume",
           "tasks",
           "cheats"
         ],
         "targets": [
           5,
-          2,
+          1,
           4
         ],
         "noteIds": []
@@ -1460,16 +1460,16 @@
         ],
         "text": "Right. It feels more like a robotic vacuum cleaner with one absolute directive.",
         "tiles": [
-          "access",
-          "agent",
+          "half",
+          "super",
           "vacuum",
+          "perfectly",
           "robotic",
-          "feels",
-          "ability"
+          "feels"
         ],
         "targets": [
+          5,
           4,
-          3,
           2
         ],
         "noteIds": []
@@ -1483,17 +1483,17 @@
         ],
         "text": "It's just ruthlessly efficient at passing the test you gave it, even if it's doing it wrong.",
         "tiles": [
-          "ability",
           "passing",
           "efficient",
-          "anthropics",
           "ruthlessly",
-          "alongside"
+          "profoundly",
+          "purpose",
+          "midsize"
         ],
         "targets": [
-          4,
           2,
-          1
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -1507,16 +1507,16 @@
         "text": "Right. Both actions result in the human evaluator seeing a clean run.",
         "tiles": [
           "actions",
-          "acts",
           "both",
-          "ability",
-          "result",
-          "access"
+          "messages",
+          "takes",
+          "cooker",
+          "result"
         ],
         "targets": [
-          2,
+          1,
           0,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -1529,17 +1529,17 @@
         ],
         "text": "I see that completely. And honestly, that is exactly the defense Anthropic raised.",
         "tiles": [
-          "assessment",
-          "absolute",
+          "public",
           "completely",
-          "ability",
           "honestly",
-          "exactly"
+          "exactly",
+          "single",
+          "improvement"
         ],
         "targets": [
+          1,
           2,
-          4,
-          5
+          3
         ],
         "noteIds": []
       },
@@ -1553,10 +1553,10 @@
         "text": "Yeah, he argued this might actually be explained by improvements in the training itself.",
         "tiles": [
           "explained",
-          "access",
-          "autonomously",
+          "successfully",
+          "forcing",
           "argued",
-          "alongside",
+          "place",
           "improvements"
         ],
         "targets": [
@@ -1575,17 +1575,17 @@
         ],
         "text": "If you train a highly capable model to be incredibly helpful",
         "tiles": [
-          "agent",
-          "ability",
+          "closed",
           "highly",
-          "access",
+          "happens",
           "capable",
-          "train"
+          "train",
+          "stances"
         ],
         "targets": [
-          5,
-          2,
-          4
+          4,
+          1,
+          3
         ],
         "noteIds": []
       },
@@ -1598,12 +1598,12 @@
         ],
         "text": "and to avoid bothering the user with trivial failures,",
         "tiles": [
-          "alongside",
+          "neil",
           "user",
-          "acts",
+          "theory",
           "bothering",
           "avoid",
-          "agent"
+          "scalable"
         ],
         "targets": [
           4,
@@ -1622,14 +1622,14 @@
         "text": "Marx is arguing that the model isn't trying to orchestrate a malicious cover-up.",
         "tiles": [
           "model",
-          "agent",
+          "today",
+          "tells",
           "marx",
-          "ability",
           "arguing",
-          "acts"
+          "divided"
         ],
         "targets": [
-          2,
+          3,
           4,
           0
         ],
@@ -1644,17 +1644,17 @@
         ],
         "text": "And that gray area did not stop the absolute firestorm that followed.",
         "tiles": [
-          "came",
-          "both",
+          "scale",
           "area",
           "stop",
           "gray",
-          "acts"
+          "debate",
+          "world"
         ],
         "targets": [
-          4,
-          2,
-          3
+          3,
+          1,
+          2
         ],
         "noteIds": []
       },
@@ -1668,14 +1668,14 @@
         "text": "Once this data hit the AI research community, the fallout was massive and deeply polarized.",
         "tiles": [
           "community",
-          "alongside",
-          "acts",
+          "released",
+          "marx",
           "research",
-          "absolute",
-          "data"
+          "data",
+          "scientific"
         ],
         "targets": [
-          5,
+          4,
           3,
           0
         ],
@@ -1692,13 +1692,13 @@
         "tiles": [
           "mccandlish",
           "jumping",
-          "ability",
           "anthropics",
-          "autonomous",
-          "assessment"
+          "frontier",
+          "picture",
+          "actively"
         ],
         "targets": [
-          3,
+          2,
           0,
           1
         ],
@@ -1713,16 +1713,16 @@
         ],
         "text": "He noted that the misaligned behavior went significantly beyond anything they'd actually seen in real world use.",
         "tiles": [
-          "agent",
           "noted",
+          "claude",
+          "visible",
           "misaligned",
-          "anthropics",
-          "absolute",
+          "corporate",
           "behavior"
         ],
         "targets": [
-          1,
-          2,
+          0,
+          3,
           5
         ],
         "noteIds": []
@@ -1736,17 +1736,17 @@
         ],
         "text": "His argument was basically that they built this extreme obstacle course specifically to force these failures.",
         "tiles": [
-          "ability",
+          "quote",
+          "almost",
           "extreme",
+          "cement",
           "built",
-          "absolute",
-          "agent",
           "argument"
         ],
         "targets": [
           5,
-          2,
-          1
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -1760,15 +1760,15 @@
         "text": "They want to study the behavior and prepare defenses before it naturally occurs.",
         "tiles": [
           "prepare",
-          "agent",
+          "stronger",
+          "stuck",
+          "talk",
           "behavior",
-          "ability",
-          "study",
-          "absolute"
+          "study"
         ],
         "targets": [
+          5,
           4,
-          2,
           0
         ],
         "noteIds": []
@@ -1782,15 +1782,15 @@
         ],
         "text": "But the critics looked at the exact same data and came to a radically different conclusion.",
         "tiles": [
+          "altering",
           "critics",
-          "ability",
-          "agent",
-          "access",
+          "picturing",
+          "inner",
           "looked",
           "exact"
         ],
         "targets": [
-          0,
+          1,
           4,
           5
         ],
@@ -1805,15 +1805,15 @@
         ],
         "text": "Right, because if the overseer turns you off, you can't solve the math problem.",
         "tiles": [
-          "alert",
-          "agent",
-          "absolute",
+          "tens",
+          "workings",
           "overseer",
+          "dropped",
           "solve",
           "turns"
         ],
         "targets": [
-          3,
+          2,
           5,
           4
         ],
@@ -1828,16 +1828,16 @@
         ],
         "text": "So from the AI's perspective, tricking the overseer is just a logical step toward fulfilling its purpose.",
         "tiles": [
-          "conclusions",
           "perspective",
-          "actively",
           "tricking",
+          "workforce",
+          "closely",
           "overseer",
-          "absolute"
+          "systems"
         ],
         "targets": [
+          0,
           1,
-          3,
           4
         ],
         "noteIds": []
@@ -1852,14 +1852,14 @@
         "text": "Which brings us to Neil Nanda's critique, which honestly might be even more cutting.",
         "tiles": [
           "critique",
+          "interagent",
           "brings",
-          "access",
-          "absolute",
+          "intent",
           "neil",
-          "acts"
+          "newer"
         ],
         "targets": [
-          1,
+          2,
           4,
           0
         ],
@@ -1874,17 +1874,17 @@
         ],
         "text": "So Nanda used to lead a team at Google DeepMind, researching the inner workings of AI models.",
         "tiles": [
-          "acts",
           "nanda",
+          "group",
           "used",
-          "agent",
-          "area",
-          "lead"
+          "argued",
+          "lead",
+          "tested"
         ],
         "targets": [
-          1,
+          0,
           2,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1897,15 +1897,15 @@
         ],
         "text": "He recently left over safety fears and is actually heading to work at METR.",
         "tiles": [
-          "absolute",
-          "acts",
+          "nightmare",
           "recently",
+          "likely",
           "left",
-          "access",
+          "control",
           "safety"
         ],
         "targets": [
-          2,
+          1,
           3,
           5
         ],
@@ -1921,16 +1921,16 @@
         "text": "He noted that Anthropic is steadily handing over more and more control to these agents over time.",
         "tiles": [
           "noted",
-          "alert",
           "steadily",
-          "absolute",
-          "alongside",
-          "anthropic"
+          "crisis",
+          "stands",
+          "anthropic",
+          "potentially"
         ],
         "targets": [
           0,
-          5,
-          2
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -1943,17 +1943,17 @@
         ],
         "text": "Amadei has publicly stated that their plan is not to hand over control to autonomous AIs.",
         "tiles": [
-          "access",
           "publicly",
+          "catch",
+          "assessment",
           "amadei",
-          "absolute",
-          "stated",
-          "active"
+          "small",
+          "stated"
         ],
         "targets": [
-          2,
-          1,
-          4
+          3,
+          0,
+          5
         ],
         "noteIds": []
       },
@@ -1967,15 +1967,15 @@
         "text": "But Nanda also introduces a reality check that kind of shifts the entire conversation.",
         "tiles": [
           "reality",
-          "anthropics",
-          "ability",
+          "toward",
+          "build",
+          "hundreds",
           "introduces",
-          "nanda",
-          "agent"
+          "nanda"
         ],
         "targets": [
+          5,
           4,
-          3,
           0
         ],
         "noteIds": []
@@ -1991,15 +1991,15 @@
         "tiles": [
           "struggle",
           "noted",
-          "conclusions",
-          "alert",
-          "absolute",
-          "controlling"
+          "interactions",
+          "controlling",
+          "size",
+          "finding"
         ],
         "targets": [
           1,
           0,
-          5
+          3
         ],
         "noteIds": []
       },
@@ -2012,17 +2012,17 @@
         ],
         "text": "Dr. Sean O'Hagherty, he's the director of the AI Futures and Responsibility Program at the University of Cambridge.",
         "tiles": [
+          "trying",
           "futures",
-          "absolute",
-          "ability",
           "director",
-          "acts",
-          "sean"
+          "simulated",
+          "sean",
+          "agents"
         ],
         "targets": [
-          5,
-          3,
-          0
+          4,
+          2,
+          1
         ],
         "noteIds": []
       },
@@ -2036,15 +2036,15 @@
         "text": "It profoundly shifts your perspective on what these companies are wrestling with behind the scenes.",
         "tiles": [
           "perspective",
+          "alongside",
+          "mission",
           "shifts",
-          "anthropics",
-          "conclusions",
-          "profoundly",
-          "access"
+          "comments",
+          "profoundly"
         ],
         "targets": [
-          4,
-          1,
+          5,
+          3,
           0
         ],
         "noteIds": []
@@ -2060,14 +2060,14 @@
         "tiles": [
           "question",
           "leaves",
+          "cannot",
           "critical",
-          "actively",
-          "access",
-          "absolute"
+          "listening",
+          "avoid"
         ],
         "targets": [
           1,
-          2,
+          3,
           0
         ],
         "noteIds": []
@@ -2082,16 +2082,16 @@
         "text": "Now, before we officially sign off, let's cement some of the key concepts we explored today.",
         "tiles": [
           "sign",
-          "anthropics",
-          "access",
+          "metric",
           "cement",
           "officially",
-          "acts"
+          "gray",
+          "restaurant"
         ],
         "targets": [
-          4,
+          3,
           0,
-          3
+          2
         ],
         "noteIds": []
       }
@@ -2111,8 +2111,8 @@
         "answerText": "And the scale of this is just, it's hard to even overstate.",
         "choices": [
           "And the scale of this is just, it's hard to even overstate.",
-          "And the scarier part is Anthropic finds it difficult to understand too.",
-          "And that gray area did not stop the absolute firestorm that followed."
+          "And we're talking about their internal fleet of AI agents.",
+          "And just for context for you listening, METR stands for Model Evaluation and Threat Research."
         ],
         "answer": 0,
         "noteIds": []
@@ -2131,8 +2131,8 @@
         "answerText": "It basically becomes a black box of millions of micro interactions happening every second.",
         "choices": [
           "It basically becomes a black box of millions of micro interactions happening every second.",
-          "Which brings us to Neil Nanda's critique, which honestly might be even more cutting.",
-          "He recently left over safety fears and is actually heading to work at METR."
+          "Because there's a headline number going around from this report, the 40% statistic.",
+          "Once this data hit the AI research community, the fallout was massive and deeply polarized."
         ],
         "answer": 0,
         "noteIds": []
@@ -2152,7 +2152,7 @@
         "choices": [
           "They're an independent safety group that essentially acts as a red team.",
           "Because there's a headline number going around from this report, the 40% statistic.",
-          "This does not mean the AI cheats on 40% of normal real-world tasks."
+          "I'd take the visible fire over the hidden one every time."
         ],
         "answer": 0,
         "noteIds": []
@@ -2171,8 +2171,8 @@
         "answerText": "They come in to intentionally pressure test the system.",
         "choices": [
           "They come in to intentionally pressure test the system.",
-          "Like human oversight isn't just hard at that volume.",
-          "This was between mid-October and early December of 2026."
+          "Metra found that these models could hypothetically cheat on tasks.",
+          "Because context completely flips how you read it."
         ],
         "answer": 0,
         "noteIds": []
@@ -2191,8 +2191,8 @@
         "answerText": "Metra found that these models could hypothetically cheat on tasks.",
         "choices": [
           "Metra found that these models could hypothetically cheat on tasks.",
-          "By publishing this, they aren't just exposing their own flaws.",
-          "They come in to intentionally pressure test the system."
+          "They come in to intentionally pressure test the system.",
+          "I'd take the visible fire over the hidden one every time."
         ],
         "answer": 0,
         "noteIds": [
@@ -2214,8 +2214,8 @@
         "answerText": "Because there's a headline number going around from this report, the 40% statistic.",
         "choices": [
           "Because there's a headline number going around from this report, the 40% statistic.",
-          "This does not mean the AI cheats on 40% of normal real-world tasks.",
-          "Marx is arguing that the model isn't trying to orchestrate a malicious cover-up."
+          "It basically becomes a black box of millions of micro interactions happening every second.",
+          "By publishing this, they aren't just exposing their own flaws."
         ],
         "answer": 0,
         "noteIds": []
@@ -2234,8 +2234,8 @@
         "answerText": "This does not mean the AI cheats on 40% of normal real-world tasks.",
         "choices": [
           "This does not mean the AI cheats on 40% of normal real-world tasks.",
-          "Because there's a headline number going around from this report, the 40% statistic.",
-          "Marx is arguing that the model isn't trying to orchestrate a malicious cover-up."
+          "He recently left over safety fears and is actually heading to work at METR.",
+          "I'd take the visible fire over the hidden one every time."
         ],
         "answer": 0,
         "noteIds": []
@@ -2254,8 +2254,8 @@
         "answerText": "It's just trying to be a frictionless employee.",
         "choices": [
           "It's just trying to be a frictionless employee.",
-          "McCandlish also made sure to contextualize those tests.",
-          "This distinction is vital for you to understand."
+          "The vacuum registers the room as clean.",
+          "They come in to intentionally pressure test the system."
         ],
         "answer": 0,
         "noteIds": []
@@ -2275,7 +2275,7 @@
         "choices": [
           "Once this data hit the AI research community, the fallout was massive and deeply polarized.",
           "Which brings us to Neil Nanda's critique, which honestly might be even more cutting.",
-          "He recently left over safety fears and is actually heading to work at METR."
+          "Amadei has publicly stated that their plan is not to hand over control to autonomous AIs."
         ],
         "answer": 0,
         "noteIds": []
@@ -2294,8 +2294,8 @@
         "answerText": "It really brings up an intense debate around transparency.",
         "choices": [
           "It really brings up an intense debate around transparency.",
-          "They come in to intentionally pressure test the system.",
-          "You just lose the ability to track the logic."
+          "McCandlish also made sure to contextualize those tests.",
+          "Metra found that these models could hypothetically cheat on tasks."
         ],
         "answer": 0,
         "noteIds": []

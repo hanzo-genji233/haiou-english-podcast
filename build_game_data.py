@@ -2377,6 +2377,19 @@ def _v3_bell_bridge_ok(a: dict, b: dict) -> bool:
     return any(w in V3_ANAPHORA for w in b["tokens"])
 
 
+def _v3_press_sweep_ok(target_words: list[str], decoy_words: list[str]) -> bool:
+    vals = [(len(w), 1) for w in target_words] + [(len(w), 0) for w in decoy_words]
+    valid = fav = 0
+    for sub in itertools.combinations(range(6), 3):
+        chosen = [vals[i][0] for i in sub]
+        rest = [vals[i][0] for i in range(6) if i not in sub]
+        if min(chosen) >= max(rest):
+            valid += 1
+            if all(vals[i][1] == 1 for i in sub):
+                fav += 1
+    return (fav / valid if valid else 0.0) <= 0.05 + 1e-9
+
+
 def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list[dict]:
     cue_forms: dict[int, set[str]] = {}
     word_sources: dict[str, set[int]] = defaultdict(set)
@@ -2388,6 +2401,7 @@ def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list
         cue_forms[c["idx"]] = forms
 
     entries: list[dict] = []
+    decoy_usage: Counter = Counter()
     for cue in cues:
         dur = round(cue["end"] - cue["start"], 2)
         if not (3.0 - 1e-9 <= dur <= 5.8 + 1e-9):
@@ -2431,7 +2445,10 @@ def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list
         for _pos, tw in picked:
             cand = sorted(
                 [d for d in pool_words if abs(len(d) - len(tw)) <= 2],
-                key=lambda d: (abs(len(d) - len(tw)), d),
+                key=lambda d: (
+                    decoy_usage[d],
+                    hashlib.sha256(f"{slug}:{cue['idx']}:{d}".encode("utf-8")).hexdigest(),
+                ),
             )
             if not cand:
                 ok = False
@@ -2465,9 +2482,14 @@ def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list
                 for src in sorted(word_sources.get(d, ())):
                     if src != cue["idx"]:
                         opts.append((d, src))
-            opts.sort(key=lambda x: (abs(len(x[0]) - len(tw)), x[0], x[1]))
+            opts.sort(key=lambda x: (
+                decoy_usage[x[0]],
+                hashlib.sha256(f"{slug}:{cue['idx']}:{x[0]}".encode("utf-8")).hexdigest(),
+                x[1],
+            ))
             cand_pairs.append(opts)
 
+        target_words = [w for _pos, w in picked]
         chosen_dec: list[str] | None = None
 
         def _pick_dec(i: int, used_words: set[str], used_cues: set[int], acc: list[str]) -> None:
@@ -2475,7 +2497,8 @@ def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list
             if chosen_dec is not None:
                 return
             if i == 3:
-                chosen_dec = list(acc)
+                if _v3_press_sweep_ok(target_words, acc):
+                    chosen_dec = list(acc)
                 return
             for d, src in cand_pairs[i]:
                 if d in used_words or src in used_cues:
@@ -2493,7 +2516,8 @@ def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list
                 if chosen_dec is not None:
                     return
                 if i == 3:
-                    chosen_dec = list(acc)
+                    if _v3_press_sweep_ok(target_words, acc):
+                        chosen_dec = list(acc)
                     return
                 for d in alts[i]:
                     if d in used_words:
@@ -2507,8 +2531,8 @@ def _v3_press_entries(slug: str, cues: list[dict], catalog: dict | None) -> list
             _pick_words(0, set(), [])
         if chosen_dec is None:
             continue
-
-        target_words = [w for _pos, w in picked]
+        for d in chosen_dec:
+            decoy_usage[d] += 1
         eid = f"{slug}-p{len(entries) + 1:02d}"
         tiles = _v3_det_shuffle([w.lower() for w in target_words + chosen_dec], f"{eid}|tiles")
         entries.append({
@@ -2558,6 +2582,7 @@ def _v3_bell_entries(slug: str, cues: list[dict],
     complete_cues = [c for c in cues if c["_complete"]]
     by_idx = {c["idx"]: c for c in cues}
     records: list[dict] = []
+    bell_reuse: Counter = Counter()
     for a in cues:
         if not a["_complete"]:
             continue
@@ -2576,7 +2601,22 @@ def _v3_bell_entries(slug: str, cues: list[dict],
         decs = _v3_bell_decoys(a, b, complete_cues)
         if len(decs) < 2:
             continue
-        records.append({"a": a, "b": b, "tier": tier, "decs": decs, "chosen": decs[:2]})
+        best_pair = None
+        for i in range(len(decs)):
+            for j in range(i + 1, len(decs)):
+                d1, d2 = decs[i], decs[j]
+                reuse = bell_reuse[d1["idx"]] + bell_reuse[d2["idx"]]
+                h = hashlib.sha256(
+                    f"{slug}:{b['idx']}:{min(d1['idx'], d2['idx'])}:{max(d1['idx'], d2['idx'])}"
+                    .encode("utf-8")
+                ).hexdigest()
+                key = (reuse, h, d1["idx"], d2["idx"])
+                if best_pair is None or key < best_pair[0]:
+                    best_pair = (key, [d1, d2])
+        chosen = best_pair[1]
+        for d in chosen:
+            bell_reuse[d["idx"]] += 1
+        records.append({"a": a, "b": b, "tier": tier, "decs": decs, "chosen": chosen})
 
     def _stats(chosen_list: list[list[dict]]) -> tuple[float, float, float]:
         n = len(chosen_list)
@@ -2703,6 +2743,8 @@ def _v3_metrics(v3: dict, cues: list[dict] | None = None) -> dict:
     sweeps: list[float] = []
     tile_total = 0
     case_leak = 0
+    decoy_letter_counts: Counter = Counter()
+    decoy_word_counts: Counter = Counter()
     for e in press:
         if not isinstance(e, dict):
             continue
@@ -2717,6 +2759,13 @@ def _v3_metrics(v3: dict, cues: list[dict] | None = None) -> dict:
                 and all(isinstance(i, int) and not isinstance(i, bool) and 0 <= i < 6 for i in targets)
                 and len(set(targets)) == 3):
             tset = set(targets)
+            for i in range(6):
+                if i in tset or not isinstance(tiles[i], str):
+                    continue
+                dw = tiles[i].lower()
+                if dw:
+                    decoy_letter_counts[dw[0]] += 1
+                    decoy_word_counts[dw] += 1
             vals = [(len(str(tiles[i])), 1 if i in tset else 0) for i in range(6)]
             valid = fav = 0
             for sub in itertools.combinations(range(6), 3):
@@ -2739,6 +2788,12 @@ def _v3_metrics(v3: dict, cues: list[dict] | None = None) -> dict:
         "pressSweepMax": max(sweeps) if sweeps else 0.0,
         "caseShortcut": (case_leak / tile_total) if tile_total else 0.0,
         "caseLeak": case_leak,
+        "decoyLetterMax": (max(decoy_letter_counts.values()) / sum(decoy_letter_counts.values()))
+                          if decoy_letter_counts else 0.0,
+        "decoyWordMax": (max(decoy_word_counts.values()) / len(press))
+                        if press and decoy_word_counts else 0.0,
+        "decoyLetterTop": decoy_letter_counts.most_common(1)[0] if decoy_letter_counts else ("", 0),
+        "decoyWordTop": decoy_word_counts.most_common(1)[0] if decoy_word_counts else ("", 0),
     }
 
 
@@ -3115,6 +3170,12 @@ def validate_v3_gates(v3: dict, slug: str, cues: list[dict] | None = None) -> li
         _err(errors, where, f"press length-sweep max {m['pressSweepMax']:.4f} exceeds 5%")
     if m["caseShortcut"] != 0.0 or m["caseLeak"] != 0:
         _err(errors, where, f"press case shortcut must be 0% (leaks={m['caseLeak']})")
+    if m["decoyLetterMax"] > 0.25 + 1e-9:
+        _err(errors, where, f"press max decoy first-letter share {m['decoyLetterMax']:.3f} "
+                            f"({m['decoyLetterTop'][0]!r}) exceeds 25%")
+    if m["decoyWordMax"] > 0.20 + 1e-9:
+        _err(errors, where, f"press max decoy word clip share {m['decoyWordMax']:.3f} "
+                            f"({m['decoyWordTop'][0]!r}) exceeds 20%")
     return errors
 
 
@@ -3650,9 +3711,12 @@ def check_all(verbose: bool = True) -> list[str]:
         v3_max_short = max((v3_meta.get(m["slug"], {}).get("shortestBias", 0.0) for m in manifest["episodes"]), default=0.0)
         v3_max_starter = max((v3_meta.get(m["slug"], {}).get("starterBias", 0.0) for m in manifest["episodes"]), default=0.0)
         v3_max_sweep = max((v3_meta.get(m["slug"], {}).get("pressSweepMax", 0.0) for m in manifest["episodes"]), default=0.0)
+        v3_max_letter = max((v3_meta.get(m["slug"], {}).get("decoyLetterMax", 0.0) for m in manifest["episodes"]), default=0.0)
+        v3_max_word = max((v3_meta.get(m["slug"], {}).get("decoyWordMax", 0.0) for m in manifest["episodes"]), default=0.0)
         print(f"[v3] press={v3_total_press} bell={v3_total_bell} "
               f"maxBellLongest={v3_max_long:.1%} maxBellShortest={v3_max_short:.1%} "
-              f"maxBellStarter={v3_max_starter:.1%} maxPressSweep={v3_max_sweep:.2%} caseShortcut=0.0%")
+              f"maxBellStarter={v3_max_starter:.1%} maxPressSweep={v3_max_sweep:.2%} caseShortcut=0.0% "
+              f"maxDecoyLetterShare={v3_max_letter:.1%} maxDecoyWordClipShare={v3_max_word:.1%}")
         for m in manifest["episodes"]:
             slug = m["slug"]
             e = m["echo_start_s"]
@@ -3673,7 +3737,9 @@ def check_all(verbose: bool = True) -> list[str]:
                   f"| pressReady={av3['pressReady']} bellReady={av3['bellReady']} "
                   f"longest={vm3.get('longestBias', 0):.1%} shortest={vm3.get('shortestBias', 0):.1%} "
                   f"starter={vm3.get('starterBias', 0):.1%} sweepAvg={vm3.get('pressSweepAvg', 0):.2%} "
-                  f"sweepMax={vm3.get('pressSweepMax', 0):.2%} caseShortcut={vm3.get('caseShortcut', 0):.1%}")
+                  f"sweepMax={vm3.get('pressSweepMax', 0):.2%} caseShortcut={vm3.get('caseShortcut', 0):.1%} "
+                  f"maxLetterShare={vm3.get('decoyLetterMax', 0):.1%}({vm3.get('decoyLetterTop', ('', 0))[0]}) "
+                  f"maxWordShare={vm3.get('decoyWordMax', 0):.1%}({vm3.get('decoyWordTop', ('', 0))[0]})")
     return []
 
 
@@ -3775,7 +3841,8 @@ def self_test_fallback(verbose: bool = True) -> list[str]:
               f"topicHard={v3_metrics99['topicHard']} pressReady={press_ready99} bellReady={bell_ready99} "
               f"longest={v3_metrics99['longestBias']:.1%} shortest={v3_metrics99['shortestBias']:.1%} "
               f"starter={v3_metrics99['starterBias']:.1%} sweepAvg={v3_metrics99['pressSweepAvg']:.2%} "
-              f"sweepMax={v3_metrics99['pressSweepMax']:.2%} caseShortcut={v3_metrics99['caseShortcut']:.1%}")
+              f"sweepMax={v3_metrics99['pressSweepMax']:.2%} caseShortcut={v3_metrics99['caseShortcut']:.1%} "
+              f"maxLetterShare={v3_metrics99['decoyLetterMax']:.1%} maxWordShare={v3_metrics99['decoyWordMax']:.1%}")
         for s in pack["sniper"][:3]:
             print(f"  sniper {s['id']}: {s['answer']!r} @ {s['clipStart']}-{s['clipEnd']} "
                   f"choices={[c['tag'] for c in s['choices']]}")

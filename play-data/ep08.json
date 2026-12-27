@@ -1076,7 +1076,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "8a2d7357",
+    "rev": "8a578583",
     "press": [
       {
         "id": "ep08-p01",
@@ -1087,17 +1087,17 @@
         ],
         "text": "Exactly. Maybe you asked it to help you draft this really difficult email to a colleague.",
         "tiles": [
-          "account",
           "help",
+          "john",
+          "unpack",
           "exactly",
           "asked",
-          "added",
-          "acts"
+          "lives"
         ],
         "targets": [
-          2,
           3,
-          1
+          4,
+          0
         ],
         "noteIds": []
       },
@@ -1110,17 +1110,17 @@
         ],
         "text": "Right. We all do. Or maybe even take it a step further.",
         "tiles": [
-          "account",
-          "adds",
           "further",
           "step",
           "take",
-          "acts"
+          "follow",
+          "output",
+          "input"
         ],
         "targets": [
-          4,
-          3,
-          2
+          2,
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -1133,17 +1133,17 @@
         ],
         "text": "That is the big question because it is a profound shift in our daily lives.",
         "tiles": [
-          "abruptly",
           "shift",
           "question",
-          "absolute",
+          "modern",
           "profound",
-          "added"
+          "engineers",
+          "amid"
         ],
         "targets": [
-          2,
-          4,
-          1
+          1,
+          3,
+          0
         ],
         "noteIds": []
       },
@@ -1156,9 +1156,9 @@
         ],
         "text": "I mean, we are no longer just interacting with a tool, right?",
         "tiles": [
-          "accountable",
+          "battleground",
           "interacting",
-          "absorb",
+          "story",
           "longer",
           "acts",
           "tool"
@@ -1179,16 +1179,16 @@
         ],
         "text": "Not the way we use like a calculator or a basic search engine.",
         "tiles": [
-          "absolutely",
+          "validates",
+          "look",
+          "heated",
           "calculator",
-          "absorb",
           "basic",
-          "added",
           "search"
         ],
         "targets": [
-          1,
           3,
+          4,
           5
         ],
         "noteIds": []
@@ -1202,17 +1202,17 @@
         ],
         "text": "We are interacting with an interface that is actively simulating a personality.",
         "tiles": [
-          "abruptly",
           "actively",
-          "accountable",
           "interface",
-          "according",
+          "threshold",
+          "mislead",
+          "calculator",
           "interacting"
         ],
         "targets": [
           5,
-          3,
-          1
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -1227,15 +1227,15 @@
         "tiles": [
           "beings",
           "human",
+          "mention",
           "evolutionary",
-          "absorb",
-          "added",
-          "aggressively"
+          "consequences",
+          "states"
         ],
         "targets": [
           1,
           0,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -1250,10 +1250,10 @@
         "tiles": [
           "socially",
           "conditioned",
-          "accountable",
+          "religious",
           "exactly",
-          "abruptly",
-          "account"
+          "standpoint",
+          "backstop"
         ],
         "targets": [
           3,
@@ -1272,16 +1272,16 @@
         "text": "We seek out connection when we feel, you know, that we are being heard.",
         "tiles": [
           "connection",
-          "absolutely",
+          "accountable",
+          "case",
           "seek",
-          "feel",
-          "acts",
-          "adds"
+          "take",
+          "feel"
         ],
         "targets": [
-          2,
+          3,
           0,
-          3
+          5
         ],
         "noteIds": []
       },
@@ -1294,16 +1294,16 @@
         ],
         "text": "And that concept is personhood for artificial intelligence.",
         "tiles": [
-          "accomplish",
-          "account",
+          "works",
+          "insiders",
           "artificial",
           "concept",
-          "personhood",
-          "absolutely"
+          "business",
+          "personhood"
         ],
         "targets": [
           3,
-          4,
+          5,
           2
         ],
         "noteIds": []
@@ -1317,17 +1317,17 @@
         ],
         "text": "Yeah, they issue a very stark warning about the illusion of empathy.",
         "tiles": [
-          "agent",
-          "address",
           "issue",
-          "added",
+          "figure",
+          "agents",
           "warning",
+          "technical",
           "stark"
         ],
         "targets": [
-          2,
+          0,
           5,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -1340,15 +1340,15 @@
         ],
         "text": "Right. Solicit human empathy. That is the operative phrase there.",
         "tiles": [
-          "added",
-          "address",
+          "lawmakers",
+          "bunch",
+          "perfectly",
           "solicit",
-          "account",
           "empathy",
           "human"
         ],
         "targets": [
-          2,
+          3,
           5,
           4
         ],
@@ -1366,14 +1366,14 @@
         "text": "It is. Because the authors of the letter are pointing out a deliberate engineering choice.",
         "tiles": [
           "letter",
-          "abruptly",
-          "account",
           "authors",
-          "absorb",
+          "weinberg",
+          "penalty",
+          "explicitly",
           "pointing"
         ],
         "targets": [
-          3,
+          1,
           0,
           5
         ],
@@ -1389,16 +1389,16 @@
         "text": "Under the hood, these large language models are just complex statistical engines.",
         "tiles": [
           "hood",
-          "acts",
-          "added",
+          "tangible",
+          "twinge",
+          "control",
           "language",
-          "large",
-          "abruptly"
+          "large"
         ],
         "targets": [
           0,
-          4,
-          3
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -1411,16 +1411,16 @@
         ],
         "text": "Right. They are rapidly calculating the probability of which word should follow the next word",
         "tiles": [
+          "reciprocate",
+          "certain",
           "rapidly",
-          "account",
           "calculating",
-          "algorithmic",
-          "accountable",
+          "normalizes",
           "probability"
         ],
         "targets": [
-          0,
           2,
+          3,
           5
         ],
         "noteIds": []
@@ -1436,14 +1436,14 @@
         "tiles": [
           "delivered",
           "conversational",
-          "account",
+          "consequential",
+          "granular",
           "natural",
-          "according",
-          "accountability"
+          "topic"
         ],
         "targets": [
           0,
-          3,
+          4,
           1
         ],
         "noteIds": []
@@ -1458,14 +1458,14 @@
         "text": "The psychological effect is practically indistinguishable from genuine lived empathy.",
         "tiles": [
           "practically",
-          "accountable",
+          "deeply",
           "effect",
-          "brainstorming",
-          "absorb",
-          "psychological"
+          "technically",
+          "psychological",
+          "transformation"
         ],
         "targets": [
-          5,
+          4,
           2,
           0
         ],
@@ -1480,17 +1480,17 @@
         ],
         "text": "Coded entirely to maximize your engagement time on their platform.",
         "tiles": [
+          "warning",
           "entirely",
-          "added",
           "coded",
-          "maximize",
-          "absolute",
-          "abruptly"
+          "responds",
+          "similar",
+          "maximize"
         ],
         "targets": [
           2,
-          0,
-          3
+          1,
+          5
         ],
         "noteIds": []
       },
@@ -1503,17 +1503,17 @@
         ],
         "text": "Yeah. They argue it opens people up to serious mental and emotional manipulation.",
         "tiles": [
-          "agent",
           "serious",
+          "confiding",
           "argue",
-          "added",
           "opens",
-          "address"
+          "engine",
+          "finger"
         ],
         "targets": [
           2,
-          4,
-          1
+          3,
+          0
         ],
         "noteIds": []
       },
@@ -1527,16 +1527,16 @@
         "text": "But it brings up a much deeper philosophical puzzle that the sources highlight.",
         "tiles": [
           "brings",
-          "absurd",
           "deeper",
-          "absorb",
-          "brainstorming",
-          "philosophical"
+          "fundamentally",
+          "philosophical",
+          "weekend",
+          "social"
         ],
         "targets": [
           0,
-          2,
-          5
+          1,
+          3
         ],
         "noteIds": []
       },
@@ -1550,15 +1550,15 @@
         "text": "Because for centuries, we have defined consciousness by the output, right?",
         "tiles": [
           "consciousness",
+          "jurisdiction",
           "defined",
           "centuries",
-          "brainstorming",
-          "according",
-          "account"
+          "officials",
+          "sides"
         ],
         "targets": [
+          3,
           2,
-          1,
           0
         ],
         "noteIds": []
@@ -1575,9 +1575,9 @@
           "generate",
           "outputs",
           "machine",
-          "abruptly",
-          "account",
-          "address"
+          "points",
+          "governance",
+          "messy"
         ],
         "targets": [
           2,
@@ -1595,17 +1595,17 @@
         ],
         "text": "Several current and former AI company employees actually signed this letter against personhood too.",
         "tiles": [
-          "address",
           "former",
           "current",
           "several",
-          "absorb",
-          "account"
+          "cause",
+          "part",
+          "limited"
         ],
         "targets": [
-          3,
           2,
-          1
+          1,
+          0
         ],
         "noteIds": []
       },
@@ -1618,16 +1618,16 @@
         ],
         "text": "The insiders, like the people actually building the slot machines, they're worried too.",
         "tiles": [
-          "abruptly",
           "building",
           "insiders",
-          "absolute",
-          "acts",
+          "earlier",
+          "connect",
+          "stop",
           "slot"
         ],
         "targets": [
-          2,
           1,
+          0,
           5
         ],
         "noteIds": []
@@ -1642,14 +1642,14 @@
         "text": "It absolutely grounds the philosophical debate in immediate practical reality.",
         "tiles": [
           "grounds",
-          "accomplish",
           "absolutely",
-          "account",
-          "brainstorming",
+          "required",
+          "interacts",
+          "traditional",
           "philosophical"
         ],
         "targets": [
-          2,
+          1,
           0,
           5
         ],
@@ -1666,13 +1666,13 @@
         "tiles": [
           "theology",
           "stop",
-          "acts",
-          "abruptly",
-          "added",
-          "story"
+          "story",
+          "neither",
+          "opens",
+          "sand"
         ],
         "targets": [
-          5,
+          2,
           1,
           0
         ],
@@ -1689,15 +1689,15 @@
         "tiles": [
           "cold",
           "brings",
-          "acts",
-          "adds",
-          "hard",
-          "absorb"
+          "action",
+          "manners",
+          "center",
+          "hard"
         ],
         "targets": [
           1,
           0,
-          4
+          5
         ],
         "noteIds": []
       },
@@ -1712,13 +1712,13 @@
         "tiles": [
           "battleground",
           "fight",
-          "account",
+          "frictionless",
+          "concept",
           "central",
-          "aggressively",
-          "added"
+          "thank"
         ],
         "targets": [
-          3,
+          4,
           0,
           1
         ],
@@ -1733,16 +1733,16 @@
         ],
         "text": "He's the director of the University of Delaware's John L. Weinberg Center for Corporate Governance.",
         "tiles": [
-          "absolutely",
+          "navigate",
           "director",
           "john",
-          "abruptly",
-          "university",
-          "acts"
+          "perspective",
+          "black",
+          "university"
         ],
         "targets": [
           1,
-          4,
+          5,
           2
         ],
         "noteIds": []
@@ -1757,15 +1757,15 @@
         "text": "That makes sense. But I can hear people listening to this and thinking, you know, so what?",
         "tiles": [
           "listening",
+          "controlled",
           "sense",
-          "according",
-          "acts",
           "hear",
-          "added"
+          "either",
+          "friend"
         ],
         "targets": [
-          1,
-          4,
+          2,
+          3,
           0
         ],
         "noteIds": []
@@ -1780,15 +1780,15 @@
         "text": "So if we already pretend that traditional businesses are people under the law,",
         "tiles": [
           "already",
+          "possibilities",
+          "natural",
           "pretend",
-          "account",
-          "address",
-          "accountable",
+          "operate",
           "traditional"
         ],
         "targets": [
           0,
-          1,
+          3,
           5
         ],
         "noteIds": []
@@ -1802,17 +1802,17 @@
         ],
         "text": "Let's say I set up an AI agent, give it API access to a corporate bank account,",
         "tiles": [
-          "acts",
           "give",
-          "absorb",
-          "added",
           "access",
+          "design",
+          "slope",
+          "grounded",
           "agent"
         ],
         "targets": [
           5,
-          1,
-          4
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -1825,16 +1825,16 @@
         ],
         "text": "and tell it to, like, hire freelance graphic designers and sell digital art.",
         "tiles": [
-          "according",
+          "allowing",
+          "humans",
           "hire",
-          "adds",
-          "acts",
+          "itself",
           "tell",
           "freelance"
         ],
         "targets": [
           4,
-          1,
+          2,
           5
         ],
         "noteIds": []
@@ -1849,16 +1849,16 @@
         "text": "Well, the crucial difference lies in the concept of the liability shield.",
         "tiles": [
           "difference",
-          "account",
-          "absolutely",
+          "note",
           "lies",
-          "acts",
-          "crucial"
+          "unchecked",
+          "crucial",
+          "panicked"
         ],
         "targets": [
-          5,
+          4,
           0,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1873,14 +1873,14 @@
         "tiles": [
           "ultimate",
           "human",
-          "abruptly",
-          "absolute",
-          "added",
-          "backstop"
+          "choices",
+          "address",
+          "backstop",
+          "negligence"
         ],
         "targets": [
           0,
-          5,
+          4,
           1
         ],
         "noteIds": []
@@ -1894,17 +1894,17 @@
         ],
         "text": "Like there is a human neck to ring when things go terribly wrong.",
         "tiles": [
+          "terms",
           "ring",
-          "acts",
-          "adds",
-          "added",
+          "detail",
           "neck",
+          "forget",
           "human"
         ],
         "targets": [
           5,
-          4,
-          0
+          3,
+          1
         ],
         "noteIds": []
       },
@@ -1917,17 +1917,17 @@
         ],
         "text": "But the faith leader's letter highlights a massive unprecedented risk here.",
         "tiles": [
-          "absorb",
-          "added",
           "faith",
           "highlights",
+          "regulated",
+          "pope",
           "letter",
-          "absolutely"
+          "title"
         ],
         "targets": [
-          2,
+          0,
           4,
-          3
+          1
         ],
         "noteIds": []
       },
@@ -1940,17 +1940,17 @@
         ],
         "text": "They argue that allowing AI to run companies would trigger revolutionary social effects,",
         "tiles": [
-          "abruptly",
           "allowing",
+          "warned",
+          "sounds",
+          "capacity",
           "companies",
-          "added",
-          "according",
           "argue"
         ],
         "targets": [
           5,
-          1,
-          2
+          0,
+          4
         ],
         "noteIds": []
       },
@@ -1963,17 +1963,17 @@
         ],
         "text": "Yeah. You are essentially creating a legal entity with incredible power to act in the real world,",
         "tiles": [
-          "added",
-          "accountable",
-          "abruptly",
+          "irrational",
           "legal",
+          "absorb",
+          "deleted",
           "essentially",
           "creating"
         ],
         "targets": [
           4,
           5,
-          3
+          1
         ],
         "noteIds": []
       },
@@ -1986,17 +1986,17 @@
         ],
         "text": "It sounds like the ultimate get out of jail free card for tech developers.",
         "tiles": [
+          "bank",
           "jail",
-          "acts",
-          "absorb",
+          "instead",
           "ultimate",
-          "sounds",
-          "abruptly"
+          "emotional",
+          "sounds"
         ],
         "targets": [
-          4,
+          5,
           3,
-          0
+          1
         ],
         "noteIds": []
       },
@@ -2010,16 +2010,16 @@
         "text": "The human creators of that AI could just throw their hands up.",
         "tiles": [
           "human",
-          "agent",
+          "today",
           "creators",
-          "abruptly",
           "throw",
-          "added"
+          "debate",
+          "director"
         ],
         "targets": [
           0,
           2,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -2032,12 +2032,12 @@
         ],
         "text": "You can't make an algorithm feel the pain of a financial penalty.",
         "tiles": [
-          "acts",
+          "shows",
           "pain",
           "feel",
-          "adds",
+          "warns",
           "algorithm",
-          "according"
+          "profound"
         ],
         "targets": [
           4,
@@ -2056,16 +2056,16 @@
         "text": "And law professor Christopher Bruner from the University of Georgia,",
         "tiles": [
           "professor",
+          "imitate",
+          "firm",
           "christopher",
-          "accountable",
           "bruner",
-          "according",
-          "absorb"
+          "unprecedented"
         ],
         "targets": [
           0,
-          1,
-          3
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -2078,17 +2078,17 @@
         ],
         "text": "he warned WHYY about this exact regulatory black hole.",
         "tiles": [
-          "absorb",
+          "crash",
           "warned",
-          "added",
           "exact",
           "whyy",
-          "acts"
+          "alive",
+          "plainly"
         ],
         "targets": [
           1,
-          4,
-          3
+          3,
+          2
         ],
         "noteIds": []
       },
@@ -2101,17 +2101,17 @@
         ],
         "text": "And both sides of this regulatory debate have very compelling arguments grounded in real-world consequences.",
         "tiles": [
-          "acts",
+          "jail",
           "sides",
+          "essentially",
+          "argue",
           "regulatory",
-          "both",
-          "absolutely",
-          "added"
+          "both"
         ],
         "targets": [
-          3,
+          5,
           1,
-          2
+          4
         ],
         "noteIds": []
       },
@@ -2126,9 +2126,9 @@
         "tiles": [
           "letter",
           "open",
-          "account",
-          "absorb",
-          "acts",
+          "family",
+          "scarier",
+          "judge",
           "starkly"
         ],
         "targets": [
@@ -2150,17 +2150,17 @@
         ],
         "text": "This anxiety has reached the absolute highest levels of global leadership.",
         "tiles": [
-          "address",
+          "agreeable",
+          "consensus",
+          "grounds",
           "absolute",
           "reached",
-          "anxiety",
-          "account",
-          "abruptly"
+          "anxiety"
         ],
         "targets": [
-          3,
-          2,
-          1
+          5,
+          4,
+          3
         ],
         "noteIds": []
       },
@@ -2174,16 +2174,16 @@
         "text": "He took a very firm stance on the macro-level risks.",
         "tiles": [
           "firm",
-          "adds",
-          "absorb",
+          "logic",
+          "license",
+          "server",
           "stance",
-          "took",
-          "acts"
+          "took"
         ],
         "targets": [
-          4,
+          5,
           0,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -2196,17 +2196,17 @@
         ],
         "text": "He warned that AI risks widening economic inequality, weakening democratic institutions,",
         "tiles": [
+          "beliefs",
           "risks",
-          "abruptly",
-          "added",
-          "absorb",
           "widening",
-          "warned"
+          "warned",
+          "current",
+          "respond"
         ],
         "targets": [
-          5,
-          0,
-          4
+          3,
+          1,
+          2
         ],
         "noteIds": []
       },
@@ -2219,17 +2219,17 @@
         ],
         "text": "and fundamentally undermining what it means to be human.",
         "tiles": [
-          "brainstorming",
+          "puzzle",
           "undermining",
+          "politically",
           "means",
           "fundamentally",
-          "added",
-          "accountable"
+          "interface"
         ],
         "targets": [
-          3,
+          4,
           1,
-          2
+          3
         ],
         "noteIds": []
       },
@@ -2242,15 +2242,15 @@
         ],
         "text": "He added that he was keeping the cry of the poor and the earth in his heart.",
         "tiles": [
+          "problem",
           "added",
-          "address",
-          "agent",
-          "acts",
+          "typing",
+          "year",
           "poor",
           "keeping"
         ],
         "targets": [
-          0,
+          1,
           5,
           4
         ],
@@ -2265,17 +2265,17 @@
         ],
         "text": "Yeah, they aren't waiting for a philosophical consensus. They are actively trying to ban AI personhood right now.",
         "tiles": [
-          "brainstorming",
           "philosophical",
           "consensus",
-          "according",
+          "blood",
           "waiting",
-          "account"
+          "algorithmic",
+          "controversial"
         ],
         "targets": [
-          4,
-          1,
-          2
+          3,
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -2288,17 +2288,17 @@
         ],
         "text": "Right. It completely sounds like a joke, like my toaster is going to ask for a prenup.",
         "tiles": [
-          "acts",
-          "absorb",
+          "illusion",
           "joke",
           "sounds",
           "completely",
-          "absolutely"
+          "signed",
+          "fallout"
         ],
         "targets": [
-          4,
           3,
-          2
+          2,
+          1
         ],
         "noteIds": []
       },
@@ -2311,16 +2311,16 @@
         ],
         "text": "But it shows how panicked lawmakers are about the cascading logic of legal personhood.",
         "tiles": [
+          "credibility",
           "panicked",
-          "added",
-          "according",
-          "abruptly",
+          "advocates",
+          "hear",
           "shows",
           "lawmakers"
         ],
         "targets": [
           4,
-          0,
+          1,
           5
         ],
         "noteIds": [
@@ -2337,15 +2337,15 @@
         "text": "Exactly. But this is where the academic perspective pushes back.",
         "tiles": [
           "perspective",
-          "account",
           "academic",
           "exactly",
-          "accountable",
-          "abruptly"
+          "concern",
+          "positions",
+          "fringe"
         ],
         "targets": [
-          3,
           2,
+          1,
           0
         ],
         "noteIds": []
@@ -2359,17 +2359,17 @@
         ],
         "text": "So the counterargument focuses on the tricky nature of legal remedies and accountability.",
         "tiles": [
-          "account",
           "nature",
+          "products",
+          "calls",
           "tricky",
           "focuses",
-          "absurd",
-          "absorb"
+          "talking"
         ],
         "targets": [
+          4,
           3,
-          2,
-          1
+          0
         ],
         "noteIds": []
       },
@@ -2382,17 +2382,17 @@
         ],
         "text": "If we don't want AI to have power, why on earth would we give it legal status?",
         "tiles": [
+          "access",
           "give",
-          "agent",
-          "added",
           "power",
-          "acts",
-          "earth"
+          "data",
+          "earth",
+          "wrong"
         ],
         "targets": [
-          3,
-          5,
-          0
+          2,
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -2405,15 +2405,15 @@
         ],
         "text": "So by bringing it into the legal system, you actually create a tangible leash for it.",
         "tiles": [
-          "absorb",
-          "abruptly",
+          "december",
+          "personal",
+          "whether",
           "bringing",
-          "added",
           "system",
           "legal"
         ],
         "targets": [
-          2,
+          3,
           5,
           4
         ],
@@ -2428,16 +2428,16 @@
         ],
         "text": "What's that? The messy legal patchwork it creates across the country.",
         "tiles": [
-          "added",
+          "throwing",
           "messy",
           "patchwork",
-          "agent",
-          "according",
-          "legal"
+          "legal",
+          "seem",
+          "allow"
         ],
         "targets": [
           1,
-          5,
+          3,
           2
         ],
         "noteIds": []
@@ -2451,17 +2451,17 @@
         ],
         "text": "But the moment that AI interacts with a server or a customer across a digital border",
         "tiles": [
-          "according",
-          "absorb",
+          "algorithm",
+          "heart",
+          "rapidly",
           "moment",
           "server",
-          "absurd",
           "interacts"
         ],
         "targets": [
-          2,
+          3,
           5,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -2475,16 +2475,16 @@
         "text": "The legal liability becomes just impossible to untangle.",
         "tiles": [
           "legal",
-          "added",
-          "according",
+          "legally",
           "becomes",
-          "account",
-          "liability"
+          "liability",
+          "complicated",
+          "navigated"
         ],
         "targets": [
           0,
-          5,
-          3
+          3,
+          2
         ],
         "noteIds": []
       },
@@ -2497,17 +2497,17 @@
         ],
         "text": "Which is exactly why this December open letter arrives at such a critical moment.",
         "tiles": [
-          "acts",
           "open",
-          "abruptly",
+          "picture",
           "exactly",
+          "wrapping",
           "december",
-          "account"
+          "harms"
         ],
         "targets": [
-          3,
+          2,
           4,
-          1
+          0
         ],
         "noteIds": [
           "open_letter"
@@ -2522,17 +2522,17 @@
         ],
         "text": "Rather than leaving it to a chaotic state-by-state free-for-all.",
         "tiles": [
-          "account",
+          "landscape",
           "rather",
-          "absorb",
           "chaotic",
-          "address",
-          "leaving"
+          "talks",
+          "leaving",
+          "held"
         ],
         "targets": [
           1,
-          5,
-          3
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -2545,17 +2545,17 @@
         ],
         "text": "We are literally building the airplane while we are flying it.",
         "tiles": [
-          "abruptly",
-          "absorb",
+          "entrusted",
           "building",
+          "starting",
+          "maintain",
           "flying",
-          "airplane",
-          "absolute"
+          "airplane"
         ],
         "targets": [
-          2,
-          4,
-          3
+          1,
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -2568,17 +2568,17 @@
         ],
         "text": "It is such a dense, incredibly complex issue.",
         "tiles": [
+          "walking",
           "complex",
+          "fears",
           "incredibly",
-          "added",
-          "absolutely",
-          "account",
+          "immediate",
           "dense"
         ],
         "targets": [
           5,
-          1,
-          0
+          3,
+          1
         ],
         "noteIds": []
       }
@@ -2598,8 +2598,8 @@
         "answerText": "Not the way we use like a calculator or a basic search engine.",
         "choices": [
           "Not the way we use like a calculator or a basic search engine.",
-          "The insiders, like the people actually building the slot machines, they're worried too.",
-          "Like there is a human neck to ring when things go terribly wrong."
+          "We seek out connection when we feel, you know, that we are being heard.",
+          "Under the hood, these large language models are just complex statistical engines."
         ],
         "answer": 0,
         "noteIds": []
@@ -2618,8 +2618,8 @@
         "answerText": "But, you know, the story doesn't stop at theology classrooms or Silicon Valley break rooms.",
         "choices": [
           "But, you know, the story doesn't stop at theology classrooms or Silicon Valley break rooms.",
-          "But it shows how panicked lawmakers are about the cascading logic of legal personhood.",
-          "But yeah, you feel like you just hung up the phone on a friend."
+          "But yeah, you feel like you just hung up the phone on a friend.",
+          "But the faith leader's letter highlights a massive unprecedented risk here."
         ],
         "answer": 0,
         "noteIds": []
@@ -2627,7 +2627,7 @@
       {
         "id": "ep08-b03",
         "tier": 1,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 154,
         "answerCueId": 155,
         "promptStartSec": 614.55,
@@ -2638,8 +2638,8 @@
         "answerText": "Legally, that corporation has rights similar to a person.",
         "choices": [
           "Legally, that corporation has rights similar to a person.",
-          "It is about whether an AI has legal power.",
-          "It legally codifies the blur between human and machine."
+          "Stress tested is a great word for it.",
+          "It's a very human reaction to a completely non-human thing."
         ],
         "answer": 0,
         "noteIds": []
@@ -2647,7 +2647,7 @@
       {
         "id": "ep08-b04",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 172,
         "answerCueId": 173,
         "promptStartSec": 668.49,
@@ -2658,8 +2658,8 @@
         "answerText": "Like there is a human neck to ring when things go terribly wrong.",
         "choices": [
           "Like there is a human neck to ring when things go terribly wrong.",
-          "The insiders, like the people actually building the slot machines, they're worried too.",
-          "Not the way we use like a calculator or a basic search engine."
+          "It sounds like the ultimate get out of jail free card for tech developers.",
+          "The human creators of that AI could just throw their hands up."
         ],
         "answer": 0,
         "noteIds": []
@@ -2679,7 +2679,7 @@
         "choices": [
           "You can't put a server farm in handcuffs.",
           "Stress tested is a great word for it.",
-          "The legal liability becomes just impossible to untangle."
+          "It legally codifies the blur between human and machine."
         ],
         "answer": 0,
         "noteIds": []
@@ -2698,8 +2698,8 @@
         "answerText": "As the open letter starkly states, human identity and human destiny are at stake.",
         "choices": [
           "As the open letter starkly states, human identity and human destiny are at stake.",
-          "It sounds like the ultimate get out of jail free card for tech developers.",
-          "Which is exactly why this December open letter arrives at such a critical moment."
+          "Like there is a human neck to ring when things go terribly wrong.",
+          "The central battleground for this fight, according to the letter, is the state of Delaware."
         ],
         "answer": 0,
         "noteIds": [

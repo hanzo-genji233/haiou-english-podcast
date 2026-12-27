@@ -1059,7 +1059,7 @@
   },
   "v3": {
     "version": 1,
-    "rev": "66322856",
+    "rev": "07ce674b",
     "press": [
       {
         "id": "ep04-p01",
@@ -1071,16 +1071,16 @@
         "text": "Right? You eat the whole thing, you enjoy the ambiance, and then you walk up to the register.",
         "tiles": [
           "whole",
-          "apply",
-          "basic",
+          "behavioral",
+          "weekend",
+          "twice",
           "ambiance",
-          "enjoy",
-          "absolute"
+          "enjoy"
         ],
         "targets": [
           0,
-          4,
-          3
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -1094,14 +1094,14 @@
         "text": "Yeah, I would probably dispute that charge immediately.",
         "tiles": [
           "charge",
-          "alternative",
-          "affairs",
+          "sector",
+          "investigation",
+          "mega",
           "dispute",
-          "absorb",
           "immediately"
         ],
         "targets": [
-          3,
+          4,
           0,
           5
         ],
@@ -1117,16 +1117,16 @@
         "text": "You just kind of trusted that a steak wouldn't cost the same as a car payment.",
         "tiles": [
           "kind",
+          "cremation",
           "trusted",
-          "acts",
-          "affairs",
-          "steak",
-          "apply"
+          "norm",
+          "sounds",
+          "steak"
         ],
         "targets": [
           0,
-          1,
-          4
+          2,
+          5
         ],
         "noteIds": []
       },
@@ -1139,17 +1139,17 @@
         ],
         "text": "You walk into your friendly neighborhood vet clinic for a routine checkup for your dog or cat.",
         "tiles": [
-          "accidentally",
-          "absolute",
           "neighborhood",
-          "acts",
+          "associated",
+          "cannot",
           "friendly",
-          "walk"
+          "walk",
+          "booming"
         ],
         "targets": [
-          5,
           4,
-          2
+          3,
+          0
         ],
         "noteIds": []
       },
@@ -1162,17 +1162,17 @@
         ],
         "text": "Right. The vet recommends some blood work, maybe a scan, a new diet plan,",
         "tiles": [
+          "vice",
           "blood",
           "recommends",
+          "financial",
           "work",
-          "absolutely",
-          "acts",
-          "apply"
+          "front"
         ],
         "targets": [
+          2,
           1,
-          0,
-          2
+          4
         ],
         "noteIds": []
       },
@@ -1186,16 +1186,16 @@
         "text": "Then you get to the front desk to check out and boom, there's that surprise vacation bill.",
         "tiles": [
           "desk",
+          "pricing",
+          "control",
           "check",
-          "acts",
-          "apply",
-          "basic",
+          "owning",
           "front"
         ],
         "targets": [
           5,
           0,
-          1
+          3
         ],
         "noteIds": []
       },
@@ -1210,10 +1210,10 @@
         "tiles": [
           "looking",
           "suddenly",
-          "absolute",
-          "apply",
+          "frees",
+          "engine",
           "piece",
-          "affairs"
+          "pressures"
         ],
         "targets": [
           1,
@@ -1232,16 +1232,16 @@
         "text": "and a tiny vial of blood resulted in a charge that basically rivals a mortgage payment.",
         "tiles": [
           "vial",
+          "dinner",
           "tiny",
-          "apply",
+          "paper",
           "blood",
-          "adds",
-          "acts"
+          "seems"
         ],
         "targets": [
-          1,
+          2,
           0,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -1254,17 +1254,17 @@
         ],
         "text": "And that highly relatable, very expensive dilemma is our focus today.",
         "tiles": [
-          "absorb",
-          "answering",
-          "according",
+          "different",
           "highly",
           "expensive",
-          "relatable"
+          "mats",
+          "relatable",
+          "momentum"
         ],
         "targets": [
-          3,
-          5,
-          4
+          1,
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -1277,17 +1277,17 @@
         ],
         "text": "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
         "tiles": [
-          "acts",
+          "backfire",
+          "spot",
           "welcome",
-          "affairs",
+          "hope",
           "dive",
-          "deep",
-          "adds"
+          "deep"
         ],
         "targets": [
-          1,
-          4,
-          3
+          2,
+          5,
+          4
         ],
         "noteIds": []
       },
@@ -1300,17 +1300,17 @@
         ],
         "text": "We're pulling from a recent BBC News report on the UK's Competition and Markets Authority,",
         "tiles": [
-          "acts",
-          "affairs",
+          "daily",
           "news",
+          "meant",
+          "assume",
           "recent",
-          "absorb",
           "pulling"
         ],
         "targets": [
           5,
-          3,
-          2
+          4,
+          1
         ],
         "noteIds": []
       },
@@ -1324,16 +1324,16 @@
         "text": "the CMA, and the major reforms that are rolling out.",
         "tiles": [
           "major",
+          "stated",
           "rolling",
-          "apply",
+          "animal",
           "reforms",
-          "affairs",
-          "aligned"
+          "deep"
         ],
         "targets": [
           0,
-          3,
-          1
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -1346,17 +1346,17 @@
         ],
         "text": "So, I mean, this is not just some niche cottage industry of local animal lovers anymore.",
         "tiles": [
+          "ground",
           "cottage",
           "industry",
-          "apply",
-          "absolute",
-          "affairs",
+          "structure",
+          "removing",
           "niche"
         ],
         "targets": [
           5,
-          0,
-          1
+          1,
+          2
         ],
         "noteIds": []
       },
@@ -1371,9 +1371,9 @@
         "tiles": [
           "sheer",
           "market",
-          "acts",
-          "apply",
-          "absorb",
+          "analogy",
+          "dispute",
+          "remain",
           "size"
         ],
         "targets": [
@@ -1392,17 +1392,17 @@
         ],
         "text": "We've seen unprecedented corporate consolidation in this space.",
         "tiles": [
-          "according",
-          "fundamentally",
+          "friendly",
           "seen",
-          "acts",
           "corporate",
-          "unprecedented"
+          "buyer",
+          "unprecedented",
+          "perspective"
         ],
         "targets": [
-          2,
-          5,
-          4
+          1,
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -1415,15 +1415,15 @@
         ],
         "text": "And the reason we don't notice is because they don't change the sign on the door.",
         "tiles": [
-          "absorb",
-          "alarms",
-          "actual",
+          "urgency",
+          "flawed",
           "reason",
+          "rolling",
           "notice",
           "change"
         ],
         "targets": [
-          3,
+          2,
           4,
           5
         ],
@@ -1439,16 +1439,16 @@
         "text": "But behind the scenes, the financial structure, the pricing algorithms, the revenue targets,",
         "tiles": [
           "financial",
-          "answering",
-          "absorb",
+          "continue",
+          "critics",
+          "subscribing",
           "structure",
-          "scenes",
-          "according"
+          "scenes"
         ],
         "targets": [
-          4,
+          5,
           0,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -1462,15 +1462,15 @@
         "text": "all of that is now dictated by a massive corporate network.",
         "tiles": [
           "dictated",
-          "absolute",
+          "requirement",
           "corporate",
-          "affairs",
           "massive",
-          "according"
+          "landing",
+          "severely"
         ],
         "targets": [
           0,
-          4,
+          3,
           2
         ],
         "noteIds": []
@@ -1484,17 +1484,17 @@
         ],
         "text": "When in reality, all three could be owned by the exact same parent company.",
         "tiles": [
+          "systems",
           "owned",
-          "basic",
-          "apply",
-          "affairs",
           "three",
-          "reality"
+          "reality",
+          "luxury",
+          "president"
         ],
         "targets": [
-          5,
-          4,
-          0
+          3,
+          2,
+          1
         ],
         "noteIds": []
       },
@@ -1508,11 +1508,11 @@
         "text": "And when a market becomes that consolidated, the normal competitive pressures",
         "tiles": [
           "market",
-          "absorb",
+          "structural",
           "consolidated",
           "becomes",
-          "affairs",
-          "accidentally"
+          "confusion",
+          "shop"
         ],
         "targets": [
           0,
@@ -1531,16 +1531,16 @@
         "text": "Does normal competitive pressure even apply to health care?",
         "tiles": [
           "normal",
-          "absolute",
-          "alternative",
+          "localized",
           "pressure",
-          "absorb",
+          "choose",
+          "complying",
           "competitive"
         ],
         "targets": [
           0,
           5,
-          3
+          2
         ],
         "noteIds": []
       },
@@ -1553,17 +1553,17 @@
         ],
         "text": "I mean, if my dog is suddenly lethargic and won't eat, I am terrified.",
         "tiles": [
+          "bankrupting",
+          "economy",
           "suddenly",
-          "absolute",
           "lethargic",
-          "terrified",
-          "answering",
-          "according"
+          "resulted",
+          "terrified"
         ],
         "targets": [
-          0,
           2,
-          3
+          3,
+          5
         ],
         "noteIds": []
       },
@@ -1576,16 +1576,16 @@
         ],
         "text": "I just hand the vet my credit card and say, you know, please just fix my dog.",
         "tiles": [
+          "watchdog",
           "hand",
-          "adds",
-          "absorb",
-          "acts",
+          "drawn",
           "credit",
+          "legal",
           "card"
         ],
         "targets": [
-          0,
-          4,
+          1,
+          3,
           5
         ],
         "noteIds": []
@@ -1599,12 +1599,12 @@
         ],
         "text": "You're describing a market with highly inelastic demand.",
         "tiles": [
-          "absorb",
+          "climbing",
           "market",
           "highly",
           "describing",
-          "absolutely",
-          "actual"
+          "please",
+          "talk"
         ],
         "targets": [
           3,
@@ -1622,17 +1622,17 @@
         ],
         "text": "The consumer is essentially held hostage by emotion and urgency.",
         "tiles": [
+          "reason",
           "essentially",
-          "alternative",
+          "cleanings",
           "held",
-          "consumer",
-          "absolute",
-          "acts"
+          "regulation",
+          "consumer"
         ],
         "targets": [
-          3,
-          0,
-          2
+          5,
+          1,
+          3
         ],
         "noteIds": []
       },
@@ -1646,15 +1646,15 @@
         "text": "So the free market is practically broken in this scenario.",
         "tiles": [
           "practically",
-          "acts",
-          "alternative",
           "market",
+          "leaving",
+          "competition",
           "free",
-          "absorb"
+          "strict"
         ],
         "targets": [
           4,
-          3,
+          1,
           0
         ],
         "noteIds": []
@@ -1668,16 +1668,16 @@
         ],
         "text": "There's no invisible hand to guide the market when the buyer is operating purely on panic.",
         "tiles": [
-          "acts",
-          "according",
+          "tiny",
           "hand",
-          "apply",
+          "waiting",
+          "dictated",
           "guide",
           "invisible"
         ],
         "targets": [
           5,
-          2,
+          1,
           4
         ],
         "noteIds": []
@@ -1691,17 +1691,17 @@
         ],
         "text": "Right, because you simply aren't going to haggle over an emergency x-ray while your cat is hyperventilating.",
         "tiles": [
-          "actual",
           "emergency",
-          "according",
+          "recent",
+          "ordering",
+          "white",
           "simply",
-          "absorb",
           "haggle"
         ],
         "targets": [
-          3,
+          4,
           5,
-          1
+          0
         ],
         "noteIds": []
       },
@@ -1714,17 +1714,17 @@
         ],
         "text": "So if the natural market forces fail, the regulator basically mandates transparency.",
         "tiles": [
+          "smaller",
           "market",
+          "looking",
           "natural",
-          "actual",
-          "absorb",
-          "affairs",
-          "forces"
+          "forces",
+          "surgeons"
         ],
         "targets": [
+          3,
           1,
-          0,
-          5
+          4
         ],
         "noteIds": []
       },
@@ -1737,17 +1737,17 @@
         ],
         "text": "Well, the CMA is forcing these businesses to finally put that restaurant menu on the wall.",
         "tiles": [
-          "absolutely",
           "businesses",
-          "affairs",
+          "foundation",
+          "mandatory",
+          "chairs",
           "finally",
-          "aligned",
           "forcing"
         ],
         "targets": [
           5,
-          1,
-          3
+          0,
+          4
         ],
         "noteIds": []
       },
@@ -1761,16 +1761,16 @@
         "text": "For large vet chains, which they define as businesses with 15 or more practices,",
         "tiles": [
           "absorb",
+          "honestly",
           "chains",
-          "apply",
-          "actual",
           "large",
-          "define"
+          "define",
+          "health"
         ],
         "targets": [
-          4,
-          1,
-          5
+          3,
+          2,
+          4
         ],
         "noteIds": []
       },
@@ -1784,10 +1784,10 @@
         "text": "they must now publish clear price lists for common treatments.",
         "tiles": [
           "publish",
-          "apply",
-          "basic",
+          "jumped",
+          "chain",
           "price",
-          "affairs",
+          "choices",
           "clear"
         ],
         "targets": [
@@ -1806,15 +1806,15 @@
         ],
         "text": "While the smaller clinics have until March to get their systems updated.",
         "tiles": [
+          "pounds",
           "smaller",
-          "apply",
-          "aligned",
+          "mechanism",
           "clinics",
-          "affairs",
+          "store",
           "until"
         ],
         "targets": [
-          0,
+          1,
           3,
           5
         ],
@@ -1829,17 +1829,17 @@
         ],
         "text": "That really jumped out at me because it's such a, well, such a sensitive topic.",
         "tiles": [
-          "absorb",
           "sensitive",
           "topic",
           "jumped",
-          "according",
-          "apply"
+          "buying",
+          "hood",
+          "margins"
         ],
         "targets": [
-          3,
-          1,
-          2
+          2,
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -1852,17 +1852,17 @@
         ],
         "text": "Right. And the potential for price opacity and exploitation there is massive.",
         "tiles": [
-          "apply",
-          "affairs",
+          "state",
+          "tooth",
+          "written",
           "price",
           "opacity",
-          "according",
           "potential"
         ],
         "targets": [
           5,
-          2,
-          3
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -1875,12 +1875,12 @@
         ],
         "text": "Absolutely. Removing financial confusion when someone is grieving is just baseline decency.",
         "tiles": [
-          "accelerate",
+          "affairs",
           "financial",
           "removing",
           "absolutely",
-          "according",
-          "absolute"
+          "becomes",
+          "grievance"
         ],
         "targets": [
           3,
@@ -1899,16 +1899,16 @@
         "text": "Capping the fee for the physical prescription, that is a really interesting strategy.",
         "tiles": [
           "capping",
-          "absolute",
-          "accidentally",
+          "complaints",
           "physical",
           "prescription",
-          "affairs"
+          "medications",
+          "consumer"
         ],
         "targets": [
           0,
-          3,
-          4
+          2,
+          3
         ],
         "noteIds": []
       },
@@ -1921,17 +1921,17 @@
         ],
         "text": "True. But the mechanism of this regulation doesn't actually require every single pet owner to shop around.",
         "tiles": [
-          "acts",
+          "pills",
+          "checkups",
           "regulation",
+          "complex",
           "mechanism",
-          "true",
-          "according",
-          "absolutely"
+          "true"
         ],
         "targets": [
-          3,
-          2,
-          1
+          5,
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -1944,17 +1944,17 @@
         ],
         "text": "They are forced to lower their in-house markup to stop the bleeding.",
         "tiles": [
+          "macro",
           "forced",
           "markup",
-          "actual",
-          "absorb",
-          "apply",
-          "lower"
+          "revenue",
+          "lower",
+          "starts"
         ],
         "targets": [
-          0,
-          5,
-          1
+          1,
+          4,
+          2
         ],
         "noteIds": []
       },
@@ -1967,12 +1967,12 @@
         ],
         "text": "forces the primary vendors to lower their in-house prices to stay competitive.",
         "tiles": [
-          "absorb",
+          "measures",
           "vendors",
           "primary",
           "forces",
-          "aligned",
-          "affairs"
+          "glaring",
+          "lists"
         ],
         "targets": [
           3,
@@ -1991,15 +1991,15 @@
         "text": "So it acts as an artificial price regulator for everyone,",
         "tiles": [
           "acts",
+          "percent",
           "artificial",
-          "absolutely",
-          "adds",
-          "apply",
+          "witnessing",
+          "space",
           "price"
         ],
         "targets": [
           0,
-          1,
+          2,
           5
         ],
         "noteIds": []
@@ -2013,17 +2013,17 @@
         ],
         "text": "But this brings us to a massive friction point in the BBC report.",
         "tiles": [
-          "absolute",
-          "affairs",
+          "enforcing",
           "brings",
           "massive",
           "friction",
-          "absorb"
+          "benefit",
+          "member"
         ],
         "targets": [
+          1,
           2,
-          3,
-          4
+          3
         ],
         "noteIds": []
       },
@@ -2038,9 +2038,9 @@
         "tiles": [
           "intention",
           "obviously",
-          "according",
-          "answering",
-          "apply",
+          "capping",
+          "competitors",
+          "golden",
           "rules"
         ],
         "targets": [
@@ -2059,16 +2059,16 @@
         ],
         "text": "and an IT team to seamlessly update the website with price lists across the whole country.",
         "tiles": [
-          "absorb",
+          "raising",
+          "look",
           "team",
           "seamlessly",
-          "acts",
           "update",
-          "absolutely"
+          "corporation"
         ],
         "targets": [
-          1,
           2,
+          3,
           4
         ],
         "noteIds": []
@@ -2082,16 +2082,16 @@
         ],
         "text": "But the independent local vet with two exam rooms,",
         "tiles": [
-          "alternative",
-          "apply",
+          "entire",
           "local",
-          "acts",
+          "failure",
           "independent",
+          "definitely",
           "exam"
         ],
         "targets": [
-          4,
-          2,
+          3,
+          1,
           5
         ],
         "noteIds": []
@@ -2105,17 +2105,17 @@
         ],
         "text": "So the corporate chains can effortlessly absorb the cost of compliance through their economies of scale.",
         "tiles": [
-          "accidentally",
-          "according",
           "corporate",
-          "actual",
+          "welcome",
           "effortlessly",
-          "chains"
+          "chains",
+          "accelerate",
+          "using"
         ],
         "targets": [
-          2,
-          5,
-          4
+          0,
+          3,
+          2
         ],
         "noteIds": []
       },
@@ -2131,9 +2131,9 @@
           "either",
           "thin",
           "already",
-          "acts",
-          "absorb",
-          "affairs"
+          "lives",
+          "broken",
+          "nice"
         ],
         "targets": [
           0,
@@ -2151,17 +2151,17 @@
         ],
         "text": "or they have to raise their prices even more to cover the administrative time.",
         "tiles": [
-          "absorb",
+          "giant",
+          "solo",
           "cover",
-          "apply",
           "prices",
-          "basic",
-          "raise"
+          "raise",
+          "pointed"
         ],
         "targets": [
-          5,
+          4,
           3,
-          1
+          2
         ],
         "noteIds": []
       },
@@ -2174,17 +2174,17 @@
         ],
         "text": "It's like trying to regulate a mega supermarket's supply chain.",
         "tiles": [
-          "absolute",
-          "absorb",
+          "either",
+          "households",
+          "simply",
           "trying",
           "mega",
-          "acts",
           "regulate"
         ],
         "targets": [
-          2,
+          3,
           5,
-          3
+          4
         ],
         "noteIds": []
       },
@@ -2197,17 +2197,17 @@
         ],
         "text": "You'd think so, but they aren't. The BVA has stated that most practices are actually already",
         "tiles": [
-          "according",
           "practices",
           "already",
-          "absorb",
-          "affairs",
-          "stated"
+          "walking",
+          "vacation",
+          "stated",
+          "cheaper"
         ],
         "targets": [
-          5,
-          1,
-          2
+          4,
+          0,
+          1
         ],
         "noteIds": []
       },
@@ -2220,17 +2220,17 @@
         ],
         "text": "complying with the CMA's new measures. Really? So they aren't pushing back on the price lists?",
         "tiles": [
-          "affairs",
           "pushing",
+          "whatever",
           "measures",
-          "absolute",
-          "according",
-          "complying"
+          "highlights",
+          "complying",
+          "staff"
         ],
         "targets": [
-          5,
+          4,
           2,
-          1
+          0
         ],
         "noteIds": []
       },
@@ -2243,17 +2243,17 @@
         ],
         "text": "Not mainly. The BVA's senior vice president, Dr. Rob Williams, pointed out that the real benefit",
         "tiles": [
+          "push",
           "vice",
           "senior",
-          "actual",
-          "acts",
-          "absorb",
+          "zero",
+          "prices",
           "mainly"
         ],
         "targets": [
           5,
-          1,
-          0
+          2,
+          1
         ],
         "noteIds": []
       },
@@ -2267,15 +2267,15 @@
         "text": "Right. But it does not possess the legal framework to regulate veterinary businesses.",
         "tiles": [
           "framework",
-          "apply",
+          "body",
+          "outdated",
+          "economies",
           "legal",
-          "according",
-          "affairs",
           "possess"
         ],
         "targets": [
           5,
-          2,
+          4,
           0
         ],
         "noteIds": []
@@ -2289,17 +2289,17 @@
         ],
         "text": "And the individual vet feels pressured to keep their job, so they start overprescribing dental work.",
         "tiles": [
-          "absolutely",
           "feels",
+          "happens",
+          "demographic",
           "individual",
-          "according",
-          "pressured",
-          "apply"
+          "requiring",
+          "pressured"
         ],
         "targets": [
-          2,
-          1,
-          4
+          3,
+          0,
+          5
         ],
         "noteIds": []
       },
@@ -2313,15 +2313,15 @@
         "text": "If the regulator investigates, they can only penalize the individual vet who yielded to the pressure.",
         "tiles": [
           "penalize",
+          "efficiency",
           "investigates",
-          "according",
+          "absolutely",
           "regulator",
-          "absolute",
-          "accidentally"
+          "finally"
         ],
         "targets": [
-          3,
-          1,
+          4,
+          2,
           0
         ],
         "noteIds": []
@@ -2335,17 +2335,17 @@
         ],
         "text": "then capping prescription fees is just plain whack-a-mole.",
         "tiles": [
-          "affairs",
           "fees",
+          "protected",
+          "kind",
           "prescription",
-          "acts",
-          "accidentally",
+          "medication",
           "capping"
         ],
         "targets": [
           5,
-          2,
-          1
+          3,
+          0
         ],
         "noteIds": []
       },
@@ -2359,15 +2359,15 @@
         "text": "when everyone acknowledges it is just fundamentally broken?",
         "tiles": [
           "fundamentally",
-          "consolidation",
-          "absolute",
           "acknowledges",
-          "accidentally",
+          "noticed",
+          "accessible",
+          "representing",
           "everyone"
         ],
         "targets": [
           5,
-          3,
+          1,
           0
         ],
         "noteIds": []
@@ -2381,12 +2381,12 @@
         ],
         "text": "Juliet Ensor from the CMA explicitly stated that the 60-year-old legislation is,",
         "tiles": [
-          "apply",
+          "unique",
           "ensor",
           "explicitly",
           "juliet",
-          "absolutely",
-          "absorb"
+          "operates",
+          "practical"
         ],
         "targets": [
           3,
@@ -2404,17 +2404,17 @@
         ],
         "text": "So the regulatory watchdog and the veterinarians themselves are actually entirely aligned on this.",
         "tiles": [
-          "consolidation",
-          "absolute",
-          "absolutely",
+          "association",
+          "veterinary",
           "watchdog",
           "regulatory",
-          "veterinarians"
+          "veterinarians",
+          "fundamentally"
         ],
         "targets": [
-          4,
           3,
-          5
+          2,
+          4
         ],
         "noteIds": []
       },
@@ -2427,17 +2427,17 @@
         ],
         "text": "The Department for Environment, Food, and Rural Affairs, DEFRA, is stepping in to push wider reforms.",
         "tiles": [
+          "nostalgia",
           "department",
           "environment",
-          "absolutely",
-          "acts",
-          "alternative",
-          "food"
+          "invisible",
+          "food",
+          "option"
         ],
         "targets": [
-          0,
           1,
-          5
+          2,
+          4
         ],
         "noteIds": []
       },
@@ -2450,17 +2450,17 @@
         ],
         "text": "Yeah, they're working on a white paper to modernize veterinary regulation entirely.",
         "tiles": [
+          "corner",
+          "plays",
           "working",
-          "affairs",
           "white",
-          "basic",
-          "apply",
-          "paper"
+          "paper",
+          "license"
         ],
         "targets": [
-          0,
           2,
-          5
+          3,
+          4
         ],
         "noteIds": []
       },
@@ -2474,15 +2474,15 @@
         "text": "DEFRA is promising direct oversight and accountability for the businesses themselves.",
         "tiles": [
           "direct",
-          "apply",
-          "absorb",
+          "trajectory",
+          "anymore",
+          "menu",
           "promising",
-          "according",
           "defra"
         ],
         "targets": [
           5,
-          3,
+          4,
           0
         ],
         "noteIds": []
@@ -2497,16 +2497,16 @@
         "text": "So if a corporate policy violates ethical care, the corporation faces the penalty.",
         "tiles": [
           "corporate",
-          "according",
+          "explicitly",
+          "sign",
+          "emotional",
           "policy",
-          "absorb",
-          "violates",
-          "absolute"
+          "violates"
         ],
         "targets": [
           0,
-          2,
-          4
+          4,
+          5
         ],
         "noteIds": []
       },
@@ -2521,10 +2521,10 @@
         "tiles": [
           "tension",
           "highlights",
-          "absolutely",
+          "chunk",
           "intense",
-          "affairs",
-          "aligned"
+          "inelastic",
+          "years"
         ],
         "targets": [
           1,
@@ -2542,17 +2542,17 @@
         ],
         "text": "Until the businesses themselves are regulated, the structural loopholes remain wide open.",
         "tiles": [
-          "accelerate",
-          "absolutely",
+          "raise",
+          "authority",
+          "wondering",
           "themselves",
           "until",
-          "businesses",
-          "apply"
+          "businesses"
         ],
         "targets": [
-          3,
           4,
-          2
+          5,
+          3
         ],
         "noteIds": []
       }
@@ -2572,8 +2572,8 @@
         "answerText": "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
         "choices": [
           "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
-          "When in reality, all three could be owned by the exact same parent company.",
-          "I mean, if my dog is suddenly lethargic and won't eat, I am terrified."
+          "Let's run a hypothetical to see how that actually plays out on the ground.",
+          "The consumer is essentially held hostage by emotion and urgency."
         ],
         "answer": 0,
         "noteIds": []
@@ -2612,8 +2612,8 @@
         "answerText": "It was the trajectory of the costs.",
         "choices": [
           "It was the trajectory of the costs.",
-          "Behavioral economics entirely supports your skepticism there.",
-          "We've seen unprecedented corporate consolidation in this space."
+          "They recognized this exact structural flaw, didn't they?",
+          "Like, who is actually getting hurt by transparency?"
         ],
         "answer": 0,
         "noteIds": []
@@ -2621,7 +2621,7 @@
       {
         "id": "ep04-b04",
         "tier": 1,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 75,
         "answerCueId": 76,
         "promptStartSec": 269.77,
@@ -2632,8 +2632,8 @@
         "answerText": "I mean, if my dog is suddenly lethargic and won't eat, I am terrified.",
         "choices": [
           "I mean, if my dog is suddenly lethargic and won't eat, I am terrified.",
-          "Welcome to this deep dive into the rapidly shifting economics of pet health care.",
-          "Let's run a hypothetical to see how that actually plays out on the ground."
+          "That really jumped out at me because it's such a, well, such a sensitive topic.",
+          "Capping the fee for the physical prescription, that is a really interesting strategy."
         ],
         "answer": 0,
         "noteIds": []
@@ -2641,7 +2641,7 @@
       {
         "id": "ep04-b05",
         "tier": 2,
-        "topicHard": true,
+        "topicHard": false,
         "promptCueId": 83,
         "answerCueId": 84,
         "promptStartSec": 294.47,
@@ -2652,8 +2652,8 @@
         "answerText": "So the free market is practically broken in this scenario.",
         "choices": [
           "So the free market is practically broken in this scenario.",
-          "So if the natural market forces fail, the regulator basically mandates transparency.",
-          "So the illusion of choice remains completely intact."
+          "So the illusion of choice remains completely intact.",
+          "So if a corporate policy violates ethical care, the corporation faces the penalty."
         ],
         "answer": 0,
         "noteIds": []
@@ -2672,8 +2672,8 @@
         "answerText": "The large chains had to comply as of this past Wednesday.",
         "choices": [
           "The large chains had to comply as of this past Wednesday.",
-          "DEFRA is promising direct oversight and accountability for the businesses themselves.",
-          "What are the actual new rules of the game here?"
+          "Until the businesses themselves are regulated, the structural loopholes remain wide open.",
+          "Six companies control over 66% of the market."
         ],
         "answer": 0,
         "noteIds": []
@@ -2692,8 +2692,8 @@
         "answerText": "And who is actually a quick to handle that paperwork?",
         "choices": [
           "And who is actually a quick to handle that paperwork?",
-          "And movement is happening beyond just the CMA, too.",
-          "And that highly relatable, very expensive dilemma is our focus today."
+          "And that highly relatable, very expensive dilemma is our focus today.",
+          "And the timeline on this is immediate, right?"
         ],
         "answer": 0,
         "noteIds": []
@@ -2712,8 +2712,8 @@
         "answerText": "So if a corporate policy violates ethical care, the corporation faces the penalty.",
         "choices": [
           "So if a corporate policy violates ethical care, the corporation faces the penalty.",
-          "So if the natural market forces fail, the regulator basically mandates transparency.",
-          "So the free market is practically broken in this scenario."
+          "So the free market is practically broken in this scenario.",
+          "So, I mean, this is not just some niche cottage industry of local animal lovers anymore."
         ],
         "answer": 0,
         "noteIds": []
@@ -2721,7 +2721,7 @@
       {
         "id": "ep04-b09",
         "tier": 2,
-        "topicHard": false,
+        "topicHard": true,
         "promptCueId": 239,
         "answerCueId": 240,
         "promptStartSec": 931.63,
@@ -2732,8 +2732,8 @@
         "answerText": "It really changes how you look at that final bill at the front desk.",
         "choices": [
           "It really changes how you look at that final bill at the front desk.",
-          "Let's run a hypothetical to see how that actually plays out on the ground.",
-          "I mean, if my dog is suddenly lethargic and won't eat, I am terrified."
+          "While the smaller clinics have until March to get their systems updated.",
+          "DEFRA is promising direct oversight and accountability for the businesses themselves."
         ],
         "answer": 0,
         "noteIds": []
