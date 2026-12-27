@@ -1,3 +1,4 @@
+import { midnight, ready, gamesV3 } from './games-v3.js'
 import { classic } from './classic.js'
 import { game, modes, btn, esc, stage } from './scenes.js'
 import {
@@ -52,7 +53,11 @@ async function load(id) {
   const rev = entry.arcadeV2?.rev,
     url = entry.dataFile + '?rev=' + encodeURIComponent(rev || '')
   let pack = await json(url)
+  const stale = (data) =>
+    entry.arcadeV3?.rev && data.v3?.rev !== entry.arcadeV3.rev
   if (rev && pack.v2?.rev !== rev) pack = await json(url, 'reload')
+  else if (stale(pack)) pack = await json(url, 'reload').catch(() => pack)
+  if (stale(pack)) delete pack.v3
   const v = pack.v2
   if (
     !v ||
@@ -98,7 +103,10 @@ async function tune(id) {
   } catch {
     if (version !== token) return
   }
-  if (ep && (Object.hasOwn(modes, id) || Object.hasOwn(classics, id)))
+  if (
+    ep &&
+    (Object.hasOwn(modes, id) || Object.hasOwn(classics, id) || available(id))
+  )
     return launch(id)
   hub()
 }
@@ -121,6 +129,9 @@ const classics = {
     '全季 9 期混战，下一句来自哪一集？',
   ],
 }
+function available(id) {
+  return ready(ep, episodes.find((e) => e.slug === slug)?.arcadeV3, id)
+}
 function hub() {
   document.onkeydown = null
   version++
@@ -133,6 +144,18 @@ function hub() {
   ${btn('vault', '📖 偷师本 (' + Object.keys(state.cards).length + ')')}${btn('mute', state.muted ? '🔇' : '🔊')}<a href="index.html">播客首页 ↗</a></header>
   <div class="strip">${episodes.map((e) => btn(e.slug, e.slug.toUpperCase(), slug === e.slug ? 'primary' : '')).join('')}</div>
   <div class="tuned">${ep ? esc(ep.title) + ' <small>' + esc(ep.sourceLabel) + '</small>' : '信号中断，点选集数重试。'}</div>
+  <h2>🔥 午夜特辑 · 2 款上瘾新游</h2>
+  <div class="midnight">${Object.entries(gamesV3)
+    .map(([id, [title, hook]]) => {
+      const rank = state.v3Ranks[id][slug]
+      return btn(
+        id,
+        `<img alt="" src="play/assets/${id}-bg.png"><strong>${title} ${rank ? '<em>★ ' + esc(rank) + '</em>' : ''}</strong><span>${hook}</span>`,
+        'feature',
+        !available(id),
+      )
+    })
+    .join('')}</div>
   ${volatile ? '存储不可用，本次仅在内存保存。' : ''}
   <h2>🌙 深夜电台 <small>· 剧情新场</small></h2>
   <div class="hero">${stage('switch', '<span class="live">● ON AIR</span>')}<div>
@@ -177,6 +200,7 @@ async function launch(id, practice = false) {
   address()
   app.onclick = null
   window.scrollTo(0, 0)
+  if (available(id)) return midnight(ep, id, hub)
   if (Object.hasOwn(modes, id)) return game(ep, id, practice, hub, summary)
   const token = ++version
   app.innerHTML = btn('home', '← 游乐场') + '正在装填关卡…'

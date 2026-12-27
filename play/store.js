@@ -30,6 +30,8 @@ const fresh = () => ({
   firstGift: false,
   cards: {},
   classicRanks: {},
+  v3Ranks: { press: {}, bell: {} },
+  v3History: {},
   ranksImported: true,
   daily: {},
   settled: [],
@@ -37,6 +39,10 @@ const fresh = () => ({
 })
 const saved = read(key)
 export const state = { ...fresh(), ...saved }
+state.v3Ranks = {
+  press: { ...saved.v3Ranks?.press },
+  bell: { ...saved.v3Ranks?.bell },
+}
 export function save() {
   try {
     localStorage.setItem(key, JSON.stringify(state))
@@ -244,4 +250,33 @@ export function classicHit(
   points += card.forged ? 20 : 0
   run.bank += points
   return points
+}
+
+export function recordV3Rank(slug, game, rank) {
+  if (!['press', 'bell'].includes(game) || !Object.hasOwn(order, rank)) return
+  const ranks = state.v3Ranks[game]
+  if (order[rank] > (order[ranks[slug]] || 0)) {
+    ranks[slug] = rank
+    save()
+  }
+}
+
+export function v3Hit(run, { slug, en, zh = '', startSec, endSec }) {
+  const key = slug + '::' + normalize(en)
+  const card = (state.cards[key] ??= { tier: 0, forged: false })
+  if (card.lastRun !== run.id) {
+    if (card.tier < 3 && ++card.tier === 3) run.golds++
+    run.hits++
+  }
+  if (card.forged) run.forgedSet.add(key)
+  Object.assign(card, {
+    slug,
+    en,
+    zh: zh || card.zh || '',
+    startSec,
+    endSec,
+    lastRun: run.id,
+    lastHitMs: Date.now(),
+  })
+  save()
 }
