@@ -726,6 +726,7 @@ def generate_fallback_pack(ep: dict, duration: float, segs: list[tuple[float, fl
         "title": ep["title"],
         "shortTitle": ep.get("shortTitle") or ep["title"].split("｜")[-1][:14],
         "audio": ep["audio"],
+        "gameAudio": f"audio-game/{slug}.mp3",
         "notesHtml": f"notes/{slug}.html",
         "sourceLabel": ep.get("source_label") or ep.get("sourceLabel") or "",
         "sourceUrl": ep.get("source_url") or ep.get("sourceUrl") or "",
@@ -1061,6 +1062,7 @@ def merge_and_validate_curated(ep: dict, cur: dict, duration: float,
         "title": ep["title"],
         "shortTitle": cur.get("shortTitle"),
         "audio": ep["audio"],
+        "gameAudio": f"audio-game/{slug}.mp3",
         "notesHtml": f"notes/{slug}.html",
         "sourceLabel": ep.get("source_label") or ep.get("sourceLabel") or "",
         "sourceUrl": ep.get("source_url") or ep.get("sourceUrl") or "",
@@ -1088,6 +1090,10 @@ def validate_generated_pack(pack: dict, slug: str, duration: float,
         _err(errors, slug, "missing shortTitle")
     if not isinstance(pack.get("audio"), str) or not pack["audio"]:
         _err(errors, slug, "missing audio")
+    if not isinstance(pack.get("gameAudio"), str) or not pack["gameAudio"]:
+        _err(errors, slug, "missing gameAudio")
+    elif pack["gameAudio"] != f"audio-game/{slug}.mp3":
+        _err(errors, slug, f"gameAudio must be audio-game/{slug}.mp3 (got {pack['gameAudio']!r})")
     if not isinstance(pack.get("notesHtml"), str) or not pack["notesHtml"]:
         _err(errors, slug, "missing notesHtml")
 
@@ -3277,6 +3283,7 @@ def build_all(write: bool = True, verbose: bool = True) -> dict:
             "themeTag": curated_eps.get(slug, {}).get("themeTag") or "热点深聊",
             "difficulty": curated_eps.get(slug, {}).get("difficulty") or "B1",
             "audio": ep["audio"],
+            "gameAudio": f"audio-game/{slug}.mp3",
             "notesHtml": f"notes/{slug}.html",
             "duration_s": duration,
             "echo_start_s": echo_start,
@@ -3437,10 +3444,375 @@ def _v2_stealth_max_duration(v2: dict) -> float:
     return max(durs) if durs else 0.0
 
 
+
+def validate_arcade_v4_data(raw_eps: list[dict], errors: list[str]) -> dict:
+    """Permanent v4 gates: pet-data, connections-data, debate-data, vocab-dict."""
+    all_slugs = {f"ep{i:02d}" for i in range(1, 10)}
+    durations: dict[str, float] = {}
+    for ep in raw_eps:
+        slug = ep["slug"]
+        game_audio = ROOT / f"audio-game/{slug}.mp3"
+        src = game_audio if game_audio.exists() else ROOT / ep["audio"]
+        try:
+            durations[slug] = round(audio_duration(src), 2)
+        except Exception:
+            pass
+    stats: dict = {}
+
+    def _load(name: str):
+        path = PLAY_DIR / name
+        if not path.exists():
+            errors.append(f"{name}: missing from play-data/")
+            return None, 0
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            errors.append(f"{name}: invalid JSON ({exc})")
+            return None, path.stat().st_size
+        return data, path.stat().st_size
+
+    def _word_in(word: str, text: str) -> bool:
+        return bool(re.search(r"(?<![\w'-])" + re.escape(word) + r"(?![\w'-])", text, re.I))
+
+    def _phrase_in(phrase: str, text: str) -> bool:
+        p = re.sub(r"[\s-]+", " ", phrase.lower()).strip()
+        t = re.sub(r"[\s-]+", " ", text.lower())
+        return p in t
+
+    def _bounds_ok(s, e, ep) -> bool:
+        dur = durations.get(ep)
+        return _is_num(s) and _is_num(e) and dur is not None and 0 <= s < e <= dur + 1e-6
+
+    # ---- 2) pet-data.json ----
+    pet, pet_size = _load("pet-data.json")
+    stats["pet_size"] = pet_size
+    if isinstance(pet, dict):
+        stages = pet.get("stages")
+        expected_min = [0, 80, 220, 450, 800, 1300]
+        if not isinstance(stages, list) or len(stages) != 6:
+            errors.append(f"pet-data.json: stages must have 6 items (got {len(stages) if isinstance(stages, list) else type(stages).__name__})")
+        else:
+            for i, st in enumerate(stages):
+                if not isinstance(st, dict):
+                    errors.append(f"pet-data.json: stages[{i}] must be an object")
+                    continue
+                if st.get("level") != i + 1:
+                    errors.append(f"pet-data.json: stages[{i}].level must be {i + 1} (got {st.get('level')!r})")
+                if st.get("minFed") != expected_min[i]:
+                    errors.append(f"pet-data.json: stages[{i}].minFed must be {expected_min[i]} (got {st.get('minFed')!r})")
+                for k in ("name", "badge"):
+                    if not isinstance(st.get(k), str) or not st[k].strip():
+                        errors.append(f"pet-data.json: stages[{i}].{k} missing/empty")
+                if not isinstance(st.get("accessories"), list) or not st["accessories"]:
+                    errors.append(f"pet-data.json: stages[{i}].accessories must be a non-empty list")
+                if not isinstance(st.get("lines"), list) or not st["lines"]:
+                    errors.append(f"pet-data.json: stages[{i}].lines must be a non-empty list")
+        ach = pet.get("achievements")
+        req_ids = ["first_run", "combo_10", "debate_1", "debate_all",
+                   "conn_1", "conn_perfect", "gull_lv4", "vocab_20"]
+        if not isinstance(ach, list) or len(ach) != 8:
+            errors.append(f"pet-data.json: achievements must have 8 items (got {len(ach) if isinstance(ach, list) else type(ach).__name__})")
+        else:
+            ids = [a.get("id") for a in ach if isinstance(a, dict)]
+            if len(ids) != 8 or set(ids) != set(req_ids):
+                errors.append(f"pet-data.json: achievement ids must be exactly {req_ids} (got {ids})")
+            for i, a in enumerate(ach):
+                if not isinstance(a, dict):
+                    errors.append(f"pet-data.json: achievements[{i}] must be an object")
+                    continue
+                for k in ("id", "icon", "name", "desc"):
+                    if not isinstance(a.get(k), str) or not a[k].strip():
+                        errors.append(f"pet-data.json: achievements[{i}].{k} missing/empty")
+        quips = pet.get("quips")
+        if not isinstance(quips, list) or len(quips) < 19:
+            errors.append(f"pet-data.json: quips must have >= 19 items (got {len(quips) if isinstance(quips, list) else type(quips).__name__})")
+        else:
+            ep_counts: Counter = Counter()
+            for i, q in enumerate(quips):
+                w = f"pet-data.json.quips[{i}]"
+                if not isinstance(q, dict):
+                    errors.append(f"{w}: must be an object")
+                    continue
+                ep = q.get("ep")
+                if ep not in durations:
+                    errors.append(f"{w}: unknown ep {ep!r}")
+                else:
+                    ep_counts[ep] += 1
+                for k in ("en", "zh", "highlight"):
+                    if not isinstance(q.get(k), str) or not q[k].strip():
+                        errors.append(f"{w}: {k} missing/empty")
+                if q.get("audio") != f"audio-game/{ep}.mp3":
+                    errors.append(f"{w}: audio must be audio-game/{ep}.mp3 (got {q.get('audio')!r})")
+                if q.get("audioFallback") != f"audio/{ep}.mp3":
+                    errors.append(f"{w}: audioFallback must be audio/{ep}.mp3 (got {q.get('audioFallback')!r})")
+                s, e = q.get("start"), q.get("end")
+                if not _bounds_ok(s, e, ep):
+                    errors.append(f"{w}: invalid clip bounds [{s}, {e}] for {ep} duration {durations.get(ep)}")
+                hl = q.get("highlight")
+                en = q.get("en")
+                if isinstance(hl, str) and isinstance(en, str) and hl.lower() not in en.lower():
+                    errors.append(f"{w}: highlight {hl!r} not found in en")
+            missing_eps = sorted(all_slugs - set(ep_counts))
+            if missing_eps:
+                errors.append(f"pet-data.json: quips missing episodes {missing_eps}")
+            stats["quips"] = ep_counts
+
+    # ---- 3) connections-data.json ----
+    conn, conn_size = _load("connections-data.json")
+    stats["conn_size"] = conn_size
+    if isinstance(conn, dict):
+        puzzles = conn.get("puzzles")
+        if not isinstance(puzzles, list) or len(puzzles) < 7:
+            errors.append(f"connections-data.json: puzzles must have >= 7 items (got {len(puzzles) if isinstance(puzzles, list) else type(puzzles).__name__})")
+        else:
+            seen_pids: set[str] = set()
+            puzzle_eps: set[str] = set()
+            for pi, pz in enumerate(puzzles):
+                w = f"connections-data.json.puzzles[{pi}]"
+                if not isinstance(pz, dict):
+                    errors.append(f"{w}: must be an object")
+                    continue
+                pid = pz.get("id")
+                if not isinstance(pid, str) or not pid or pid in seen_pids:
+                    errors.append(f"{w}: bad/duplicate id {pid!r}")
+                else:
+                    seen_pids.add(pid)
+                for k in ("title", "epHint"):
+                    if not isinstance(pz.get(k), str) or not pz[k].strip():
+                        errors.append(f"{w}: {k} missing/empty")
+                groups = pz.get("groups")
+                if not isinstance(groups, list) or len(groups) != 4:
+                    errors.append(f"{w}: groups must have 4 items (got {len(groups) if isinstance(groups, list) else type(groups).__name__})")
+                    continue
+                colors = [g.get("color") for g in groups if isinstance(g, dict)]
+                if len(colors) != 4 or set(colors) != {"yellow", "green", "blue", "purple"}:
+                    errors.append(f"{w}: group colors must be yellow/green/blue/purple (got {colors})")
+                seen_words: set[str] = set()
+                for gi, g in enumerate(groups):
+                    gw = f"{w}.groups[{gi}]"
+                    if not isinstance(g, dict):
+                        errors.append(f"{gw}: must be an object")
+                        continue
+                    for k in ("color", "title", "desc"):
+                        if not isinstance(g.get(k), str) or not g[k].strip():
+                            errors.append(f"{gw}: {k} missing/empty")
+                    cards = g.get("cards")
+                    if not isinstance(cards, list) or len(cards) != 4:
+                        errors.append(f"{gw}: cards must have 4 items (got {len(cards) if isinstance(cards, list) else type(cards).__name__})")
+                        continue
+                    for ci, card in enumerate(cards):
+                        cw = f"{gw}.cards[{ci}]"
+                        if not isinstance(card, dict):
+                            errors.append(f"{cw}: must be an object")
+                            continue
+                        for k in ("w", "zh", "p", "ep", "en", "audio", "audioFallback"):
+                            if not isinstance(card.get(k), str) or not card[k].strip():
+                                errors.append(f"{cw}: {k} missing/empty")
+                        wd = card.get("w")
+                        ep = card.get("ep")
+                        if isinstance(wd, str):
+                            key = wd.lower()
+                            if key in seen_words:
+                                errors.append(f"{cw}: duplicate card word {wd!r} in puzzle {pid!r}")
+                            seen_words.add(key)
+                        if ep not in durations:
+                            errors.append(f"{cw}: unknown ep {ep!r}")
+                        else:
+                            puzzle_eps.add(ep)
+                        if card.get("audio") != f"audio-game/{ep}.mp3":
+                            errors.append(f"{cw}: audio must be audio-game/{ep}.mp3 (got {card.get('audio')!r})")
+                        if card.get("audioFallback") != f"audio/{ep}.mp3":
+                            errors.append(f"{cw}: audioFallback must be audio/{ep}.mp3 (got {card.get('audioFallback')!r})")
+                        s, e = card.get("start"), card.get("end")
+                        if not _bounds_ok(s, e, ep):
+                            errors.append(f"{cw}: invalid clip bounds [{s}, {e}] for {ep} duration {durations.get(ep)}")
+                        if isinstance(wd, str) and isinstance(card.get("en"), str) and not _word_in(wd, card["en"]):
+                            errors.append(f"{cw}: word {wd!r} not found in en")
+            for need in ("ep08", "ep09"):
+                if need not in puzzle_eps:
+                    errors.append(f"connections-data.json: puzzles must cover {need}")
+            stats["puzzle_count"] = len(puzzles)
+        pool = conn.get("randomPool")
+        if not isinstance(pool, list) or len(pool) < 120:
+            errors.append(f"connections-data.json: randomPool must have >= 120 items (got {len(pool) if isinstance(pool, list) else type(pool).__name__})")
+        else:
+            tags: Counter = Counter()
+            pool_eps: set[str] = set()
+            pool_words: set[str] = set()
+            for i, item in enumerate(pool):
+                w = f"connections-data.json.randomPool[{i}]"
+                if not isinstance(item, dict):
+                    errors.append(f"{w}: must be an object")
+                    continue
+                for k in ("w", "zh", "p", "tag", "ep", "en", "audio", "audioFallback"):
+                    if not isinstance(item.get(k), str) or not item[k].strip():
+                        errors.append(f"{w}: {k} missing/empty")
+                if not isinstance(item.get("lvl"), int) or isinstance(item.get("lvl"), bool) or not (1 <= item["lvl"] <= 6):
+                    errors.append(f"{w}: lvl must be integer 1-6 (got {item.get('lvl')!r})")
+                ep = item.get("ep")
+                if ep not in durations:
+                    errors.append(f"{w}: unknown ep {ep!r}")
+                else:
+                    pool_eps.add(ep)
+                if isinstance(item.get("tag"), str) and item["tag"].strip():
+                    tags[item["tag"]] += 1
+                wd = item.get("w")
+                if isinstance(wd, str):
+                    key = wd.lower()
+                    if key in pool_words:
+                        errors.append(f"{w}: duplicate word {wd!r} in randomPool")
+                    pool_words.add(key)
+                    if isinstance(item.get("en"), str) and not _word_in(wd, item["en"]):
+                        errors.append(f"{w}: word {wd!r} not found in en")
+                if item.get("audio") != f"audio-game/{ep}.mp3":
+                    errors.append(f"{w}: audio must be audio-game/{ep}.mp3 (got {item.get('audio')!r})")
+                if item.get("audioFallback") != f"audio/{ep}.mp3":
+                    errors.append(f"{w}: audioFallback must be audio/{ep}.mp3 (got {item.get('audioFallback')!r})")
+                s, e = item.get("start"), item.get("end")
+                if not _bounds_ok(s, e, ep):
+                    errors.append(f"{w}: invalid clip bounds [{s}, {e}] for {ep} duration {durations.get(ep)}")
+            if len(tags) < 6:
+                errors.append(f"connections-data.json: randomPool must span >= 6 distinct tags (got {len(tags)})")
+            rich_tags = [t for t, c in tags.items() if c >= 8]
+            if len(rich_tags) < 6:
+                errors.append(f"connections-data.json: randomPool must have >= 6 tags with >= 8 words (got {len(rich_tags)}: {rich_tags})")
+            missing_pool_eps = sorted(all_slugs - pool_eps)
+            if missing_pool_eps:
+                errors.append(f"connections-data.json: randomPool missing episodes {missing_pool_eps}")
+            for need in ("ep08", "ep09"):
+                if need not in pool_eps:
+                    errors.append(f"connections-data.json: randomPool must cover {need}")
+            stats["pool_count"] = len(pool)
+            stats["pool_tags"] = tags
+
+    # ---- 4) debate-data.json ----
+    deb, deb_size = _load("debate-data.json")
+    stats["debate_size"] = deb_size
+    if isinstance(deb, dict):
+        scenarios = deb.get("scenarios")
+        if not isinstance(scenarios, dict):
+            errors.append("debate-data.json: scenarios must be an object")
+        else:
+            missing_sc = sorted(all_slugs - set(scenarios))
+            if missing_sc:
+                errors.append(f"debate-data.json: missing scenarios {missing_sc}")
+            clip_bounds: list[tuple[str, float, float]] = []
+            for ep in sorted(all_slugs):
+                s = scenarios.get(ep)
+                w = f"debate-data.json.scenarios.{ep}"
+                if not isinstance(s, dict):
+                    errors.append(f"{w}: missing/invalid scenario")
+                    continue
+                if s.get("id") != ep:
+                    errors.append(f"{w}: id must be {ep!r} (got {s.get('id')!r})")
+                for k in ("title", "setting", "playerRole", "opponentName", "opponentRole",
+                          "opponentPersona", "openingLine", "openingZh"):
+                    if not isinstance(s.get(k), str) or not s[k].strip():
+                        errors.append(f"{w}: {k} missing/empty")
+                mp = s.get("missionPhrases")
+                if not isinstance(mp, list) or len(mp) != 3 or not all(isinstance(x, str) and x.strip() for x in mp):
+                    errors.append(f"{w}: missionPhrases must be 3 non-empty strings")
+                    mp = mp if isinstance(mp, list) else []
+                if ep == "ep08":
+                    exp = {"open letter", "at stake", "hold companies accountable"}
+                    if set(mp) != exp:
+                        errors.append(f"{w}: ep08 missionPhrases must be {sorted(exp)} (got {mp})")
+                if ep == "ep09":
+                    exp = {"pulled over", "commercial driver's license", "run up the chain"}
+                    if set(mp) != exp:
+                        errors.append(f"{w}: ep09 missionPhrases must be {sorted(exp)} (got {mp})")
+                chips = s.get("starterChips")
+                if not isinstance(chips, list) or len(chips) != 3 or not all(isinstance(x, str) and x.strip() for x in chips):
+                    errors.append(f"{w}: starterChips must be 3 non-empty strings")
+                ammo = s.get("ammoClips")
+                if not isinstance(ammo, list) or len(ammo) != 3:
+                    errors.append(f"{w}: ammoClips must have 3 items (got {len(ammo) if isinstance(ammo, list) else type(ammo).__name__})")
+                else:
+                    for ai, a in enumerate(ammo):
+                        aw = f"{w}.ammoClips[{ai}]"
+                        if not isinstance(a, dict):
+                            errors.append(f"{aw}: must be an object")
+                            continue
+                        for k in ("phrase", "en", "zh", "audio", "audioFallback"):
+                            if not isinstance(a.get(k), str) or not a[k].strip():
+                                errors.append(f"{aw}: {k} missing/empty")
+                        phrase = a.get("phrase")
+                        if isinstance(phrase, str) and mp and phrase not in mp:
+                            errors.append(f"{aw}: phrase {phrase!r} not in missionPhrases")
+                        if isinstance(phrase, str) and isinstance(a.get("en"), str) and not _phrase_in(phrase, a["en"]):
+                            errors.append(f"{aw}: phrase {phrase!r} not found in en")
+                        if a.get("audio") != f"audio-game/{ep}.mp3":
+                            errors.append(f"{aw}: audio must be audio-game/{ep}.mp3 (got {a.get('audio')!r})")
+                        if a.get("audioFallback") != f"audio/{ep}.mp3":
+                            errors.append(f"{aw}: audioFallback must be audio/{ep}.mp3 (got {a.get('audioFallback')!r})")
+                        st, en_ = a.get("start"), a.get("end")
+                        if not _bounds_ok(st, en_, ep):
+                            errors.append(f"{aw}: invalid clip bounds [{st}, {en_}] for {ep} duration {durations.get(ep)}")
+                        elif _is_num(st) and _is_num(en_):
+                            clip_bounds.append((ep, float(st), float(en_)))
+                replies = s.get("offlineReplies")
+                if not isinstance(replies, list) or len(replies) < 3:
+                    errors.append(f"{w}: offlineReplies must have >= 3 items (got {len(replies) if isinstance(replies, list) else type(replies).__name__})")
+                else:
+                    moods: set[str] = set()
+                    for ri, r in enumerate(replies):
+                        rw = f"{w}.offlineReplies[{ri}]"
+                        if not isinstance(r, dict):
+                            errors.append(f"{rw}: must be an object")
+                            continue
+                        for k in ("reply", "zh", "mood", "critReason", "coachUpgrade", "coachTip"):
+                            if not isinstance(r.get(k), str) or not r[k].strip():
+                                errors.append(f"{rw}: {k} missing/empty")
+                        mood = r.get("mood")
+                        if mood not in {"smug", "nervous", "sweating", "shocked"}:
+                            errors.append(f"{rw}: mood must be smug/nervous/sweating/shocked (got {mood!r})")
+                        elif isinstance(mood, str):
+                            moods.add(mood)
+                    if not (moods & {"smug", "nervous"}):
+                        errors.append(f"{w}: offlineReplies must include a non-crit mood (smug/nervous)")
+                    if not (moods & {"sweating", "shocked"}):
+                        errors.append(f"{w}: offlineReplies must include a crit mood (sweating/shocked)")
+                if ep == "ep09" and "metta" in json.dumps(s, ensure_ascii=False).lower():
+                    errors.append(f"{w}: ep09 still contains Whisper typo 'Metta'")
+            stats["debate_scenarios"] = len(scenarios)
+            stats["debate_bounds"] = clip_bounds
+
+    # ---- 5) vocab-dict.json ----
+    vocab_data, vocab_size = _load("vocab-dict.json")
+    stats["vocab_size"] = vocab_size
+    if isinstance(vocab_data, dict):
+        if len(vocab_data) < 3700:
+            errors.append(f"vocab-dict.json: must have >= 3,700 entries (got {len(vocab_data)})")
+        bad_entries = 0
+        for w, v in vocab_data.items():
+            if not isinstance(v, dict):
+                bad_entries += 1
+                continue
+            for k in ("l", "p", "pos", "zh", "lvl"):
+                if k not in v or v[k] in (None, ""):
+                    bad_entries += 1
+                    break
+        if bad_entries:
+            errors.append(f"vocab-dict.json: {bad_entries} entries missing required keys l/p/pos/zh/lvl")
+        required_words = [
+            "personhood", "accountable", "delaware", "license", "commercial", "highway",
+            "crash", "crashes", "infrastructure", "subcontractor", "chain", "stake",
+            "religious", "clergy", "deregulation", "liability", "reckless", "permits",
+            "truckers", "haulers",
+        ]
+        missing_words = [w for w in required_words if w not in vocab_data]
+        if missing_words:
+            errors.append(f"vocab-dict.json: missing enriched EP08/EP09 key words {missing_words}")
+        stats["vocab_entries"] = len(vocab_data)
+
+    return stats
+
+
 def check_all(verbose: bool = True) -> list[str]:
     """Strict --check: validate curated + generated packs + on-disk outputs + v2 gates."""
     errors: list[str] = []
     raw_eps = json.loads((ROOT / "episodes.json").read_text(encoding="utf-8"))
+    all_slugs = {f"ep{i:02d}" for i in range(1, 10)}
     raw_by_slug = {e["slug"]: e for e in raw_eps}
     curated = load_curated()
     curated_eps = curated.get("episodes", {})
@@ -3449,6 +3821,12 @@ def check_all(verbose: bool = True) -> list[str]:
     for ep in raw_eps:
         if ep["number"] <= 9 and ep["slug"] not in curated_eps:
             _err(errors, ep["slug"], "EP01–EP09 must be handcrafted in play-data/curated.json (curated=true)")
+
+    # Gate 1 (v4): every episode must ship its slim 64k audio-game track.
+    for ep in raw_eps:
+        game_audio = ROOT / f"audio-game/{ep['slug']}.mp3"
+        if not game_audio.exists():
+            errors.append(f"{ep['slug']}: missing audio-game track audio-game/{ep['slug']}.mp3")
 
     if not MANIFEST_PATH.exists():
         errors.append(f"Missing {MANIFEST_PATH.relative_to(ROOT)}; run build_game_data.py first")
@@ -3491,14 +3869,20 @@ def check_all(verbose: bool = True) -> list[str]:
             errors.append(f"{slug}: missing from manifest.json")
         else:
             for k in ("number", "slug", "title", "shortTitle", "themeTag", "difficulty", "audio",
-                      "notesHtml", "duration_s", "echo_start_s", "phrases", "dataFile", "curated",
-                      "counts", "arcadeV2", "arcadeV3"):
+                      "gameAudio", "notesHtml", "duration_s", "echo_start_s", "phrases", "dataFile",
+                      "curated", "counts", "arcadeV2", "arcadeV3"):
                 if k not in dm:
                     errors.append(f"{slug}: manifest entry missing {k}")
             if dm.get("counts") != m["counts"]:
                 errors.append(f"{slug}: manifest counts mismatch {dm.get('counts')} vs {m['counts']}")
             if dm.get("curated") != m["curated"]:
                 errors.append(f"{slug}: manifest curated flag mismatch")
+            if m.get("gameAudio") != f"audio-game/{slug}.mp3":
+                errors.append(f"{slug}: manifest gameAudio invalid {m.get('gameAudio')!r}")
+            if dm.get("gameAudio") != m.get("gameAudio"):
+                errors.append(f"{slug}: manifest gameAudio mismatch {dm.get('gameAudio')!r} vs {m.get('gameAudio')!r}")
+            if disk_pack.get("gameAudio") != f"audio-game/{slug}.mp3":
+                errors.append(f"{slug}: pack gameAudio invalid {disk_pack.get('gameAudio')!r}")
 
         if m["curated"]:
             if not isinstance(m.get("themeTag"), str) or not m["themeTag"]:
@@ -3691,6 +4075,9 @@ def check_all(verbose: bool = True) -> list[str]:
             f"({gates['ctx_reuse_ratio']:.1%})"
         )
 
+    # Permanent v4 gates: pet-data, connections-data, debate-data, vocab-dict.
+    v4_stats = validate_arcade_v4_data(raw_eps, errors)
+
     if errors:
         return errors
 
@@ -3740,6 +4127,22 @@ def check_all(verbose: bool = True) -> list[str]:
                   f"sweepMax={vm3.get('pressSweepMax', 0):.2%} caseShortcut={vm3.get('caseShortcut', 0):.1%} "
                   f"maxLetterShare={vm3.get('decoyLetterMax', 0):.1%}({vm3.get('decoyLetterTop', ('', 0))[0]}) "
                   f"maxWordShare={vm3.get('decoyWordMax', 0):.1%}({vm3.get('decoyWordTop', ('', 0))[0]})")
+        print(f"[v4] files: pet={v4_stats.get('pet_size', 0)}B connections={v4_stats.get('conn_size', 0)}B "
+              f"debate={v4_stats.get('debate_size', 0)}B vocab={v4_stats.get('vocab_size', 0)}B")
+        qc = v4_stats.get("quips", Counter())
+        print(f"[v4] pet quips={sum(qc.values())} perEp=" +
+              ", ".join(f"{ep}:{qc.get(ep, 0)}" for ep in sorted(all_slugs)))
+        tc = v4_stats.get("pool_tags", Counter())
+        print(f"[v4] connections puzzles={v4_stats.get('puzzle_count', 0)} randomPool={v4_stats.get('pool_count', 0)} "
+              f"tags={len(tc)} (" + ", ".join(f"{t}:{c}" for t, c in sorted(tc.items())) + ")")
+        db = v4_stats.get("debate_bounds", [])
+        if db:
+            print(f"[v4] debate scenarios={v4_stats.get('debate_scenarios', 0)} ammoClips={len(db)} "
+                  f"minStart={min(x[1] for x in db):.3f}s maxEnd={max(x[2] for x in db):.3f}s "
+                  f"bounds=OK")
+        else:
+            print(f"[v4] debate scenarios={v4_stats.get('debate_scenarios', 0)}")
+        print(f"[v4] vocab-dict entries={v4_stats.get('vocab_entries', 0)}")
     return []
 
 

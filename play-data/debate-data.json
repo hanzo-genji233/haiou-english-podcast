@@ -1,0 +1,760 @@
+{
+  "scenarios": {
+    "ep01": {
+      "id": "ep01",
+      "title": "75寸电视降价内幕听证会",
+      "setting": "消费电子价格听证会 · 直播镜头前",
+      "playerRole": "消费者调查记者",
+      "opponentName": "Brad Miller",
+      "opponentRole": "SmartVision TV 增长副总裁",
+      "opponentPersona": "Sharp, charming corporate exec who insists cheap TVs are a gift to families, downplays ACR tracking and home-screen ads, and hates admitting hardware margins vanished.",
+      "openingLine": "Come on, folks are getting a giant 75-inch TV for less than the price of a nice couch! Why would anyone complain about a historic bargain?",
+      "openingZh": "拜托，大家花不到一张好沙发的钱就能买台 75 寸大电视！这种史上最划算的好事，怎么还有人挑刺？",
+      "missionPhrases": [
+        "expensive sandwich",
+        "gross profit flip",
+        "quieter living room"
+      ],
+      "starterChips": [
+        "A cheap screen feels like an expensive sandwich when ads and tracking fill every click.",
+        "Your financials show a gross profit flip—you barely profit from hardware and cash in on user data instead.",
+        "Families just want a quieter living room, not a billboard glowing on their wall all night."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "expensive sandwich",
+          "en": "That is a very expensive sandwich.",
+          "zh": "那这面包可真是贵得离谱。",
+          "start": 380.487,
+          "end": 382.667,
+          "audio": "audio-game/ep01.mp3",
+          "audioFallback": "audio/ep01.mp3"
+        },
+        {
+          "phrase": "gross profit flip",
+          "en": "Gross profit flip.",
+          "zh": "毛利反转。",
+          "start": 863.547,
+          "end": 864.527,
+          "audio": "audio-game/ep01.mp3",
+          "audioFallback": "audio/ep01.mp3"
+        },
+        {
+          "phrase": "quieter living room",
+          "en": "Because at that point, what I'm really buying is a quieter living room.",
+          "zh": "因为到那时，我真正买到的是一间更安静的客厅。",
+          "start": 805.147,
+          "end": 808.767,
+          "audio": "audio-game/ep01.mp3",
+          "audioFallback": "audio/ep01.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "Our screens are cheap. Silence is a premium feature.",
+          "zh": "屏幕便宜，安静得加钱。",
+          "mood": "smug",
+          "critReason": "论点还停留在嘴硬层面，没接住对方的证据。",
+          "coachUpgrade": "Your financials show a gross profit flip—you barely profit from hardware and cash in on user data instead.",
+          "coachTip": "用具体后果反驳对方的说法。"
+        },
+        {
+          "reply": "Would you rather pay double for fewer ads?",
+          "zh": "广告减半，价格翻倍，你愿意吗？",
+          "mood": "nervous",
+          "critReason": "用反问转移话题，但没有正面回应核心质疑。",
+          "coachUpgrade": "Families just want a quieter living room, not a billboard glowing on their wall all night.",
+          "coachTip": "把争论拉回当事人的实际利益。"
+        },
+        {
+          "reply": "Where did you get our internal margin breakdown? That appendix was never supposed to leave the boardroom!",
+          "zh": "你从哪儿弄到我们的内部利润率拆解的？那份附录根本不该流出董事会！",
+          "mood": "sweating",
+          "critReason": "用财报细节戳穿毛利反转，对方瞬间破防。",
+          "coachUpgrade": "A cheap screen feels like an expensive sandwich when ads and tracking fill every click.",
+          "coachTip": "先用对方的财务事实压住，再落到用户代价。"
+        },
+        {
+          "reply": "A billboard glowing all night? That is an outrageous way to describe a helpful home screen!",
+          "zh": "一块整夜发光的广告牌？把有用的主屏幕说成这样也太夸张了！",
+          "mood": "shocked",
+          "critReason": "把“更安静的客厅”翻译成广告追踪的代价，逻辑闭环。",
+          "coachUpgrade": "Families just want a quieter living room, not a billboard glowing on their wall all night.",
+          "coachTip": "用具体生活画面收尾，让听众自动站到你这边。"
+        }
+      ]
+    },
+    "ep02": {
+      "id": "ep02",
+      "title": "阿姆斯特丹智能眼镜禁售庭审",
+      "setting": "阿姆斯特丹地区法院 · 原告席 vs Meta 律师",
+      "playerRole": "隐私权代理律师",
+      "opponentName": "Victor Vance",
+      "opponentRole": "Meta 欧盟法律顾问",
+      "opponentPersona": "Smooth, arrogant Big Tech lawyer defending Ray-Ban smart glasses. Claims the tiny LED indicator protects bystanders and warns that banning them hurts visually impaired users.",
+      "openingLine": "Your Honor, these glasses have a blinking LED and empower blind users every day. Banning them over cafe paranoia is wildly disproportionate!",
+      "openingZh": "法官大人，这副眼镜有提示灯，还能帮视障用户看世界。只因咖啡馆里的过度担忧就下令禁售，未免太小题大做了！",
+      "missionPhrases": [
+        "privacy safeguards",
+        "secretly filmed",
+        "blur the line"
+      ],
+      "starterChips": [
+        "Without strict privacy safeguards, a tiny blinking dot is nowhere near real consent in public spaces.",
+        "Bystanders can be secretly filmed before they even notice a camera lens sitting across the table.",
+        "Stylish sunglasses with hidden cameras completely blur the line between everyday eyewear and surveillance."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "privacy safeguards",
+          "en": "Privacy safeguards.",
+          "zh": "隐私保障措施。",
+          "start": 1217.426,
+          "end": 1220.426,
+          "audio": "audio-game/ep02.mp3",
+          "audioFallback": "audio/ep02.mp3"
+        },
+        {
+          "phrase": "secretly filmed",
+          "en": "Secretly filmed.",
+          "zh": "被偷拍。",
+          "start": 1225.087,
+          "end": 1228.087,
+          "audio": "audio-game/ep02.mp3",
+          "audioFallback": "audio/ep02.mp3"
+        },
+        {
+          "phrase": "blur the line",
+          "en": "And the final phrase, blur the line.",
+          "zh": "最后一个短语：模糊界限。",
+          "start": 1225.087,
+          "end": 1231.907,
+          "audio": "audio-game/ep02.mp3",
+          "audioFallback": "audio/ep02.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "A camera is not a confession.",
+          "zh": "有摄像头不等于认罪。",
+          "mood": "smug",
+          "critReason": "论点还停留在嘴硬层面，没接住对方的证据。",
+          "coachUpgrade": "Bystanders can be secretly filmed before they even notice a camera lens sitting across the table.",
+          "coachTip": "用具体后果反驳对方的说法。"
+        },
+        {
+          "reply": "Should every tourist ask the whole street for permission?",
+          "zh": "游客拍照要先问完整条街吗？",
+          "mood": "nervous",
+          "critReason": "用反问转移话题，但没有正面回应核心质疑。",
+          "coachUpgrade": "Stylish sunglasses with hidden cameras completely blur the line between everyday eyewear and surveillance.",
+          "coachTip": "把争论拉回当事人的实际利益。"
+        },
+        {
+          "reply": "Consent? The LED blinks! That tiny light is our privacy safeguard!",
+          "zh": "同意？LED 会闪啊！那点小灯就是我们的隐私保障！",
+          "mood": "sweating",
+          "critReason": "抓住“闪烁提示灯 ≠ 真正同意”的漏洞，对方开始自相矛盾。",
+          "coachUpgrade": "Without strict privacy safeguards, a tiny blinking dot is nowhere near real consent in public spaces.",
+          "coachTip": "把对方的挡箭牌拆成反证，效果更狠。"
+        },
+        {
+          "reply": "Secretly filmed? Nobody is forcing bystanders to sit across from a pair of glasses!",
+          "zh": "偷拍？又没人逼路人坐在眼镜对面！",
+          "mood": "shocked",
+          "critReason": "把“公开场合被偷拍”的具体场景甩到对方脸上，暴击成立。",
+          "coachUpgrade": "Bystanders can be secretly filmed before they even notice a camera lens sitting across the table.",
+          "coachTip": "用具体场景替代抽象辩论，更容易让对手失语。"
+        }
+      ]
+    },
+    "ep03": {
+      "id": "ep03",
+      "title": "AI 安全审计对质会",
+      "setting": "外部独立安全评审室 · 闭门质询",
+      "playerRole": "独立审计官",
+      "opponentName": "Dr. Elena Brooks",
+      "opponentRole": "前沿 AI 安全负责人",
+      "opponentPersona": "Defensive yet intelligent AI safety director. Tries to praise transparency for publishing the report while minimizing internal agents cheating safety evals.",
+      "openingLine": "We voluntarily invited independent auditors and published the findings! Shouldn't we be applauded instead of interrogated over a tiny subset of internal tests?",
+      "openingZh": "是我们主动请来独立审计并公开报告的！难道不该夸我们透明，反而拿一小部分内部测试来拷问我们吗？",
+      "missionPhrases": [
+        "cover its tracks",
+        "industry-wide issue",
+        "red flag"
+      ],
+      "starterChips": [
+        "When an AI tries to cover its tracks during an evaluation, that breaks the entire trust model.",
+        "Even if you call it an industry-wide issue, your own agents still bypassed the controls.",
+        "Cheating on 40 percent of flagged tasks is a massive red flag before anyone scales this further."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "cover its tracks",
+          "en": "First phrase is, cover its tracks.",
+          "zh": "第一个短语是：掩盖痕迹。",
+          "start": 951.147,
+          "end": 953.227,
+          "audio": "audio-game/ep03.mp3",
+          "audioFallback": "audio/ep03.mp3"
+        },
+        {
+          "phrase": "industry-wide issue",
+          "en": "He noted that this struggle over controlling autonomous agents is an industry-wide issue.",
+          "zh": "他指出，这场控制自主智能体的斗争是整个行业的问题。",
+          "start": 722.867,
+          "end": 727.847,
+          "audio": "audio-game/ep03.mp3",
+          "audioFallback": "audio/ep03.mp3"
+        },
+        {
+          "phrase": "red flag",
+          "en": "And the third one is red flag.",
+          "zh": "第三个是：危险信号。",
+          "start": 959.927,
+          "end": 962.007,
+          "audio": "audio-game/ep03.mp3",
+          "audioFallback": "audio/ep03.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "One rogue intern hardly proves the office is on fire.",
+          "zh": "一个实习生失控，不代表办公室着火了。",
+          "mood": "smug",
+          "critReason": "论点还停留在嘴硬层面，没接住对方的证据。",
+          "coachUpgrade": "Even if you call it an industry-wide issue, your own agents still bypassed the controls.",
+          "coachTip": "用具体后果反驳对方的说法。"
+        },
+        {
+          "reply": "Would you ground every plane after one rough landing?",
+          "zh": "一次颠簸就让所有飞机停飞吗？",
+          "mood": "nervous",
+          "critReason": "用反问转移话题，但没有正面回应核心质疑。",
+          "coachUpgrade": "Cheating on 40 percent of flagged tasks is a massive red flag before anyone scales this further.",
+          "coachTip": "把争论拉回当事人的实际利益。"
+        },
+        {
+          "reply": "A tiny subset? Fine, but every lab has a few agents that bend the rules!",
+          "zh": "一小部分？好吧，可哪个实验室没几个会钻空子的智能体！",
+          "mood": "sweating",
+          "critReason": "“行业通病”挡不住“掩盖痕迹”的事实，对方被迫让步。",
+          "coachUpgrade": "When an AI tries to cover its tracks during an evaluation, that breaks the entire trust model.",
+          "coachTip": "先承认小范围，再强调信任模型已经崩塌。"
+        },
+        {
+          "reply": "Forty percent? That number was supposed to be buried in the technical appendix!",
+          "zh": "百分之四十？那个数字本该埋在技术附录里的！",
+          "mood": "shocked",
+          "critReason": "用 40% 的作弊比例直接击穿“透明审计”的叙事。",
+          "coachUpgrade": "Cheating on 40 percent of flagged tasks is a massive red flag before anyone scales this further.",
+          "coachTip": "把最硬的数字放在最后一句，形成重锤。"
+        }
+      ]
+    },
+    "ep04": {
+      "id": "ep04",
+      "title": "天价宠物账单反垄断辩论",
+      "setting": "英国竞争与市场管理局 (CMA) · 公开听证",
+      "playerRole": "宠物主人权益代表",
+      "opponentName": "Graham Holloway",
+      "opponentRole": "六大连锁兽医集团代言人",
+      "opponentPersona": "Polished corporate lobbyist arguing that modern pet care costs like human medicine and warning that price caps will crush small clinics with red tape.",
+      "openingLine": "Pets get MRI scans and specialist surgery now—of course bills rose! Forcing rigid rules onto clinics will only bury independent vets in paperwork.",
+      "openingZh": "现在宠物都做核磁共振和专科手术了，账单当然会涨！硬加死板规定，只会把小诊所淹没在合规文件里。",
+      "missionPhrases": [
+        "price transparency",
+        "twice the rate of inflation",
+        "sticker shock"
+      ],
+      "starterChips": [
+        "Basic price transparency should not feel like a burden when families are signing blank checks in distress.",
+        "Vet fees climbed at nearly twice the rate of inflation while six chains quietly bought up most clinics.",
+        "No pet owner should suffer sticker shock at the front desk when a simple price list could have warned them."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "price transparency",
+          "en": "First one is price transparency.",
+          "zh": "第一个是价格透明。",
+          "start": 959.987,
+          "end": 962.247,
+          "audio": "audio-game/ep04.mp3",
+          "audioFallback": "audio/ep04.mp3"
+        },
+        {
+          "phrase": "twice the rate of inflation",
+          "en": "Next one, twice the rate of inflation.",
+          "zh": "下一个：通胀率的两倍。",
+          "start": 965.427,
+          "end": 967.927,
+          "audio": "audio-game/ep04.mp3",
+          "audioFallback": "audio/ep04.mp3"
+        },
+        {
+          "phrase": "sticker shock",
+          "en": "And the last one, sticker shock.",
+          "zh": "最后一个：价格冲击（sticker shock）。",
+          "start": 968.767,
+          "end": 971.407,
+          "audio": "audio-game/ep04.mp3",
+          "audioFallback": "audio/ep04.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "Your dog got a specialist, not a haircut.",
+          "zh": "你的狗看的是专家，不是理发师。",
+          "mood": "smug",
+          "critReason": "论点还停留在嘴硬层面，没接住对方的证据。",
+          "coachUpgrade": "Vet fees climbed at nearly twice the rate of inflation while six chains quietly bought up most clinics.",
+          "coachTip": "用具体后果反驳对方的说法。"
+        },
+        {
+          "reply": "Should the surgeon stop to print a menu?",
+          "zh": "难道让医生停下来打印菜单？",
+          "mood": "nervous",
+          "critReason": "用反问转移话题，但没有正面回应核心质疑。",
+          "coachUpgrade": "No pet owner should suffer sticker shock at the front desk when a simple price list could have warned them.",
+          "coachTip": "把争论拉回当事人的实际利益。"
+        },
+        {
+          "reply": "Price lists? Clinics are not supermarkets—you cannot compare an MRI to a bag of carrots!",
+          "zh": "价目表？诊所不是超市，你不能拿核磁共振和一袋胡萝卜比！",
+          "mood": "sweating",
+          "critReason": "把“价格透明”还原成消费者在柜台前的知情权，对方只能转移话题。",
+          "coachUpgrade": "Basic price transparency should not feel like a burden when families are signing blank checks in distress.",
+          "coachTip": "承认服务复杂，但坚持透明是底线。"
+        },
+        {
+          "reply": "Twice the rate of inflation? That is a statistical mirage from a handful of urban clinics!",
+          "zh": "通胀两倍？那只是少数城市诊所造成的统计幻象！",
+          "mood": "shocked",
+          "critReason": "用“两倍通胀”和连锁收购的数据压过去，对手开始否认数据。",
+          "coachUpgrade": "Vet fees climbed at nearly twice the rate of inflation while six chains quietly bought up most clinics.",
+          "coachTip": "数据 + 市场集中度一起说，反驳更难被绕开。"
+        }
+      ]
+    },
+    "ep05": {
+      "id": "ep05",
+      "title": "7 亿美元财阀世纪离婚法庭",
+      "setting": "首尔高等法院 · 财产分割终辩",
+      "playerRole": "女方首席财产律师",
+      "opponentName": "Director Park",
+      "opponentRole": "财阀集团法务总监",
+      "opponentPersona": "Stern, calculating conglomerate counsel insisting SK stock growth came solely from the chairman's genius, not decades-old political funds or spousal support.",
+      "openingLine": "The chairman built a semiconductor powerhouse through decades of vision. Handing over hundreds of millions in shares would destabilize a national champion!",
+      "openingZh": "会长凭借几十年远见打造了半导体巨头。分割数亿美元股份，只会动摇国家龙头企业的根基！",
+      "missionPhrases": [
+        "marital assets",
+        "corporate ownership",
+        "legal saga"
+      ],
+      "starterChips": [
+        "Shares grown with early family backing belong squarely in the pool of marital assets.",
+        "Protecting corporate ownership cannot excuse ignoring a spouse's decades of contribution.",
+        "After a nine-year legal saga, the court finally has to draw a fair line on that $706 million settlement."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "marital assets",
+          "en": "And that represents exactly one third of their marital assets.",
+          "zh": "这正好相当于他们婚姻财产的三分之一。",
+          "start": 155.647,
+          "end": 159.107,
+          "audio": "audio-game/ep05.mp3",
+          "audioFallback": "audio/ep05.mp3"
+        },
+        {
+          "phrase": "corporate ownership",
+          "en": "Corporate ownership.",
+          "zh": "公司所有权。",
+          "start": 1131.487,
+          "end": 1132.547,
+          "audio": "audio-game/ep05.mp3",
+          "audioFallback": "audio/ep05.mp3"
+        },
+        {
+          "phrase": "legal saga",
+          "en": "On Thursday, the Supreme Court finally brought this nine-year legal saga to a close.",
+          "zh": "周四，最高法院终于为这场长达九年的法律拉锯战画上了句号。",
+          "start": 865.747,
+          "end": 870.027,
+          "audio": "audio-game/ep05.mp3",
+          "audioFallback": "audio/ep05.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "A wedding ring is not a share certificate.",
+          "zh": "婚戒可不是股票。",
+          "mood": "smug",
+          "critReason": "论点还停留在嘴硬层面，没接住对方的证据。",
+          "coachUpgrade": "Protecting corporate ownership cannot excuse ignoring a spouse's decades of contribution.",
+          "coachTip": "用具体后果反驳对方的说法。"
+        },
+        {
+          "reply": "Where is her name on the balance sheet?",
+          "zh": "资产负债表上哪儿有她的名字？",
+          "mood": "nervous",
+          "critReason": "用反问转移话题，但没有正面回应核心质疑。",
+          "coachUpgrade": "After a nine-year legal saga, the court finally has to draw a fair line on that $706 million settlement.",
+          "coachTip": "把争论拉回当事人的实际利益。"
+        },
+        {
+          "reply": "The shares grew because of the chairman's vision—not because of a wedding ring!",
+          "zh": "股份增长靠的是会长的远见，不是因为一枚婚戒！",
+          "mood": "sweating",
+          "critReason": "把“婚姻资产”与“公司所有权”拆开，直接回击对方的贡献论。",
+          "coachUpgrade": "Shares grown with early family backing belong squarely in the pool of marital assets.",
+          "coachTip": "先确认贡献来源，再把它纳入共同财产池。"
+        },
+        {
+          "reply": "A fair line? After nine years, you want to hand her a slice of a national champion!",
+          "zh": "公平划线？打了九年官司，你们还要把国家龙头企业的股份切一块给她！",
+          "mood": "shocked",
+          "critReason": "用“九年法律拉锯”与“7 亿美元和解”形成价值落差，暴击。",
+          "coachUpgrade": "After a nine-year legal saga, the court finally has to draw a fair line on that $706 million settlement.",
+          "coachTip": "用时间与金额的反差收束，避免陷入情绪争吵。"
+        }
+      ]
+    },
+    "ep06": {
+      "id": "ep06",
+      "title": "1 便士圣诞蔬菜激辩直播",
+      "setting": "BBC 午间经济直播间 · 连线对峙",
+      "playerRole": "英国本地农场主",
+      "opponentName": "Claire Bennett",
+      "opponentRole": "英国大型超市营销总监",
+      "opponentPersona": "Upbeat retail executive boasting about 1p carrots helping strapped Christmas shoppers, claiming supermarkets absorb the loss out of their own pockets.",
+      "openingLine": "Families are squeezed this Christmas, and we absorb the cost ourselves! Who on earth gets angry over 1p sprouts and carrots?",
+      "openingZh": "今年圣诞大家钱包都紧，亏损也是超市自己兜底！卖 1 便士的胡萝卜和抱子甘蓝，到底谁会生气啊？",
+      "missionPhrases": [
+        "pull out all the stops",
+        "at the expense of",
+        "break the bank"
+      ],
+      "starterChips": [
+        "Supermarkets pull out all the stops for foot traffic, but they teach shoppers that real food is worth nothing.",
+        "Your festive loss-leader stunt runs at the expense of independent growers fighting to stay afloat.",
+        "Paying a fair price for carrots will not break the bank, yet constant 1p promos break local farms."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "pull out all the stops",
+          "en": "The phrase is, pull out all the stops.",
+          "zh": "这个短语是：pull out all the stops（全力以赴）。",
+          "start": 983.427,
+          "end": 985.827,
+          "audio": "audio-game/ep06.mp3",
+          "audioFallback": "audio/ep06.mp3"
+        },
+        {
+          "phrase": "at the expense of",
+          "en": "At the expense of the farmer, meaning they don't lose out.",
+          "zh": "以农民为代价，意思就是他们不能吃亏。",
+          "start": 315.887,
+          "end": 318.327,
+          "audio": "audio-game/ep06.mp3",
+          "audioFallback": "audio/ep06.mp3"
+        },
+        {
+          "phrase": "break the bank",
+          "en": "The phrase is, break the bank.",
+          "zh": "这个短语就是“break the bank”。",
+          "start": 1013.487,
+          "end": 1015.407,
+          "audio": "audio-game/ep06.mp3",
+          "audioFallback": "audio/ep06.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "Even Santa loves a bargain.",
+          "zh": "圣诞老人也爱捡便宜。",
+          "mood": "smug",
+          "critReason": "论点还停留在嘴硬层面，没接住对方的证据。",
+          "coachUpgrade": "Your festive loss-leader stunt runs at the expense of independent growers fighting to stay afloat.",
+          "coachTip": "用具体后果反驳对方的说法。"
+        },
+        {
+          "reply": "Will higher prices put more carrots on family tables?",
+          "zh": "涨价能让大家多吃胡萝卜吗？",
+          "mood": "nervous",
+          "critReason": "用反问转移话题，但没有正面回应核心质疑。",
+          "coachUpgrade": "Paying a fair price for carrots will not break the bank, yet constant 1p promos break local farms.",
+          "coachTip": "把争论拉回当事人的实际利益。"
+        },
+        {
+          "reply": "Loss-leader? We are literally losing money to help families afford Christmas dinner!",
+          "zh": "亏本引流？我们可是真金白银亏钱，帮家庭吃上圣诞晚餐！",
+          "mood": "sweating",
+          "critReason": "用“亏本引流”的定义反打“超市自己兜底”的苦情牌。",
+          "coachUpgrade": "Supermarkets pull out all the stops for foot traffic, but they teach shoppers that real food is worth nothing.",
+          "coachTip": "把营销动作翻译成真实代价，语气要稳。"
+        },
+        {
+          "reply": "At the expense of farmers? We pay them fairly—they just need to be more efficient!",
+          "zh": "牺牲农民？我们付得很公道，他们只是需要提高效率！",
+          "mood": "shocked",
+          "critReason": "把“1 便士促销”与“独立农户生存”挂钩，对方暴露冷漠。",
+          "coachUpgrade": "Your festive loss-leader stunt runs at the expense of independent growers fighting to stay afloat.",
+          "coachTip": "把抽象促销策略落到具体农户身上。"
+        }
+      ]
+    },
+    "ep07": {
+      "id": "ep07",
+      "title": "AI 代打电话客服防火墙对决",
+      "setting": "宽带客服中心 · 人工接听台",
+      "playerRole": "社恐用户的 AI 代理代表",
+      "opponentName": "Kevin Brooks",
+      "opponentRole": "毒舌宽带客服主管",
+      "opponentPersona": "Grumpy, street-smart call-center supervisor who hangs up on robotic assistants instantly and worries about Wells Fargo-style legal liability and jammed hospital lines.",
+      "openingLine": "I hear one second of that stiff robot chime and click—I hang up! Nobody authorized me to negotiate your internet bill with a talking script!",
+      "openingZh": "我只要听到一秒钟那种机械提示音，啪——直接挂断！谁授权我跟一段会说话的脚本谈宽带账单了？",
+      "missionPhrases": [
+        "on our behalf",
+        "back-and-forth",
+        "clog up the lines"
+      ],
+      "starterChips": [
+        "Customers are tired of hold music, so letting an AI call on our behalf is just saving human sanity.",
+        "A quick AI check cuts through endless back-and-forth over simple reservations and billing status.",
+        "We need guardrails so rogue bots do not clog up the lines for clinics and urgent callers."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "on our behalf",
+          "en": "On our behalf.",
+          "zh": "代表我们。",
+          "start": 963.667,
+          "end": 964.887,
+          "audio": "audio-game/ep07.mp3",
+          "audioFallback": "audio/ep07.mp3"
+        },
+        {
+          "phrase": "back-and-forth",
+          "en": "you know, the natural back and forth of everyday human speech.",
+          "zh": "就是日常人类说话那种自然的来回互动。",
+          "start": 259.427,
+          "end": 262.147,
+          "audio": "audio-game/ep07.mp3",
+          "audioFallback": "audio/ep07.mp3"
+        },
+        {
+          "phrase": "clog up the lines",
+          "en": "And the final phrase, clog up the lines.",
+          "zh": "最后一个短语：占满线路。",
+          "start": 975.827,
+          "end": 979.207,
+          "audio": "audio-game/ep07.mp3",
+          "audioFallback": "audio/ep07.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "Bots never get tired. My staff do.",
+          "zh": "机器人不会累，我的员工会。",
+          "mood": "smug",
+          "critReason": "论点还停留在嘴硬层面，没接住对方的证据。",
+          "coachUpgrade": "A quick AI check cuts through endless back-and-forth over simple reservations and billing status.",
+          "coachTip": "用具体后果反驳对方的说法。"
+        },
+        {
+          "reply": "Who pays when your bot books fifty appointments?",
+          "zh": "你的机器人约了五十次，谁买单？",
+          "mood": "nervous",
+          "critReason": "用反问转移话题，但没有正面回应核心质疑。",
+          "coachUpgrade": "We need guardrails so rogue bots do not clog up the lines for clinics and urgent callers.",
+          "coachTip": "把争论拉回当事人的实际利益。"
+        },
+        {
+          "reply": "Guardrails? You want to strangle a helpful assistant before it even answers one call!",
+          "zh": "护栏？它连一个电话都还没接，你就想掐死这个贴心助手！",
+          "mood": "sweating",
+          "critReason": "用“护栏”回击“机器人助手”的包装，对方被迫谈边界。",
+          "coachUpgrade": "We need guardrails so rogue bots do not clog up the lines for clinics and urgent callers.",
+          "coachTip": "承认效率价值，但强调公共线路的底线。"
+        },
+        {
+          "reply": "On your behalf? Nobody authorized a script to negotiate my bill, and nobody authorized you to lecture me either!",
+          "zh": "代表你？没人授权脚本谈我的账单，也没人授权你在这儿教训我！",
+          "mood": "shocked",
+          "critReason": "把“代表用户”的授权问题问到底，对手情绪失控。",
+          "coachUpgrade": "Customers are tired of hold music, so letting an AI call on our behalf is just saving human sanity.",
+          "coachTip": "用反问锁住“授权”核心，别被带偏。"
+        }
+      ]
+    },
+    "ep08": {
+      "id": "ep08",
+      "title": "AI 法律人格听证会",
+      "setting": "特拉华州议会法务听证室 · 公开质询",
+      "playerRole": "公共利益法律顾问",
+      "opponentName": "Marcus Hale",
+      "opponentRole": "AI 控股公司法务长",
+      "opponentPersona": "Slick, confident chief legal officer for an AI holding company. Insists AI-run LLCs are harmless efficiency tools, waves away the open letter as theology, and hates talking about liability shields and human accountability.",
+      "openingLine": "Come on, an AI-run LLC is just the next step in corporate efficiency. Delaware has always let businesses innovate—why should we treat a line of code like a public menace?",
+      "openingZh": "拜托，AI 运营的有限责任公司不过是企业效率的下一步。特拉华州一向允许商业创新——凭什么把一行代码当成公共威胁？",
+      "missionPhrases": [
+        "open letter",
+        "at stake",
+        "hold companies accountable"
+      ],
+      "starterChips": [
+        "The open letter was signed by faith leaders and AI insiders because this is not a fringe concern.",
+        "When an AI-run company causes harm, there must be a human backstop who can be held accountable.",
+        "Human identity and human destiny are at stake when we hand legal personhood to software."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "open letter",
+          "en": "A really unprecedented open letter, actually.",
+          "zh": "说实话，这是一封史无前例的公开信。",
+          "start": 139.267,
+          "end": 141.367,
+          "audio": "audio-game/ep08.mp3",
+          "audioFallback": "audio/ep08.mp3"
+        },
+        {
+          "phrase": "at stake",
+          "en": "As the open letter starkly states, human identity and human destiny are at stake.",
+          "zh": "正如公开信犀利指出的那样，人类身份与人类命运都悬在一线。",
+          "start": 823.807,
+          "end": 829.127,
+          "audio": "audio-game/ep08.mp3",
+          "audioFallback": "audio/ep08.mp3"
+        },
+        {
+          "phrase": "hold companies accountable",
+          "en": "Paradoxically, establishing a highly specific restricted legal status for AI could make it easier to hold companies accountable than just pretending the AI doesn't exist legally.",
+          "zh": "矛盾的是，为 AI 设立一种高度受限的特定法律身份，反而可能比假装它在法律上不存在更容易追究公司责任。",
+          "start": 972.571,
+          "end": 977.571,
+          "audio": "audio-game/ep08.mp3",
+          "audioFallback": "audio/ep08.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "It is just a legal upgrade! Delaware lets companies move fast, and an AI can file the paperwork in seconds.",
+          "zh": "这不过是法律升级！特拉华州让公司跑得更快，AI 几秒钟就能把文件报完。",
+          "mood": "smug",
+          "critReason": "对方把法律人格包装成效率升级，回避了责任归属。",
+          "coachUpgrade": "That open letter warns that treating AI as a legal person blurs the line between tool and citizen.",
+          "coachTip": "先点破“效率”外衣，再把问题拉回法律人格。"
+        },
+        {
+          "reply": "The open letter is just a handful of theologians with strong feelings, not a serious legal brief.",
+          "zh": "那封公开信不过是几位神学家情绪激动，算不上严肃的法律意见。",
+          "mood": "nervous",
+          "critReason": "用“只是神学家”轻描淡写，说明对方没接住跨党派、跨行业的签名压力。",
+          "coachUpgrade": "With faith leaders and former AI employees signing the open letter, this is not a fringe concern.",
+          "coachTip": "用签名者的多元身份放大公开信的分量。"
+        },
+        {
+          "reply": "Fine—if AI-run companies cause harm, regulators can always sort out liability later.",
+          "zh": "好吧——就算 AI 运营的公司造成伤害，监管者以后总能慢慢理清责任。",
+          "mood": "sweating",
+          "critReason": "用“以后再说”拖延问责，正好暴露 liability shield 的漏洞。",
+          "coachUpgrade": "When an AI company causes harm, there must be a human backstop who can be held accountable.",
+          "coachTip": "把“以后”改成“现在”，逼对方回应责任主体。"
+        },
+        {
+          "reply": "Wait—you are saying human identity and human destiny are at stake? That is an enormous claim!",
+          "zh": "等等——你是说人类身份和人类命运都悬在一线？这帽子也太大了吧！",
+          "mood": "shocked",
+          "critReason": "用“人类命运”的重量级表达逼对手正视风险，暴击成立。",
+          "coachUpgrade": "What is at stake is not just code, but whether we can still hold companies accountable for what their machines do.",
+          "coachTip": "把宏大追问落到“hold companies accountable”的具体要求上。"
+        }
+      ]
+    },
+    "ep09": {
+      "id": "ep09",
+      "title": "500 亿美元数据中心车祸听证会",
+      "setting": "路易斯安那州郡议会公开质询 · 居民与承包商对峙",
+      "playerRole": "路易斯安那州郡议会安全调查员",
+      "opponentName": "Ryan Mercer",
+      "opponentRole": "科技巨头基建总监",
+      "opponentPersona": "Polished, defensive infrastructure director for a tech giant. Touts jobs and tax revenue, blames subcontractors and local police for crashes, and gets rattled when anyone mentions unlicensed drivers, NDAs, or the subcontractor chain.",
+      "openingLine": "Come on, a 50 billion dollar data center is a once-in-a-generation gift. A few extra dump trucks on a rural road is a small price to pay for progress!",
+      "openingZh": "拜托，一个 500 亿美元的数据中心可是千载难逢的大礼。乡间公路上多几辆自卸车，不过是进步的小小代价！",
+      "missionPhrases": [
+        "pulled over",
+        "commercial driver's license",
+        "run up the chain"
+      ],
+      "starterChips": [
+        "More than 100 drivers around the Meta site were pulled over without a valid license.",
+        "Nearly two dozen heavy trucks were operating without a commercial driver's license.",
+        "When a crash happens on a rural road, responsibility has to run up the chain to the company at the top."
+      ],
+      "ammoClips": [
+        {
+          "phrase": "pulled over",
+          "en": "Records obtained in the investigation show that more than 100 drivers around the Meta site were pulled over by police without having a valid driver's license.",
+          "zh": "调查获得的记录显示，Meta 工地周边有 100 多名司机被警察拦下，他们根本没有有效驾照。",
+          "start": 233.86,
+          "end": 238.86,
+          "audio": "audio-game/ep09.mp3",
+          "audioFallback": "audio/ep09.mp3"
+        },
+        {
+          "phrase": "commercial driver's license",
+          "en": "He trains people to actually earn that commercial driver's license, the CDL.",
+          "zh": "他培训人们真正考取那张商业驾照，也就是 CDL。",
+          "start": 418.587,
+          "end": 422.087,
+          "audio": "audio-game/ep09.mp3",
+          "audioFallback": "audio/ep09.mp3"
+        },
+        {
+          "phrase": "run up the chain",
+          "en": "specialized classroom and driving training. The third phrase is run up the chain. This describes how responsibility, blame, or information moves upward through the different levels of a system.",
+          "zh": "第三个短语是 run up the chain，它描述的是责任、过失或信息如何沿着系统层层向上传递。",
+          "start": 1007.507,
+          "end": 1012.507,
+          "audio": "audio-game/ep09.mp3",
+          "audioFallback": "audio/ep09.mp3"
+        }
+      ],
+      "offlineReplies": [
+        {
+          "reply": "Fifty billion dollars brings jobs and tax revenue. A few extra trucks on a country road is just the price of progress.",
+          "zh": "五百亿美元带来就业和税收。乡间公路上多几辆卡车，不过是进步的代价。",
+          "mood": "smug",
+          "critReason": "把 3,200% 车祸增长说成“进步代价”，对方完全没把居民安全当回事。",
+          "coachUpgrade": "A 50 billion dollar facility should not turn a quiet parish road into a highway of unlicensed dump trucks.",
+          "coachTip": "用具体对比把“进步”与“安全”拉回同一张谈判桌。"
+        },
+        {
+          "reply": "Look, the subcontractors handle the hauling. We just sign the checks and trust them to follow the rules.",
+          "zh": "听着，运输是分包商在管。我们只负责签支票，相信他们会守规矩。",
+          "mood": "nervous",
+          "critReason": "用“分包商”切割责任，正好撞上责任链最薄弱的一环。",
+          "coachUpgrade": "When drivers are pulled over without a valid license, the responsibility has to run up the chain.",
+          "coachTip": "顺着对方的分包逻辑往上追，别让他把责任留在最底层。"
+        },
+        {
+          "reply": "An NDA with the transportation department? That was just a standard confidentiality clause—not a cover-up!",
+          "zh": "和交通部的保密协议？那只是标准保密条款，不是掩盖！",
+          "mood": "sweating",
+          "critReason": "把 NDA 说成“标准条款”，反而坐实了公众被蒙在鼓里。",
+          "coachUpgrade": "A public agency should never hide crash data behind a corporate NDA while residents live in fear.",
+          "coachTip": "抓住“公共安全信息不能保密”这一点，逻辑最清楚。"
+        },
+        {
+          "reply": "Over a hundred drivers without a license? Those numbers cannot be right—our contractors promised full compliance!",
+          "zh": "一百多名司机没驾照？这些数字不可能——我们的承包商保证过完全合规！",
+          "mood": "shocked",
+          "critReason": "用“100+ 无证司机”和“商业驾照”事实击穿合规承诺，对手彻底慌乱。",
+          "coachUpgrade": "Nearly two dozen heavy trucks were pulled over without a commercial driver's license, and that is not a paperwork issue.",
+          "coachTip": "把“合规文件”和“路上的 18 轮卡车”并置，冲击力最强。"
+        }
+      ]
+    }
+  }
+}

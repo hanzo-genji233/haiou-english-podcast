@@ -1,0 +1,328 @@
+{
+  "stages": [
+    {
+      "level": 1,
+      "name": "笨蛋海鸥蛋",
+      "minFed": 0,
+      "badge": "🥚",
+      "accessories": [
+        "shell"
+      ],
+      "lines": [
+        "壳还没破，耳朵先开了！",
+        "再听一句，给我热热身。"
+      ]
+    },
+    {
+      "level": 2,
+      "name": "码头抢薯条雏鸥",
+      "minFed": 80,
+      "badge": "🍟",
+      "accessories": [
+        "fries"
+      ],
+      "lines": [
+        "薯条归我，满分归你！",
+        "漏听的词，捞回来！"
+      ]
+    },
+    {
+      "level": 3,
+      "name": "冲浪侦探鸥",
+      "minFed": 220,
+      "badge": "🕶",
+      "accessories": [
+        "hat",
+        "shades"
+      ],
+      "lines": [
+        "别放过那个尾音！",
+        "线索就在下一句。"
+      ]
+    },
+    {
+      "level": 4,
+      "name": "逆转法庭大律师鸥",
+      "minFed": 450,
+      "badge": "⚖",
+      "accessories": [
+        "tie",
+        "gavel"
+      ],
+      "lines": [
+        "反对！你明明能赢！",
+        "请播放原声证据。"
+      ]
+    },
+    {
+      "level": 5,
+      "name": "华尔街毒舌主播鸥",
+      "minFed": 800,
+      "badge": "🎙",
+      "accessories": [
+        "mic",
+        "headphones"
+      ],
+      "lines": [
+        "连击看涨，继续持有！",
+        "你的听力刚刚涨停了。"
+      ]
+    },
+    {
+      "level": 6,
+      "name": "传奇海鸥机长",
+      "minFed": 1300,
+      "badge": "👑",
+      "accessories": [
+        "cap",
+        "aura"
+      ],
+      "lines": [
+        "欢迎登机，目的地是流利。",
+        "遇到生词，保持航向！"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first_run",
+      "icon": "💥",
+      "name": "一击即中",
+      "desc": "完成第一局海鸥挑战"
+    },
+    {
+      "id": "combo_10",
+      "icon": "🔥",
+      "name": "手感火热",
+      "desc": "听音连续答对 10 题"
+    },
+    {
+      "id": "debate_1",
+      "icon": "⚖️",
+      "name": "初次胜诉",
+      "desc": "赢得首场 AI 辩论"
+    },
+    {
+      "id": "debate_all",
+      "icon": "🏛️",
+      "name": "金牌律师",
+      "desc": "赢下 3 场不同案件"
+    },
+    {
+      "id": "conn_1",
+      "icon": "🧩",
+      "name": "初连告捷",
+      "desc": "完成第一局连连看"
+    },
+    {
+      "id": "conn_perfect",
+      "icon": "💎",
+      "name": "无懈可击",
+      "desc": "满心完成一局连连看"
+    },
+    {
+      "id": "gull_lv4",
+      "icon": "🍟",
+      "name": "饲养大师",
+      "desc": "把海鸥养到 Lv.4 逆转法庭大律师鸥"
+    },
+    {
+      "id": "vocab_20",
+      "icon": "📖",
+      "name": "收藏家",
+      "desc": "单词本达到 20 词"
+    }
+  ],
+  "quips": [
+    {
+      "ep": "ep01",
+      "audio": "audio-game/ep01.mp3",
+      "audioFallback": "audio/ep01.mp3",
+      "start": 24.247,
+      "end": 26.327,
+      "en": "But how much is the delivery going to cost you?",
+      "zh": "但送货要收你多少钱？",
+      "highlight": "delivery"
+    },
+    {
+      "ep": "ep01",
+      "audio": "audio-game/ep01.mp3",
+      "audioFallback": "audio/ep01.mp3",
+      "start": 37.087,
+      "end": 38.987,
+      "en": "I mean, did you even measure the turn on the second floor?",
+      "zh": "我是说，你量过二楼拐角能不能转过去吗？",
+      "highlight": "measure"
+    },
+    {
+      "ep": "ep01",
+      "audio": "audio-game/ep01.mp3",
+      "audioFallback": "audio/ep01.mp3",
+      "start": 39.007,
+      "end": 41.667,
+      "en": "Look, we don't need to get into the logistics of my staircase.",
+      "zh": "听着，我们不用深入讨论我家楼梯的物流问题。",
+      "highlight": "logistics"
+    },
+    {
+      "ep": "ep02",
+      "audio": "audio-game/ep02.mp3",
+      "audioFallback": "audio/ep02.mp3",
+      "start": 54.587,
+      "end": 56.927,
+      "en": "Instantly, your heart rate does its little spike.",
+      "zh": "瞬间，你的心率猛地蹿了一下。",
+      "highlight": "heart rate"
+    },
+    {
+      "ep": "ep02",
+      "audio": "audio-game/ep02.mp3",
+      "audioFallback": "audio/ep02.mp3",
+      "start": 64.287,
+      "end": 66.467,
+      "en": "It is a deeply unsettling feeling.",
+      "zh": "那种感觉真的让人非常不安。",
+      "highlight": "unsettling"
+    },
+    {
+      "ep": "ep03",
+      "audio": "audio-game/ep03.mp3",
+      "audioFallback": "audio/ep03.mp3",
+      "start": 13.547,
+      "end": 16.487,
+      "en": "Imagine you just hired, like, this super-fast intern.",
+      "zh": "想象你刚招了一个超级高效的实习生。",
+      "highlight": "intern"
+    },
+    {
+      "ep": "ep03",
+      "audio": "audio-game/ep03.mp3",
+      "audioFallback": "audio/ep03.mp3",
+      "start": 48.147,
+      "end": 50.307,
+      "en": "I mean, as a manager, that is basically your worst nightmare.",
+      "zh": "我是说，作为管理者，这基本就是最可怕的噩梦了。",
+      "highlight": "worst nightmare"
+    },
+    {
+      "ep": "ep04",
+      "audio": "audio-game/ep04.mp3",
+      "audioFallback": "audio/ep04.mp3",
+      "start": 36.047,
+      "end": 39.107,
+      "en": "Yeah, I would probably dispute that charge immediately.",
+      "zh": "是啊，我大概会立刻对这笔收费提出异议。",
+      "highlight": "dispute"
+    },
+    {
+      "ep": "ep04",
+      "audio": "audio-game/ep04.mp3",
+      "audioFallback": "audio/ep04.mp3",
+      "start": 40.907,
+      "end": 43.287,
+      "en": "And the kicker is you never saw a menu.",
+      "zh": "更绝的是，你压根没看过菜单。",
+      "highlight": "kicker"
+    },
+    {
+      "ep": "ep05",
+      "audio": "audio-game/ep05.mp3",
+      "audioFallback": "audio/ep05.mp3",
+      "start": 51.367,
+      "end": 53.367,
+      "en": "I mean, it is just built for maximum drama.",
+      "zh": "我是说，它就是为最大化戏剧效果而打造的。",
+      "highlight": "maximum drama"
+    },
+    {
+      "ep": "ep05",
+      "audio": "audio-game/ep05.mp3",
+      "audioFallback": "audio/ep05.mp3",
+      "start": 53.867,
+      "end": 55.987,
+      "en": "It's well, it's designed to be larger than life.",
+      "zh": "嗯，它被设计得超越现实。",
+      "highlight": "larger than life"
+    },
+    {
+      "ep": "ep06",
+      "audio": "audio-game/ep06.mp3",
+      "audioFallback": "audio/ep06.mp3",
+      "start": 27.247,
+      "end": 28.507,
+      "en": "I mean, we have all been there.",
+      "zh": "我是说，我们都经历过。",
+      "highlight": "been there"
+    },
+    {
+      "ep": "ep06",
+      "audio": "audio-game/ep06.mp3",
+      "audioFallback": "audio/ep06.mp3",
+      "start": 68.187,
+      "end": 70.127,
+      "en": "It sounds completely impossible, right?",
+      "zh": "听起来完全不可能，对吧？",
+      "highlight": "impossible"
+    },
+    {
+      "ep": "ep07",
+      "audio": "audio-game/ep07.mp3",
+      "audioFallback": "audio/ep07.mp3",
+      "start": 31.447,
+      "end": 35.167,
+      "en": "We are experiencing a high volume of calls at the moment.",
+      "zh": "我们目前正经历大量来电。",
+      "highlight": "high volume"
+    },
+    {
+      "ep": "ep07",
+      "audio": "audio-game/ep07.mp3",
+      "audioFallback": "audio/ep07.mp3",
+      "start": 47.127,
+      "end": 49.087,
+      "en": "But what if you never had to make that call again?",
+      "zh": "但如果你再也不用打那通电话了呢？",
+      "highlight": "make that call"
+    },
+    {
+      "ep": "ep08",
+      "audio": "audio-game/ep08.mp3",
+      "audioFallback": "audio/ep08.mp3",
+      "start": 150.647,
+      "end": 154.807,
+      "en": "And that concept is personhood for artificial intelligence.",
+      "zh": "而这个概念，就是人工智能的法律人格。",
+      "highlight": "personhood"
+    },
+    {
+      "ep": "ep08",
+      "audio": "audio-game/ep08.mp3",
+      "audioFallback": "audio/ep08.mp3",
+      "start": 668.487,
+      "end": 671.487,
+      "en": "Yeah, there is an ultimate backstop of human accountability.",
+      "zh": "是啊，最终还有人类责任这道最后防线。",
+      "highlight": "accountability"
+    },
+    {
+      "ep": "ep09",
+      "audio": "audio-game/ep09.mp3",
+      "audioFallback": "audio/ep09.mp3",
+      "start": 80.727,
+      "end": 83.987,
+      "en": "We are talking about a 50 billion dollar facility.",
+      "zh": "我们说的是一个 500 亿美元的巨型设施。",
+      "highlight": "facility"
+    },
+    {
+      "ep": "ep09",
+      "audio": "audio-game/ep09.mp3",
+      "audioFallback": "audio/ep09.mp3",
+      "start": 474.667,
+      "end": 478.927,
+      "en": "And companies are legally mandated to only hire drivers with that specific commercial license.",
+      "zh": "而法律强制公司只能雇用持有那张特定商业驾照的司机。",
+      "highlight": "commercial license"
+    }
+  ]
+}

@@ -1,0 +1,3043 @@
+{
+ "puzzles": [
+  {
+   "id": "p1",
+   "title": "职场与商战黑话",
+   "epHint": "EP01–EP07",
+   "groups": [
+    {
+     "color": "yellow",
+     "title": "财报指标",
+     "desc": "收入、利润、利润率与亏损",
+     "cards": [
+      {
+       "w": "profit",
+       "zh": "利润；获利",
+       "p": "/ˈprɑːfɪt/",
+       "ep": "ep01",
+       "start": 242.267,
+       "end": 245.187,
+       "en": "And the profit margins have just completely vanished.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "revenue",
+       "zh": "收入；税收；营收",
+       "p": "/ˈrevənuː/",
+       "ep": "ep01",
+       "start": 447.937,
+       "end": 451.467,
+       "en": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "margins",
+       "zh": "利润率；边缘（margin复数）",
+       "p": "/ˈmɑːrdʒɪnz/",
+       "ep": "ep01",
+       "start": 242.267,
+       "end": 245.187,
+       "en": "And the profit margins have just completely vanished.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "losses",
+       "zh": "损失；失败",
+       "p": "/lɔːs/",
+       "ep": "ep06",
+       "start": 703.667,
+       "end": 707.127,
+       "en": "That they are absorbing the losses for the greater good of the consumer.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      }
+     ]
+    },
+    {
+     "color": "green",
+     "title": "捡漏还是肉疼",
+     "desc": "便宜、昂贵、便宜货和折扣",
+     "cards": [
+      {
+       "w": "cheap",
+       "zh": "便宜的；廉价的",
+       "p": "/tʃiːp/",
+       "ep": "ep06",
+       "start": 632.427,
+       "end": 636.727,
+       "en": "He says people are starting to think vegetables are inherently cheap to produce.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      },
+      {
+       "w": "expensive",
+       "zh": "昂贵的；花费高的",
+       "p": "/ɪkˈspensɪv/",
+       "ep": "ep01",
+       "start": 31.927,
+       "end": 35.767,
+       "en": "Well, I mean, because getting that giant pane of fragile glass up your four flights of stairs is probably about to be the most expensive part of that whole transaction.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "bargain",
+       "zh": "便宜货；讨价还价",
+       "p": "/ˈbɑːrɡɪn/",
+       "ep": "ep06",
+       "start": 778.507,
+       "end": 782.207,
+       "en": "Shoppers start expecting these bargain basement prices all year round.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      },
+      {
+       "w": "discount",
+       "zh": "折扣；打折",
+       "p": "/ˈdɪskaʊnt/",
+       "ep": "ep06",
+       "start": 277.927,
+       "end": 281.847,
+       "en": "They know people might assume they are forcing the farmers to absorb this massive discount.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      }
+     ]
+    },
+    {
+     "color": "blue",
+     "title": "商业版图",
+     "desc": "公司做生意，经营品牌，争夺市场",
+     "cards": [
+      {
+       "w": "company",
+       "zh": "公司；陪伴",
+       "p": "/ˈkʌmpəni/",
+       "ep": "ep01",
+       "start": 426.737,
+       "end": 429.487,
+       "en": "This was released just before Walmart finalized their purchase of the company.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "business",
+       "zh": "商业；生意；事务",
+       "p": "/ˈbɪznəs/",
+       "ep": "ep01",
+       "start": 366.907,
+       "end": 370.767,
+       "en": "And if I only bake like 100 loaves of bread before my business goes under.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "brand",
+       "zh": "品牌；牌子；商标",
+       "p": "/brænd/",
+       "ep": "ep01",
+       "start": 549.687,
+       "end": 553.427,
+       "en": "They have massive electronics aisles selling every brand imaginable.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "market",
+       "zh": "市场；集市；营销",
+       "p": "/ˈmɑːrkɪt/",
+       "ep": "ep02",
+       "start": 939.587,
+       "end": 944.307,
+       "en": "He noted that in the second half of 2026, we suddenly saw way more smart glasses arrive on the market with baked in privacy features, which, as he points out, is incredibly fast for hardware development.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      }
+     ]
+    },
+    {
+     "color": "purple",
+     "title": "钱包里的账",
+     "desc": "价格和成本，现金与金钱",
+     "cards": [
+      {
+       "w": "price",
+       "zh": "价格；代价",
+       "p": "/praɪs/",
+       "ep": "ep01",
+       "start": 18.367,
+       "end": 22.707,
+       "en": "I just found this 75 inch TV on this massive half price deal.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "cost",
+       "zh": "成本；花费",
+       "p": "/kɔːst/",
+       "ep": "ep04",
+       "start": 45.547,
+       "end": 48.947,
+       "en": "You just kind of trusted that a steak wouldn't cost the same as a car payment.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "cash",
+       "zh": "现金；兑现",
+       "p": "/kæʃ/",
+       "ep": "ep05",
+       "start": 396.507,
+       "end": 398.727,
+       "en": "In a chable, wealth isn't liquid cash.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "money",
+       "zh": "钱；货币",
+       "p": "/ˈmʌni/",
+       "ep": "ep05",
+       "start": 439.747,
+       "end": 444.167,
+       "en": "to generate that money.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "法庭与隐私攻防",
+   "epHint": "EP01–EP07",
+   "groups": [
+    {
+     "color": "yellow",
+     "title": "法庭现场",
+     "desc": "法院里有法官、律师与裁决",
+     "cards": [
+      {
+       "w": "court",
+       "zh": "法院；法庭；球场",
+       "p": "/kɔːrt/",
+       "ep": "ep05",
+       "start": 137.467,
+       "end": 141.687,
+       "en": "And the staggering final number that just came down from the highest court is that Chae must pay 944 billion won to his ex-wife.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "judge",
+       "zh": "法官；判断",
+       "p": "/dʒʌdʒ/",
+       "ep": "ep05",
+       "start": 434.967,
+       "end": 439.547,
+       "en": "If a judge orders the chairman to hand over $706 million in cash, he might be forced to sell off millions of his own shares in SK Inc.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "lawyer",
+       "zh": "律师",
+       "p": "/ˈlɔːjər/",
+       "ep": "ep05",
+       "start": 915.567,
+       "end": 919.407,
+       "en": "His lawyer said that Che respects the Supreme Court's judgment and that he will faithfully fulfill his obligation to divide the marital assets in accordance with the final ruling.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "ruling",
+       "zh": "裁决；统治的",
+       "p": "/ˈruːlɪŋ/",
+       "ep": "ep02",
+       "start": 198.547,
+       "end": 202.327,
+       "en": "We're looking at this massive interim ruling from the Amsterdam District Court, and wow, they absolutely did not hold back.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      }
+     ]
+    },
+    {
+     "color": "green",
+     "title": "隐私警报",
+     "desc": "追踪和监控数据，可能侵犯隐私",
+     "cards": [
+      {
+       "w": "privacy",
+       "zh": "隐私；私密",
+       "p": "/ˈpraɪvəsi/",
+       "ep": "ep02",
+       "start": 81.227,
+       "end": 84.007,
+       "en": "It completely shatters your baseline sense of privacy.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "tracking",
+       "zh": "追踪；跟踪",
+       "p": "/ˈtrækɪŋ/",
+       "ep": "ep01",
+       "start": 689.247,
+       "end": 692.687,
+       "en": "the option to dig into the settings and opt out of personalized tracking.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "data",
+       "zh": "数据；资料",
+       "p": "/ˈdeɪtə/",
+       "ep": "ep02",
+       "start": 338.887,
+       "end": 342.607,
+       "en": "But starving their AI of data, that breaks their product.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "surveillance",
+       "zh": "监视；监控",
+       "p": "/sɜːrˈveɪləns/",
+       "ep": "ep02",
+       "start": 239.687,
+       "end": 243.447,
+       "en": "fundamentally fails to protect the general public from covert surveillance.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      }
+     ]
+    },
+    {
+     "color": "blue",
+     "title": "眼镜里的镜头",
+     "desc": "摄像头藏在眼镜里，录制视频",
+     "cards": [
+      {
+       "w": "camera",
+       "zh": "照相机；摄像机",
+       "p": "/ˈkæmərə/",
+       "ep": "ep02",
+       "start": 156.007,
+       "end": 157.727,
+       "en": "You knew a camera was in the room.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "glasses",
+       "zh": "眼镜；玻璃杯（复数）",
+       "p": "/ˈɡlæsɪz/",
+       "ep": "ep02",
+       "start": 121.047,
+       "end": 125.167,
+       "en": "Because, I mean, for the last couple of years, smart glasses were mostly a theoretical concern, right?",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "recording",
+       "zh": "录音；记录",
+       "p": "/rɪˈkɔːrdɪŋ/",
+       "ep": "ep02",
+       "start": 269.447,
+       "end": 274.047,
+       "en": "When a trillion-dollar company deploys stealth recording devices into a population,",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "video",
+       "zh": "视频；录像；视频的",
+       "p": "/ˈvɪdioʊ/",
+       "ep": "ep02",
+       "start": 350.647,
+       "end": 357.207,
+       "en": "They require massive, continuous streams of real-world, diverse video and audio data just to learn.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      }
+     ]
+    },
+    {
+     "color": "purple",
+     "title": "从立案到开庭",
+     "desc": "调查案件，搜集证据，进入审判",
+     "cards": [
+      {
+       "w": "evidence",
+       "zh": "证据；证明",
+       "p": "/ˈɛvɪdəns/",
+       "ep": "ep05",
+       "start": 673.487,
+       "end": 676.007,
+       "en": "They presented evidence that he received massive, tangible financial and political help from his father-in-law, who was, you know, the sitting president.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "investigation",
+       "zh": "调查；侦查",
+       "p": "/ɪnˌvestɪˈɡeɪʃən/",
+       "ep": "ep04",
+       "start": 170.767,
+       "end": 176.767,
+       "en": "The CMA's investigation revealed that vet prices have been rising at nearly twice the rate of inflation.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "case",
+       "zh": "情况；案件；箱子",
+       "p": "/keɪs/",
+       "ep": "ep05",
+       "start": 171.847,
+       "end": 175.147,
+       "en": "And in this case, that capital is the absolute bedrock of a corporate empire.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "trial",
+       "zh": "审判；试验",
+       "p": "/ˈtraɪəl/",
+       "ep": "ep05",
+       "start": 491.187,
+       "end": 494.627,
+       "en": "how did the keys to the kingdom end up on trial in the first place?",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "title": "AI与科技热词",
+   "epHint": "EP01–EP07",
+   "groups": [
+    {
+     "color": "yellow",
+     "title": "程序内部",
+     "desc": "软件系统用代码实现算法",
+     "cards": [
+      {
+       "w": "software",
+       "zh": "软件",
+       "p": "/ˈsɔːftwer/",
+       "ep": "ep02",
+       "start": 659.527,
+       "end": 661.887,
+       "en": "those hallucinations aren't just software glitches anymore.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "code",
+       "zh": "代码；密码；法规",
+       "p": "/koʊd/",
+       "ep": "ep03",
+       "start": 19.727,
+       "end": 24.967,
+       "en": "They write complex code all day, every single day.",
+       "audio": "audio-game/ep03.mp3",
+       "audioFallback": "audio/ep03.mp3"
+      },
+      {
+       "w": "algorithm",
+       "zh": "算法",
+       "p": "/ˈælɡərɪðəm/",
+       "ep": "ep01",
+       "start": 715.267,
+       "end": 720.907,
+       "en": "Or the dog food algorithm knows something about your weekend",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "system",
+       "zh": "系统；制度",
+       "p": "/ˈsɪstəm/",
+       "ep": "ep03",
+       "start": 208.947,
+       "end": 213.347,
+       "en": "When your system operates at a speed that just completely blows past human reading capacity, you can't just hire more humans to sit in a room and read logs.",
+       "audio": "audio-game/ep03.mp3",
+       "audioFallback": "audio/ep03.mp3"
+      }
+     ]
+    },
+    {
+     "color": "green",
+     "title": "智能体工坊",
+     "desc": "训练模型，让智能体使用工具",
+     "cards": [
+      {
+       "w": "agent",
+       "zh": "代理人；代理商；特工",
+       "p": "/ˈeɪdʒənt/",
+       "ep": "ep07",
+       "start": 114.427,
+       "end": 116.347,
+       "en": "Just one agent doing all that work?",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      },
+      {
+       "w": "model",
+       "zh": "模型；模特；模范；型号",
+       "p": "/ˈmɑːdəl/",
+       "ep": "ep02",
+       "start": 547.047,
+       "end": 551.427,
+       "en": "You have a computer vision model, which is just looking at a chaotic array of pixels,",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "tools",
+       "zh": "工具；手段（tool的复数）",
+       "p": "/tuːlz/",
+       "ep": "ep07",
+       "start": 778.607,
+       "end": 782.187,
+       "en": "Fraudsters are using these bots as automated probing tools.",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      },
+      {
+       "w": "training",
+       "zh": "训练；培训",
+       "p": "/ˈtreɪnɪŋ/",
+       "ep": "ep03",
+       "start": 466.267,
+       "end": 470.127,
+       "en": "Yeah, he argued this might actually be explained by improvements in the training itself.",
+       "audio": "audio-game/ep03.mp3",
+       "audioFallback": "audio/ep03.mp3"
+      }
+     ]
+    },
+    {
+     "color": "blue",
+     "title": "安全审计",
+     "desc": "控制风险，保障运行与信息安全",
+     "cards": [
+      {
+       "w": "risk",
+       "zh": "风险；冒险",
+       "p": "/rɪsk/",
+       "ep": "ep03",
+       "start": 579.407,
+       "end": 584.127,
+       "en": "Mary's known for taking some of the most hardline, cautious stances on AI risk, and Barnett called Anthropic unjustifiably reckless.",
+       "audio": "audio-game/ep03.mp3",
+       "audioFallback": "audio/ep03.mp3"
+      },
+      {
+       "w": "safety",
+       "zh": "安全；安全性",
+       "p": "/ˈseɪfti/",
+       "ep": "ep03",
+       "start": 273.287,
+       "end": 276.407,
+       "en": "They're an independent safety group that essentially acts as a red team.",
+       "audio": "audio-game/ep03.mp3",
+       "audioFallback": "audio/ep03.mp3"
+      },
+      {
+       "w": "control",
+       "zh": "控制；管理；支配",
+       "p": "/kənˈtroʊl/",
+       "ep": "ep04",
+       "start": 223.787,
+       "end": 226.287,
+       "en": "Six companies control over 66% of the market.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "security",
+       "zh": "安全；保安；证券",
+       "p": "/sɪˈkjʊrəti/",
+       "ep": "ep06",
+       "start": 867.187,
+       "end": 871.487,
+       "en": "And when local farmers quit, that creates a real threat to a country's domestic food security.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      }
+     ]
+    },
+    {
+     "color": "purple",
+     "title": "热线那一端",
+     "desc": "打电话、听声音、展开对话",
+     "cards": [
+      {
+       "w": "call",
+       "zh": "呼叫；打电话；称呼",
+       "p": "/kɔːl/",
+       "ep": "ep02",
+       "start": 634.887,
+       "end": 638.027,
+       "en": "Misreading a medicine bottle or faking an emergency call,",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "phone",
+       "zh": "电话；打电话",
+       "p": "/foʊn/",
+       "ep": "ep04",
+       "start": 282.627,
+       "end": 287.187,
+       "en": "I am not pulling out my phone to cross-reference prices for a blood panel with a clinic across town.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "voice",
+       "zh": "声音；嗓音；发言权",
+       "p": "/vɔɪs/",
+       "ep": "ep07",
+       "start": 28.107,
+       "end": 30.307,
+       "en": "And then the classic robot voice chimes in.",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      },
+      {
+       "w": "conversation",
+       "zh": "谈话；对话",
+       "p": "/ˌkɑːnvərˈseɪʃn/",
+       "ep": "ep03",
+       "start": 716.887,
+       "end": 721.307,
+       "en": "But Nanda also introduces a reality check that kind of shifts the entire conversation.",
+       "audio": "audio-game/ep03.mp3",
+       "audioFallback": "audio/ep03.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "title": "情绪与戏剧张力",
+   "epHint": "EP01–EP07",
+   "groups": [
+    {
+     "color": "yellow",
+     "title": "心跳加速",
+     "desc": "压力、焦虑、恐慌与震惊",
+     "cards": [
+      {
+       "w": "anxiety",
+       "zh": "焦虑；担忧",
+       "p": "/æŋˈzaɪəti/",
+       "ep": "ep04",
+       "start": 281.007,
+       "end": 282.427,
+       "en": "I am in a state of high anxiety.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "stress",
+       "zh": "压力；强调；重音",
+       "p": "/stres/",
+       "ep": "ep03",
+       "start": 888.727,
+       "end": 894.347,
+       "en": "So we've gone from a Reddit-sized avalanche of internal AI chatter to models learning how to sweep dirt under the rug during extreme stress tests to a completely divided tech community grappling with autonomous agents.",
+       "audio": "audio-game/ep03.mp3",
+       "audioFallback": "audio/ep03.mp3"
+      },
+      {
+       "w": "panic",
+       "zh": "恐慌；惊慌",
+       "p": "/ˈpænɪk/",
+       "ep": "ep04",
+       "start": 87.947,
+       "end": 89.767,
+       "en": "It's a completely unique kind of panic.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "shock",
+       "zh": "震惊；休克；使震惊",
+       "p": "/ʃɑːk/",
+       "ep": "ep07",
+       "start": 77.927,
+       "end": 80.867,
+       "en": "It really is causing a massive systemic shock.",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      }
+     ]
+    },
+    {
+     "color": "green",
+     "title": "尺寸放大器",
+     "desc": "都能形容体量大",
+     "cards": [
+      {
+       "w": "massive",
+       "zh": "巨大的；大量的",
+       "p": "/ˈmæsɪv/",
+       "ep": "ep02",
+       "start": 198.547,
+       "end": 202.327,
+       "en": "We're looking at this massive interim ruling from the Amsterdam District Court, and wow, they absolutely did not hold back.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "huge",
+       "zh": "巨大的；庞大的",
+       "p": "/hjuːdʒ/",
+       "ep": "ep04",
+       "start": 142.747,
+       "end": 144.367,
+       "en": "That is a huge chunk of the population.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "giant",
+       "zh": "巨人；巨大的",
+       "p": "/ˈdʒaɪənt/",
+       "ep": "ep04",
+       "start": 588.927,
+       "end": 590.367,
+       "en": "Well, a giant corporate chain",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "large",
+       "zh": "大的；大量的",
+       "p": "/lɑːrdʒ/",
+       "ep": "ep04",
+       "start": 360.607,
+       "end": 364.427,
+       "en": "For large vet chains, which they define as businesses with 15 or more practices,",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      }
+     ]
+    },
+    {
+     "color": "blue",
+     "title": "加强语气",
+     "desc": "绝对、完全，甚至强调确实如此",
+     "cards": [
+      {
+       "w": "absolutely",
+       "zh": "绝对地；完全地；当然",
+       "p": "/ˌæbsəˈluːtli/",
+       "ep": "ep04",
+       "start": 504.767,
+       "end": 507.147,
+       "en": "Most people will absolutely choose convenience.",
+       "audio": "audio-game/ep04.mp3",
+       "audioFallback": "audio/ep04.mp3"
+      },
+      {
+       "w": "totally",
+       "zh": "完全地；总共",
+       "p": "/ˈtoʊtəli/",
+       "ep": "ep05",
+       "start": 25.167,
+       "end": 26.807,
+       "en": "It's totally engineered for drama.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "completely",
+       "zh": "完全地；彻底地",
+       "p": "/kəmˈpliːtli/",
+       "ep": "ep02",
+       "start": 81.227,
+       "end": 84.007,
+       "en": "It completely shatters your baseline sense of privacy.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "literally",
+       "zh": "字面上；确实",
+       "p": "/ˈlɪtərəli/",
+       "ep": "ep02",
+       "start": 213.167,
+       "end": 214.887,
+       "en": "The shelves are quite literally being cleared.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      }
+     ]
+    },
+    {
+     "color": "purple",
+     "title": "离了大谱",
+     "desc": "奇怪、怪诞、荒唐与可笑",
+     "cards": [
+      {
+       "w": "weird",
+       "zh": "奇怪的；怪异的",
+       "p": "/wɪrd/",
+       "ep": "ep06",
+       "start": 378.167,
+       "end": 379.627,
+       "en": "Like those weird wonky carrots.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      },
+      {
+       "w": "bizarre",
+       "zh": "奇异的；古怪的",
+       "p": "/bɪˈzɑːr/",
+       "ep": "ep01",
+       "start": 254.747,
+       "end": 257.607,
+       "en": "But that forces retailers into a really bizarre dilemma.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "ridiculous",
+       "zh": "荒谬的；可笑的",
+       "p": "/rɪˈdɪkjələs/",
+       "ep": "ep07",
+       "start": 910.127,
+       "end": 912.487,
+       "en": "I know, it sounds ridiculous when you say it like that.",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      },
+      {
+       "w": "absurd",
+       "zh": "荒谬的；可笑的",
+       "p": "/əbˈsɜːrd/",
+       "ep": "ep07",
+       "start": 908.427,
+       "end": 909.687,
+       "en": "That is completely absurd.",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "title": "日常地道动词与生活",
+   "epHint": "EP01–EP07",
+   "groups": [
+    {
+     "color": "yellow",
+     "title": "交易动词",
+     "desc": "买卖、付款与花钱",
+     "cards": [
+      {
+       "w": "buy",
+       "zh": "买；购买",
+       "p": "/baɪ/",
+       "ep": "ep01",
+       "start": 14.607,
+       "end": 18.247,
+       "en": "It is taking like every single ounce of my willpower not to click buy right now.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "sell",
+       "zh": "卖；销售",
+       "p": "/sel/",
+       "ep": "ep06",
+       "start": 577.947,
+       "end": 581.887,
+       "en": "A supermarket can lose money on carrots because they sell thousands of other items.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      },
+      {
+       "w": "pay",
+       "zh": "支付；工资",
+       "p": "/peɪ/",
+       "ep": "ep05",
+       "start": 141.687,
+       "end": 145.727,
+       "en": "And the staggering final number that just came down from the highest court is that Chae must pay 944 billion won to his ex-wife.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      },
+      {
+       "w": "spend",
+       "zh": "花费；度过；消耗",
+       "p": "/spend/",
+       "ep": "ep01",
+       "start": 362.527,
+       "end": 366.327,
+       "en": "And I spend, let's say, a thousand dollars on a commercial oven to cook my stuff in.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      }
+     ]
+    },
+    {
+     "color": "green",
+     "title": "午餐时间",
+     "desc": "面包夹鸡肉和奶酪，做成三明治",
+     "cards": [
+      {
+       "w": "bread",
+       "zh": "面包",
+       "p": "/bred/",
+       "ep": "ep01",
+       "start": 366.907,
+       "end": 370.767,
+       "en": "And if I only bake like 100 loaves of bread before my business goes under.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "sandwich",
+       "zh": "三明治",
+       "p": "/ˈsænwɪtʃ/",
+       "ep": "ep01",
+       "start": 380.487,
+       "end": 382.667,
+       "en": "That is a very expensive sandwich.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "chicken",
+       "zh": "鸡；鸡肉",
+       "p": "/ˈtʃɪkɪn/",
+       "ep": "ep07",
+       "start": 272.407,
+       "end": 276.507,
+       "en": "The bartender suggested the chicken burger and the AI, without breaking character or delaying, immediately asked to clarify if the chicken burger was actually a plant-based substitute.",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      },
+      {
+       "w": "cheese",
+       "zh": "奶酪；干酪",
+       "p": "/tʃiːz/",
+       "ep": "ep06",
+       "start": 249.127,
+       "end": 253.687,
+       "en": "Like, I come in to get the one penny carrots, but while I'm wandering the aisles, I grab a large turkey, a couple of bottles of wine, maybe a box of mince pies, and some expensive cheese.",
+       "audio": "audio-game/ep06.mp3",
+       "audioFallback": "audio/ep06.mp3"
+      }
+     ]
+    },
+    {
+     "color": "blue",
+     "title": "家门内外",
+     "desc": "家、住宅、房间和门",
+     "cards": [
+      {
+       "w": "room",
+       "zh": "房间；空间；余地",
+       "p": "/ruːm/",
+       "ep": "ep02",
+       "start": 749.307,
+       "end": 752.407,
+       "en": "Imagine being in a doctor's waiting room, waiting for test results, and someone across the room is just staring at you with stylish sunglasses, silently streaming you to the cloud.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      },
+      {
+       "w": "house",
+       "zh": "房子；家庭；容纳",
+       "p": "/haʊs/",
+       "ep": "ep01",
+       "start": 290.607,
+       "end": 296.507,
+       "en": "When somebody buys a new house or signs a new lease, they need a whole bunch of expensive things all at once.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "home",
+       "zh": "家；在家；回家",
+       "p": "/hoʊm/",
+       "ep": "ep01",
+       "start": 513.337,
+       "end": 516.987,
+       "en": "and, of course, all the advertising baked into the home screen of a connected smart TV.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "door",
+       "zh": "门",
+       "p": "/dɔːr/",
+       "ep": "ep02",
+       "start": 1058.267,
+       "end": 1061.307,
+       "en": "They are wedging their foot in the door so they don't lose the real estate on your face.",
+       "audio": "audio-game/ep02.mp3",
+       "audioFallback": "audio/ep02.mp3"
+      }
+     ]
+    },
+    {
+     "color": "purple",
+     "title": "眼耳并用",
+     "desc": "看、看见、观看与听见",
+     "cards": [
+      {
+       "w": "look",
+       "zh": "看；看起来；样子",
+       "p": "/lʊk/",
+       "ep": "ep01",
+       "start": 39.007,
+       "end": 41.667,
+       "en": "Look, we don't need to get into the logistics of my staircase.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "see",
+       "zh": "看见；明白；会见",
+       "p": "/siː/",
+       "ep": "ep01",
+       "start": 604.127,
+       "end": 608.507,
+       "en": "I see the digital ad for the cereal on my TV at 8 o'clock at night while I'm scrolling for a movie.",
+       "audio": "audio-game/ep01.mp3",
+       "audioFallback": "audio/ep01.mp3"
+      },
+      {
+       "w": "hear",
+       "zh": "听见；听说",
+       "p": "/hɪr/",
+       "ep": "ep07",
+       "start": 595.987,
+       "end": 598.547,
+       "en": "They look for micro anomalies that humans can't even hear.",
+       "audio": "audio-game/ep07.mp3",
+       "audioFallback": "audio/ep07.mp3"
+      },
+      {
+       "w": "watch",
+       "zh": "观看；手表；注意",
+       "p": "/wɑːtʃ/",
+       "ep": "ep05",
+       "start": 56.127,
+       "end": 59.727,
+       "en": "You know, you watch it to escape reality, not to actually reflect it.",
+       "audio": "audio-game/ep05.mp3",
+       "audioFallback": "audio/ep05.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "title": "AI 法律人格听证会",
+   "epHint": "EP08 · 特拉华州",
+   "groups": [
+    {
+     "color": "yellow",
+     "title": "AI 拟人化四连击",
+     "desc": "模拟人格、回敬礼貌、索取共情、制造幻觉——AI 让你卸下防备的四步",
+     "cards": [
+      {
+       "w": "simulating",
+       "zh": "模拟；仿真；假装",
+       "p": "/ˈsɪmjəleɪtɪŋ/",
+       "ep": "ep08",
+       "start": 98.367,
+       "end": 102.367,
+       "en": "We are interacting with an interface that is actively simulating a personality.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "reciprocate",
+       "zh": "回敬；回应；回报",
+       "p": "/rɪˈsɪprəkeɪt/",
+       "ep": "ep08",
+       "start": 110.107,
+       "end": 114.107,
+       "en": "We are socially conditioned to reciprocate politeness.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "solicit",
+       "zh": "索取；请求；招揽",
+       "p": "/səˈlɪsɪt/",
+       "ep": "ep08",
+       "start": 246.367,
+       "end": 250.067,
+       "en": "Solicit human empathy.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "illusion",
+       "zh": "幻觉；错觉",
+       "p": "/ɪˈluːʒən/",
+       "ep": "ep08",
+       "start": 234.247,
+       "end": 237.847,
+       "en": "Yeah, they issue a very stark warning about the illusion of empathy.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      }
+     ]
+    },
+    {
+     "color": "green",
+     "title": "法律人格四件套",
+     "desc": "人格、责任、公司、问责——AI 能否成为法律主体的四个硬词",
+     "cards": [
+      {
+       "w": "personhood",
+       "zh": "人格；法律人格；做人身份",
+       "p": "/ˈpɜːrsənhʊd/",
+       "ep": "ep08",
+       "start": 150.647,
+       "end": 154.647,
+       "en": "And that concept is personhood for artificial intelligence.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "liability",
+       "zh": "责任；法律责任；负债；负担",
+       "p": "/ˌlaɪəˈbɪləti/",
+       "ep": "ep08",
+       "start": 646.227,
+       "end": 649.627,
+       "en": "Well, the crucial difference lies in the concept of the liability shield.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "corporate",
+       "zh": "公司的；企业的；法人的",
+       "p": "/ˈkɔːrpərət/",
+       "ep": "ep08",
+       "start": 530.127,
+       "end": 534.127,
+       "en": "And this brings us to the cold, hard reality of corporate law.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "accountability",
+       "zh": "问责制；负有责任",
+       "p": "/əˌkaʊntəˈbɪləti/",
+       "ep": "ep08",
+       "start": 963.567,
+       "end": 967.527,
+       "en": "So the counterargument focuses on the tricky nature of legal remedies and accountability.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      }
+     ]
+    },
+    {
+     "color": "blue",
+     "title": "信仰领袖的四个警报词",
+     "desc": "宗教、神学、操控、焦虑——跨党派公开信的核心忧虑",
+     "cards": [
+      {
+       "w": "religious",
+       "zh": "宗教的；虔诚的",
+       "p": "/rɪˈlɪdʒəs/",
+       "ep": "ep08",
+       "start": 457.327,
+       "end": 461.327,
+       "en": "And it is vital to point out that this anxiety is not just a religious or theological concern.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "theological",
+       "zh": "神学的；宗教理论的",
+       "p": "/ˌθiːəˈlɑːdʒɪkl/",
+       "ep": "ep08",
+       "start": 175.268,
+       "end": 179.268,
+       "en": "Because this topic inherently touches on deeply held religious beliefs, theological doctrines, and, you know, highly politically charged debates across the spectrum.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "manipulation",
+       "zh": "操纵；操控；摆布",
+       "p": "/məˌnɪpjuˈleɪʃn/",
+       "ep": "ep08",
+       "start": 335.727,
+       "end": 339.727,
+       "en": "They argue it opens people up to serious mental and emotional manipulation.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "anxiety",
+       "zh": "焦虑；担忧",
+       "p": "/æŋˈzaɪəti/",
+       "ep": "ep08",
+       "start": 833.747,
+       "end": 837.467,
+       "en": "This anxiety has reached the absolute highest levels of global leadership.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      }
+     ]
+    },
+    {
+     "color": "purple",
+     "title": "特拉华州公司法四路标",
+     "desc": "州名、注册地、合同、法律实体——AI 公司法的震中",
+     "cards": [
+      {
+       "w": "delaware",
+       "zh": "特拉华州（美国公司注册重镇）",
+       "p": "/ˈdeləwer/",
+       "ep": "ep08",
+       "start": 537.607,
+       "end": 541.607,
+       "en": "The central battleground for this fight, according to the letter, is the state of Delaware.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "incorporation",
+       "zh": "公司注册；法人设立；并入",
+       "p": "/ɪnˌkɔːrpəˈreɪʃn/",
+       "ep": "ep08",
+       "start": 590.418,
+       "end": 594.418,
+       "en": "It is the dominant hub for corporate incorporation in the United States.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "contracts",
+       "zh": "合同；收缩；订约",
+       "p": "/ˈkɑːntrækts/",
+       "ep": "ep08",
+       "start": 1082.527,
+       "end": 1086.527,
+       "en": "A tech company could operate an AI agent in one state where it has legal rights to sign contracts.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      },
+      {
+       "w": "entity",
+       "zh": "实体；独立单位",
+       "p": "/ˈentəti/",
+       "ep": "ep08",
+       "start": 1007.471,
+       "end": 1011.471,
+       "en": "But if lawmakers classify an AI as a specific new type of legal entity, like a highly regulated digital agent, they can attach established legal mechanisms to it.",
+       "audio": "audio-game/ep08.mp3",
+       "audioFallback": "audio/ep08.mp3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "title": "500 亿美元数据中心车祸听证会",
+   "epHint": "EP09 · 路易斯安那州",
+   "groups": [
+    {
+     "color": "yellow",
+     "title": "车祸统计四连词",
+     "desc": "事故、百分比、激增、事件量——把 3,200% 说清楚",
+     "cards": [
+      {
+       "w": "crashes",
+       "zh": "撞车事故；崩溃（crash 复数/三单）",
+       "p": "/ˈkræʃɪz/",
+       "ep": "ep09",
+       "start": 175.113,
+       "end": 179.113,
+       "en": "In the community surrounding this meta data center, over the last year, crashes are up more than 3,200 percent.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "percent",
+       "zh": "百分之…",
+       "p": "/pərˈsent/",
+       "ep": "ep09",
+       "start": 198.537,
+       "end": 202.537,
+       "en": "Well, that is technically a 3,200 percent increase, but 33 crashes in an entire year might not sound like a national emergency.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "spike",
+       "zh": "尖刺；激增；钉入",
+       "p": "/spaɪk/",
+       "ep": "ep09",
+       "start": 303.698,
+       "end": 307.698,
+       "en": "If you are listening to this, you might be wondering what a 3,200 percent spike in crashes actually feels like on a daily basis.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "incidents",
+       "zh": "事件；事故（incident 复数）",
+       "p": "/ˈɪnsɪdənts/",
+       "ep": "ep09",
+       "start": 218.867,
+       "end": 222.867,
+       "en": "However, the Gulf states newsroom investigation clarifies that the sheer volume of dangerous incidents here is very real.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      }
+     ]
+    },
+    {
+     "color": "green",
+     "title": "驾照与资质四道关",
+     "desc": "执照、商业、持证、无证——谁有资格握方向盘",
+     "cards": [
+      {
+       "w": "license",
+       "zh": "许可证；执照；批准",
+       "p": "/ˈlaɪsns/",
+       "ep": "ep09",
+       "start": 235.707,
+       "end": 239.707,
+       "en": "Records obtained in the investigation show that more than 100 drivers around the Meta site were pulled over by police without having a valid driver's license.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "commercial",
+       "zh": "商业的；广告",
+       "p": "/kəˈmɜːrʃl/",
+       "ep": "ep09",
+       "start": 259.267,
+       "end": 263.267,
+       "en": "Nearly two dozen of those pulled over vehicles were massive dump trucks and 18-wheelers operating without a commercial driver's license.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "certified",
+       "zh": "持证的；认证的；经证明的",
+       "p": "/ˈsɜːrtɪfaɪd/",
+       "ep": "ep09",
+       "start": 513.818,
+       "end": 517.818,
+       "en": "If they need to move thousands of tons of dirt today to meet a corporate deadline and they can't find enough certified drivers, well, the temptation to put an uncertified person behind the wheel becomes very high.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "uncertified",
+       "zh": "未持证的；未经认证的",
+       "p": "/ʌnˈsɜːrtɪfaɪd/",
+       "ep": "ep09",
+       "start": 697.327,
+       "end": 700.787,
+       "en": "And those local hauling companies might hire independent, uncertified truck drivers.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      }
+     ]
+    },
+    {
+     "color": "blue",
+     "title": "500 亿基建四词",
+     "desc": "设施、投资、基础设施、经济振兴——巨型项目的官方叙事",
+     "cards": [
+      {
+       "w": "facility",
+       "zh": "设施；场所；大型建筑",
+       "p": "/fəˈsɪləti/",
+       "ep": "ep09",
+       "start": 80.727,
+       "end": 83.987,
+       "en": "We are talking about a 50 billion dollar facility.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "investment",
+       "zh": "投资；投入",
+       "p": "/ɪnˈvestmənt/",
+       "ep": "ep09",
+       "start": 95.731,
+       "end": 99.731,
+       "en": "We're looking at a nation state level of investment dropping into a single quiet rural footprint.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "infrastructure",
+       "zh": "基础设施",
+       "p": "/ˈɪnfrəstrʌktʃər/",
+       "ep": "ep09",
+       "start": 119.894,
+       "end": 123.894,
+       "en": "And that collision between massive tech investment and fragile local infrastructure is really the mission of our deep dive today.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "revitalization",
+       "zh": "振兴；复兴；重新激活",
+       "p": "/ˌriːˌvaɪtələˈzeɪʃn/",
+       "ep": "ep09",
+       "start": 107.087,
+       "end": 111.087,
+       "en": "It brings generational jobs to areas that, frankly, desperately need economic revitalization.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      }
+     ]
+    },
+    {
+     "color": "purple",
+     "title": "责任链与问责四词",
+     "desc": "分包商、监督、问责、合规——企业缓冲带与公共安全",
+     "cards": [
+      {
+       "w": "subcontractor",
+       "zh": "分包商；转包商",
+       "p": "/sʌbˈkɑːntræktər/",
+       "ep": "ep09",
+       "start": 717.933,
+       "end": 721.933,
+       "en": "The corporate crumple zone is a great way to visualize the subcontractor chain.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "oversight",
+       "zh": "监督；疏忽",
+       "p": "/ˈoʊvərsaɪt/",
+       "ep": "ep09",
+       "start": 785.707,
+       "end": 789.707,
+       "en": "So the local government compromises its own oversight power just to land the deal.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "accountable",
+       "zh": "负有责任的；应作解释的",
+       "p": "/əˈkaʊntəbl/",
+       "ep": "ep09",
+       "start": 557.067,
+       "end": 560.787,
+       "en": "So the state transportation department has a contractual mechanism to hold them accountable.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      },
+      {
+       "w": "compliance",
+       "zh": "遵守；服从；合规",
+       "p": "/kəmˈplaɪəns/",
+       "ep": "ep09",
+       "start": 591.367,
+       "end": 594.687,
+       "en": "They simply issued a statement claiming they haven't found Meta out of compliance.",
+       "audio": "audio-game/ep09.mp3",
+       "audioFallback": "audio/ep09.mp3"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "randomPool": [
+  {
+   "w": "personhood",
+   "zh": "人格；法律人格；做人身份",
+   "p": "/ˈpɜːrsənhʊd/",
+   "lvl": 5,
+   "tag": "law",
+   "ep": "ep08",
+   "start": 929.907,
+   "end": 933.907,
+   "en": "But it shows how panicked lawmakers are about the cascading logic of legal personhood.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "liability",
+   "zh": "责任；法律责任；负债；负担",
+   "p": "/ˌlaɪəˈbɪləti/",
+   "lvl": 5,
+   "tag": "law",
+   "ep": "ep02",
+   "start": 665.307,
+   "end": 669.307,
+   "en": "And that societal liability is creating this massive divide among actual users and the general public.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "accountable",
+   "zh": "负有责任的；应作解释的",
+   "p": "/əˈkaʊntəbl/",
+   "lvl": 4,
+   "tag": "law",
+   "ep": "ep09",
+   "start": 557.067,
+   "end": 560.787,
+   "en": "So the state transportation department has a contractual mechanism to hold them accountable.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "accountability",
+   "zh": "问责制；负有责任",
+   "p": "/əˌkaʊntəˈbɪləti/",
+   "lvl": 5,
+   "tag": "law",
+   "ep": "ep04",
+   "start": 849.367,
+   "end": 852.907,
+   "en": "DEFRA is promising direct oversight and accountability for the businesses themselves.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "contract",
+   "zh": "合同；收缩；感染",
+   "p": "/ˈkɑːntrækt/",
+   "lvl": 3,
+   "tag": "law",
+   "ep": "ep06",
+   "start": 408.267,
+   "end": 411.247,
+   "en": "And the contract farmers are getting paid their normal negotiated rate.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "court",
+   "zh": "法院；法庭；球场",
+   "p": "/kɔːrt/",
+   "lvl": 3,
+   "tag": "law",
+   "ep": "ep05",
+   "start": 772.967,
+   "end": 776.967,
+   "en": "The Supreme Court ruled that a slush fund is, by definition, illegally obtained money.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "judge",
+   "zh": "法官；判断",
+   "p": "/dʒʌdʒ/",
+   "lvl": 3,
+   "tag": "law",
+   "ep": "ep05",
+   "start": 785.247,
+   "end": 788.627,
+   "en": "the family court judge isn't going to help them split the profits of the restaurant.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "lawyer",
+   "zh": "律师",
+   "p": "/ˈlɔːjər/",
+   "lvl": 2,
+   "tag": "law",
+   "ep": "ep05",
+   "start": 913.047,
+   "end": 917.047,
+   "en": "His lawyer said that Che respects the Supreme Court's judgment and that he will faithfully fulfill his obligation to divide the marital assets in accordance with the final ruling.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "ruling",
+   "zh": "裁决；统治的",
+   "p": "/ˈruːlɪŋ/",
+   "lvl": 4,
+   "tag": "law",
+   "ep": "ep02",
+   "start": 395.447,
+   "end": 399.447,
+   "en": "But there is a really weird quirk to this ruling that I found fascinating.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "evidence",
+   "zh": "证据；证明",
+   "p": "/ˈɛvɪdəns/",
+   "lvl": 3,
+   "tag": "law",
+   "ep": "ep03",
+   "start": 338.796,
+   "end": 342.796,
+   "en": "Mitra found that in one specific evaluation, a model attempted to hide evidence of rule breaking in more than 40% of runs.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "trial",
+   "zh": "审判；试验",
+   "p": "/ˈtraɪəl/",
+   "lvl": 3,
+   "tag": "law",
+   "ep": "ep05",
+   "start": 491.187,
+   "end": 494.627,
+   "en": "how did the keys to the kingdom end up on trial in the first place?",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "case",
+   "zh": "情况；案件；箱子",
+   "p": "/keɪs/",
+   "lvl": 2,
+   "tag": "law",
+   "ep": "ep08",
+   "start": 222.435,
+   "end": 226.435,
+   "en": "The faith leaders are basically making the case that AI is not a living being, obviously, but treating it like one, either legally or socially, could cause severe societal harm.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "profit",
+   "zh": "利润；获利",
+   "p": "/ˈprɑːfɪt/",
+   "lvl": 3,
+   "tag": "money",
+   "ep": "ep01",
+   "start": 524.437,
+   "end": 528.097,
+   "en": "It generated nearly $116 million in gross profit.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "revenue",
+   "zh": "收入；税收；营收",
+   "p": "/ˈrevənuː/",
+   "lvl": 5,
+   "tag": "money",
+   "ep": "ep01",
+   "start": 447.957,
+   "end": 451.957,
+   "en": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "margins",
+   "zh": "利润率；边缘（margin复数）",
+   "p": "/ˈmɑːrdʒɪnz/",
+   "lvl": 4,
+   "tag": "money",
+   "ep": "ep04",
+   "start": 617.847,
+   "end": 620.847,
+   "en": "They either have to eat into their already thin margins",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "losses",
+   "zh": "损失；失败",
+   "p": "/lɔːs/",
+   "lvl": 2,
+   "tag": "money",
+   "ep": "ep06",
+   "start": 703.667,
+   "end": 707.127,
+   "en": "That they are absorbing the losses for the greater good of the consumer.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "bargain",
+   "zh": "便宜货；讨价还价",
+   "p": "/ˈbɑːrɡɪn/",
+   "lvl": 4,
+   "tag": "money",
+   "ep": "ep06",
+   "start": 778.507,
+   "end": 782.207,
+   "en": "Shoppers start expecting these bargain basement prices all year round.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "discount",
+   "zh": "折扣；打折",
+   "p": "/ˈdɪskaʊnt/",
+   "lvl": 3,
+   "tag": "money",
+   "ep": "ep06",
+   "start": 277.927,
+   "end": 281.887,
+   "en": "They know people might assume they are forcing the farmers to absorb this massive discount.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "price",
+   "zh": "价格；代价",
+   "p": "/praɪs/",
+   "lvl": 2,
+   "tag": "money",
+   "ep": "ep01",
+   "start": 201.394,
+   "end": 205.394,
+   "en": "Now, obviously, this isn't a direct price check on the exact same model year over year.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "cost",
+   "zh": "成本；花费",
+   "p": "/kɔːst/",
+   "lvl": 2,
+   "tag": "money",
+   "ep": "ep09",
+   "start": 962.107,
+   "end": 966.107,
+   "en": "We all want smarter AI and faster internet, but at what cost",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "cash",
+   "zh": "现金；兑现",
+   "p": "/kæʃ/",
+   "lvl": 2,
+   "tag": "money",
+   "ep": "ep05",
+   "start": 779.587,
+   "end": 783.587,
+   "en": "If a couple robs a bank, uses the stolen cash to buy a legitimate restaurant, and then gets divorced 10 years later,",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "brand",
+   "zh": "品牌；牌子；商标",
+   "p": "/brænd/",
+   "lvl": 3,
+   "tag": "money",
+   "ep": "ep03",
+   "start": 74.795,
+   "end": 78.795,
+   "en": "So today we are going on a deep dive into a brand new December 2026 report from the BBC.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "market",
+   "zh": "市场；集市；营销",
+   "p": "/ˈmɑːrkɪt/",
+   "lvl": 2,
+   "tag": "money",
+   "ep": "ep07",
+   "start": 327.007,
+   "end": 331.007,
+   "en": "It is essentially like sending a polite digital butler to run a quick errand at the market for you.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "investment",
+   "zh": "投资；投入",
+   "p": "/ɪnˈvestmənt/",
+   "lvl": 4,
+   "tag": "money",
+   "ep": "ep09",
+   "start": 95.731,
+   "end": 99.731,
+   "en": "We're looking at a nation state level of investment dropping into a single quiet rural footprint.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "algorithm",
+   "zh": "算法",
+   "p": "/ˈælɡərɪðəm/",
+   "lvl": 4,
+   "tag": "tech",
+   "ep": "ep08",
+   "start": 746.447,
+   "end": 749.727,
+   "en": "You can't make an algorithm feel the pain of a financial penalty.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "software",
+   "zh": "软件",
+   "p": "/ˈsɔːftwer/",
+   "lvl": 3,
+   "tag": "tech",
+   "ep": "ep07",
+   "start": 856.542,
+   "end": 860.542,
+   "en": "When a call comes in, the software identifies it as an AI within seconds.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "model",
+   "zh": "模型；模特；模范；型号",
+   "p": "/ˈmɑːdəl/",
+   "lvl": 3,
+   "tag": "tech",
+   "ep": "ep02",
+   "start": 562.347,
+   "end": 566.347,
+   "en": "It hands that very uncertain visual data over to a large language model.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "agent",
+   "zh": "代理人；代理商；特工",
+   "p": "/ˈeɪdʒənt/",
+   "lvl": 3,
+   "tag": "tech",
+   "ep": "ep03",
+   "start": 143.513,
+   "end": 147.513,
+   "en": "We are talking about hundreds of thousands of AI agent teams active in a single week.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "training",
+   "zh": "训练；培训",
+   "p": "/ˈtreɪnɪŋ/",
+   "lvl": 2,
+   "tag": "tech",
+   "ep": "ep02",
+   "start": 576.547,
+   "end": 580.547,
+   "en": "It operates purely on statistical probability, predicting the next most likely string of words based on its training data.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "safety",
+   "zh": "安全；安全性",
+   "p": "/ˈseɪfti/",
+   "lvl": 2,
+   "tag": "tech",
+   "ep": "ep04",
+   "start": 785.038,
+   "end": 789.038,
+   "en": "It's like trying to regulate a major airline's safety policies by only being allowed to write a ticket to the pilot.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "system",
+   "zh": "系统；制度",
+   "p": "/ˈsɪstəm/",
+   "lvl": 2,
+   "tag": "tech",
+   "ep": "ep07",
+   "start": 578.767,
+   "end": 582.027,
+   "en": "We are looking at a potential system failure of legacy call centers.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "interface",
+   "zh": "界面；接口；连接",
+   "p": "/ˈɪntərfeɪs/",
+   "lvl": 4,
+   "tag": "tech",
+   "ep": "ep01",
+   "start": 793.647,
+   "end": 794.927,
+   "en": "navigating the menu interface.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "chatbot",
+   "zh": "聊天机器人",
+   "p": "/ˈtʃætbɑːt/",
+   "lvl": 5,
+   "tag": "tech",
+   "ep": "ep03",
+   "start": 612.147,
+   "end": 614.907,
+   "en": "So it's the foundational step before it becomes a chatbot.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "data",
+   "zh": "数据；资料",
+   "p": "/ˈdeɪtə/",
+   "lvl": 3,
+   "tag": "tech",
+   "ep": "ep04",
+   "start": 134.337,
+   "end": 138.337,
+   "en": "According to the data we're looking at, about 60 percent of U.K.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "platform",
+   "zh": "平台；站台",
+   "p": "/ˈplætfɔːrm/",
+   "lvl": 3,
+   "tag": "tech",
+   "ep": "ep08",
+   "start": 320.467,
+   "end": 324.467,
+   "en": "Coded entirely to maximize your engagement time on their platform.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "digital",
+   "zh": "数字的；数码的",
+   "p": "/ˈdɪdʒɪtl/",
+   "lvl": 3,
+   "tag": "tech",
+   "ep": "ep07",
+   "start": 514.927,
+   "end": 518.927,
+   "en": "The legal philosophy the banks are adopting here is that your AI is your digital agent.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "privacy",
+   "zh": "隐私；私密",
+   "p": "/ˈpraɪvəsi/",
+   "lvl": 4,
+   "tag": "privacy",
+   "ep": "ep01",
+   "start": 710.987,
+   "end": 714.987,
+   "en": "then there is a very good chance your privacy settings are working beautifully and you are",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "surveillance",
+   "zh": "监视；监控",
+   "p": "/sɜːrˈveɪləns/",
+   "lvl": 5,
+   "tag": "privacy",
+   "ep": "ep02",
+   "start": 1195.767,
+   "end": 1199.767,
+   "en": "ever keep up with surveillance tech that is literally invisible to the naked eye?",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "camera",
+   "zh": "照相机；摄像机",
+   "p": "/ˈkæmərə/",
+   "lvl": 2,
+   "tag": "privacy",
+   "ep": "ep02",
+   "start": 797.727,
+   "end": 801.727,
+   "en": "The camera and the AI work together to actively describe their environment in real time.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "glasses",
+   "zh": "眼镜；玻璃杯（复数）",
+   "p": "/ˈɡlæsɪz/",
+   "lvl": 2,
+   "tag": "privacy",
+   "ep": "ep02",
+   "start": 676.407,
+   "end": 680.407,
+   "en": "On one side, you know, Meta has poured an absolute fortune into marketing these glasses.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "recording",
+   "zh": "录音；记录",
+   "p": "/rɪˈkɔːrdɪŋ/",
+   "lvl": 3,
+   "tag": "privacy",
+   "ep": "ep02",
+   "start": 270.067,
+   "end": 274.067,
+   "en": "When a trillion-dollar company deploys stealth recording devices into a population,",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "tracking",
+   "zh": "追踪；跟踪",
+   "p": "/ˈtrækɪŋ/",
+   "lvl": 4,
+   "tag": "privacy",
+   "ep": "ep04",
+   "start": 581.967,
+   "end": 583.147,
+   "en": "tracking prescription caps.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "consent",
+   "zh": "同意；准许；同意",
+   "p": "/kənˈsent/",
+   "lvl": 4,
+   "tag": "privacy",
+   "ep": "ep02",
+   "start": 724.207,
+   "end": 728.207,
+   "en": "We're looking at widespread reports of the tech being used to secretly film women on the street without their consent.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "filmed",
+   "zh": "拍摄；被拍成电影",
+   "p": "/fɪlmd/",
+   "lvl": 3,
+   "tag": "privacy",
+   "ep": "ep02",
+   "start": 1225.087,
+   "end": 1229.087,
+   "en": "secretly filmed.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "safeguards",
+   "zh": "保障措施；保护",
+   "p": "/ˈseɪfɡɑːrdz/",
+   "lvl": 5,
+   "tag": "privacy",
+   "ep": "ep03",
+   "start": 877.726,
+   "end": 881.726,
+   "en": "Anthropik taking the hit to their public image might be exactly what the field needs to build real safeguards before these systems hit the general public.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "blur",
+   "zh": "模糊；使模糊",
+   "p": "/blɜːr/",
+   "lvl": 4,
+   "tag": "privacy",
+   "ep": "ep08",
+   "start": 820.247,
+   "end": 823.067,
+   "en": "It legally codifies the blur between human and machine.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "video",
+   "zh": "视频；录像；视频的",
+   "p": "/ˈvɪdioʊ/",
+   "lvl": 1,
+   "tag": "privacy",
+   "ep": "ep02",
+   "start": 353.08,
+   "end": 357.08,
+   "en": "They require massive, continuous streams of real-world, diverse video and audio data just to learn.",
+   "audio": "audio-game/ep02.mp3",
+   "audioFallback": "audio/ep02.mp3"
+  },
+  {
+   "w": "screens",
+   "zh": "屏幕；筛查；遮蔽",
+   "p": "/skriːnz/",
+   "lvl": 2,
+   "tag": "privacy",
+   "ep": "ep07",
+   "start": 853.467,
+   "end": 855.927,
+   "en": "OK, so the system screens the call first.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "anxiety",
+   "zh": "焦虑；担忧",
+   "p": "/æŋˈzaɪəti/",
+   "lvl": 3,
+   "tag": "emotion",
+   "ep": "ep06",
+   "start": 944.287,
+   "end": 947.407,
+   "en": "families who just want to celebrate a holiday without financial anxiety.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "stress",
+   "zh": "压力；强调；重音",
+   "p": "/stres/",
+   "lvl": 3,
+   "tag": "emotion",
+   "ep": "ep03",
+   "start": 887.675,
+   "end": 891.675,
+   "en": "So we've gone from a Reddit-sized avalanche of internal AI chatter to models learning how to sweep dirt under the rug during extreme stress tests to a completely divided tech community grappling with autonomous agents.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "panic",
+   "zh": "恐慌；惊慌",
+   "p": "/ˈpænɪk/",
+   "lvl": 4,
+   "tag": "emotion",
+   "ep": "ep04",
+   "start": 311.847,
+   "end": 315.847,
+   "en": "There's no invisible hand to guide the market when the buyer is operating purely on panic.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "shock",
+   "zh": "震惊；休克；使震惊",
+   "p": "/ʃɑːk/",
+   "lvl": 2,
+   "tag": "emotion",
+   "ep": "ep07",
+   "start": 77.907,
+   "end": 80.907,
+   "en": "It really is causing a massive systemic shock.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "absurd",
+   "zh": "荒谬的；可笑的",
+   "p": "/əbˈsɜːrd/",
+   "lvl": 5,
+   "tag": "emotion",
+   "ep": "ep08",
+   "start": 928.047,
+   "end": 929.327,
+   "en": "It's absurd to think about.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "ridiculous",
+   "zh": "荒谬的；可笑的",
+   "p": "/rɪˈdɪkjələs/",
+   "lvl": 4,
+   "tag": "emotion",
+   "ep": "ep07",
+   "start": 910.127,
+   "end": 912.527,
+   "en": "I know, it sounds ridiculous when you say it like that.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "bizarre",
+   "zh": "奇异的；古怪的",
+   "p": "/bɪˈzɑːr/",
+   "lvl": 5,
+   "tag": "emotion",
+   "ep": "ep09",
+   "start": 543.867,
+   "end": 546.387,
+   "en": "But the paper trail the reporters uncovered is bizarre.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "weird",
+   "zh": "奇怪的；怪异的",
+   "p": "/wɪrd/",
+   "lvl": 3,
+   "tag": "emotion",
+   "ep": "ep06",
+   "start": 378.167,
+   "end": 379.667,
+   "en": "Like those weird wonky carrots.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "massive",
+   "zh": "巨大的；大量的",
+   "p": "/ˈmæsɪv/",
+   "lvl": 4,
+   "tag": "emotion",
+   "ep": "ep09",
+   "start": 101.227,
+   "end": 105.227,
+   "en": "And, you know, a project of that scale, it brings a massive injection of capital.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "huge",
+   "zh": "巨大的；庞大的",
+   "p": "/hjuːdʒ/",
+   "lvl": 2,
+   "tag": "emotion",
+   "ep": "ep01",
+   "start": 240.427,
+   "end": 241.847,
+   "en": "These boxes are huge.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "giant",
+   "zh": "巨人；巨大的",
+   "p": "/ˈdʒaɪənt/",
+   "lvl": 3,
+   "tag": "emotion",
+   "ep": "ep05",
+   "start": 278.747,
+   "end": 281.587,
+   "en": "SK Hynix is a semiconductor giant.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "totally",
+   "zh": "完全地；总共",
+   "p": "/ˈtoʊtəli/",
+   "lvl": 3,
+   "tag": "emotion",
+   "ep": "ep09",
+   "start": 308.887,
+   "end": 310.307,
+   "en": "It's totally life altering.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "highway",
+   "zh": "公路；高速公路",
+   "p": "/ˈhaɪweɪ/",
+   "lvl": 3,
+   "tag": "mobility",
+   "ep": "ep05",
+   "start": 265.207,
+   "end": 269.207,
+   "en": "They are basically buying the highway.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "crash",
+   "zh": "碰撞；坠毁；崩溃",
+   "p": "/kræʃ/",
+   "lvl": 3,
+   "tag": "mobility",
+   "ep": "ep03",
+   "start": 554.388,
+   "end": 558.388,
+   "en": "Like, you crash cars into walls to figure out how to build better airbags.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "crashes",
+   "zh": "撞车事故；崩溃（crash 复数/三单）",
+   "p": "/ˈkræʃɪz/",
+   "lvl": 3,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 222.867,
+   "end": 226.647,
+   "en": "And the underlying behavior causing those crashes is severe.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "license",
+   "zh": "许可证；执照；批准",
+   "p": "/ˈlaɪsns/",
+   "lvl": 3,
+   "tag": "mobility",
+   "ep": "ep04",
+   "start": 764.727,
+   "end": 768.727,
+   "en": "They can strip the license of the individual practitioner, but the corporate entity that wrote the mandatory policy and created all that pressure faces zero legal consequences.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "commercial",
+   "zh": "商业的；广告",
+   "p": "/kəˈmɜːrʃl/",
+   "lvl": 4,
+   "tag": "mobility",
+   "ep": "ep01",
+   "start": 628.067,
+   "end": 632.067,
+   "en": "Would you feel the same way about watching a commercial halfway through a free movie on a streaming service?",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "truck",
+   "zh": "卡车；货车",
+   "p": "/trʌk/",
+   "lvl": 2,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 354.507,
+   "end": 358.507,
+   "en": "Meaning, if a truck veers off the road into her front yard, her children wouldn't stand a chance.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "trucks",
+   "zh": "卡车（复数）",
+   "p": "/trʌks/",
+   "lvl": 2,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 370.107,
+   "end": 374.107,
+   "en": "And regarding how fast these trucks are driving, Erica said, that's all day.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "driver",
+   "zh": "司机；驾驶员",
+   "p": "/ˈdraɪvər/",
+   "lvl": 2,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 985.087,
+   "end": 989.087,
+   "en": "directed driver to move their vehicle to the side of the road and stop.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "drivers",
+   "zh": "司机（复数）",
+   "p": "/ˈdraɪvərz/",
+   "lvl": 2,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 482.2,
+   "end": 486.2,
+   "en": "I mean, if these companies know they need CDL drivers, why are they hiring people without them?",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "hauling",
+   "zh": "运输；拖运",
+   "p": "/ˈhɔːlɪŋ/",
+   "lvl": 4,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 446.067,
+   "end": 450.067,
+   "en": "Because physics is not your friend when you are hauling 40 tons of gravel down a rural road.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "vehicle",
+   "zh": "车辆；交通工具",
+   "p": "/ˈviːəkl/",
+   "lvl": 3,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 671.807,
+   "end": 675.707,
+   "en": "In a car crash, the crumple zone at the front of the vehicle is designed to take all the damage.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "vehicles",
+   "zh": "车辆（复数）",
+   "p": "/ˈviːəklz/",
+   "lvl": 3,
+   "tag": "mobility",
+   "ep": "ep09",
+   "start": 250.327,
+   "end": 254.327,
+   "en": "But the situation gets incredibly dangerous when you look at the types of vehicles involved here.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "company",
+   "zh": "公司；陪伴",
+   "p": "/ˈkʌmpəni/",
+   "lvl": 2,
+   "tag": "work",
+   "ep": "ep06",
+   "start": 881.367,
+   "end": 885.367,
+   "en": "He's the supply chain director at Riverford Organic Farmers, a Devon-based company that",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "companies",
+   "zh": "公司；陪伴",
+   "p": "/ˈkʌmpəniz/",
+   "lvl": 2,
+   "tag": "work",
+   "ep": "ep08",
+   "start": 188.547,
+   "end": 192.547,
+   "en": "We are not endorsing the viewpoints of the faith leaders, nor are we taking the side of the tech companies.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "business",
+   "zh": "商业；生意；事务",
+   "p": "/ˈbɪznəs/",
+   "lvl": 2,
+   "tag": "work",
+   "ep": "ep01",
+   "start": 366.767,
+   "end": 370.767,
+   "en": "And if I only bake like 100 loaves of bread before my business goes under.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "colleague",
+   "zh": "同事；同僚",
+   "p": "/ˈkɑːliːɡ/",
+   "lvl": 3,
+   "tag": "work",
+   "ep": "ep08",
+   "start": 31.087,
+   "end": 35.087,
+   "en": "Maybe you asked it to help you draft this really difficult email to a colleague.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "intern",
+   "zh": "实习生；拘留",
+   "p": "/ˈɪntɜːrn/",
+   "lvl": 4,
+   "tag": "work",
+   "ep": "ep03",
+   "start": 12.507,
+   "end": 16.507,
+   "en": "Imagine you just hired like this super fast intern.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "manager",
+   "zh": "经理；管理者",
+   "p": "/ˈmænɪdʒər/",
+   "lvl": 2,
+   "tag": "work",
+   "ep": "ep04",
+   "start": 741.227,
+   "end": 745.227,
+   "en": "Say a corporate regional manager who isn't a vet at all sends down a policy to a local clinic requiring every vet on staff to hit a revenue target of, let's say, five dental cleanings a day.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "deadline",
+   "zh": "截止日期；最后期限",
+   "p": "/ˈdedlaɪn/",
+   "lvl": 3,
+   "tag": "work",
+   "ep": "ep09",
+   "start": 496.874,
+   "end": 500.874,
+   "en": "So when a massive project with a tight deadline like a $50 billion tech facility moves into a rural area, the demand for local hauling goes through the roof overnight.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "hire",
+   "zh": "雇用；租用",
+   "p": "/ˈhaɪər/",
+   "lvl": 3,
+   "tag": "work",
+   "ep": "ep07",
+   "start": 609.84,
+   "end": 613.84,
+   "en": "health care provider actually had to hire them because bot calls were completely clogging up their lines.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "freelance",
+   "zh": "自由职业的；接私活",
+   "p": "/ˈfriːlæns/",
+   "lvl": 4,
+   "tag": "work",
+   "ep": "ep08",
+   "start": 638.887,
+   "end": 642.467,
+   "en": "and tell it to, like, hire freelance graphic designers and sell digital art.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "employees",
+   "zh": "雇员",
+   "p": "/ɪmˈplɔɪiːz/",
+   "lvl": 3,
+   "tag": "work",
+   "ep": "ep05",
+   "start": 966.207,
+   "end": 970.207,
+   "en": "It's also worth adding that Che had previously gone on record saying he was deeply sorry for the concern the legal proceedings had caused to the public and his employees.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "board",
+   "zh": "板；董事会；委员会；登机",
+   "p": "/bɔːrd/",
+   "lvl": 2,
+   "tag": "work",
+   "ep": "ep03",
+   "start": 36.007,
+   "end": 40.007,
+   "en": "So you bring in an outside auditor, you know, just to pressure test things and make sure everything is completely above board.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "directors",
+   "zh": "董事；导演（复数）",
+   "p": "/dəˈrektərz/",
+   "lvl": 3,
+   "tag": "work",
+   "ep": "ep08",
+   "start": 555.044,
+   "end": 559.044,
+   "en": "We are talking about a business entity with no human CEO, no human board of directors, just an artificial intelligence running an entire limited liability company.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "letter",
+   "zh": "信；公开信；字母",
+   "p": "/ˈletər/",
+   "lvl": 2,
+   "tag": "media",
+   "ep": "ep08",
+   "start": 537.607,
+   "end": 541.607,
+   "en": "The central battleground for this fight, according to the letter, is the state of Delaware.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "statement",
+   "zh": "声明；陈述",
+   "p": "/ˈsteɪtmənt/",
+   "lvl": 3,
+   "tag": "media",
+   "ep": "ep06",
+   "start": 990.627,
+   "end": 993.727,
+   "en": "The second phrase came from Lidl's official statement.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "interview",
+   "zh": "面试；采访；访谈",
+   "p": "/ˈɪntərvjuː/",
+   "lvl": 3,
+   "tag": "media",
+   "ep": "ep06",
+   "start": 610.067,
+   "end": 614.067,
+   "en": "It is worth noting, though, that Russell also demonstrates a lot of empathy in his interview.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "report",
+   "zh": "报告；报道；汇报",
+   "p": "/rɪˈpɔːrt/",
+   "lvl": 2,
+   "tag": "media",
+   "ep": "ep01",
+   "start": 422.206,
+   "end": 426.206,
+   "en": "I pulled up Vizio's actual earnings report for the third quarter of 2024.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "reporters",
+   "zh": "记者（复数）",
+   "p": "/rɪˈpɔːrtərz/",
+   "lvl": 3,
+   "tag": "media",
+   "ep": "ep09",
+   "start": 341.647,
+   "end": 344.547,
+   "en": "She told the reporters she no longer lets her kids play outside.",
+   "audio": "audio-game/ep09.mp3",
+   "audioFallback": "audio/ep09.mp3"
+  },
+  {
+   "w": "sources",
+   "zh": "来源；消息来源",
+   "p": "/sɔːrs/",
+   "lvl": 3,
+   "tag": "media",
+   "ep": "ep07",
+   "start": 447.287,
+   "end": 450.707,
+   "en": "Which brings us to one of the most alarming things I found in the sources.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "article",
+   "zh": "文章；物品；条款",
+   "p": "/ˈɑːrtɪkl/",
+   "lvl": 2,
+   "tag": "media",
+   "ep": "ep01",
+   "start": 112.747,
+   "end": 116.687,
+   "en": "We were pulling from a BBC article that came out on December 23rd, 2026.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "headline",
+   "zh": "标题；头条；加标题",
+   "p": "/ˈhedlaɪn/",
+   "lvl": 3,
+   "tag": "media",
+   "ep": "ep03",
+   "start": 324.287,
+   "end": 328.287,
+   "en": "Because there's a headline number going around from this report, the 40% statistic.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "public",
+   "zh": "公共的；公众",
+   "p": "/ˈpʌblɪk/",
+   "lvl": 2,
+   "tag": "media",
+   "ep": "ep05",
+   "start": 966.207,
+   "end": 970.207,
+   "en": "It's also worth adding that Che had previously gone on record saying he was deeply sorry for the concern the legal proceedings had caused to the public and his employees.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "advertising",
+   "zh": "广告；广告业",
+   "p": "/ˈædvərtaɪzɪŋ/",
+   "lvl": 3,
+   "tag": "media",
+   "ep": "ep01",
+   "start": 513.337,
+   "end": 517.337,
+   "en": "and, of course, all the advertising baked into the home screen of a connected smart TV.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "media",
+   "zh": "媒体；传媒；媒介",
+   "p": "/ˈmiːdiə/",
+   "lvl": 3,
+   "tag": "media",
+   "ep": "ep05",
+   "start": 126.907,
+   "end": 130.567,
+   "en": "The local media over there has dubbed it the divorce of the century.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "press",
+   "zh": "按；压；新闻界",
+   "p": "/pres/",
+   "lvl": 2,
+   "tag": "media",
+   "ep": "ep01",
+   "start": 777.125,
+   "end": 781.125,
+   "en": "How many buttons do I have to press just to bypass the ads and get to my actual content?",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "religious",
+   "zh": "宗教的；虔诚的",
+   "p": "/rɪˈlɪdʒəs/",
+   "lvl": 3,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 457.327,
+   "end": 461.327,
+   "en": "And it is vital to point out that this anxiety is not just a religious or theological concern.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "theological",
+   "zh": "神学的；宗教理论的",
+   "p": "/ˌθiːəˈlɑːdʒɪkl/",
+   "lvl": 5,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 457.327,
+   "end": 461.327,
+   "en": "And it is vital to point out that this anxiety is not just a religious or theological concern.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "moral",
+   "zh": "道德的；道德寓意",
+   "p": "/ˈmɔːrəl/",
+   "lvl": 3,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 329.727,
+   "end": 333.727,
+   "en": "And the sources point out that this letter warns about how corporate design choices mislead millions of daily users into believing AIs have moral rights.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "faith",
+   "zh": "信仰；信念",
+   "p": "/feɪθ/",
+   "lvl": 3,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 187.907,
+   "end": 191.907,
+   "en": "We are not endorsing the viewpoints of the faith leaders, nor are we taking the side of the tech companies.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "pope",
+   "zh": "教皇；教宗",
+   "p": "/poʊp/",
+   "lvl": 3,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 837.467,
+   "end": 841.467,
+   "en": "Back in May 2026, Pope Leo XIV elevated these exact issues in his very first encyclical.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "encyclical",
+   "zh": "（教皇）通谕",
+   "p": "/ɪnˈsɪklɪkl/",
+   "lvl": 6,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 840.267,
+   "end": 844.267,
+   "en": "Back in May 2026, Pope Leo XIV elevated these exact issues in his very first encyclical.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "destiny",
+   "zh": "命运；天命",
+   "p": "/ˈdestəni/",
+   "lvl": 3,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 1189.927,
+   "end": 1193.927,
+   "en": "The letter stated that human identity and destiny are at stake.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "human",
+   "zh": "人；人类的",
+   "p": "/ˈhjuːmən/",
+   "lvl": 2,
+   "tag": "faith",
+   "ep": "ep04",
+   "start": 987.333,
+   "end": 991.333,
+   "en": "We've seen how the corporatization of pet care is mirroring human health care closer and closer every single year.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  },
+  {
+   "w": "identity",
+   "zh": "身份；特征；同一性",
+   "p": "/aɪˈdentəti/",
+   "lvl": 3,
+   "tag": "faith",
+   "ep": "ep07",
+   "start": 360.367,
+   "end": 364.367,
+   "en": "and his home address, so Lucy could authenticate his identity with the human call handler.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "religions",
+   "zh": "宗教（复数）",
+   "p": "/rɪˈlɪdʒənz/",
+   "lvl": 3,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 132.562,
+   "end": 136.562,
+   "en": "Because just this month, in December 2026, dozens of faith leaders from across all these different religions and like the entire political spectrum, they released a massive open letter.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "doctrines",
+   "zh": "教义；学说（复数）",
+   "p": "/ˈdɑːktrɪnz/",
+   "lvl": 5,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 175.849,
+   "end": 179.849,
+   "en": "Because this topic inherently touches on deeply held religious beliefs, theological doctrines, and, you know, highly politically charged debates across the spectrum.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "theology",
+   "zh": "神学",
+   "p": "/θiˈɑːlədʒi/",
+   "lvl": 5,
+   "tag": "faith",
+   "ep": "ep08",
+   "start": 512.413,
+   "end": 516.413,
+   "en": "But, you know, the story doesn't stop at theology classrooms or Silicon Valley break rooms.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "sandwich",
+   "zh": "三明治",
+   "p": "/ˈsænwɪtʃ/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep01",
+   "start": 379.727,
+   "end": 382.667,
+   "en": "That is a very expensive sandwich.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "bread",
+   "zh": "面包",
+   "p": "/bred/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep01",
+   "start": 405.807,
+   "end": 409.807,
+   "en": "But the vulnerability there is finding enough people to buy all that bread.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "cheese",
+   "zh": "奶酪；干酪",
+   "p": "/tʃiːz/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep06",
+   "start": 249.707,
+   "end": 253.707,
+   "en": "Like, I come in to get the one penny carrots, but while I'm wandering the aisles, I grab a large turkey, a couple of bottles of wine, maybe a box of mince pies, and some expensive cheese.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "chicken",
+   "zh": "鸡；鸡肉",
+   "p": "/ˈtʃɪkɪn/",
+   "lvl": 1,
+   "tag": "everyday",
+   "ep": "ep07",
+   "start": 272.407,
+   "end": 276.407,
+   "en": "The bartender suggested the chicken burger and the AI, without breaking character or delaying, immediately asked to clarify if the chicken burger was actually a plant-based substitute.",
+   "audio": "audio-game/ep07.mp3",
+   "audioFallback": "audio/ep07.mp3"
+  },
+  {
+   "w": "coffee",
+   "zh": "咖啡",
+   "p": "/ˈkɔːfi/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep06",
+   "start": 540.859,
+   "end": 544.859,
+   "en": "Imagine a giant global corporate coffee chain suddenly deciding to give away free lattes for an entire month.",
+   "audio": "audio-game/ep06.mp3",
+   "audioFallback": "audio/ep06.mp3"
+  },
+  {
+   "w": "kitchen",
+   "zh": "厨房",
+   "p": "/ˈkɪtʃən/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep03",
+   "start": 813.946,
+   "end": 817.946,
+   "en": "Because on one hand, seeing the mess in the kitchen is horrifying.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "staircase",
+   "zh": "楼梯；楼梯间",
+   "p": "/ˈstɛrkeɪs/",
+   "lvl": 4,
+   "tag": "everyday",
+   "ep": "ep01",
+   "start": 829.867,
+   "end": 832.307,
+   "en": "Did you actually measure the staircase in your building?",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "couch",
+   "zh": "长沙发；表达",
+   "p": "/kaʊtʃ/",
+   "lvl": 3,
+   "tag": "everyday",
+   "ep": "ep05",
+   "start": 27.147,
+   "end": 31.147,
+   "en": "You sit on your couch, you watch the screen, and you think, well, okay, this is entertaining, but nobody actually lives like this.",
+   "audio": "audio-game/ep05.mp3",
+   "audioFallback": "audio/ep05.mp3"
+  },
+  {
+   "w": "recipe",
+   "zh": "食谱；秘方；方法",
+   "p": "/ˈresəpi/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep08",
+   "start": 27.087,
+   "end": 29.687,
+   "en": "Like trying to figure out a recipe or writing an email.",
+   "audio": "audio-game/ep08.mp3",
+   "audioFallback": "audio/ep08.mp3"
+  },
+  {
+   "w": "email",
+   "zh": "电子邮件；发邮件",
+   "p": "/ˈiːmeɪl/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep03",
+   "start": 116.409,
+   "end": 120.409,
+   "en": "You think of the public chatbot, like the one you use to draft an email or, you know, summarize a long PDF.",
+   "audio": "audio-game/ep03.mp3",
+   "audioFallback": "audio/ep03.mp3"
+  },
+  {
+   "w": "apartment",
+   "zh": "公寓；套房",
+   "p": "/əˈpɑːrtmənt/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep01",
+   "start": 70.487,
+   "end": 74.487,
+   "en": "I mean, imagine walking into a store 10 years ago with a list of things you need for a new apartment.",
+   "audio": "audio-game/ep01.mp3",
+   "audioFallback": "audio/ep01.mp3"
+  },
+  {
+   "w": "neighborhood",
+   "zh": "社区；邻近地区",
+   "p": "/ˈneɪbərhʊd/",
+   "lvl": 2,
+   "tag": "everyday",
+   "ep": "ep04",
+   "start": 68.367,
+   "end": 72.367,
+   "en": "You walk into your friendly neighborhood vet clinic for a routine checkup for your dog or cat.",
+   "audio": "audio-game/ep04.mp3",
+   "audioFallback": "audio/ep04.mp3"
+  }
+ ]
+}
