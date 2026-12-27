@@ -253,7 +253,15 @@ function drawer(type) {
   }
   draw()
 }
+function highlight(text, phrase) {
+  const index = text.toLowerCase().indexOf(phrase.toLowerCase())
+  if (!phrase || index < 0) return esc(text)
+  const end = index + phrase.length
+  return esc(text.slice(0, index)) + '<mark>' + esc(text.slice(index, end)) +
+    '</mark>' + esc(text.slice(end))
+}
 function summary(r, msg, last) {
+  const teaser = '▶ 偷听下期 4 秒原声预告'
   const rank =
     r.hits === r.total
       ? 'S'
@@ -266,16 +274,19 @@ function summary(r, msg, last) {
   const phrase = ep.v2.pairs[r.draws.at(-1).pairId].windows[r.draws.at(-1).side]
   fx.rankReveal(rank)
   app.className = ''
-  app.innerHTML = `<header>${btn('home', '← 电台')}<small>SHIFT REPORT</small></header><section><div><small>${r.practice ? '排练结束' : '下班打卡'}</small><h1>${rank} 级 · +${r.bank} 🐟</h1><p>${esc(line)}</p><article>${esc(phrase)}</article><p>老板正在输入… 电台已下班。<br>${msg}</p></div><div class="console">
+  app.innerHTML = `<header>${btn('home', '← 电台')}<small>SHIFT REPORT</small></header><section><div><small>${r.practice ? '排练结束' : '下班打卡'}</small><h1>${rank} 级 · +${r.bank} 🐟</h1><p>${esc(line)}</p><article>${highlight(last?.text || phrase, phrase)}</article><p>老板正在输入… 电台已下班。<br>${msg}</p></div><div class="console">
  ${btn('again', '再接一班', 'primary') + btn('copy', '复制一句话战绩') + btn('png', '导出海报 PNG')}
  <a href="${esc(ep.notesHtml)}" target="_blank" rel="noopener">读本期讲义 ↗</a>
  ${alias === 'echo' ? btn('echo', '▶ 原声跟读') : ''}
- ${btn('preview', '▶ 偷听下期 4 秒原声预告')}</div></section>`
+ ${btn('preview', teaser)}</div></section>`
+  const preview = app.querySelector('[data-act="preview"]')
+  const resetPreview = () => { preview.textContent = teaser }
   app.onclick = async (e) => {
     const a = e.target.closest('button')?.dataset.act
     if (!a) return
     const token = ++version
     gate.stop()
+    resetPreview()
     if (a === 'home') hub()
     if (a === 'again') game(ep, mode, false, hub, summary)
     if (a === 'echo') gate.play(ep.audio, last, { onError: toast })
@@ -322,10 +333,19 @@ function summary(r, msg, last) {
         gate.play(
           next.audio,
           { ...c, endSec: Math.min(c.endSec, c.startSec + 4) },
-          { onError: toast },
+          {
+            onPlaying() {
+              preview.textContent = '🔊 正在偷听 ' + next.slug.toUpperCase() + ' 4 秒预告…'
+            },
+            onComplete: resetPreview,
+            onError(message) {
+              resetPreview()
+              toast(message)
+            },
+          },
         )
       } catch {
-        toast('下期电波还在路上')
+        if (token === version) toast('下期电波还在路上')
       }
   }
 }
