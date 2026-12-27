@@ -288,9 +288,23 @@ export function midnight(ep, id, home, carry) {
     $('.quota').innerHTML =
       `<div class="row"><b>发行 ${score} / ${goal}</b><span>${score >= goal ? '达标' : '差 ' + (goal - score) + ' 份'}</span></div><progress max="${goal}" value="${score}"></progress>`
   }
+  function updateHint() {
+    const feedback = $('.feedback')
+    if (unlocked && complete == null) {
+      feedback.textContent = !press
+        ? '原声已过六成 · 选出下一句'
+        : selected.length === 3
+          ? '可按印版 ↵ 锁定，原声继续播放'
+          : '已过六成 · 选满 3 词即可印版'
+    } else if (press) {
+      feedback.textContent =
+        `已选 ${selected.length}/3 · ${unlocked ? '选满可印版' : '六成后可印版'}`
+    }
+  }
   function unlock() {
     if (unlocked) return
     unlocked = true
+    updateHint()
     if (!press)
       $('.choices').innerHTML = layout
         .map((n, i) => btn('pick' + i, esc(q.choices[n])))
@@ -362,8 +376,7 @@ export function midnight(ep, id, home, carry) {
       b.innerHTML =
         (num ? '<small>' + num + '</small>' : '') + esc(q.tiles[word])
     })
-    $('.feedback').textContent =
-      `已选 ${selected.length}/3 · ${unlocked ? '选满可印版' : '六成后可印版'}`
+    updateHint()
     controls()
   }
   function tally() {
