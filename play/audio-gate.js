@@ -221,3 +221,4 @@ export function play(src, { startSec: start, endSec: end }, opts = {}) {
   if (audio.readyState >= 1) seek()
   else audio.onloadedmetadata = seek
 }
+export const getMeter = () => meter

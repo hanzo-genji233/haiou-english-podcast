@@ -582,7 +582,7 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
         ? '<div class="boss"></div><div class="doors"></div>'
         : ''
     app.className = r.combo >= 3 && !practice ? 'fever' : ''
-    app.innerHTML = `<header>${btn('home', '← 电台')}<b>${practice ? '排练 · 不计分' : (r.combo >= 3 ? '🔥 加急热线 FEVER' : '连击 ' + r.combo) + ' · ' + r.bank + ' 🐟'}</b>${btn('train', practice ? '回到直播' : '无耳机排练')}</header>
+    app.innerHTML = `<header>${btn('home', '← 游乐场')}<b>${practice ? '排练 · 不计分' : (r.combo >= 3 ? '🔥 加急热线 FEVER' : '连击 ' + r.combo) + ' · ' + r.bank + ' 🐟'}</b>${btn('train', practice ? '回到直播' : '无耳机排练')}</header>
  <section><div>${stage(r.scene, overlay)}
  ${court ? pair(hp('我方', 0), hp('公关', 1)) : ''}
  <small>${ep.slug.toUpperCase()} / ${lift ? r.round + ' F · 门 ' + Math.min(3, r.index + 1) + '/3' : 'ROUND 0' + r.round}</small>
