@@ -513,5 +513,554 @@
         "time"
       ]
     }
-  ]
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "c0f6a620",
+    "clips": {
+      "c107_107": {
+        "startSec": 448.05,
+        "endSec": 452.51,
+        "cueIds": [
+          107
+        ],
+        "text": "OK, so that perfectly brings up the technology that is actually running inside the glasses."
+      },
+      "c110_110": {
+        "startSec": 457.55,
+        "endSec": 460.55,
+        "cueIds": [
+          110
+        ],
+        "text": "And their main defense is that they have incredible privacy features."
+      },
+      "c112_112": {
+        "startSec": 464.97,
+        "endSec": 469.11,
+        "cueIds": [
+          112
+        ],
+        "text": "And they insist they're fully compliant with GDPR, the EU's data privacy law."
+      },
+      "c117_117": {
+        "startSec": 479.69,
+        "endSec": 484.45,
+        "cueIds": [
+          117
+        ],
+        "text": "They explicitly told the public flat out, do not buy smart glasses."
+      },
+      "c121_121": {
+        "startSec": 499.65,
+        "endSec": 502.71,
+        "cueIds": [
+          121
+        ],
+        "text": "And what they discovered wasn't just a failure of privacy."
+      },
+      "c132_132": {
+        "startSec": 547.05,
+        "endSec": 551.43,
+        "cueIds": [
+          132
+        ],
+        "text": "You have a computer vision model, which is just looking at a chaotic array of pixels,"
+      },
+      "c136_136": {
+        "startSec": 561.95,
+        "endSec": 566.35,
+        "cueIds": [
+          136
+        ],
+        "text": "It hands that very uncertain visual data over to a large language model."
+      },
+      "c138_138": {
+        "startSec": 569.75,
+        "endSec": 572.57,
+        "cueIds": [
+          138
+        ],
+        "text": "It doesn't understand truth or real-world consequences."
+      },
+      "c151_151": {
+        "startSec": 624.15,
+        "endSec": 628.99,
+        "cueIds": [
+          151
+        ],
+        "text": "It doesn't actually have the API access or the backend capability to dial emergency services."
+      },
+      "c167_167": {
+        "startSec": 675.91,
+        "endSec": 680.41,
+        "cueIds": [
+          167
+        ],
+        "text": "On one side, you know, Meta has poured an absolute fortune into marketing these glasses."
+      },
+      "c172_172": {
+        "startSec": 696.41,
+        "endSec": 701.21,
+        "cueIds": [
+          172
+        ],
+        "text": "They are desperately trying to normalize the form factor before the public actually has time to question the implications."
+      },
+      "c195_195": {
+        "startSec": 812.43,
+        "endSec": 815.21,
+        "cueIds": [
+          195
+        ],
+        "text": "It serves as a vital, hands-free tool for personal independence."
+      },
+      "c201_201": {
+        "startSec": 834.95,
+        "endSec": 838.85,
+        "cueIds": [
+          201
+        ],
+        "text": "These devices fundamentally blur the line between a necessary medical aid"
+      },
+      "c206_206": {
+        "startSec": 853.71,
+        "endSec": 856.47,
+        "cueIds": [
+          206
+        ],
+        "text": "You can't strip them of that newly found independence."
+      },
+      "c224_224": {
+        "startSec": 951.11,
+        "endSec": 953.57,
+        "cueIds": [
+          224
+        ],
+        "text": "Usually, if a company wants to change a physical product,"
+      },
+      "c229_229": {
+        "startSec": 968.17,
+        "endSec": 972.47,
+        "cueIds": [
+          229
+        ],
+        "text": "is the only thing that actually accelerates tech development towards safety."
+      },
+      "c230_230": {
+        "startSec": 973.33,
+        "endSec": 976.41,
+        "cueIds": [
+          230
+        ],
+        "text": "Banning sales puts a high quantifiable value on privacy."
+      },
+      "c241_241": {
+        "startSec": 1004.59,
+        "endSec": 1007.61,
+        "cueIds": [
+          241
+        ],
+        "text": "Why does it baffle you? It solves the privacy issue instantly."
+      },
+      "c242_242": {
+        "startSec": 1007.61,
+        "endSec": 1011.61,
+        "cueIds": [
+          242
+        ],
+        "text": "Because taking the camera out of a smart glass defeats the entire purpose of the product."
+      },
+      "c252_252": {
+        "startSec": 1043.59,
+        "endSec": 1046.11,
+        "cueIds": [
+          252
+        ],
+        "text": "Meadow wants to keep their form factor on people's faces."
+      },
+      "c25_25": {
+        "startSec": 134.21,
+        "endSec": 138.79,
+        "cueIds": [
+          25
+        ],
+        "text": "The theoretical debate is officially over and the hard legal reality has arrived."
+      },
+      "c261_261": {
+        "startSec": 1080.85,
+        "endSec": 1084.85,
+        "cueIds": [
+          261
+        ],
+        "text": "Apple is heavily rumored to be releasing their own smart glasses product in 2027."
+      },
+      "c272_272": {
+        "startSec": 1136.05,
+        "endSec": 1140.35,
+        "cueIds": [
+          272
+        ],
+        "text": "We are watching a high-stakes collision between the relentless pace of wearable tech development"
+      },
+      "c39_39": {
+        "startSec": 179.85,
+        "endSec": 184.45,
+        "cueIds": [
+          39
+        ],
+        "text": "And that lack of a visual warning is exactly what provoked the legal system to finally step in."
+      },
+      "c49_49": {
+        "startSec": 224.55,
+        "endSec": 228.73,
+        "cueIds": [
+          49
+        ],
+        "text": "sufficiently effective safeguards to protect the privacy of others."
+      },
+      "c55_55": {
+        "startSec": 239.69,
+        "endSec": 243.45,
+        "cueIds": [
+          55
+        ],
+        "text": "fundamentally fails to protect the general public from covert surveillance."
+      },
+      "c69_69": {
+        "startSec": 281.29,
+        "endSec": 284.03,
+        "cueIds": [
+          69
+        ],
+        "text": "and the immediate consequences for Meta are severe."
+      },
+      "c91_91": {
+        "startSec": 383.03,
+        "endSec": 387.91,
+        "cueIds": [
+          91
+        ],
+        "text": "It actually degrades the overall quality and capability of their global AI model."
+      }
+    },
+    "notes": {
+      "blur_the_line": {
+        "en": "blur the line",
+        "zh": "模糊界线",
+        "tip": "`blur` 卷舌清晰，`the line` 轻快衔接",
+        "example": "Wearable cameras blur the line between public and private space."
+      }
+    },
+    "pairs": {
+      "p_c107_c167_glasses": {
+        "anchor": "glasses",
+        "clipIds": [
+          "c107_107",
+          "c167_167"
+        ],
+        "windows": [
+          "running inside the glasses",
+          "into marketing these glasses"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c110_c241_privacy": {
+        "anchor": "privacy",
+        "clipIds": [
+          "c110_110",
+          "c241_241"
+        ],
+        "windows": [
+          "they have incredible privacy",
+          "it solves the privacy"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c117_c172_public": {
+        "anchor": "public",
+        "clipIds": [
+          "c117_117",
+          "c172_172"
+        ],
+        "windows": [
+          "explicitly told the public",
+          "factor before the public"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c121_c230_privacy": {
+        "anchor": "privacy",
+        "clipIds": [
+          "c121_121",
+          "c230_230"
+        ],
+        "windows": [
+          "a failure of privacy",
+          "quantifiable value on privacy"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c132_c136_model": {
+        "anchor": "model",
+        "clipIds": [
+          "c132_132",
+          "c136_136"
+        ],
+        "windows": [
+          "a computer vision model",
+          "a large language model"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c195_c206_independence": {
+        "anchor": "independence",
+        "clipIds": [
+          "c195_195",
+          "c206_206"
+        ],
+        "windows": [
+          "tool for personal independence",
+          "that newly found independence"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c224_c252_wants": {
+        "anchor": "wants",
+        "clipIds": [
+          "c224_224",
+          "c252_252"
+        ],
+        "windows": [
+          "if a company wants",
+          "meadow wants to keep"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c229_c272_development": {
+        "anchor": "development",
+        "clipIds": [
+          "c229_229",
+          "c272_272"
+        ],
+        "windows": [
+          "actually accelerates tech development",
+          "of wearable tech development"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c242_c261_product": {
+        "anchor": "product",
+        "clipIds": [
+          "c242_242",
+          "c261_261"
+        ],
+        "windows": [
+          "purpose of the product",
+          "own smart glasses product"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c25_c39_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c25_25",
+          "c39_39"
+        ],
+        "windows": [
+          "the hard legal reality",
+          "what provoked the legal"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c49_c112_privacy": {
+        "anchor": "privacy",
+        "clipIds": [
+          "c49_49",
+          "c112_112"
+        ],
+        "windows": [
+          "to protect the privacy",
+          "the eu's data privacy"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c55_c201_fundamentally": {
+        "anchor": "fundamentally",
+        "clipIds": [
+          "c55_55",
+          "c201_201"
+        ],
+        "windows": [
+          "fundamentally fails to protect",
+          "fundamentally blur the line"
+        ],
+        "noteIds": [
+          null,
+          "blur_the_line"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c69_c138_consequences": {
+        "anchor": "consequences",
+        "clipIds": [
+          "c69_69",
+          "c138_138"
+        ],
+        "windows": [
+          "the immediate consequences for",
+          "truth or real-world consequences"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c91_c151_capability": {
+        "anchor": "capability",
+        "clipIds": [
+          "c91_91",
+          "c151_151"
+        ],
+        "windows": [
+          "overall quality and capability",
+          "or the backend capability"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c55_c201_fundamentally",
+      "p_c229_c272_development",
+      "p_c242_c261_product",
+      "p_c195_c206_independence",
+      "p_c25_c39_legal",
+      "p_c132_c136_model",
+      "p_c110_c241_privacy",
+      "p_c121_c230_privacy",
+      "p_c91_c151_capability",
+      "p_c107_c167_glasses",
+      "p_c49_c112_privacy",
+      "p_c117_c172_public",
+      "p_c224_c252_wants",
+      "p_c69_c138_consequences"
+    ],
+    "court": [
+      "p_c55_c201_fundamentally",
+      "p_c229_c272_development",
+      "p_c242_c261_product",
+      "p_c195_c206_independence",
+      "p_c25_c39_legal",
+      "p_c132_c136_model",
+      "p_c110_c241_privacy",
+      "p_c121_c230_privacy",
+      "p_c91_c151_capability",
+      "p_c107_c167_glasses",
+      "p_c49_c112_privacy",
+      "p_c117_c172_public",
+      "p_c224_c252_wants",
+      "p_c69_c138_consequences"
+    ],
+    "stealth": [
+      "p_c55_c201_fundamentally",
+      "p_c229_c272_development",
+      "p_c242_c261_product",
+      "p_c195_c206_independence",
+      "p_c25_c39_legal",
+      "p_c132_c136_model",
+      "p_c110_c241_privacy",
+      "p_c121_c230_privacy"
+    ],
+    "starter": "p_c55_c201_fundamentally"
+  }
 }

@@ -514,5 +514,560 @@
         "economics"
       ]
     }
-  ]
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "6ab3719f",
+    "clips": {
+      "c105_105": {
+        "startSec": 405.51,
+        "endSec": 409.81,
+        "cueIds": [
+          105
+        ],
+        "text": "But the vulnerability there is finding enough people to buy all that bread."
+      },
+      "c106_106": {
+        "startSec": 409.81,
+        "endSec": 414.69,
+        "cueIds": [
+          106
+        ],
+        "text": "because an empty factory is just an incredibly expensive way to store heavy machinery."
+      },
+      "c109_109": {
+        "startSec": 421.88,
+        "endSec": 426.24,
+        "cueIds": [
+          109
+        ],
+        "text": "I pulled up Vizio's actual earnings report for the third quarter of 2024."
+      },
+      "c115_115": {
+        "startSec": 443.6,
+        "endSec": 447.52,
+        "cueIds": [
+          115
+        ],
+        "text": "That segment brought in almost $248 million in sales during that quarter."
+      },
+      "c116_116": {
+        "startSec": 447.94,
+        "endSec": 451.96,
+        "cueIds": [
+          116
+        ],
+        "text": "I mean, a quarter of a billion dollars in revenue sounds fantastic on the surface."
+      },
+      "c119_119": {
+        "startSec": 460.2,
+        "endSec": 464.18,
+        "cueIds": [
+          119
+        ],
+        "text": "Wait, a gross loss of almost $7 million?"
+      },
+      "c137_137": {
+        "startSec": 513.34,
+        "endSec": 517.56,
+        "cueIds": [
+          137
+        ],
+        "text": "and, of course, all the advertising baked into the home screen of a connected smart TV."
+      },
+      "c13_13": {
+        "startSec": 81.01,
+        "endSec": 85.29,
+        "cueIds": [
+          13
+        ],
+        "text": "And at this point, the screens are so big, you just skip the cabinet entirely."
+      },
+      "c147_147": {
+        "startSec": 549.45,
+        "endSec": 553.43,
+        "cueIds": [
+          147
+        ],
+        "text": "They have massive electronics aisles selling every brand imaginable."
+      },
+      "c151_151": {
+        "startSec": 562.53,
+        "endSec": 566.93,
+        "cueIds": [
+          151
+        ],
+        "text": "Walmart paid $2.3 billion to own the software platform and the ad space."
+      },
+      "c156_156": {
+        "startSec": 579.69,
+        "endSec": 583.11,
+        "cueIds": [
+          156
+        ],
+        "text": "All right. Imagine you make a brand new breakfast cereal."
+      },
+      "c157_157": {
+        "startSec": 583.87,
+        "endSec": 587.79,
+        "cueIds": [
+          157
+        ],
+        "text": "A massive retailer like Walmart already sells you premium placement in the physical world."
+      },
+      "c158_158": {
+        "startSec": 588.17,
+        "endSec": 592.69,
+        "cueIds": [
+          158
+        ],
+        "text": "You pay them to put your new box of cereal right at eye level on grocery aisle four."
+      },
+      "c163_163": {
+        "startSec": 603.93,
+        "endSec": 608.51,
+        "cueIds": [
+          163
+        ],
+        "text": "I see the digital ad for the cereal on my TV at 8 o'clock at night while I'm scrolling for a movie."
+      },
+      "c173_173": {
+        "startSec": 635.73,
+        "endSec": 639.99,
+        "cueIds": [
+          173
+        ],
+        "text": "If a platform offers me a free movie subsidized by ads, I know exactly what I am agreeing to."
+      },
+      "c181_181": {
+        "startSec": 661.21,
+        "endSec": 665.55,
+        "cueIds": [
+          181
+        ],
+        "text": "But there is a secondary layer to this ecosystem that frustrates consumers even more."
+      },
+      "c187_187": {
+        "startSec": 679.59,
+        "endSec": 684.23,
+        "cueIds": [
+          187
+        ],
+        "text": "feeling that my television is quietly monitoring my viewing habits to build a profile on me."
+      },
+      "c189_189": {
+        "startSec": 689.25,
+        "endSec": 693.85,
+        "cueIds": [
+          189
+        ],
+        "text": "the option to dig into the settings and opt out of personalized tracking. Sure. But that is very"
+      },
+      "c193_193": {
+        "startSec": 710.99,
+        "endSec": 715.27,
+        "cueIds": [
+          193
+        ],
+        "text": "then there is a very good chance your privacy settings are working beautifully and you are"
+      },
+      "c199_199": {
+        "startSec": 734.79,
+        "endSec": 739.45,
+        "cueIds": [
+          199
+        ],
+        "text": "But this entire ecosystem brings us to a really fascinating choice for the modern consumer."
+      },
+      "c219_219": {
+        "startSec": 804.75,
+        "endSec": 808.77,
+        "cueIds": [
+          219
+        ],
+        "text": "Yeah. Because at that point, what I'm really buying is a quieter living room."
+      },
+      "c230_230": {
+        "startSec": 825.69,
+        "endSec": 828.51,
+        "cueIds": [
+          230
+        ],
+        "text": "I have to ask you point blank, and I want an honest answer."
+      },
+      "c50_50": {
+        "startSec": 230.29,
+        "endSec": 233.69,
+        "cueIds": [
+          50
+        ],
+        "text": "Oh, yeah, and I imagine they are just feeling the squeeze on this."
+      },
+      "c5_5": {
+        "startSec": 36.05,
+        "endSec": 39.01,
+        "cueIds": [
+          5
+        ],
+        "text": "OK, yeah, fair point. I mean, did you even measure the turn on the second floor?"
+      },
+      "c73_73": {
+        "startSec": 299.45,
+        "endSec": 303.91,
+        "cueIds": [
+          73
+        ],
+        "text": "The television is the flashy, exciting item that gets them through the front door."
+      },
+      "c96_96": {
+        "startSec": 366.75,
+        "endSec": 370.77,
+        "cueIds": [
+          96
+        ],
+        "text": "Yeah. And if I only bake like 100 loaves of bread before my business goes under."
+      },
+      "c97_97": {
+        "startSec": 371.29,
+        "endSec": 375.85,
+        "cueIds": [
+          97
+        ],
+        "text": "Well, I basically have ten dollars of oven cost baked into every single loaf."
+      },
+      "c99_99": {
+        "startSec": 379.73,
+        "endSec": 382.67,
+        "cueIds": [
+          99
+        ],
+        "text": "Exactly. That is a very expensive sandwich."
+      }
+    },
+    "notes": {
+      "expensive_sandwich": {
+        "en": "expensive sandwich",
+        "zh": "（本期类比）因分摊固定成本而变得离谱贵的东西",
+        "tip": "`expensive` 重音在 `-pen-`，尾音 `/v/` 轻接 `/s/`",
+        "example": "Without scale, one loaf turns into a very expensive sandwich."
+      },
+      "fair_point": {
+        "en": "fair point",
+        "zh": "说得有道理",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "OK, yeah, fair point. I mean, did you even measure the turn on the second floor?"
+      }
+    },
+    "pairs": {
+      "p_c109_c116_quarter": {
+        "anchor": "quarter",
+        "clipIds": [
+          "c109_109",
+          "c116_116"
+        ],
+        "windows": [
+          "for the third quarter",
+          "i mean a quarter"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c115_c119_almost": {
+        "anchor": "almost",
+        "clipIds": [
+          "c115_115",
+          "c119_119"
+        ],
+        "windows": [
+          "segment brought in almost",
+          "gross loss of almost"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c13_c219_point": {
+        "anchor": "point",
+        "clipIds": [
+          "c13_13",
+          "c219_219"
+        ],
+        "windows": [
+          "at this point the",
+          "because at that point"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c147_c157_massive": {
+        "anchor": "massive",
+        "clipIds": [
+          "c147_147",
+          "c157_157"
+        ],
+        "windows": [
+          "they have massive electronics",
+          "a massive retailer like"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c151_c173_platform": {
+        "anchor": "platform",
+        "clipIds": [
+          "c151_151",
+          "c173_173"
+        ],
+        "windows": [
+          "own the software platform",
+          "if a platform offers"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c158_c163_cereal": {
+        "anchor": "cereal",
+        "clipIds": [
+          "c158_158",
+          "c163_163"
+        ],
+        "windows": [
+          "new box of cereal",
+          "ad for the cereal"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c181_c199_ecosystem": {
+        "anchor": "ecosystem",
+        "clipIds": [
+          "c181_181",
+          "c199_199"
+        ],
+        "windows": [
+          "layer to this ecosystem",
+          "this entire ecosystem brings"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c189_c193_settings": {
+        "anchor": "settings",
+        "clipIds": [
+          "c189_189",
+          "c193_193"
+        ],
+        "windows": [
+          "dig into the settings",
+          "chance your privacy settings"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c50_c156_imagine": {
+        "anchor": "imagine",
+        "clipIds": [
+          "c50_50",
+          "c156_156"
+        ],
+        "windows": [
+          "i imagine they are",
+          "all right imagine you"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c5_c230_point": {
+        "anchor": "point",
+        "clipIds": [
+          "c5_5",
+          "c230_230"
+        ],
+        "windows": [
+          "ok yeah fair point",
+          "to ask you point"
+        ],
+        "noteIds": [
+          "fair_point",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c73_c187_television": {
+        "anchor": "television",
+        "clipIds": [
+          "c73_73",
+          "c187_187"
+        ],
+        "windows": [
+          "the television is the",
+          "feeling that my television"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c96_c105_bread": {
+        "anchor": "bread",
+        "clipIds": [
+          "c96_96",
+          "c105_105"
+        ],
+        "windows": [
+          "100 loaves of bread",
+          "buy all that bread"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c97_c137_baked": {
+        "anchor": "baked",
+        "clipIds": [
+          "c97_97",
+          "c137_137"
+        ],
+        "windows": [
+          "of oven cost baked",
+          "all the advertising baked"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c99_c106_expensive": {
+        "anchor": "expensive",
+        "clipIds": [
+          "c99_99",
+          "c106_106"
+        ],
+        "windows": [
+          "a very expensive sandwich",
+          "just an incredibly expensive"
+        ],
+        "noteIds": [
+          "expensive_sandwich",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c5_c230_point",
+      "p_c99_c106_expensive",
+      "p_c50_c156_imagine",
+      "p_c115_c119_almost",
+      "p_c158_c163_cereal",
+      "p_c147_c157_massive",
+      "p_c151_c173_platform",
+      "p_c73_c187_television",
+      "p_c13_c219_point",
+      "p_c96_c105_bread",
+      "p_c181_c199_ecosystem",
+      "p_c189_c193_settings",
+      "p_c97_c137_baked",
+      "p_c109_c116_quarter"
+    ],
+    "court": [
+      "p_c5_c230_point",
+      "p_c99_c106_expensive",
+      "p_c50_c156_imagine",
+      "p_c115_c119_almost",
+      "p_c158_c163_cereal",
+      "p_c147_c157_massive",
+      "p_c151_c173_platform",
+      "p_c73_c187_television",
+      "p_c13_c219_point",
+      "p_c96_c105_bread",
+      "p_c181_c199_ecosystem",
+      "p_c189_c193_settings",
+      "p_c97_c137_baked",
+      "p_c109_c116_quarter"
+    ],
+    "stealth": [
+      "p_c5_c230_point",
+      "p_c99_c106_expensive",
+      "p_c50_c156_imagine",
+      "p_c115_c119_almost",
+      "p_c158_c163_cereal",
+      "p_c147_c157_massive",
+      "p_c151_c173_platform",
+      "p_c73_c187_television"
+    ],
+    "starter": "p_c5_c230_point"
+  }
 }

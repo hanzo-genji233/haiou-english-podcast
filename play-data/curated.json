@@ -4108,6 +4108,520 @@
           ]
         }
       ]
+    },
+    "ep09": {
+      "shortTitle": "Meta 500 亿工地车祸",
+      "themeTag": "AI 基建",
+      "difficulty": "B2",
+      "sniper": [
+        {
+          "id": "ep09-s1",
+          "clipStart": 230.0,
+          "clipEnd": 240.1,
+          "sentence": "Records obtained in the investigation show that more than 100 drivers around the Meta site were ____ by police without having a valid driver's license.",
+          "fullSentence": "Records obtained in the investigation show that more than 100 drivers around the Meta site were pulled over by police without having a valid driver's license.",
+          "answer": "pulled over",
+          "choices": [
+            {
+              "text": "pulled over",
+              "tag": "exact",
+              "roast": ""
+            },
+            {
+              "text": "pulled oval",
+              "tag": "misheard",
+              "roast": "空耳把 over 听成 oval（椭圆）——被警察拦停靠边是 pulled over，不是被拉成椭圆。"
+            },
+            {
+              "text": "pulled over the car by police",
+              "tag": "chinglish",
+              "roast": "中式语序硬拼！「被警察拦停靠边」直接说 pulled over 就行，别再套 pulled over the car by police。"
+            },
+            {
+              "text": "take residents' concerns seriously",
+              "tag": "context",
+              "roast": "串台啦！take residents' concerns seriously 是「认真对待居民的担忧」，这句讲的是 100 多名司机被警察拦停。"
+            }
+          ],
+          "meaningZh": "被（警察）拦停靠边",
+          "tipZh": "pull 与 ed 轻收 /d/，over 连读成 pulled‿over，重音在 over。"
+        },
+        {
+          "id": "ep09-s2",
+          "clipStart": 255.5,
+          "clipEnd": 263.5,
+          "sentence": "No. Nearly two dozen of those pulled over vehicles were massive dump trucks and 18-wheelers operating without a ____.",
+          "fullSentence": "No. Nearly two dozen of those pulled over vehicles were massive dump trucks and 18-wheelers operating without a commercial driver's license.",
+          "answer": "commercial driver's license",
+          "choices": [
+            {
+              "text": "commercial driver's license",
+              "tag": "exact",
+              "roast": ""
+            },
+            {
+              "text": "commercial driver's lions",
+              "tag": "misheard",
+              "roast": "空耳把 license 听成 lions（狮子）——商业驾照是 commercial driver's license，不是动物园通行证。"
+            },
+            {
+              "text": "business driver certificate",
+              "tag": "chinglish",
+              "roast": "中式直译翻车：「商业驾照」说成 business driver certificate，老外只会想到公司班车。地道说法是 commercial driver's license，简称 CDL。"
+            },
+            {
+              "text": "negligent",
+              "tag": "context",
+              "roast": "串台啦！negligent 是「玩忽职守的」，形容的是监管失职，不能填进 operating without a ____ 这个驾照槽位。"
+            }
+          ],
+          "meaningZh": "商业驾照（简称 CDL）",
+          "tipZh": "commercial 重音在 mér，driver's 的 /z/ 轻带，license 重音在 lí。"
+        },
+        {
+          "id": "ep09-s3",
+          "clipStart": 1003.0,
+          "clipEnd": 1013.0,
+          "sentence": "The third phrase is ____.",
+          "fullSentence": "The third phrase is run up the chain.",
+          "answer": "run up the chain",
+          "choices": [
+            {
+              "text": "run up the chain",
+              "tag": "exact",
+              "roast": ""
+            },
+            {
+              "text": "run up the chair",
+              "tag": "misheard",
+              "roast": "空耳把 chain 听成 chair（椅子）——追责是沿着责任链 run up the chain，不是往椅子上跑。"
+            },
+            {
+              "text": "run up the responsibility rope",
+              "tag": "chinglish",
+              "roast": "中式直译把「责任链」翻成 responsibility rope，画面像拔河。地道说法是 run up the chain。"
+            },
+            {
+              "text": "foreseeable",
+              "tag": "context",
+              "roast": "串台啦！foreseeable 是「可预见的」，这句在教跟读短语，不是在讨论事故能否预见。"
+            }
+          ],
+          "meaningZh": "沿责任链向上追溯（追责到高层）",
+          "tipZh": "run‿up‿the 三词连读，chain 重音拉长。"
+        },
+        {
+          "id": "ep09-s4",
+          "clipStart": 586.0,
+          "clipEnd": 596.0,
+          "sentence": "They simply issued a statement claiming they haven't found Meta ____.",
+          "fullSentence": "They simply issued a statement claiming they haven't found Meta out of compliance.",
+          "answer": "out of compliance",
+          "choices": [
+            {
+              "text": "out of compliance",
+              "tag": "exact",
+              "roast": ""
+            },
+            {
+              "text": "out of complaints",
+              "tag": "misheard",
+              "roast": "空耳把 compliance 听成 complaints（抱怨）——「处于不合规状态」是 out of compliance，不是「不在抱怨里」。"
+            },
+            {
+              "text": "not inside the rule",
+              "tag": "chinglish",
+              "roast": "中式直译翻车：「不合规」说成 not inside the rule，像在说不在规则书里面。地道说法是 out of compliance。"
+            },
+            {
+              "text": "surge",
+              "tag": "context",
+              "roast": "串台啦！surge 是「激增」，用来形容车流和车祸暴涨，不能填进 found Meta ____ 的合规槽位。"
+            }
+          ],
+          "meaningZh": "处于不合规状态（not out of compliance = 未发现违规）",
+          "tipZh": "out‿of 连读，compliance 重音在 pli /kəmˈplaɪ.əns/。"
+        },
+        {
+          "id": "ep09-s5",
+          "clipStart": 563.8,
+          "clipEnd": 570.2,
+          "sentence": "The head of that state transportation department signed a ____, an NDA, with Meta.",
+          "fullSentence": "The head of that state transportation department signed a non-disclosure agreement, an NDA, with Meta.",
+          "answer": "non-disclosure agreement",
+          "choices": [
+            {
+              "text": "non-disclosure agreement",
+              "tag": "exact",
+              "roast": ""
+            },
+            {
+              "text": "non-disclosure argument",
+              "tag": "misheard",
+              "roast": "空耳把 agreement 听成 argument（争吵）——州交通部门签的是 non-disclosure agreement（NDA，保密协议），不是吵架协议。"
+            },
+            {
+              "text": "secret paper promise",
+              "tag": "chinglish",
+              "roast": "中式直译「保密协议」说成 secret paper promise，像小学生拉钩。地道说法是 non-disclosure agreement，简称 NDA。"
+            },
+            {
+              "text": "data center",
+              "tag": "context",
+              "roast": "串台啦！data center 是「数据中心」，这轮证词说的是州交通部门负责人和 Meta 签的保密协议。"
+            }
+          ],
+          "meaningZh": "保密协议（简称 NDA）",
+          "tipZh": "non-disclosure 连读成 non-disclosure，agreement 重音在 gree /əˈɡriː.mənt/。"
+        },
+        {
+          "id": "ep09-s6",
+          "clipStart": 32.6,
+          "clipEnd": 39.0,
+          "sentence": "Thousands of construction workers and massive, fully loaded 18-wheeler ____ are just tearing past your front door.",
+          "fullSentence": "Thousands of construction workers and massive, fully loaded 18-wheeler dump trucks are just tearing past your front door.",
+          "answer": "dump trucks",
+          "choices": [
+            {
+              "text": "dump trucks",
+              "tag": "exact",
+              "roast": ""
+            },
+            {
+              "text": "dumb trucks",
+              "tag": "misheard",
+              "roast": "空耳把 dump 听成 dumb（蠢）——自卸卡车是 dump trucks，不是「蠢卡车」。"
+            },
+            {
+              "text": "pour soil big car",
+              "tag": "chinglish",
+              "roast": "中式直译「倒土大车」说成 pour soil big car，老外听完一脸问号。地道说法是 dump trucks。"
+            },
+            {
+              "text": "local parish",
+              "tag": "context",
+              "roast": "串台啦！local parish 是路易斯安那的「地方教区」，跟家门口呼啸而过的 dump trucks 不是一回事。"
+            }
+          ],
+          "meaningZh": "自卸卡车",
+          "tipZh": "dump 结尾 /mp/ 闭紧，trucks 的 /tr/ 轻弹，复数 /s/ 收尾。"
+        }
+      ],
+      "court": {
+        "caseTitle": "Meta 500 亿工地法庭：3,200% 车祸谁买单？",
+        "caseIntro": "Meta 在路易斯安那州北部砸 500 亿美元建巨型数据中心，过去一年周边社区车祸暴涨超过 3,200%，100 多名司机因无有效驾照被拦停，其中近二十辆自卸卡车和 18 轮大卡车连商业驾照（CDL）都没有。州交通部门负责人还与 Meta 签了保密协议（NDA），并称未发现 Meta 违规（not out of compliance），把道路安全推给地方教区。今天对手「保密协议发言人」上庭。",
+        "opponent": {
+          "name": "保密协议发言人",
+          "role": "500 亿基建项目风控公关",
+          "avatarEmoji": "🏗️",
+          "openingLine": "We take residents' concerns seriously — and besides, our contractors follow strict traffic rules."
+        },
+        "rounds": [
+          {
+            "id": "ep09-c1",
+            "roundTitle": "第 1 回合｜3,200% 只是几个坑？",
+            "sceneZh": "对方一上来就把 500 亿美元工地的车流说成「乡间公路上的几个坑」，你直接甩出调查报告的核心数字。",
+            "opponentLineEn": "Come on, a few extra potholes on a country road is hardly a national emergency!",
+            "opponentLineZh": "拜托，乡间公路上多几个坑，算什么国家级紧急事件！",
+            "evidenceClip": {
+              "start": 170.2,
+              "end": 180.3,
+              "label": "原声证词：工地周边车祸一年暴涨超过 3,200%"
+            },
+            "options": [
+              {
+                "id": "a",
+                "phrase": "take residents' concerns seriously",
+                "cardEn": "Crashes around the Meta site are up more than 3,200% in one year — Meta says it takes residents' concerns seriously, so let's see the crash data!",
+                "cardZh": "Meta 工地周边车祸一年暴涨超过 3,200%——Meta 嘴上说认真对待居民担忧，那就把车祸数据摊开看！",
+                "verdict": "hit",
+                "damage": 30,
+                "selfDamage": 0,
+                "reactionEn": "Okay, 3,200 percent is... definitely more than a few potholes.",
+                "reactionZh": "好吧，3,200%……确实不止几个坑。",
+                "explanationZh": "引用调查核心数字——一年内周边车祸上涨超过 3,200%——并回扣 Meta 声明里的 takes residents' concerns seriously。"
+              },
+              {
+                "id": "b",
+                "phrase": "take residents concerns serious",
+                "cardEn": "Meta says it take residents concerns serious, so maybe the 50 billion dollar project is just a little traffic noise on a quiet country road!",
+                "cardZh": "Meta 说它「take residents concerns serious」，所以 500 亿美元的大工程不过是乡间小路上的一点车流噪音！",
+                "verdict": "cringe",
+                "damage": 0,
+                "selfDamage": 20,
+                "reactionEn": "Take residents concerns serious? That grammar just rear-ended the whole courtroom.",
+                "reactionZh": "Take residents concerns serious？这句语法把整个法庭都追尾了。",
+                "explanationZh": "「认真对待居民的担忧」地道说法是 take residents' concerns seriously，不能漏掉所有格和副词。"
+              },
+              {
+                "id": "c",
+                "phrase": "foreseeable",
+                "cardEn": "Look, the risk consultant John Ballinger says these traffic problems were 100 percent foreseeable, and the state transportation department says road safety falls under the local parish, which is what Louisiana calls its counties, so maybe the real question is who is supposed to be stopping all these trucks!",
+                "cardZh": "风险顾问 John Ballinger 说这些问题 100% foreseeable，州交通部门又说道路安全归 local parish（路易斯安那的县级行政区）管，那到底谁该拦下这些卡车？",
+                "verdict": "miss",
+                "damage": 0,
+                "selfDamage": 12,
+                "reactionEn": "Foreseeable? That is the next round's fight, counsel — answer the crash numbers!",
+                "reactionZh": "可预见？那是下一回合的争论——先回答车祸数字！",
+                "explanationZh": "foreseeable 是本期表达，但本轮对方质疑的是车祸数据是否严重，先甩 3,200% 更直接。"
+              }
+            ]
+          },
+          {
+            "id": "ep09-c2",
+            "roundTitle": "第 2 回合｜100 多名司机只是忘了续证？",
+            "sceneZh": "对方想把无证驾驶说成「忘了续驾照」，你搬出调查记录和重型卡车清单。",
+            "opponentLineEn": "Fine, so a hundred drivers got pulled over — everybody forgets to renew a license now and then, right?",
+            "opponentLineZh": "好吧，100 个司机被拦停——谁还没个忘了续驾照的时候呢，对吧？",
+            "evidenceClip": {
+              "start": 230.0,
+              "end": 240.1,
+              "label": "原声证词：100 多名司机无有效驾照被拦停"
+            },
+            "options": [
+              {
+                "id": "a",
+                "phrase": "pulled over",
+                "cardEn": "More than 100 drivers around the Meta site were pulled over for driving without a valid license — and nearly two dozen were dump trucks and 18-wheelers without a commercial driver's license.",
+                "cardZh": "Meta 工地周边 100 多名司机因无有效驾照被 pulled over，其中近二十辆还是连商业驾照（CDL）都没有的自卸卡车和 18 轮大卡车。",
+                "verdict": "hit",
+                "damage": 30,
+                "selfDamage": 0,
+                "reactionEn": "More than 100 unlicensed drivers, including heavy trucks? That is not a forgotten renewal.",
+                "reactionZh": "100 多名无证司机，还包括重型卡车？这可不是忘了续证。",
+                "explanationZh": "直接引用调查记录：100 多名司机被 pulled over 且无有效驾照，近二十辆重型卡车没有商业驾照（CDL）。"
+              },
+              {
+                "id": "b",
+                "phrase": "pulled the cars by police to the side",
+                "cardEn": "More than 100 drivers were pulled the cars by police to the side without a valid license, and nearly two dozen heavy trucks had no business driver certificate at all, so maybe it is just a busy construction site!",
+                "cardZh": "100 多名司机「pulled the cars by police to the side」，近二十辆重卡连 business driver certificate 都没有，也许只是工地太忙了吧！",
+                "verdict": "cringe",
+                "damage": 0,
+                "selfDamage": 20,
+                "reactionEn": "Pulled the cars by police to the side? The grammar lane is closed, counsel!",
+                "reactionZh": "Pulled the cars by police to the side？语法车道已封闭，律师！",
+                "explanationZh": "「被警察拦停靠边」用被动语态 pulled over，不要逐字堆成 pulled the cars by police to the side。"
+              },
+              {
+                "id": "c",
+                "phrase": "non-disclosure agreement",
+                "cardEn": "Hold on, the state transportation department signed a non-disclosure agreement with Meta, and they say the roads are a local parish issue, so maybe we should first ask why the state agency refuses to answer reporters' questions about the surge in crashes around this $50 billion data center!",
+                "cardZh": "等等，州交通部门和 Meta 签了 non-disclosure agreement，又说道路归 local parish 管，也许我们该先问为什么州机构拒绝回答记者关于 $50 billion 数据中心周边车祸激增的问题！",
+                "verdict": "miss",
+                "damage": 0,
+                "selfDamage": 12,
+                "reactionEn": "The NDA is a scandal, but it does not answer why nearly two dozen heavy trucks had no CDL!",
+                "reactionZh": "保密协议确实是丑闻，但没回答为什么近二十辆重卡没有 CDL！",
+                "explanationZh": "non-disclosure agreement 是本期另一大争议，但本轮对方否认的是无证司机规模，先正面回应 100 多名司机与 CDL 缺口。"
+              }
+            ]
+          },
+          {
+            "id": "ep09-c3",
+            "roundTitle": "第 3 回合｜自卸卡车只是大轿车？",
+            "sceneZh": "对方把 18 轮重卡说成「大一点的轿车」，你请出驾校教练的证词。",
+            "opponentLineEn": "Come on, a dump truck is just a big car! Why does a commercial driver's license even matter?",
+            "opponentLineZh": "拜托，自卸卡车不就是大一点的轿车吗？商业驾照有什么好在意的？",
+            "evidenceClip": {
+              "start": 255.5,
+              "end": 263.5,
+              "label": "原声证词：近二十辆重卡没有商业驾照（CDL）"
+            },
+            "options": [
+              {
+                "id": "a",
+                "phrase": "commercial driver's license",
+                "cardEn": "A dump truck is not a big car — nearly two dozen dump trucks and 18-wheelers were operating without a commercial driver's license, and instructor Stephen Lagarde says no CDL means no proper training.",
+                "cardZh": "自卸卡车可不是大轿车——近二十辆 dump trucks 和 18 轮大卡车都在没有 commercial driver's license 的情况下上路，驾校教练 Stephen Lagarde 说没 CDL 就说明没受过正规培训。",
+                "verdict": "hit",
+                "damage": 30,
+                "selfDamage": 0,
+                "reactionEn": "No CDL means no proper training? Okay, that makes a dump truck very much not a big car.",
+                "reactionZh": "没 CDL 就没受过正规培训？好吧，那自卸卡车确实不是大轿车。",
+                "explanationZh": "引用调查里近二十辆重型卡车无商业驾照（CDL）的事实，以及教练 Stephen Lagarde 的证词。"
+              },
+              {
+                "id": "b",
+                "phrase": "business driver paper",
+                "cardEn": "Come on, a dump truck is just a huge passenger car with a big trunk, and all those drivers need is a business driver paper that they can pick up at any local store, so there is really no reason to panic about a few extra trucks on a quiet country road!",
+                "cardZh": "自卸卡车就是后备箱大一点的轿车，司机只要去本地商店领一张 business driver paper 就行，根本不用为乡间公路多几辆卡车慌张！",
+                "verdict": "cringe",
+                "damage": 0,
+                "selfDamage": 20,
+                "reactionEn": "Business driver paper? That is not a license, that is a shopping receipt!",
+                "reactionZh": "Business driver paper？那不是驾照，是购物小票！",
+                "explanationZh": "「商业驾照」地道说法是 commercial driver's license（CDL），business driver paper 属于中式硬拼。"
+              },
+              {
+                "id": "c",
+                "phrase": "run up the chain",
+                "cardEn": "Maybe the responsibility should run up the chain from the local hauling companies to the prime contractor and all the way to Meta, because a 50 billion dollar project should not be allowed to leave local sheriffs to deal with thousands of heavy trucks every single day!",
+                "cardZh": "也许责任应该 run up the chain，从本地运输公司一路追到总承包商和 Meta——500 亿美元的项目不该把几千辆重卡丢给地方警长办公室！",
+                "verdict": "miss",
+                "damage": 0,
+                "selfDamage": 12,
+                "reactionEn": "Running up the chain is a fine argument, but the question was why a dump truck needs a CDL!",
+                "reactionZh": "沿责任链追责是好论点，但本轮问的是为什么自卸卡车需要 CDL！",
+                "explanationZh": "run up the chain 是本期追责表达，但本轮焦点是重型卡车为何需要商业驾照，先回应 CDL 与培训缺口。"
+              }
+            ]
+          },
+          {
+            "id": "ep09-c4",
+            "roundTitle": "第 4 回合｜签了 NDA 还说没违规？",
+            "sceneZh": "对方把 NDA 和「未发现违规」当成结案陈词，你追问谁在替公众监督。",
+            "opponentLineEn": "Look, the state transportation department signed an NDA with Meta, but they say they haven't found Meta out of compliance — so what is the problem?",
+            "opponentLineZh": "听着，州交通部门和 Meta 签了保密协议，但人家说没发现 Meta 违规——那还有什么问题？",
+            "evidenceClip": {
+              "start": 563.8,
+              "end": 570.2,
+              "label": "原声证词：州交通部门负责人与 Meta 签下保密协议（NDA）"
+            },
+            "options": [
+              {
+                "id": "a",
+                "phrase": "out of compliance",
+                "cardEn": "The head of the state transportation department signed a non-disclosure agreement with Meta, then refused to answer questions about the crash surge and simply claimed it hasn't found Meta out of compliance — while pointing road safety down to the local parish!",
+                "cardZh": "州交通部门负责人跟 Meta 签了 non-disclosure agreement（NDA），随后拒绝回答车祸激增的问题，只丢下一句 haven't found Meta out of compliance，还把道路安全推给 local parish！",
+                "verdict": "hit",
+                "damage": 30,
+                "selfDamage": 0,
+                "reactionEn": "Okay, an NDA plus 'not out of compliance' plus passing the buck to the parish is a terrible look.",
+                "reactionZh": "好吧，NDA 加「未发现违规」再把锅甩给地方教区，确实非常难看。",
+                "explanationZh": "串起真实事实链：州交通部门负责人签 NDA、拒答车祸问题、称未发现 Meta out of compliance，并把道路安全推给地方教区。"
+              },
+              {
+                "id": "b",
+                "phrase": "not out of complaince",
+                "cardEn": "Look, the state transportation department signed a secret paper promise with Meta and then said they haven't found Meta out of complaince, which is a very convenient way to avoid answering reporters' questions about more than 100 unlicensed drivers and a 3,200 percent crash surge around a 50 billion dollar construction site!",
+                "cardZh": "州交通部门和 Meta 签了 secret paper promise，然后说没发现 Meta out of complaince，这样就能方便地回避记者关于 100 多名无证司机和 3,200% 车祸暴涨的提问！",
+                "verdict": "cringe",
+                "damage": 0,
+                "selfDamage": 20,
+                "reactionEn": "Out of complaince? The spelling is out of compliance and the agency is out of excuses!",
+                "reactionZh": "Out of complaince？拼写错了，而且这个机构是借口用完了！",
+                "explanationZh": "「处于不合规状态」是 out of compliance，拼成 complaince 会把合规声明变成拼写事故。"
+              },
+              {
+                "id": "c",
+                "phrase": "dump trucks",
+                "cardEn": "Maybe the real story is simply that nearly two dozen dump trucks and 18-wheelers around the site did not have a commercial driver's license, and more than 100 drivers were pulled over without valid licenses, so we should focus on the trucks instead of asking who signed what with whom!",
+                "cardZh": "也许真正的重点只是工地周边近二十辆 dump trucks 和 18 轮大卡车没有商业驾照、100 多名司机无证被拦，我们应该盯着卡车而不是追问谁跟谁签了什么！",
+                "verdict": "miss",
+                "damage": 0,
+                "selfDamage": 12,
+                "reactionEn": "The trucks were already covered, counsel — this round is about the NDA and the compliance statement!",
+                "reactionZh": "卡车上一轮已经说过了，律师——本轮讲的是 NDA 和合规声明！",
+                "explanationZh": "dump trucks 与无证司机是前几轮的事实，但本轮对方拿 NDA 与「未发现违规」当挡箭牌，必须用 out of compliance 正面拆解。"
+              }
+            ]
+          }
+        ],
+        "ranks": {
+          "S": {
+            "title": "海鸥大法官",
+            "roast": "法庭当场鸦雀无声，保密协议发言人连夜把 NDA 改成了《本人仅负责标点》并申请下次带施工头盔出庭。"
+          },
+          "A": {
+            "title": "金牌嘴替",
+            "roast": "3,200%、100 多名司机、CDL 和 NDA 全被你钉在证据板上，对面差点把安全帽气掉。"
+          },
+          "B": {
+            "title": "实习辩手",
+            "roast": "赢了道理，但偶尔被中式硬拼绊了一脚。"
+          },
+          "C": {
+            "title": "社死旁听生",
+            "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+          }
+        }
+      },
+      "echo": [
+        {
+          "id": "ep09-e1",
+          "phrase": "pulled over",
+          "meaningZh": "被（警察）拦停靠边",
+          "phoneticTip": "pull 与 ed 轻收 /d/，over 连读成 pulled‿over，重音在 over。",
+          "exampleEn": "More than 100 drivers were pulled over without a valid license.",
+          "clipStart": 230.0,
+          "clipEnd": 239.9,
+          "tiles": [
+            "pulled",
+            "over"
+          ]
+        },
+        {
+          "id": "ep09-e2",
+          "phrase": "commercial driver's license",
+          "meaningZh": "商业驾照（简称 CDL）",
+          "phoneticTip": "commercial 重音在 mér，driver's 的 /z/ 轻带，license 重音在 lí。",
+          "exampleEn": "Nearly two dozen dump trucks and 18-wheelers had no commercial driver's license.",
+          "clipStart": 417.8,
+          "clipEnd": 422.8,
+          "tiles": [
+            "commercial",
+            "driver's",
+            "license"
+          ]
+        },
+        {
+          "id": "ep09-e3",
+          "phrase": "run up the chain",
+          "meaningZh": "沿责任链向上追溯（追责到高层）",
+          "phoneticTip": "run‿up‿the 三词连读，chain 重音拉长。",
+          "exampleEn": "The responsibility runs up the chain through the prime contractor to Meta.",
+          "clipStart": 1003.0,
+          "clipEnd": 1013.0,
+          "tiles": [
+            "run",
+            "up",
+            "the",
+            "chain"
+          ]
+        },
+        {
+          "id": "ep09-e4",
+          "phrase": "out of compliance",
+          "meaningZh": "处于不合规状态（not out of compliance = 未发现违规）",
+          "phoneticTip": "out‿of 连读，compliance 重音在 pli /kəmˈplaɪ.əns/。",
+          "exampleEn": "They haven't found Meta out of compliance.",
+          "clipStart": 586.0,
+          "clipEnd": 596.0,
+          "tiles": [
+            "out",
+            "of",
+            "compliance"
+          ]
+        },
+        {
+          "id": "ep09-e5",
+          "phrase": "non-disclosure agreement",
+          "meaningZh": "保密协议（简称 NDA）",
+          "phoneticTip": "non-disclosure 连读成 non-disclosure，agreement 重音在 gree /əˈɡriː.mənt/。",
+          "exampleEn": "The head of the state transportation department signed a non-disclosure agreement with Meta.",
+          "clipStart": 563.8,
+          "clipEnd": 570.2,
+          "tiles": [
+            "non",
+            "disclosure",
+            "agreement"
+          ]
+        },
+        {
+          "id": "ep09-e6",
+          "phrase": "dump trucks",
+          "meaningZh": "自卸卡车",
+          "phoneticTip": "dump 结尾 /mp/ 闭紧，trucks 的 /tr/ 轻弹，复数 /s/ 收尾。",
+          "exampleEn": "Massive dump trucks are tearing past her front door.",
+          "clipStart": 32.6,
+          "clipEnd": 39.0,
+          "tiles": [
+            "dump",
+            "trucks"
+          ]
+        }
+      ]
     }
   }
 }

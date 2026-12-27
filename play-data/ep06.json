@@ -519,5 +519,560 @@
         "bottom"
       ]
     }
-  ]
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "c4e4db93",
+    "clips": {
+      "c104_104": {
+        "startSec": 408.27,
+        "endSec": 411.25,
+        "cueIds": [
+          104
+        ],
+        "text": "And the contract farmers are getting paid their normal negotiated rate."
+      },
+      "c105_105": {
+        "startSec": 411.37,
+        "endSec": 413.73,
+        "cueIds": [
+          105
+        ],
+        "text": "This sounds like a total win-win-win scenario."
+      },
+      "c146_146": {
+        "startSec": 577.69,
+        "endSec": 581.93,
+        "cueIds": [
+          146
+        ],
+        "text": "Right. A supermarket can lose money on carrots because they sell thousands of other items."
+      },
+      "c174_174": {
+        "startSec": 684.31,
+        "endSec": 689.03,
+        "cueIds": [
+          174
+        ],
+        "text": "Jim Bligh, who is the Director of Corporate Affairs at the BRC, stated that supermarkets"
+      },
+      "c17_17": {
+        "startSec": 73.87,
+        "endSec": 78.53,
+        "cueIds": [
+          17
+        ],
+        "text": "A single penny is literally cheaper than the plastic bag you put the vegetables in."
+      },
+      "c191_191": {
+        "startSec": 759.97,
+        "endSec": 763.63,
+        "cueIds": [
+          191
+        ],
+        "text": "He points out a psychological phenomenon known as the anchoring effect."
+      },
+      "c194_194": {
+        "startSec": 765.53,
+        "endSec": 768.17,
+        "cueIds": [
+          194
+        ],
+        "text": "When a shopper buys a bag of carrots for a penny in December,"
+      },
+      "c199_199": {
+        "startSec": 782.33,
+        "endSec": 784.63,
+        "cueIds": [
+          199
+        ],
+        "text": "That makes total sense from a behavioral standpoint."
+      },
+      "c200_200": {
+        "startSec": 784.63,
+        "endSec": 787.37,
+        "cueIds": [
+          200
+        ],
+        "text": "If I paid a penny for parsnets at Christmas,"
+      },
+      "c202_202": {
+        "startSec": 790.63,
+        "endSec": 794.45,
+        "cueIds": [
+          202
+        ],
+        "text": "when the local farmer asks for two pounds for the same vegetables in March."
+      },
+      "c206_206": {
+        "startSec": 808.47,
+        "endSec": 811.37,
+        "cueIds": [
+          206
+        ],
+        "text": "Howan explains that farmers are being trapped in a terrible squeeze."
+      },
+      "c210_210": {
+        "startSec": 819.35,
+        "endSec": 822.35,
+        "cueIds": [
+          210
+        ],
+        "text": "Well, the price of fertilizer for the soil has surged."
+      },
+      "c219_219": {
+        "startSec": 853.79,
+        "endSec": 858.77,
+        "cueIds": [
+          219
+        ],
+        "text": "and high mechanical input costs, we've seen farmers just pack it in."
+      },
+      "c226_226": {
+        "startSec": 880.51,
+        "endSec": 885.37,
+        "cueIds": [
+          226
+        ],
+        "text": "He's the supply chain director at Riverford Organic Farmers, a Devon-based company that"
+      },
+      "c229_229": {
+        "startSec": 889.27,
+        "endSec": 893.57,
+        "cueIds": [
+          229
+        ],
+        "text": "King argues that these extreme supermarket offers warp the consumer's sense of what"
+      },
+      "c233_233": {
+        "startSec": 898.33,
+        "endSec": 901.83,
+        "cueIds": [
+          233
+        ],
+        "text": "It basically removes the consumer completely from the reality of nature and labor."
+      },
+      "c234_234": {
+        "startSec": 902.39,
+        "endSec": 905.37,
+        "cueIds": [
+          234
+        ],
+        "text": "King actually advocates for a fundamental shift in how we price essentials."
+      },
+      "c236_236": {
+        "startSec": 910.63,
+        "endSec": 914.39,
+        "cueIds": [
+          236
+        ],
+        "text": "the price of fresh vegetables has to reflect the true cost of what it takes to grow them."
+      },
+      "c243_243": {
+        "startSec": 928.75,
+        "endSec": 933.23,
+        "cueIds": [
+          243
+        ],
+        "text": "They warn that these cheap sales risk completely distorting the public's perception of what"
+      },
+      "c244_244": {
+        "startSec": 933.23,
+        "endSec": 936.73,
+        "cueIds": [
+          244
+        ],
+        "text": "food production actually requires in terms of labor and resources."
+      },
+      "c27_27": {
+        "startSec": 112.03,
+        "endSec": 116.81,
+        "cueIds": [
+          27
+        ],
+        "text": "Well, here is where the story shifts from just, you know, a thought experiment to reality."
+      },
+      "c44_44": {
+        "startSec": 163.43,
+        "endSec": 167.25,
+        "cueIds": [
+          44
+        ],
+        "text": "So our mission for today's deep dive is to unpack this exact phenomenon."
+      },
+      "c50_50": {
+        "startSec": 192.61,
+        "endSec": 197.27,
+        "cueIds": [
+          50
+        ],
+        "text": "Exactly. And selling a heavy bag of carrots for a penny is a guaranteed financial loss."
+      },
+      "c51_51": {
+        "startSec": 197.97,
+        "endSec": 202.81,
+        "cueIds": [
+          51
+        ],
+        "text": "My first thought when reading the sources was that corporate math sometimes just feels like magic."
+      },
+      "c52_52": {
+        "startSec": 203.13,
+        "endSec": 207.69,
+        "cueIds": [
+          52
+        ],
+        "text": "Like, how do supermarkets manage to practically give away food without going completely bankrupt?"
+      },
+      "c53_53": {
+        "startSec": 208.61,
+        "endSec": 212.57,
+        "cueIds": [
+          53
+        ],
+        "text": "Well, the mechanism driving this is a retail strategy known as a loss leader."
+      },
+      "c71_71": {
+        "startSec": 268.77,
+        "endSec": 273.45,
+        "cueIds": [
+          71
+        ],
+        "text": "But what is crucial to understand from our research is how the supermarkets are defending this practice."
+      },
+      "c78_78": {
+        "startSec": 291.59,
+        "endSec": 295.45,
+        "cueIds": [
+          78
+        ],
+        "text": "They all use slightly different wording, but they are making the exact same claim."
+      }
+    },
+    "notes": {
+      "loss_leader": {
+        "en": "loss leader",
+        "zh": "亏本引流商品（零售常见策略：用超低价商品把顾客拉进店里）",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "Well, the mechanism driving this is a retail strategy known as a loss leader."
+      },
+      "pack_it_in": {
+        "en": "pack it in",
+        "zh": "收摊不干了 / 放弃坚持",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "and high mechanical input costs, we've seen farmers just pack it in."
+      }
+    },
+    "pairs": {
+      "p_c104_c206_farmers": {
+        "anchor": "farmers",
+        "clipIds": [
+          "c104_104",
+          "c206_206"
+        ],
+        "windows": [
+          "the contract farmers are",
+          "howan explains that farmers"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c105_c199_total": {
+        "anchor": "total",
+        "clipIds": [
+          "c105_105",
+          "c199_199"
+        ],
+        "windows": [
+          "sounds like a total",
+          "that makes total sense"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c146_c229_supermarket": {
+        "anchor": "supermarket",
+        "clipIds": [
+          "c146_146",
+          "c229_229"
+        ],
+        "windows": [
+          "a supermarket can lose",
+          "that these extreme supermarket"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c17_c50_penny": {
+        "anchor": "penny",
+        "clipIds": [
+          "c17_17",
+          "c50_50"
+        ],
+        "windows": [
+          "a single penny is",
+          "carrots for a penny"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c194_c200_penny": {
+        "anchor": "penny",
+        "clipIds": [
+          "c194_194",
+          "c200_200"
+        ],
+        "windows": [
+          "carrots for a penny",
+          "i paid a penny"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c202_c236_vegetables": {
+        "anchor": "vegetables",
+        "clipIds": [
+          "c202_202",
+          "c236_236"
+        ],
+        "windows": [
+          "for the same vegetables",
+          "price of fresh vegetables"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c210_c234_price": {
+        "anchor": "price",
+        "clipIds": [
+          "c210_210",
+          "c234_234"
+        ],
+        "windows": [
+          "the price of fertilizer",
+          "in how we price"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c219_c226_farmers": {
+        "anchor": "farmers",
+        "clipIds": [
+          "c219_219",
+          "c226_226"
+        ],
+        "windows": [
+          "farmers just pack it in",
+          "director at riverford organic farmers"
+        ],
+        "noteIds": [
+          "pack_it_in",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c233_c244_labor": {
+        "anchor": "labor",
+        "clipIds": [
+          "c233_233",
+          "c244_244"
+        ],
+        "windows": [
+          "of nature and labor",
+          "in terms of labor"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c27_c51_thought": {
+        "anchor": "thought",
+        "clipIds": [
+          "c27_27",
+          "c51_51"
+        ],
+        "windows": [
+          "you know a thought",
+          "my first thought when"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c44_c78_exact": {
+        "anchor": "exact",
+        "clipIds": [
+          "c44_44",
+          "c78_78"
+        ],
+        "windows": [
+          "to unpack this exact",
+          "are making the exact"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c52_c243_completely": {
+        "anchor": "completely",
+        "clipIds": [
+          "c52_52",
+          "c243_243"
+        ],
+        "windows": [
+          "food without going completely",
+          "cheap sales risk completely"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c53_c191_known": {
+        "anchor": "known",
+        "clipIds": [
+          "c53_53",
+          "c191_191"
+        ],
+        "windows": [
+          "known as a loss leader",
+          "out a psychological phenomenon known"
+        ],
+        "noteIds": [
+          "loss_leader",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c71_c174_supermarkets": {
+        "anchor": "supermarkets",
+        "clipIds": [
+          "c71_71",
+          "c174_174"
+        ],
+        "windows": [
+          "is how the supermarkets",
+          "brc stated that supermarkets"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c219_c226_farmers",
+      "p_c53_c191_known",
+      "p_c233_c244_labor",
+      "p_c17_c50_penny",
+      "p_c210_c234_price",
+      "p_c44_c78_exact",
+      "p_c71_c174_supermarkets",
+      "p_c146_c229_supermarket",
+      "p_c27_c51_thought",
+      "p_c105_c199_total",
+      "p_c202_c236_vegetables",
+      "p_c52_c243_completely",
+      "p_c104_c206_farmers",
+      "p_c194_c200_penny"
+    ],
+    "court": [
+      "p_c219_c226_farmers",
+      "p_c53_c191_known",
+      "p_c233_c244_labor",
+      "p_c17_c50_penny",
+      "p_c210_c234_price",
+      "p_c44_c78_exact",
+      "p_c71_c174_supermarkets",
+      "p_c146_c229_supermarket",
+      "p_c27_c51_thought",
+      "p_c105_c199_total",
+      "p_c202_c236_vegetables",
+      "p_c52_c243_completely",
+      "p_c104_c206_farmers",
+      "p_c194_c200_penny"
+    ],
+    "stealth": [
+      "p_c219_c226_farmers",
+      "p_c53_c191_known",
+      "p_c233_c244_labor",
+      "p_c17_c50_penny",
+      "p_c210_c234_price",
+      "p_c44_c78_exact",
+      "p_c71_c174_supermarkets",
+      "p_c146_c229_supermarket"
+    ],
+    "starter": "p_c219_c226_farmers"
+  }
 }
