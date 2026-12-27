@@ -303,11 +303,12 @@ function drawer() {
         return
       }
       const { key, card: c } = current,
-        i = Object.keys(state.cards).indexOf(key)
+        i = Object.keys(state.cards).indexOf(key),
+        hasClip = c.endSec > c.startSec || Boolean(c.pairId)
       dialog.innerHTML =
         head +
-        `<div class="flash"><small>待复习 ${due.length} · 每张 +10 🐟</small><h2>${esc(c.en)}</h2>
-        <div class="pair">${btn('play' + i, '▶ 原声')}${btn('speak' + i, '🔊 朗读')}</div>
+        `<div class="flash"><small>待复习 ${due.length} · 每张 +10 🐟</small><h2${c.en.length > 70 ? ' class="long"' : ''}>${esc(c.en)}</h2>
+        <div${hasClip ? ' class="pair"' : ''}>${hasClip ? btn('play' + i, '▶ 原声') : ''}${btn('speak' + i, '🔊 朗读')}</div>
         ${
           revealed
             ? `<p>${esc(c.zh)}</p><small id="phonetic">${esc(c.p)}</small> · ${esc(c.slug)}
