@@ -431,7 +431,7 @@ dialog::backdrop {
   flex-direction: column;
   align-items: stretch;
   gap: 10px;
-  max-height: 32dvh;
+  max-height: 42dvh;
   overflow: auto;
   padding: 4px;
 }
@@ -439,6 +439,16 @@ dialog::backdrop {
   flex: none;
   height: auto;
   padding: 12px 14px;
+}
+@media (max-width: 650px) {
+  #cards button {
+    padding: 8px 10px;
+  }
+}
+#cards button strong {
+  margin: 4px 0 0;
+  font-size: 1rem;
+  line-height: 1.35;
 }
 #cards button,
 input {
@@ -1015,7 +1025,7 @@ button.jack:disabled {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 66% 50%;
+  object-position: 66% 42%;
 }
 .feature strong,
 .feature span {
@@ -1050,6 +1060,7 @@ button.jack:disabled {
   }
   .feature img {
     grid-row: 1/3;
+    object-position: 66% 50%;
   }
   .feature strong,
   .feature span {
@@ -1286,22 +1297,17 @@ body:has(.night) {
 .report .signal {
   display: none;
 }
-.drop:after,
-.strike:after {
-  content: '';
-  width: 9%;
-  height: 7px;
-  position: absolute;
-  left: 51%;
-  top: 32%;
-  border-radius: 6px;
-  background: var(--gold);
-  transform-origin: left;
-  transform: rotate(25deg);
+.machine.drop {
+  border-color: #ff7468;
+  box-shadow: inset 0 0 28px #ff544c55, 0 0 18px #ff544c44;
 }
-.drop:after {
-  transform: rotate(75deg);
-  background: #ff9082;
+.machine.strike {
+  border-color: #ffca68;
+  box-shadow: inset 0 0 32px #ffca6855, 0 0 24px #ffca6866;
+}
+.report .bellStamp {
+  color: var(--cyan);
+  opacity: 1;
 }
 @media (prefers-reduced-motion: no-preference) {
   .picks button {
@@ -1316,16 +1322,35 @@ body:has(.night) {
   @keyframes bellStamp {
     from {
       transform: scale(1.4);
-      opacity: 0.4;
     }
   }
-  .drop:after,
-  .strike:after {
-    animation: hammer 0.24s ease-in;
+  .machine.drop {
+    animation: bellSettle 320ms ease-out;
   }
-  @keyframes hammer {
-    from {
-      transform: rotate(-35deg);
+  .machine.strike {
+    animation: bellPulse 480ms ease-out;
+  }
+  @keyframes bellSettle {
+    0% {
+      box-shadow: none;
+    }
+    25% {
+      transform: translate(-1px, 4px);
+      box-shadow: inset 0 0 36px #ff544c99, 0 0 24px #ff544c77;
+    }
+    55% {
+      transform: translate(1px, 1px);
+    }
+    75% {
+      transform: translateY(2px);
+    }
+  }
+  @keyframes bellPulse {
+    0% {
+      box-shadow: none;
+    }
+    40% {
+      box-shadow: inset 0 0 44px #ffca6899, 0 0 32px #ffca68aa;
     }
   }
 }
