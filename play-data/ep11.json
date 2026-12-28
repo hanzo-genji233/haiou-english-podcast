@@ -1,0 +1,3085 @@
+{
+  "slug": "ep11",
+  "number": 11,
+  "title": "EP11｜烟雾报警器像牛奶一样「过期」：120 美元的 Nest 只能整机扔掉？",
+  "shortTitle": "烟雾报警器像牛奶一样「过期」",
+  "audio": "audio/ep11.mp3",
+  "gameAudio": "audio-game/ep11.mp3",
+  "notesHtml": "notes/ep11.html",
+  "sourceLabel": "Ars Technica: My smoke alarm expired like a carton of milk—your holiday gadgets don't have to",
+  "sourceUrl": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+  "sniper": [
+    {
+      "id": "ep11-s1",
+      "clipStart": 422.81,
+      "clipEnd": 427.81,
+      "sentence": "Yeah, they all ____. But let me guess, the problem was the case itself.",
+      "fullSentence": "Yeah, they all wear out. But let me guess, the problem was the case itself.",
+      "answer": "wear out",
+      "choices": [
+        {
+          "text": "wear out",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "weahr out",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「wear out」，不是「weahr out」，耳朵该清灰啦。"
+        },
+        {
+          "text": "out wear",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「磨损、老化失效」结果冒出「out wear」，老外当场皱眉。"
+        },
+        {
+          "text": "a genuine budget shock",
+          "tag": "context",
+          "roast": "串台啦！「a genuine budget shock」意思是「真正的预算冲击」，语境对不上。"
+        }
+      ],
+      "meaningZh": "磨损、老化失效",
+      "tipZh": "`wear` 的 `/r/` 连到 `out`，`wear‿out` 读成一口气"
+    },
+    {
+      "id": "ep11-s2",
+      "clipStart": 88.21,
+      "clipEnd": 93.89,
+      "sentence": "And of course, we'll get into what the battle over the ____ actually means for you and your everyday life.",
+      "fullSentence": "And of course, we'll get into what the battle over the right to repair actually means for you and your everyday life.",
+      "answer": "right to repair",
+      "choices": [
+        {
+          "text": "right to repair",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "right to repahir",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「right to repair」，不是「right to repahir」，耳朵该清灰啦。"
+        },
+        {
+          "text": "repair to right",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「维修权」结果冒出「repair to right」，老外当场皱眉。"
+        },
+        {
+          "text": "a genuine budget shock",
+          "tag": "context",
+          "roast": "串台啦！「a genuine budget shock」意思是「真正的预算冲击」，语境对不上。"
+        }
+      ],
+      "meaningZh": "维修权",
+      "tipZh": "`right` 的 `/t/` 轻收，`to` 弱读成 `/tə/`，重音在 `repáir`"
+    },
+    {
+      "id": "ep11-s3",
+      "clipStart": 111.95,
+      "clipEnd": 116.95,
+      "sentence": "Sure, safety first. But the author didn't just ____.",
+      "fullSentence": "Sure, safety first. But the author didn't just throw it away.",
+      "answer": "throw it away",
+      "choices": [
+        {
+          "text": "throw it away",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "throhw it away",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「throw it away」，不是「throhw it away」，耳朵该清灰啦。"
+        },
+        {
+          "text": "away it throw",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「把它扔掉」结果冒出「away it throw」，老外当场皱眉。"
+        },
+        {
+          "text": "a genuine budget shock",
+          "tag": "context",
+          "roast": "串台啦！「a genuine budget shock」意思是「真正的预算冲击」，语境对不上。"
+        }
+      ],
+      "meaningZh": "把它扔掉",
+      "tipZh": "`throw‿it‿away` 三词连读，`away` 重音在后"
+    },
+    {
+      "id": "ep11-s4",
+      "clipStart": 106.21,
+      "clipEnd": 111.21,
+      "sentence": "The company says it's to meet ____.",
+      "fullSentence": "The company says it's to meet certification standards.",
+      "answer": "certification standards",
+      "choices": [
+        {
+          "text": "certification standards",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "sertifikashun standards",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「certification standards」，不是「sertifikashun standards」，耳朵该清灰啦。"
+        },
+        {
+          "text": "standards certification",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「认证标准」结果冒出「standards certification」，老外当场皱眉。"
+        },
+        {
+          "text": "a genuine budget shock",
+          "tag": "context",
+          "roast": "串台啦！「a genuine budget shock」意思是「真正的预算冲击」，语境对不上。"
+        }
+      ],
+      "meaningZh": "认证标准",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep11-s5",
+      "clipStart": 82.57,
+      "clipEnd": 88.75,
+      "sentence": "We'll look at why product design dictates our wallets and, you know, our global ____.",
+      "fullSentence": "We'll look at why product design dictates our wallets and, you know, our global e-waste.",
+      "answer": "e-waste",
+      "choices": [
+        {
+          "text": "e-waste",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "e-waste-ish",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「e-waste」，不是「e-waste-ish」，耳朵该清灰啦。"
+        },
+        {
+          "text": "etsaw-e",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「电子垃圾」结果冒出「etsaw-e」，老外当场皱眉。"
+        },
+        {
+          "text": "a genuine budget shock",
+          "tag": "context",
+          "roast": "串台啦！「a genuine budget shock」意思是「真正的预算冲击」，语境对不上。"
+        }
+      ],
+      "meaningZh": "电子垃圾",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep11-s6",
+      "clipStart": 804.23,
+      "clipEnd": 809.23,
+      "sentence": "The speaker said the phrase \"____\" in this episode.",
+      "fullSentence": "The speaker said the phrase \"repair cafe\" in this episode.",
+      "answer": "repair cafe",
+      "choices": [
+        {
+          "text": "repair cafe",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "repahir cafe",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「repair cafe」，不是「repahir cafe」，耳朵该清灰啦。"
+        },
+        {
+          "text": "cafe repair",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「维修咖啡馆（社区一起动手修东西的活动）」结果冒出「cafe repair」，老外当场皱眉。"
+        },
+        {
+          "text": "a genuine budget shock",
+          "tag": "context",
+          "roast": "串台啦！「a genuine budget shock」意思是「真正的预算冲击」，语境对不上。"
+        }
+      ],
+      "meaningZh": "维修咖啡馆（社区一起动手修东西的活动）",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "烟雾报警器像牛奶一样「过期」：120 美元的 Nest 只能整机扔掉？｜海鸥法庭",
+    "caseIntro": "Google Nest 烟雾报警器 10 年到期就得整机换新，拆开全是好的只有一个焊死的传感器老化。三件家电三种结局，聊维修权与生态设计：当设备绑着一个零件的有效期，那它就该可换。",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep11-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 88.21,
+          "end": 94.21,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "wear out",
+            "cardEn": "Yeah, they all wear out. But let me guess, the problem was the case itself.",
+            "cardZh": "节目原声重点：「wear out」——磨损、老化失效。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"wear out\" against me?!",
+            "reactionZh": "等等——你居然用「wear out」反将我一军？！",
+            "explanationZh": "用本期真实表达 wear out（磨损、老化失效）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "repair to right",
+            "cardEn": "repair to right — is that the right wording?",
+            "cardZh": "「repair to right」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「repair to right」是中式硬拼，地道说法是 right to repair。"
+          },
+          {
+            "id": "c",
+            "phrase": "throw it away",
+            "cardEn": "Let's talk about \"throw it away\" instead — 把它扔掉!",
+            "cardZh": "不如聊聊「throw it away」——把它扔掉！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "throw it away 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep11-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 422.81,
+          "end": 428.81,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "right to repair",
+            "cardEn": "And of course, we'll get into what the battle over the right to repair actually means for you and your everyday life.",
+            "cardZh": "节目原声重点：「right to repair」——维修权。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"right to repair\" against me?!",
+            "reactionZh": "等等——你居然用「right to repair」反将我一军？！",
+            "explanationZh": "用本期真实表达 right to repair（维修权）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "away it throw",
+            "cardEn": "away it throw — is that the right wording?",
+            "cardZh": "「away it throw」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「away it throw」是中式硬拼，地道说法是 throw it away。"
+          },
+          {
+            "id": "c",
+            "phrase": "certification standards",
+            "cardEn": "Let's talk about \"certification standards\" instead — 认证标准!",
+            "cardZh": "不如聊聊「certification standards」——认证标准！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "certification standards 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep11-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 700.01,
+          "end": 708.59,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "throw it away",
+            "cardEn": "Sure, safety first. But the author didn't just throw it away.",
+            "cardZh": "节目原声重点：「throw it away」——把它扔掉。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"throw it away\" against me?!",
+            "reactionZh": "等等——你居然用「throw it away」反将我一军？！",
+            "explanationZh": "用本期真实表达 throw it away（把它扔掉）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "standards certification",
+            "cardEn": "standards certification — is that the right wording?",
+            "cardZh": "「standards certification」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「standards certification」是中式硬拼，地道说法是 certification standards。"
+          },
+          {
+            "id": "c",
+            "phrase": "e-waste",
+            "cardEn": "Let's talk about \"e-waste\" instead — 电子垃圾!",
+            "cardZh": "不如聊聊「e-waste」——电子垃圾！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "e-waste 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep11-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 897.19,
+          "end": 904.47,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "certification standards",
+            "cardEn": "The company says it's to meet certification standards.",
+            "cardZh": "节目原声重点：「certification standards」——认证标准。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"certification standards\" against me?!",
+            "reactionZh": "等等——你居然用「certification standards」反将我一军？！",
+            "explanationZh": "用本期真实表达 certification standards（认证标准）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "etsaw-e",
+            "cardEn": "etsaw-e — is that the right wording?",
+            "cardZh": "「etsaw-e」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「etsaw-e」是中式硬拼，地道说法是 e-waste。"
+          },
+          {
+            "id": "c",
+            "phrase": "repair cafe",
+            "cardEn": "Let's talk about \"repair cafe\" instead — 维修咖啡馆（社区一起动手修东西的活动）!",
+            "cardZh": "不如聊聊「repair cafe」——维修咖啡馆（社区一起动手修东西的活动）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "repair cafe 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep11-e1",
+      "phrase": "wear out",
+      "meaningZh": "磨损、老化失效",
+      "phoneticTip": "`wear` 的 `/r/` 连到 `out`，`wear‿out` 读成一口气",
+      "exampleEn": "Its carbon monoxide sensor wears out after about ten years.",
+      "clipStart": 422.81,
+      "clipEnd": 427.25,
+      "tiles": [
+        "wear",
+        "out"
+      ]
+    },
+    {
+      "id": "ep11-e2",
+      "phrase": "right to repair",
+      "meaningZh": "维修权",
+      "phoneticTip": "`right` 的 `/t/` 轻收，`to` 弱读成 `/tə/`，重音在 `repáir`",
+      "exampleEn": "Nine states have passed right to repair laws for consumer electronics.",
+      "clipStart": 88.21,
+      "clipEnd": 93.89,
+      "tiles": [
+        "right",
+        "to",
+        "repair"
+      ]
+    },
+    {
+      "id": "ep11-e3",
+      "phrase": "throw it away",
+      "meaningZh": "把它扔掉",
+      "phoneticTip": "`throw‿it‿away` 三词连读，`away` 重音在后",
+      "exampleEn": "Instead, my alarm has to be thrown away whole.",
+      "clipStart": 111.95,
+      "clipEnd": 115.95,
+      "tiles": [
+        "throw",
+        "it",
+        "away"
+      ]
+    },
+    {
+      "id": "ep11-e4",
+      "phrase": "certification standards",
+      "meaningZh": "认证标准",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "The company says it's to meet certification standards.",
+      "clipStart": 106.21,
+      "clipEnd": 109.71,
+      "tiles": [
+        "certification",
+        "standards"
+      ]
+    },
+    {
+      "id": "ep11-e5",
+      "phrase": "e-waste",
+      "meaningZh": "电子垃圾",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "We'll look at why product design dictates our wallets and, you know, our global e-waste.",
+      "clipStart": 82.57,
+      "clipEnd": 88.75,
+      "tiles": [
+        "e",
+        "waste"
+      ]
+    },
+    {
+      "id": "ep11-e6",
+      "phrase": "repair cafe",
+      "meaningZh": "维修咖啡馆（社区一起动手修东西的活动）",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "The speaker said the phrase \"repair cafe\" in this episode.",
+      "clipStart": 804.23,
+      "clipEnd": 807.73,
+      "tiles": [
+        "repair",
+        "cafe"
+      ]
+    }
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "03c52d6a",
+    "clips": {
+      "c121_121": {
+        "startSec": 408.94,
+        "endSec": 413.5,
+        "cueIds": [
+          121
+        ],
+        "text": "Right. Total success. But then we get to device number two, the electric toothbrush."
+      },
+      "c122_122": {
+        "startSec": 414.0,
+        "endSec": 417.16,
+        "cueIds": [
+          122
+        ],
+        "text": "Ah, the electric toothbrush. Let me guess, the battery died?"
+      },
+      "c127_127": {
+        "startSec": 434.76,
+        "endSec": 438.52,
+        "cueIds": [
+          127
+        ],
+        "text": "Exactly. So to get inside, he physically had to pry it open."
+      },
+      "c129_129": {
+        "startSec": 442.16,
+        "endSec": 446.52,
+        "cueIds": [
+          129
+        ],
+        "text": "So even if he swapped the battery, water would just leak in next time he brushed his teeth."
+      },
+      "c131_131": {
+        "startSec": 449.96,
+        "endSec": 453.36,
+        "cueIds": [
+          131
+        ],
+        "text": "Which brings us back to device number three, the smoke alarm."
+      },
+      "c134_134": {
+        "startSec": 463.24,
+        "endSec": 467.82,
+        "cueIds": [
+          134
+        ],
+        "text": "One success, one failure by design, and one untouchable for safety."
+      },
+      "c152_152": {
+        "startSec": 529.24,
+        "endSec": 531.38,
+        "cueIds": [
+          152
+        ],
+        "text": "68 million tons is a massive number, I agree."
+      },
+      "c160_160": {
+        "startSec": 553.6,
+        "endSec": 557.42,
+        "cueIds": [
+          160
+        ],
+        "text": "Why can't home alarms just use a simple snap-in sensor cartridge?"
+      },
+      "c163_163": {
+        "startSec": 561.68,
+        "endSec": 566.1,
+        "cueIds": [
+          163
+        ],
+        "text": "You combine that with self-diagnostics so the alarm checks itself and boom."
+      },
+      "c167_167": {
+        "startSec": 572.32,
+        "endSec": 575.42,
+        "cueIds": [
+          167
+        ],
+        "text": "But there are very real trade-offs when it comes to safety and economics."
+      },
+      "c17_17": {
+        "startSec": 88.56,
+        "endSec": 93.44,
+        "cueIds": [
+          17
+        ],
+        "text": "And of course, we'll get into what the battle over the right to repair actually means for you and your everyday life."
+      },
+      "c189_189": {
+        "startSec": 625.84,
+        "endSec": 629.0,
+        "cueIds": [
+          189
+        ],
+        "text": "There's no life or death liability if my toothbrush breaks."
+      },
+      "c201_201": {
+        "startSec": 656.52,
+        "endSec": 660.8,
+        "cueIds": [
+          201
+        ],
+        "text": "To make a battery replaceable in a waterproof toothbrush, you need precision threading,"
+      },
+      "c215_215": {
+        "startSec": 709.02,
+        "endSec": 711.86,
+        "cueIds": [
+          215
+        ],
+        "text": "That sounds like a win. Right to repair means we can fix our stuff."
+      },
+      "c225_225": {
+        "startSec": 751.1,
+        "endSec": 754.82,
+        "cueIds": [
+          225
+        ],
+        "text": "Exactly. It subsidizes the garbage truck, but the battery is still trapped inside."
+      },
+      "c235_235": {
+        "startSec": 793.78,
+        "endSec": 796.42,
+        "cueIds": [
+          235
+        ],
+        "text": "You can't just glue everything together anymore if you want to sell it in Europe."
+      },
+      "c23_23": {
+        "startSec": 112.3,
+        "endSec": 115.5,
+        "cueIds": [
+          23
+        ],
+        "text": "Sure, safety first. But the author didn't just throw it away."
+      },
+      "c242_242": {
+        "startSec": 811.7,
+        "endSec": 814.38,
+        "cueIds": [
+          242
+        ],
+        "text": "They bring their broken stuff, radios, blenders, whatever."
+      },
+      "c254_254": {
+        "startSec": 839.9,
+        "endSec": 843.44,
+        "cueIds": [
+          254
+        ],
+        "text": "That is a massive amount of e-waste saved from a landfill"
+      },
+      "c28_28": {
+        "startSec": 133.82,
+        "endSec": 137.34,
+        "cueIds": [
+          28
+        ],
+        "text": "But all of it, like the Wi-Fi chip and the speaker were completely fine?"
+      },
+      "c46_46": {
+        "startSec": 190.42,
+        "endSec": 194.2,
+        "cueIds": [
+          46
+        ],
+        "text": "And when carbon monoxide gas enters the sensor, it reacts with that wet paste."
+      },
+      "c54_54": {
+        "startSec": 209.38,
+        "endSec": 211.88,
+        "cueIds": [
+          54
+        ],
+        "text": "Once the chemicals deplete, it can't generate the current anymore."
+      },
+      "c79_79": {
+        "startSec": 280.48,
+        "endSec": 283.16,
+        "cueIds": [
+          79
+        ],
+        "text": "Oh, yikes. And you wouldn't even know it's broken."
+      },
+      "c87_87": {
+        "startSec": 297.92,
+        "endSec": 300.92,
+        "cueIds": [
+          87
+        ],
+        "text": "So the alarm might turn on and look like it's working fine."
+      },
+      "c8_8": {
+        "startSec": 50.98,
+        "endSec": 54.14,
+        "cueIds": [
+          8
+        ],
+        "text": "Right. And his story starts with a smoke alarm, doesn't it?"
+      },
+      "c97_97": {
+        "startSec": 332.36,
+        "endSec": 335.66,
+        "cueIds": [
+          97
+        ],
+        "text": "Three different devices, and I'm guessing they all had very different outcomes."
+      },
+      "c98_98": {
+        "startSec": 335.78,
+        "endSec": 339.26,
+        "cueIds": [
+          98
+        ],
+        "text": "Oh, completely different. And it all came down to how they were designed."
+      },
+      "c9_9": {
+        "startSec": 54.14,
+        "endSec": 58.54,
+        "cueIds": [
+          9
+        ],
+        "text": "It does. His $120 Google Nest Protect smoke alarm."
+      }
+    },
+    "notes": {
+      "e_waste": {
+        "en": "e-waste",
+        "zh": "电子垃圾",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "We'll look at why product design dictates our wallets and, you know, our global e-waste."
+      },
+      "right_to_repair": {
+        "en": "right to repair",
+        "zh": "维修权",
+        "tip": "`right` 的 `/t/` 轻收，`to` 弱读成 `/tə/`，重音在 `repáir`",
+        "example": "Nine states have passed right to repair laws for consumer electronics."
+      }
+    },
+    "pairs": {
+      "p_c121_c134_success": {
+        "anchor": "success",
+        "clipIds": [
+          "c121_121",
+          "c134_134"
+        ],
+        "windows": [
+          "total success but then",
+          "one success one failure"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c122_c189_toothbrush": {
+        "anchor": "toothbrush",
+        "clipIds": [
+          "c122_122",
+          "c189_189"
+        ],
+        "windows": [
+          "ah the electric toothbrush",
+          "liability if my toothbrush"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c127_c225_inside": {
+        "anchor": "inside",
+        "clipIds": [
+          "c127_127",
+          "c225_225"
+        ],
+        "windows": [
+          "get inside he physically",
+          "is still trapped inside"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c129_c201_battery": {
+        "anchor": "battery",
+        "clipIds": [
+          "c129_129",
+          "c201_201"
+        ],
+        "windows": [
+          "he swapped the battery",
+          "make a battery replaceable"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c152_c254_massive": {
+        "anchor": "massive",
+        "clipIds": [
+          "c152_152",
+          "c254_254"
+        ],
+        "windows": [
+          "tons is a massive",
+          "massive amount of e-waste"
+        ],
+        "noteIds": [
+          null,
+          "e_waste"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c17_c215_repair": {
+        "anchor": "repair",
+        "clipIds": [
+          "c17_17",
+          "c215_215"
+        ],
+        "windows": [
+          "the right to repair",
+          "win right to repair"
+        ],
+        "noteIds": [
+          "right_to_repair",
+          "right_to_repair"
+        ],
+        "match": [
+          "exact",
+          "exact"
+        ]
+      },
+      "p_c23_c167_safety": {
+        "anchor": "safety",
+        "clipIds": [
+          "c23_23",
+          "c167_167"
+        ],
+        "windows": [
+          "safety first but the author",
+          "when it comes to safety"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c28_c98_completely": {
+        "anchor": "completely",
+        "clipIds": [
+          "c28_28",
+          "c98_98"
+        ],
+        "windows": [
+          "the speaker were completely",
+          "completely different and it"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c46_c160_sensor": {
+        "anchor": "sensor",
+        "clipIds": [
+          "c46_46",
+          "c160_160"
+        ],
+        "windows": [
+          "gas enters the sensor",
+          "a simple snap-in sensor"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c54_c235_anymore": {
+        "anchor": "anymore",
+        "clipIds": [
+          "c54_54",
+          "c235_235"
+        ],
+        "windows": [
+          "generate the current anymore",
+          "glue everything together anymore"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c79_c242_broken": {
+        "anchor": "broken",
+        "clipIds": [
+          "c79_79",
+          "c242_242"
+        ],
+        "windows": [
+          "even know it's broken",
+          "they bring their broken"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c8_c87_alarm": {
+        "anchor": "alarm",
+        "clipIds": [
+          "c8_8",
+          "c87_87"
+        ],
+        "windows": [
+          "with a smoke alarm",
+          "the alarm might turn"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c97_c131_three": {
+        "anchor": "three",
+        "clipIds": [
+          "c97_97",
+          "c131_131"
+        ],
+        "windows": [
+          "three different devices and i'm",
+          "back to device number three"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c9_c163_alarm": {
+        "anchor": "alarm",
+        "clipIds": [
+          "c9_9",
+          "c163_163"
+        ],
+        "windows": [
+          "nest protect smoke alarm",
+          "self-diagnostics so the alarm"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c17_c215_repair",
+      "p_c152_c254_massive",
+      "p_c79_c242_broken",
+      "p_c122_c189_toothbrush",
+      "p_c9_c163_alarm",
+      "p_c121_c134_success",
+      "p_c28_c98_completely",
+      "p_c127_c225_inside",
+      "p_c46_c160_sensor",
+      "p_c129_c201_battery",
+      "p_c23_c167_safety",
+      "p_c97_c131_three",
+      "p_c54_c235_anymore",
+      "p_c8_c87_alarm"
+    ],
+    "court": [
+      "p_c17_c215_repair",
+      "p_c152_c254_massive",
+      "p_c79_c242_broken",
+      "p_c122_c189_toothbrush",
+      "p_c9_c163_alarm",
+      "p_c121_c134_success",
+      "p_c28_c98_completely",
+      "p_c127_c225_inside",
+      "p_c46_c160_sensor",
+      "p_c129_c201_battery",
+      "p_c23_c167_safety",
+      "p_c97_c131_three",
+      "p_c54_c235_anymore",
+      "p_c8_c87_alarm"
+    ],
+    "stealth": [
+      "p_c17_c215_repair",
+      "p_c152_c254_massive",
+      "p_c79_c242_broken",
+      "p_c122_c189_toothbrush",
+      "p_c9_c163_alarm",
+      "p_c121_c134_success",
+      "p_c28_c98_completely",
+      "p_c127_c225_inside"
+    ],
+    "starter": "p_c17_c215_repair"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "3c267c2f",
+    "press": [
+      {
+        "id": "ep11-p01",
+        "startSec": 50.98,
+        "endSec": 54.14,
+        "cueIds": [
+          8
+        ],
+        "text": "Right. And his story starts with a smoke alarm, doesn't it?",
+        "tiles": [
+          "demands",
+          "smoke",
+          "story",
+          "install",
+          "apply",
+          "starts"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p02",
+        "startSec": 54.14,
+        "endSec": 58.54,
+        "cueIds": [
+          9
+        ],
+        "text": "It does. His $120 Google Nest Protect smoke alarm.",
+        "tiles": [
+          "google",
+          "favorite",
+          "holds",
+          "nest",
+          "protect",
+          "group"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p03",
+        "startSec": 59.48,
+        "endSec": 63.14,
+        "cueIds": [
+          10
+        ],
+        "text": "Imagine waking up and your smoke alarm is literally talking to you.",
+        "tiles": [
+          "thick",
+          "waking",
+          "smoke",
+          "truck",
+          "imagine",
+          "solder"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p04",
+        "startSec": 73.78,
+        "endSec": 77.14,
+        "cueIds": [
+          13
+        ],
+        "text": "Wow, like a carton of milk sitting in the back of your fridge.",
+        "tiles": [
+          "milk",
+          "doable",
+          "solvents",
+          "sitting",
+          "carton",
+          "handle"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p05",
+        "startSec": 78.8,
+        "endSec": 82.78,
+        "cueIds": [
+          15
+        ],
+        "text": "So today we are going to explore the anatomy of this 10-year expiration date.",
+        "tiles": [
+          "circuit",
+          "anatomy",
+          "cell",
+          "explore",
+          "announces",
+          "today"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p06",
+        "startSec": 82.92,
+        "endSec": 88.3,
+        "cueIds": [
+          16
+        ],
+        "text": "We'll look at why product design dictates our wallets and, you know, our global e-waste.",
+        "tiles": [
+          "design",
+          "globally",
+          "shell",
+          "neighbor",
+          "look",
+          "product"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p07",
+        "startSec": 93.44,
+        "endSec": 98.42,
+        "cueIds": [
+          18
+        ],
+        "text": "Yeah. Let's jump right into the teardown part of the story, because this is where it gets wild.",
+        "tiles": [
+          "wire",
+          "discharge",
+          "part",
+          "jump",
+          "uses",
+          "teardown"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p08",
+        "startSec": 112.3,
+        "endSec": 115.5,
+        "cueIds": [
+          23
+        ],
+        "text": "Sure, safety first. But the author didn't just throw it away.",
+        "tiles": [
+          "saved",
+          "author",
+          "melt",
+          "safety",
+          "throw",
+          "surface"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": [
+          "throw_it_away"
+        ]
+      },
+      {
+        "id": "ep11-p09",
+        "startSec": 116.12,
+        "endSec": 121.38,
+        "cueIds": [
+          24
+        ],
+        "text": "He got a screwdriver, and he took the whole thing apart to see what exactly had expired.",
+        "tiles": [
+          "whole",
+          "explained",
+          "screwdriver",
+          "amount",
+          "carbon",
+          "took"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": [
+          "expire"
+        ]
+      },
+      {
+        "id": "ep11-p10",
+        "startSec": 133.82,
+        "endSec": 137.34,
+        "cueIds": [
+          28
+        ],
+        "text": "But all of it, like the Wi-Fi chip and the speaker were completely fine?",
+        "tiles": [
+          "chip",
+          "follow",
+          "speaker",
+          "technicians",
+          "chamber",
+          "completely"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p11",
+        "startSec": 138.48,
+        "endSec": 144.18,
+        "cueIds": [
+          30
+        ],
+        "text": "The only part that had actually died was the carbon monoxide sensor, just this one tiny little piece.",
+        "tiles": [
+          "blenders",
+          "carbon",
+          "buying",
+          "died",
+          "part",
+          "chip"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p12",
+        "startSec": 156.98,
+        "endSec": 160.86,
+        "cueIds": [
+          36
+        ],
+        "text": "That is a great analogy, but the culprit here really is the chemistry.",
+        "tiles": [
+          "chemistry",
+          "frustration",
+          "culprit",
+          "analogy",
+          "removes",
+          "focused"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p13",
+        "startSec": 161.32,
+        "endSec": 166.58,
+        "cueIds": [
+          37
+        ],
+        "text": "Okay. Break that down for us. Why does that one specific sensor just give up after a decade?",
+        "tiles": [
+          "break",
+          "waking",
+          "years",
+          "specific",
+          "sensor",
+          "fills"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p14",
+        "startSec": 186.54,
+        "endSec": 189.74,
+        "cueIds": [
+          44
+        ],
+        "text": "Okay, so a wet paste is sitting inside this electronic device.",
+        "tiles": [
+          "sitting",
+          "inside",
+          "apart",
+          "trapped",
+          "gave",
+          "paste"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p15",
+        "startSec": 190.42,
+        "endSec": 194.2,
+        "cueIds": [
+          46
+        ],
+        "text": "And when carbon monoxide gas enters the sensor, it reacts with that wet paste.",
+        "tiles": [
+          "carbon",
+          "asleep",
+          "thicker",
+          "enters",
+          "places",
+          "monoxide"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p16",
+        "startSec": 194.94,
+        "endSec": 199.42,
+        "cueIds": [
+          47
+        ],
+        "text": "That chemical reaction generates a tiny electrical current, which triggers the alarm.",
+        "tiles": [
+          "generates",
+          "helping",
+          "chemical",
+          "reaction",
+          "limitation",
+          "watching"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p17",
+        "startSec": 221.6,
+        "endSec": 226.24,
+        "cueIds": [
+          60
+        ],
+        "text": "Well, the author went online and found that you can buy a replacement sensor for less than $10.",
+        "tiles": [
+          "author",
+          "online",
+          "went",
+          "deep",
+          "broken",
+          "silicon"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p18",
+        "startSec": 237.34,
+        "endSec": 240.54,
+        "cueIds": [
+          65
+        ],
+        "text": "But we need a serious reality check on the DIY approach here.",
+        "tiles": [
+          "need",
+          "reality",
+          "symptom",
+          "super",
+          "stepping",
+          "serious"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p19",
+        "startSec": 254.54,
+        "endSec": 258.6,
+        "cueIds": [
+          74
+        ],
+        "text": "This is a device explicitly designed to save your life while you're asleep.",
+        "tiles": [
+          "damage",
+          "deliberate",
+          "designed",
+          "device",
+          "obsolescence",
+          "explicitly"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p20",
+        "startSec": 259.18,
+        "endSec": 263.86,
+        "cueIds": [
+          75
+        ],
+        "text": "Right. If you mess up a smoke alarm, the stakes are way higher than burning your toast.",
+        "tiles": [
+          "alarm",
+          "later",
+          "success",
+          "mess",
+          "smoke",
+          "always"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p21",
+        "startSec": 264.08,
+        "endSec": 269.42,
+        "cueIds": [
+          76
+        ],
+        "text": "Exactly. Soldering a new electrochemical sensor onto a densely packed circuit board is super delicate.",
+        "tiles": [
+          "sensor",
+          "single",
+          "plastic",
+          "exactly",
+          "tons",
+          "soldering"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p22",
+        "startSec": 290.32,
+        "endSec": 293.38,
+        "cueIds": [
+          84
+        ],
+        "text": "It's when the electrical connection looks totally fine to the naked eye,",
+        "tiles": [
+          "electrical",
+          "internet",
+          "replacement",
+          "looks",
+          "connection",
+          "dollars"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p23",
+        "startSec": 297.92,
+        "endSec": 300.92,
+        "cueIds": [
+          87
+        ],
+        "text": "So the alarm might turn on and look like it's working fine.",
+        "tiles": [
+          "look",
+          "million",
+          "maker",
+          "turn",
+          "alarm",
+          "inside"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p24",
+        "startSec": 301.16,
+        "endSec": 305.16,
+        "cueIds": [
+          88
+        ],
+        "text": "But then when there's an actual fire and the room heats up, the connection fails.",
+        "tiles": [
+          "room",
+          "fire",
+          "tech",
+          "unlike",
+          "actual",
+          "away"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p25",
+        "startSec": 310.6,
+        "endSec": 313.64,
+        "cueIds": [
+          91
+        ],
+        "text": "You definitely do not want to gamble with a life-saving device.",
+        "tiles": [
+          "definitely",
+          "sensors",
+          "disconnects",
+          "planned",
+          "gamble",
+          "device"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p26",
+        "startSec": 314.86,
+        "endSec": 319.88,
+        "cueIds": [
+          93
+        ],
+        "text": "So if fixing a life-saving device is too dangerous, what about our regular everyday gadgets?",
+        "tiles": [
+          "device",
+          "approaches",
+          "fixing",
+          "paste",
+          "boom",
+          "dangerous"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p27",
+        "startSec": 328.36,
+        "endSec": 332.1,
+        "cueIds": [
+          96
+        ],
+        "text": "because three different household items broke in his house this past year.",
+        "tiles": [
+          "household",
+          "three",
+          "safe",
+          "american",
+          "different",
+          "otherwise"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p28",
+        "startSec": 332.36,
+        "endSec": 335.66,
+        "cueIds": [
+          97
+        ],
+        "text": "Three different devices, and I'm guessing they all had very different outcomes.",
+        "tiles": [
+          "three",
+          "wallets",
+          "different",
+          "massive",
+          "devices",
+          "moment"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p29",
+        "startSec": 335.78,
+        "endSec": 339.26,
+        "cueIds": [
+          98
+        ],
+        "text": "Oh, completely different. And it all came down to how they were designed.",
+        "tiles": [
+          "different",
+          "generates",
+          "came",
+          "brand",
+          "accidents",
+          "completely"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p30",
+        "startSec": 366.18,
+        "endSec": 369.18,
+        "cueIds": [
+          109
+        ],
+        "text": "Highly dangerous. You have to safely discharge the capacitor first.",
+        "tiles": [
+          "highly",
+          "safely",
+          "dangerous",
+          "densely",
+          "total",
+          "trying"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p31",
+        "startSec": 379.4,
+        "endSec": 382.76,
+        "cueIds": [
+          112
+        ],
+        "text": "It holds a lethal electric charge, even if you unplug the microwave from the wall.",
+        "tiles": [
+          "electric",
+          "lethal",
+          "holds",
+          "tires",
+          "stopped",
+          "tutorials"
+        ],
+        "targets": [
+          2,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p32",
+        "startSec": 383.08,
+        "endSec": 386.32,
+        "cueIds": [
+          113
+        ],
+        "text": "Which is wild. Unplugging it isn't enough to keep you safe.",
+        "tiles": [
+          "unplugging",
+          "chunk",
+          "wild",
+          "melting",
+          "standards",
+          "enough"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p33",
+        "startSec": 394.76,
+        "endSec": 400.24,
+        "cueIds": [
+          115
+        ],
+        "text": "Yeah. He used a multimeter and realized it was just two little door switches and a blown fuse.",
+        "tiles": [
+          "multimeter",
+          "realized",
+          "connects",
+          "home",
+          "speaking",
+          "used"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p34",
+        "startSec": 408.94,
+        "endSec": 413.5,
+        "cueIds": [
+          121
+        ],
+        "text": "Right. Total success. But then we get to device number two, the electric toothbrush.",
+        "tiles": [
+          "everyday",
+          "total",
+          "device",
+          "success",
+          "decided",
+          "focus"
+        ],
+        "targets": [
+          1,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p35",
+        "startSec": 414.0,
+        "endSec": 417.16,
+        "cueIds": [
+          122
+        ],
+        "text": "Ah, the electric toothbrush. Let me guess, the battery died?",
+        "tiles": [
+          "itself",
+          "toothbrush",
+          "tossing",
+          "electric",
+          "guess",
+          "technology"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p36",
+        "startSec": 423.16,
+        "endSec": 426.8,
+        "cueIds": [
+          124
+        ],
+        "text": "Yeah, they all wear out. But let me guess, the problem was the case itself.",
+        "tiles": [
+          "guess",
+          "nailed",
+          "wear",
+          "problem",
+          "bunch",
+          "practical"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": [
+          "wear_out"
+        ]
+      },
+      {
+        "id": "ep11-p37",
+        "startSec": 427.0,
+        "endSec": 431.5,
+        "cueIds": [
+          125
+        ],
+        "text": "Yes. The whole thing was completely screwless. The plastic was sealed shut.",
+        "tiles": [
+          "tied",
+          "whole",
+          "screwless",
+          "happens",
+          "knockoffs",
+          "completely"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p38",
+        "startSec": 434.76,
+        "endSec": 438.52,
+        "cueIds": [
+          127
+        ],
+        "text": "Exactly. So to get inside, he physically had to pry it open.",
+        "tiles": [
+          "exactly",
+          "inside",
+          "entire",
+          "physically",
+          "disease",
+          "dangerous"
+        ],
+        "targets": [
+          0,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p39",
+        "startSec": 442.16,
+        "endSec": 446.52,
+        "cueIds": [
+          129
+        ],
+        "text": "So even if he swapped the battery, water would just leak in next time he brushed his teeth.",
+        "tiles": [
+          "water",
+          "bought",
+          "naked",
+          "swapped",
+          "toast",
+          "battery"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p40",
+        "startSec": 446.84,
+        "endSec": 449.96,
+        "cueIds": [
+          130
+        ],
+        "text": "Yeah, it was basically trash at that point. It had to be thrown away.",
+        "tiles": [
+          "factor",
+          "point",
+          "trash",
+          "mostly",
+          "charging",
+          "thrown"
+        ],
+        "targets": [
+          2,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p41",
+        "startSec": 449.96,
+        "endSec": 453.36,
+        "cueIds": [
+          131
+        ],
+        "text": "Which brings us back to device number three, the smoke alarm.",
+        "tiles": [
+          "device",
+          "brings",
+          "everyone",
+          "decade",
+          "number",
+          "rubber"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p42",
+        "startSec": 463.24,
+        "endSec": 467.82,
+        "cueIds": [
+          134
+        ],
+        "text": "One success, one failure by design, and one untouchable for safety.",
+        "tiles": [
+          "sense",
+          "success",
+          "design",
+          "regular",
+          "agree",
+          "failure"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p43",
+        "startSec": 470.1,
+        "endSec": 475.12,
+        "cueIds": [
+          136
+        ],
+        "text": "You know, American households spend about $1,767 a year on new electronics.",
+        "tiles": [
+          "spend",
+          "households",
+          "american",
+          "europe",
+          "fire",
+          "checklist"
+        ],
+        "targets": [
+          2,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p44",
+        "startSec": 475.4,
+        "endSec": 478.76,
+        "cueIds": [
+          137
+        ],
+        "text": "That's a huge chunk of change just for replacing things.",
+        "tiles": [
+          "choices",
+          "chunk",
+          "change",
+          "swap",
+          "bulky",
+          "huge"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p45",
+        "startSec": 491.68,
+        "endSec": 494.76,
+        "cueIds": [
+          140
+        ],
+        "text": "About $382 a year, staying right in your pocket.",
+        "tiles": [
+          "pocket",
+          "year",
+          "room",
+          "heats",
+          "household",
+          "staying"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p46",
+        "startSec": 495.34,
+        "endSec": 499.02,
+        "cueIds": [
+          141
+        ],
+        "text": "That is significant. And it really highlights that these outcomes aren't accidents.",
+        "tiles": [
+          "significant",
+          "highlights",
+          "outcomes",
+          "standpoint",
+          "talking",
+          "cartridge"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p47",
+        "startSec": 517.22,
+        "endSec": 521.04,
+        "cueIds": [
+          148
+        ],
+        "text": "To me, it feels like engineered planned obsolescence.",
+        "tiles": [
+          "planned",
+          "feels",
+          "treating",
+          "useful",
+          "triggers",
+          "engineered"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p48",
+        "startSec": 524.52,
+        "endSec": 529.14,
+        "cueIds": [
+          151
+        ],
+        "text": "We generate 68 million tons of e-waste globally every single year.",
+        "tiles": [
+          "fridge",
+          "tons",
+          "definitely",
+          "million",
+          "generate",
+          "wall"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p49",
+        "startSec": 531.44,
+        "endSec": 536.2,
+        "cueIds": [
+          153
+        ],
+        "text": "And a huge part of that is because a $12 battery is permanently glued inside a plastic shell.",
+        "tiles": [
+          "wallet",
+          "part",
+          "quote",
+          "look",
+          "battery",
+          "huge"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p50",
+        "startSec": 553.6,
+        "endSec": 557.42,
+        "cueIds": [
+          160
+        ],
+        "text": "Why can't home alarms just use a simple snap-in sensor cartridge?",
+        "tiles": [
+          "found",
+          "home",
+          "simple",
+          "alarms",
+          "numbers",
+          "fuse"
+        ],
+        "targets": [
+          1,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p51",
+        "startSec": 561.68,
+        "endSec": 566.1,
+        "cueIds": [
+          163
+        ],
+        "text": "You combine that with self-diagnostics so the alarm checks itself and boom.",
+        "tiles": [
+          "alarm",
+          "spend",
+          "combine",
+          "bulk",
+          "design",
+          "checks"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p52",
+        "startSec": 566.2,
+        "endSec": 570.04,
+        "cueIds": [
+          164
+        ],
+        "text": "A $12 fix instead of tossing a $120 device.",
+        "tiles": [
+          "tossing",
+          "problem",
+          "device",
+          "warn",
+          "hidden",
+          "instead"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p53",
+        "startSec": 572.32,
+        "endSec": 575.42,
+        "cueIds": [
+          167
+        ],
+        "text": "But there are very real trade-offs when it comes to safety and economics.",
+        "tiles": [
+          "real",
+          "modular",
+          "gets",
+          "charge",
+          "safety",
+          "comes"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p54",
+        "startSec": 576.82,
+        "endSec": 582.24,
+        "cueIds": [
+          169
+        ],
+        "text": "Well, commercial systems have swappable sensors because certified insured technicians are doing the swapping.",
+        "tiles": [
+          "legal",
+          "swappable",
+          "systems",
+          "delicate",
+          "commercial",
+          "staying"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p55",
+        "startSec": 584.34,
+        "endSec": 587.64,
+        "cueIds": [
+          171
+        ],
+        "text": "Okay, but a consumer can click in a battery cartridge, right?",
+        "tiles": [
+          "battery",
+          "honest",
+          "click",
+          "consumer",
+          "hear",
+          "currently"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p56",
+        "startSec": 598.46,
+        "endSec": 603.7,
+        "cueIds": [
+          176
+        ],
+        "text": "What happens when someone buys a $3 faulty third-party cartridge online just to save a few bucks?",
+        "tiles": [
+          "come",
+          "buys",
+          "dive",
+          "faulty",
+          "dozens",
+          "happens"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p57",
+        "startSec": 615.06,
+        "endSec": 620.56,
+        "cueIds": [
+          185
+        ],
+        "text": "Safety certification bodies like UL won't guarantee life-saving performance if they can't control the components.",
+        "tiles": [
+          "safety",
+          "passed",
+          "certification",
+          "bodies",
+          "electric",
+          "manufacturers"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p58",
+        "startSec": 625.84,
+        "endSec": 629.0,
+        "cueIds": [
+          189
+        ],
+        "text": "There's no life or death liability if my toothbrush breaks.",
+        "tiles": [
+          "require",
+          "laptops",
+          "life",
+          "death",
+          "liability",
+          "glue"
+        ],
+        "targets": [
+          2,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p59",
+        "startSec": 637.24,
+        "endSec": 642.6,
+        "cueIds": [
+          194
+        ],
+        "text": "And consumers, time and time again, vote with their wallets for sleek, highly waterproof, cheaper designs.",
+        "tiles": [
+          "vote",
+          "changes",
+          "imagine",
+          "wallets",
+          "consumers",
+          "breaks"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p60",
+        "startSec": 647.84,
+        "endSec": 651.44,
+        "cueIds": [
+          198
+        ],
+        "text": "But at the store, making a device repairable adds bulk and upfront cost.",
+        "tiles": [
+          "burning",
+          "solution",
+          "making",
+          "starting",
+          "device",
+          "store"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p61",
+        "startSec": 652.0,
+        "endSec": 655.4,
+        "cueIds": [
+          199
+        ],
+        "text": "Because they have to use screws instead of just melting the plastic together.",
+        "tiles": [
+          "instead",
+          "whole",
+          "melting",
+          "approach",
+          "screws",
+          "reaches"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p62",
+        "startSec": 656.52,
+        "endSec": 660.8,
+        "cueIds": [
+          201
+        ],
+        "text": "To make a battery replaceable in a waterproof toothbrush, you need precision threading,",
+        "tiles": [
+          "questions",
+          "significant",
+          "battery",
+          "waterproof",
+          "repaired",
+          "replaceable"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p63",
+        "startSec": 668.06,
+        "endSec": 673.6,
+        "cueIds": [
+          205
+        ],
+        "text": "And when consumers are in the aisle, comparing a bulky $50 toothbrush to a sleek sealed $30 one,",
+        "tiles": [
+          "aisle",
+          "finally",
+          "comparing",
+          "sharing",
+          "akash",
+          "consumers"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p64",
+        "startSec": 684.1,
+        "endSec": 688.26,
+        "cueIds": [
+          211
+        ],
+        "text": "Well, since consumers and companies are at the stalemate, lawmakers are finally stepping in.",
+        "tiles": [
+          "already",
+          "feeling",
+          "since",
+          "consumers",
+          "companies",
+          "explore"
+        ],
+        "targets": [
+          2,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p65",
+        "startSec": 722.28,
+        "endSec": 727.08,
+        "cueIds": [
+          218
+        ],
+        "text": "As currently built. So wait, if my toothbrush is sealed shut with ultrasonic welding?",
+        "tiles": [
+          "built",
+          "pocket",
+          "currently",
+          "walk",
+          "wait",
+          "control"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p66",
+        "startSec": 729.08,
+        "endSec": 734.06,
+        "cueIds": [
+          220
+        ],
+        "text": "The manufacturer simply says it's not designed to be opened, so there are no parts to sell you.",
+        "tiles": [
+          "water",
+          "simply",
+          "components",
+          "physically",
+          "manufacturer",
+          "designed"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p67",
+        "startSec": 734.06,
+        "endSec": 738.26,
+        "cueIds": [
+          221
+        ],
+        "text": "Oh, that's such a loophole. It doesn't force them to change the bad design at all.",
+        "tiles": [
+          "alone",
+          "loophole",
+          "force",
+          "incredibly",
+          "change",
+          "tinkered"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p68",
+        "startSec": 751.1,
+        "endSec": 754.82,
+        "cueIds": [
+          225
+        ],
+        "text": "Exactly. It subsidizes the garbage truck, but the battery is still trapped inside.",
+        "tiles": [
+          "subsidizes",
+          "exactly",
+          "carton",
+          "bodies",
+          "temperature",
+          "garbage"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p69",
+        "startSec": 757.34,
+        "endSec": 762.12,
+        "cueIds": [
+          227
+        ],
+        "text": "Which is a perfect way to describe it. Now, let's contrast that with the European Union's approach.",
+        "tiles": [
+          "absolutely",
+          "perfect",
+          "frayed",
+          "contrast",
+          "toothbrush",
+          "describe"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p70",
+        "startSec": 762.12,
+        "endSec": 767.38,
+        "cueIds": [
+          228
+        ],
+        "text": "Yes. The EU's eco-design mandate. This is the part that genuinely blew my mind.",
+        "tiles": [
+          "eventually",
+          "part",
+          "means",
+          "mandate",
+          "mark",
+          "genuinely"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p71",
+        "startSec": 780.08,
+        "endSec": 783.42,
+        "cueIds": [
+          231
+        ],
+        "text": "They are literally rewriting the rulebook on how things can be engineered.",
+        "tiles": [
+          "failure",
+          "rewriting",
+          "interacting",
+          "rulebook",
+          "perfect",
+          "engineered"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p72",
+        "startSec": 807.64,
+        "endSec": 811.14,
+        "cueIds": [
+          240
+        ],
+        "text": "Basically, neighbors gather at a local library or something on a weekend.",
+        "tiles": [
+          "trash",
+          "neighbors",
+          "expired",
+          "forces",
+          "gather",
+          "local"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p73",
+        "startSec": 814.76,
+        "endSec": 819.62,
+        "cueIds": [
+          243
+        ],
+        "text": "And people who know how to use a soldering iron or a multimeter help them fix it.",
+        "tiles": [
+          "soldering",
+          "iron",
+          "unavoidably",
+          "alarm",
+          "multimeter",
+          "switches"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p74",
+        "startSec": 835.46,
+        "endSec": 839.04,
+        "cueIds": [
+          252
+        ],
+        "text": "They successfully fix about half of all the electronics brought to them.",
+        "tiles": [
+          "electronics",
+          "used",
+          "half",
+          "soldering",
+          "successfully",
+          "aggressive"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p75",
+        "startSec": 839.9,
+        "endSec": 843.44,
+        "cueIds": [
+          254
+        ],
+        "text": "That is a massive amount of e-waste saved from a landfill",
+        "tiles": [
+          "massive",
+          "culture",
+          "states",
+          "simply",
+          "saved",
+          "amount"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p76",
+        "startSec": 847.6,
+        "endSec": 851.64,
+        "cueIds": [
+          258
+        ],
+        "text": "the author gave us a really practical checklist to use before we buy our next gadget.",
+        "tiles": [
+          "worse",
+          "disposable",
+          "gave",
+          "author",
+          "slips",
+          "practical"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p77",
+        "startSec": 876.84,
+        "endSec": 881.56,
+        "cueIds": [
+          271
+        ],
+        "text": "you shouldn't buy it. Exactly. That means it's a disposable product. And question three,",
+        "tiles": [
+          "nine",
+          "heading",
+          "disposable",
+          "means",
+          "exactly",
+          "appliance"
+        ],
+        "targets": [
+          4,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p78",
+        "startSec": 881.98,
+        "endSec": 886.3,
+        "cueIds": [
+          272
+        ],
+        "text": "does the maker actually sell the replacement part or have a guide on a site like iFixit?",
+        "tiles": [
+          "microchip",
+          "sell",
+          "devices",
+          "feel",
+          "maker",
+          "replacement"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep11-p79",
+        "startSec": 886.54,
+        "endSec": 891.5,
+        "cueIds": [
+          273
+        ],
+        "text": "Those three questions alone could save you so much frustration. And a lot of money. Okay,",
+        "tiles": [
+          "purchase",
+          "three",
+          "expire",
+          "alone",
+          "starts",
+          "questions"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep11-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 21,
+        "answerCueId": 22,
+        "promptStartSec": 106.56,
+        "promptEndSec": 109.02,
+        "promptText": "The company says it's to meet certification standards.",
+        "answerStartSec": 109.36,
+        "answerEndSec": 112.22,
+        "answerText": "Which, I mean, sounds reasonable on the surface, safety first and all that.",
+        "choices": [
+          "Which, I mean, sounds reasonable on the surface, safety first and all that.",
+          "Because they have to use screws instead of just melting the plastic together.",
+          "They successfully fix about half of all the electronics brought to them."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "certification_standards"
+        ]
+      },
+      {
+        "id": "ep11-b02",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 43,
+        "answerCueId": 44,
+        "promptStartSec": 184.16,
+        "promptEndSec": 186.16,
+        "promptText": "It's usually like a wet paste or a liquid.",
+        "answerStartSec": 186.54,
+        "answerEndSec": 189.74,
+        "answerText": "Okay, so a wet paste is sitting inside this electronic device.",
+        "choices": [
+          "Okay, so a wet paste is sitting inside this electronic device.",
+          "Wow, like a carton of milk sitting in the back of your fridge.",
+          "It's a step, but it has a huge limitation."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep11-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 46,
+        "answerCueId": 47,
+        "promptStartSec": 190.42,
+        "promptEndSec": 194.2,
+        "promptText": "And when carbon monoxide gas enters the sensor, it reacts with that wet paste.",
+        "answerStartSec": 194.94,
+        "answerEndSec": 199.42,
+        "answerText": "That chemical reaction generates a tiny electrical current, which triggers the alarm.",
+        "choices": [
+          "That chemical reaction generates a tiny electrical current, which triggers the alarm.",
+          "Three different devices, and I'm guessing they all had very different outcomes.",
+          "This was the big success story of the bunch."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep11-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 54,
+        "answerCueId": 55,
+        "promptStartSec": 209.38,
+        "promptEndSec": 211.88,
+        "promptText": "Once the chemicals deplete, it can't generate the current anymore.",
+        "answerStartSec": 212.5,
+        "answerEndSec": 215.12,
+        "answerText": "It physically unavoidably reaches the end of its life.",
+        "choices": [
+          "It physically unavoidably reaches the end of its life.",
+          "It's usually like a wet paste or a liquid.",
+          "That actually makes a lot of sense from an engineering standpoint."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep11-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 87,
+        "answerCueId": 88,
+        "promptStartSec": 297.92,
+        "promptEndSec": 300.92,
+        "promptText": "So the alarm might turn on and look like it's working fine.",
+        "answerStartSec": 301.16,
+        "answerEndSec": 305.16,
+        "answerText": "But then when there's an actual fire and the room heats up, the connection fails.",
+        "choices": [
+          "But then when there's an actual fire and the room heats up, the connection fails.",
+          "But there are very real trade-offs when it comes to safety and economics.",
+          "But we need a serious reality check on the DIY approach here."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep11-b06",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 93,
+        "answerCueId": 94,
+        "promptStartSec": 314.86,
+        "promptEndSec": 319.88,
+        "promptText": "So if fixing a life-saving device is too dangerous, what about our regular everyday gadgets?",
+        "answerStartSec": 320.12,
+        "answerEndSec": 322.3,
+        "answerText": "The ones that won't cost us our lives if we break them?",
+        "choices": [
+          "The ones that won't cost us our lives if we break them?",
+          "It physically unavoidably reaches the end of its life.",
+          "Can that part come out with an ordinary screwdriver?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep11-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 100,
+        "answerCueId": 101,
+        "promptStartSec": 342.44,
+        "promptEndSec": 344.68,
+        "promptText": "First up was his kitchen microwave.",
+        "answerStartSec": 344.86,
+        "answerEndSec": 347.14,
+        "answerText": "This was the big success story of the bunch.",
+        "choices": [
+          "This was the big success story of the bunch.",
+          "A $12 fix instead of tossing a $120 device.",
+          "Once the chemicals deplete, it can't generate the current anymore."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep11-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 145,
+        "answerCueId": 146,
+        "promptStartSec": 509.3,
+        "promptEndSec": 512.04,
+        "promptText": "Okay, this is where I feel like we need a bit of a debate.",
+        "answerStartSec": 512.32,
+        "answerEndSec": 515.56,
+        "answerText": "Because this feels incredibly unfair to consumers.",
+        "choices": [
+          "Because this feels incredibly unfair to consumers.",
+          "Probably using ultrasonic welding to keep it waterproof.",
+          "They bring their broken stuff, radios, blenders, whatever."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep11-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 198,
+        "answerCueId": 199,
+        "promptStartSec": 647.84,
+        "promptEndSec": 651.44,
+        "promptText": "But at the store, making a device repairable adds bulk and upfront cost.",
+        "answerStartSec": 652.0,
+        "answerEndSec": 655.4,
+        "answerText": "Because they have to use screws instead of just melting the plastic together.",
+        "choices": [
+          "Because they have to use screws instead of just melting the plastic together.",
+          "Basically, neighbors gather at a local library or something on a weekend.",
+          "It's like a stalemate between what we say we want and what we actually buy."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
+  }
+}

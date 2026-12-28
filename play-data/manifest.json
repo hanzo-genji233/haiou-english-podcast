@@ -1,11 +1,57 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-28T08:39:42+08:00",
+  "generatedAt": "2026-12-28T08:45:14+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
   },
   "episodes": [
+    {
+      "number": 11,
+      "slug": "ep11",
+      "title": "EP11｜烟雾报警器像牛奶一样「过期」：120 美元的 Nest 只能整机扔掉？",
+      "shortTitle": "烟雾报警器像牛奶一样「过期」",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep11.mp3",
+      "gameAudio": "audio-game/ep11.mp3",
+      "notesHtml": "notes/ep11.html",
+      "duration_s": 977.35,
+      "echo_start_s": 891.8,
+      "phrases": [
+        "wear out",
+        "right to repair",
+        "throw it away"
+      ],
+      "dataFile": "play-data/ep11.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      },
+      "arcadeV2": {
+        "ready": true,
+        "rev": "03c52d6a",
+        "starter": "p_c17_c215_repair",
+        "switch": 14,
+        "court": 14,
+        "stealth": 8,
+        "noteHits": 2,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "3c267c2f",
+        "press": 79,
+        "bell": 9,
+        "bellDisjoint": 9,
+        "topicHard": 1,
+        "reason": ""
+      }
+    },
     {
       "number": 10,
       "slug": "ep10",

@@ -1,0 +1,1239 @@
+1
+00:00:00,388 --> 00:00:08,834
+欢迎来到海鸥英语，把你本来就想看的热点，换成英文对谈再听一遍。话不多说，直接开聊。
+
+2
+00:00:08,897 --> 00:00:22,857
+So think about this for a second. Have you ever held a gadget in your hands, like maybe your favorite electric toothbrush or, I don't know, a smartwatch, that worked perfectly fine, except for one tiny, unfixable part?
+
+3
+00:00:23,117 --> 00:00:25,757
+Oh yeah. Like a dead battery you just can't get out.
+
+4
+00:00:25,757 --> 00:00:34,837
+Exactly. Dead battery or maybe a frayed wire. And because of that one little thing, you're forced to just toss the whole otherwise perfect device right in the trash.
+
+5
+00:00:35,017 --> 00:00:38,037
+It is, it's such a frustrating feeling. We've all been there.
+
+6
+00:00:38,037 --> 00:00:44,477
+We really have. And that highly specific, very annoying moment is the focus of our deep dive today.
+
+7
+00:00:44,737 --> 00:00:50,657
+We're looking at this fascinating article by a digital equity researcher named Akash Ghatam.
+
+8
+00:00:50,977 --> 00:00:54,137
+Right. And his story starts with a smoke alarm, doesn't it?
+
+9
+00:00:54,137 --> 00:00:58,537
+It does. His $120 Google Nest Protect smoke alarm.
+
+10
+00:00:59,477 --> 00:01:03,137
+Imagine waking up and your smoke alarm is literally talking to you.
+
+11
+00:01:03,537 --> 00:01:05,157
+And not because there's a fire, right?
+
+12
+00:01:05,157 --> 00:01:13,017
+No, not a fire, not carbon monoxide. It just calmly announces through its built-in speaker that it's about to, quote, expire.
+
+13
+00:01:13,777 --> 00:01:17,137
+Wow, like a carton of milk sitting in the back of your fridge.
+
+14
+00:01:17,417 --> 00:01:18,417
+Literally just like milk.
+
+15
+00:01:18,797 --> 00:01:22,777
+So today we are going to explore the anatomy of this 10-year expiration date.
+
+16
+00:01:22,917 --> 00:01:28,297
+We'll look at why product design dictates our wallets and, you know, our global e-waste.
+
+17
+00:01:28,557 --> 00:01:33,437
+And of course, we'll get into what the battle over the right to repair actually means for you and your everyday life.
+
+18
+00:01:33,437 --> 00:01:38,417
+Yeah. Let's jump right into the teardown part of the story, because this is where it gets wild.
+
+19
+00:01:39,177 --> 00:01:39,877
+I love a good teardown.
+
+20
+00:01:40,057 --> 00:01:46,177
+Me too. So at the 10-year mark, the Google Nest Protect basically demands to be replaced entirely.
+
+21
+00:01:46,557 --> 00:01:49,017
+The company says it's to meet certification standards.
+
+22
+00:01:49,357 --> 00:01:52,217
+Which, I mean, sounds reasonable on the surface, safety first and all that.
+
+23
+00:01:52,297 --> 00:01:55,497
+Sure, safety first. But the author didn't just throw it away.
+
+24
+00:01:56,117 --> 00:02:01,377
+He got a screwdriver, and he took the whole thing apart to see what exactly had expired.
+
+25
+00:02:01,377 --> 00:02:02,977
+And what did he find inside?
+
+26
+00:02:03,437 --> 00:02:06,177
+Well, the sturdy plastic shell was totally fine.
+
+27
+00:02:06,697 --> 00:02:13,317
+Inside, there was a processor, a wireless radio, a speaker, the actual smoke chamber, all in perfect working order.
+
+28
+00:02:13,817 --> 00:02:17,337
+But all of it, like the Wi-Fi chip and the speaker were completely fine?
+
+29
+00:02:17,537 --> 00:02:18,477
+100% fine.
+
+30
+00:02:18,477 --> 00:02:24,177
+The only part that had actually died was the carbon monoxide sensor, just this one tiny little piece.
+
+31
+00:02:24,477 --> 00:02:25,317
+Ah, okay.
+
+32
+00:02:25,777 --> 00:02:27,117
+The carbon monoxide sensor.
+
+33
+00:02:27,257 --> 00:02:29,997
+That actually makes a lot of sense from an engineering standpoint.
+
+34
+00:02:30,177 --> 00:02:30,757
+It does.
+
+35
+00:02:31,297 --> 00:02:36,597
+Because to me, it's like, I don't know, it's like being forced to buy a brand new car just because the tires went bald.
+
+36
+00:02:36,977 --> 00:02:40,857
+That is a great analogy, but the culprit here really is the chemistry.
+
+37
+00:02:41,317 --> 00:02:46,577
+Okay. Break that down for us. Why does that one specific sensor just give up after a decade?
+
+38
+00:02:46,577 --> 00:02:54,477
+Okay, so unlike a silicon microchip, which can theoretically last forever, a carbon monoxide sensor is an electrochemical cell.
+
+39
+00:02:55,037 --> 00:02:57,277
+An electrochemical cell, meaning it uses chemicals.
+
+40
+00:02:57,657 --> 00:02:57,997
+Exactly.
+
+41
+00:02:58,717 --> 00:03:00,637
+It's soldered directly to the main circuit board.
+
+42
+00:03:00,977 --> 00:03:03,917
+And inside this tiny little cell, there is an electrolyte.
+
+43
+00:03:04,157 --> 00:03:06,157
+It's usually like a wet paste or a liquid.
+
+44
+00:03:06,537 --> 00:03:09,737
+Okay, so a wet paste is sitting inside this electronic device.
+
+45
+00:03:09,737 --> 00:03:10,097
+Right.
+
+46
+00:03:10,417 --> 00:03:14,197
+And when carbon monoxide gas enters the sensor, it reacts with that wet paste.
+
+47
+00:03:14,937 --> 00:03:19,417
+That chemical reaction generates a tiny electrical current, which triggers the alarm.
+
+48
+00:03:19,757 --> 00:03:20,097
+I see.
+
+49
+00:03:20,437 --> 00:03:22,097
+So it needs that paste to work.
+
+50
+00:03:22,317 --> 00:03:22,537
+Yes.
+
+51
+00:03:22,537 --> 00:03:28,317
+And over 10 years of just sitting there interacting with the ambient air, that wet paste simply dries up.
+
+52
+00:03:28,617 --> 00:03:28,837
+Oh, wow.
+
+53
+00:03:29,037 --> 00:03:29,197
+Yeah.
+
+54
+00:03:29,377 --> 00:03:31,877
+Once the chemicals deplete, it can't generate the current anymore.
+
+55
+00:03:32,497 --> 00:03:35,117
+It physically unavoidably reaches the end of its life.
+
+56
+00:03:35,797 --> 00:03:37,137
+Okay, so the chemistry makes sense.
+
+57
+00:03:37,257 --> 00:03:38,017
+The sensor dies.
+
+58
+00:03:38,537 --> 00:03:39,957
+But why can't we just fix it?
+
+59
+00:03:40,177 --> 00:03:40,637
+What do you mean?
+
+60
+00:03:41,597 --> 00:03:46,237
+Well, the author went online and found that you can buy a replacement sensor for less than $10.
+
+61
+00:03:46,737 --> 00:03:47,897
+Less than $10 for the part.
+
+62
+00:03:48,397 --> 00:03:48,677
+Yeah.
+
+63
+00:03:48,677 --> 00:03:54,577
+So if a replacement costs under $10, why on earth can't we just swap it out and save ourselves $110?
+
+64
+00:03:55,277 --> 00:03:56,677
+I mean, I get the temptation.
+
+65
+00:03:57,337 --> 00:04:00,537
+But we need a serious reality check on the DIY approach here.
+
+66
+00:04:00,777 --> 00:04:01,157
+Why?
+
+67
+00:04:01,557 --> 00:04:02,957
+Is it just too hard to do?
+
+68
+00:04:03,197 --> 00:04:04,137
+It's not just hard.
+
+69
+00:04:04,217 --> 00:04:05,517
+It's actually incredibly dangerous.
+
+70
+00:04:06,097 --> 00:04:08,397
+The author refused to install it for a very good reason.
+
+71
+00:04:09,137 --> 00:04:10,357
+Liability, I'm guessing.
+
+72
+00:04:11,117 --> 00:04:12,657
+Liability and personal safety.
+
+73
+00:04:12,877 --> 00:04:14,537
+You have to remember, this isn't a toaster.
+
+74
+00:04:14,537 --> 00:04:18,597
+This is a device explicitly designed to save your life while you're asleep.
+
+75
+00:04:19,177 --> 00:04:23,857
+Right. If you mess up a smoke alarm, the stakes are way higher than burning your toast.
+
+76
+00:04:24,077 --> 00:04:29,417
+Exactly. Soldering a new electrochemical sensor onto a densely packed circuit board is super delicate.
+
+77
+00:04:29,957 --> 00:04:32,377
+Because you could accidentally melt something else.
+
+78
+00:04:32,377 --> 00:04:40,117
+Yeah. If your soldering iron slips or if you apply heat for a second too long, you could invisibly damage the microchip next to it.
+
+79
+00:04:40,477 --> 00:04:43,157
+Oh, yikes. And you wouldn't even know it's broken.
+
+80
+00:04:43,757 --> 00:04:46,637
+Worse, you might create what's called a cold solder joint.
+
+81
+00:04:46,637 --> 00:04:48,897
+A cold solder joint.
+
+82
+00:04:49,177 --> 00:04:49,397
+Yeah.
+
+83
+00:04:49,637 --> 00:04:50,077
+What is that?
+
+84
+00:04:50,317 --> 00:04:53,377
+It's when the electrical connection looks totally fine to the naked eye,
+
+85
+00:04:53,497 --> 00:04:56,417
+but it actually disconnects when the room temperature changes.
+
+86
+00:04:56,817 --> 00:04:57,457
+Oh, wow.
+
+87
+00:04:57,917 --> 00:05:00,917
+So the alarm might turn on and look like it's working fine.
+
+88
+00:05:01,157 --> 00:05:05,157
+But then when there's an actual fire and the room heats up, the connection fails.
+
+89
+00:05:05,757 --> 00:05:08,537
+The alarm stays silent while your house fills with smoke.
+
+90
+00:05:08,857 --> 00:05:10,457
+Okay, yeah, that is terrifying.
+
+91
+00:05:10,597 --> 00:05:13,637
+You definitely do not want to gamble with a life-saving device.
+
+92
+00:05:13,837 --> 00:05:14,857
+You really can't.
+
+93
+00:05:14,857 --> 00:05:19,877
+So if fixing a life-saving device is too dangerous, what about our regular everyday gadgets?
+
+94
+00:05:20,117 --> 00:05:22,297
+The ones that won't cost us our lives if we break them?
+
+95
+00:05:22,417 --> 00:05:28,357
+Exactly. The author actually ran a really interesting sort of real-world experiment on this
+
+96
+00:05:28,357 --> 00:05:32,097
+because three different household items broke in his house this past year.
+
+97
+00:05:32,357 --> 00:05:35,657
+Three different devices, and I'm guessing they all had very different outcomes.
+
+98
+00:05:35,777 --> 00:05:39,257
+Oh, completely different. And it all came down to how they were designed.
+
+99
+00:05:39,637 --> 00:05:42,077
+Okay, let's walk through them. What was the first one?
+
+100
+00:05:42,437 --> 00:05:44,677
+First up was his kitchen microwave.
+
+101
+00:05:44,857 --> 00:05:47,137
+This was the big success story of the bunch.
+
+102
+00:05:47,637 --> 00:05:50,257
+A microwave? Those could be tricky. What happened to it?
+
+103
+00:05:50,517 --> 00:05:52,137
+It just randomly stopped heating food.
+
+104
+00:05:52,397 --> 00:05:56,497
+Which, let's be honest, usually means dragging it to the curb and heading to the store to buy a new one.
+
+105
+00:05:56,737 --> 00:05:58,877
+Yeah, most people don't bother trying to fix a microwave.
+
+106
+00:05:59,237 --> 00:06:00,357
+But he decided to try.
+
+107
+00:06:00,897 --> 00:06:04,757
+We should probably warn everyone that opening a microwave is super dangerous if you don't know what you're doing.
+
+108
+00:06:04,957 --> 00:06:06,177
+Oh, absolutely. It is...
+
+109
+00:06:06,177 --> 00:06:09,177
+Highly dangerous. You have to safely discharge the capacitor first.
+
+110
+00:06:09,397 --> 00:06:10,177
+Right, the capacitor.
+
+111
+00:06:10,177 --> 00:06:18,657
+For anyone who hasn't tinkered with appliances, a capacitor is basically this massive, highly aggressive temporary battery.
+
+112
+00:06:19,397 --> 00:06:22,757
+It holds a lethal electric charge, even if you unplug the microwave from the wall.
+
+113
+00:06:23,077 --> 00:06:26,317
+Which is wild. Unplugging it isn't enough to keep you safe.
+
+114
+00:06:26,477 --> 00:06:34,757
+No, not at all. But, you know, once he safely discharged it, using the right tools and watching YouTube tutorials, he found the problem pretty easily.
+
+115
+00:06:34,757 --> 00:06:40,237
+Yeah. He used a multimeter and realized it was just two little door switches and a blown fuse.
+
+116
+00:06:40,717 --> 00:06:41,857
+And how much did those parts cost?
+
+117
+00:06:42,397 --> 00:06:44,757
+Get this. $11.89.
+
+118
+00:06:45,157 --> 00:06:45,737
+That is amazing.
+
+119
+00:06:45,937 --> 00:06:46,557
+Total success.
+
+120
+00:06:46,777 --> 00:06:48,777
+Under 12 bucks to fix an entire appliance.
+
+121
+00:06:48,937 --> 00:06:53,497
+Right. Total success. But then we get to device number two, the electric toothbrush.
+
+122
+00:06:53,997 --> 00:06:57,157
+Ah, the electric toothbrush. Let me guess, the battery died?
+
+123
+00:06:57,437 --> 00:07:03,157
+Nailed it. The battery just gave up, wouldn't hold a charge, which is just the fate of all lithium-ion batteries eventually, right?
+
+124
+00:07:03,157 --> 00:07:06,797
+Yeah, they all wear out. But let me guess, the problem was the case itself.
+
+125
+00:07:06,997 --> 00:07:11,497
+Yes. The whole thing was completely screwless. The plastic was sealed shut.
+
+126
+00:07:11,977 --> 00:07:14,437
+Probably using ultrasonic welding to keep it waterproof.
+
+127
+00:07:14,757 --> 00:07:18,517
+Exactly. So to get inside, he physically had to pry it open.
+
+128
+00:07:18,977 --> 00:07:21,937
+And the second he did that, the waterproof seal was permanently destroyed.
+
+129
+00:07:22,157 --> 00:07:26,517
+So even if he swapped the battery, water would just leak in next time he brushed his teeth.
+
+130
+00:07:26,837 --> 00:07:29,957
+Yeah, it was basically trash at that point. It had to be thrown away.
+
+131
+00:07:29,957 --> 00:07:33,357
+Which brings us back to device number three, the smoke alarm.
+
+132
+00:07:34,177 --> 00:07:39,617
+Right. It could be opened with a normal screwdriver, but as you explained earlier, it's just too dangerous to mess with.
+
+133
+00:07:39,937 --> 00:07:42,657
+So we have three completely different outcomes.
+
+134
+00:07:43,237 --> 00:07:47,817
+One success, one failure by design, and one untouchable for safety.
+
+135
+00:07:48,397 --> 00:07:49,757
+And it really connects back to your wallet.
+
+136
+00:07:50,097 --> 00:07:55,117
+You know, American households spend about $1,767 a year on new electronics.
+
+137
+00:07:55,397 --> 00:07:58,757
+That's a huge chunk of change just for replacing things.
+
+138
+00:07:58,757 --> 00:08:07,757
+It really is. The consumer group PIRG estimates that if we actually repaired our stuff instead of replacing it, families could save almost 22%.
+
+139
+00:08:08,277 --> 00:08:11,217
+Wow. What does that work out to in dollars?
+
+140
+00:08:11,677 --> 00:08:14,757
+About $382 a year, staying right in your pocket.
+
+141
+00:08:15,337 --> 00:08:19,017
+That is significant. And it really highlights that these outcomes aren't accidents.
+
+142
+00:08:19,157 --> 00:08:19,617
+What do you mean?
+
+143
+00:08:19,977 --> 00:08:26,857
+The toothbrush being sealed shut, the microwave having standard screws, these are deliberate choices made by manufacturers.
+
+144
+00:08:27,337 --> 00:08:28,937
+It's how design dictates destiny.
+
+145
+00:08:29,297 --> 00:08:32,037
+Okay, this is where I feel like we need a bit of a debate.
+
+146
+00:08:32,317 --> 00:08:35,557
+Because this feels incredibly unfair to consumers.
+
+147
+00:08:36,137 --> 00:08:36,577
+Unfair how?
+
+148
+00:08:37,217 --> 00:08:41,037
+To me, it feels like engineered planned obsolescence.
+
+149
+00:08:41,177 --> 00:08:42,537
+You think they make it break on purpose?
+
+150
+00:08:42,537 --> 00:08:43,817
+Well, look at the big picture.
+
+151
+00:08:44,517 --> 00:08:49,137
+We generate 68 million tons of e-waste globally every single year.
+
+152
+00:08:49,237 --> 00:08:51,377
+68 million tons is a massive number, I agree.
+
+153
+00:08:51,437 --> 00:08:56,197
+And a huge part of that is because a $12 battery is permanently glued inside a plastic shell.
+
+154
+00:08:56,197 --> 00:08:58,757
+I mean, going back to the smoke alarm for a second.
+
+155
+00:08:58,877 --> 00:08:59,537
+Okay, the smoke alarm.
+
+156
+00:08:59,737 --> 00:09:01,097
+The author made a really good point.
+
+157
+00:09:01,677 --> 00:09:07,997
+Commercial fire alarms, like the ones in schools and offices, they actually do use swappable sensors.
+
+158
+00:09:08,337 --> 00:09:10,297
+They do. Technicians replace them all the time.
+
+159
+00:09:10,497 --> 00:09:13,037
+Right. So the technology absolutely exists.
+
+160
+00:09:13,597 --> 00:09:17,417
+Why can't home alarms just use a simple snap-in sensor cartridge?
+
+161
+00:09:17,657 --> 00:09:19,337
+Like a camera battery, you mean.
+
+162
+00:09:19,457 --> 00:09:21,677
+Exactly. Just a cartridge that clicks in.
+
+163
+00:09:21,677 --> 00:09:26,097
+You combine that with self-diagnostics so the alarm checks itself and boom.
+
+164
+00:09:26,197 --> 00:09:30,037
+A $12 fix instead of tossing a $120 device.
+
+165
+00:09:30,277 --> 00:09:30,677
+I hear you.
+
+166
+00:09:30,817 --> 00:09:31,797
+The logic makes sense.
+
+167
+00:09:32,317 --> 00:09:35,417
+But there are very real trade-offs when it comes to safety and economics.
+
+168
+00:09:35,797 --> 00:09:36,537
+Trade-offs like what?
+
+169
+00:09:36,817 --> 00:09:42,237
+Well, commercial systems have swappable sensors because certified insured technicians are doing the swapping.
+
+170
+00:09:42,777 --> 00:09:43,997
+They follow strict maintenance locks.
+
+171
+00:09:44,337 --> 00:09:47,637
+Okay, but a consumer can click in a battery cartridge, right?
+
+172
+00:09:47,837 --> 00:09:48,837
+Physically, yes.
+
+173
+00:09:48,837 --> 00:09:55,577
+But making life-saving sensors user-swappable introduces the wild card of the internet marketplace.
+
+174
+00:09:56,197 --> 00:09:57,117
+You mean cheap knockoffs?
+
+175
+00:09:57,437 --> 00:09:57,777
+Exactly.
+
+176
+00:09:58,457 --> 00:10:03,697
+What happens when someone buys a $3 faulty third-party cartridge online just to save a few bucks?
+
+177
+00:10:04,177 --> 00:10:04,737
+Oh, I see.
+
+178
+00:10:04,997 --> 00:10:06,717
+And then it doesn't work during a fire.
+
+179
+00:10:07,137 --> 00:10:07,377
+Right.
+
+180
+00:10:07,877 --> 00:10:10,617
+And if there's a carbon monoxide leak, who is liable?
+
+181
+00:10:11,117 --> 00:10:11,397
+Google?
+
+182
+00:10:11,797 --> 00:10:12,517
+The knockoff seller?
+
+183
+00:10:12,937 --> 00:10:13,957
+Yeah, that's a legal nightmare.
+
+184
+00:10:14,437 --> 00:10:14,797
+It is.
+
+185
+00:10:15,057 --> 00:10:20,557
+Safety certification bodies like UL won't guarantee life-saving performance if they can't control the components.
+
+186
+00:10:20,897 --> 00:10:22,577
+Okay, I concede the smoke alarm.
+
+187
+00:10:22,757 --> 00:10:24,137
+The safety risk is real.
+
+188
+00:10:24,237 --> 00:10:25,377
+But what about the toothbrush?
+
+189
+00:10:25,837 --> 00:10:28,997
+There's no life or death liability if my toothbrush breaks.
+
+190
+00:10:29,477 --> 00:10:30,437
+No, there's not.
+
+191
+00:10:30,697 --> 00:10:32,837
+But that comes down to economic reality.
+
+192
+00:10:33,177 --> 00:10:33,777
+Which is?
+
+193
+00:10:34,077 --> 00:10:36,757
+Companies design what consumers actually buy.
+
+194
+00:10:37,237 --> 00:10:42,597
+And consumers, time and time again, vote with their wallets for sleek, highly waterproof, cheaper designs.
+
+195
+00:10:43,157 --> 00:10:43,437
+Cheaper.
+
+196
+00:10:43,437 --> 00:10:46,277
+But isn't a repairable toothbrush cheaper in the long run?
+
+197
+00:10:46,657 --> 00:10:47,297
+In the long run, maybe.
+
+198
+00:10:47,837 --> 00:10:51,437
+But at the store, making a device repairable adds bulk and upfront cost.
+
+199
+00:10:51,997 --> 00:10:55,397
+Because they have to use screws instead of just melting the plastic together.
+
+200
+00:10:55,537 --> 00:10:55,857
+Yes.
+
+201
+00:10:56,517 --> 00:11:00,797
+To make a battery replaceable in a waterproof toothbrush, you need precision threading,
+
+202
+00:11:01,157 --> 00:11:04,017
+a thick rubber gasket, metal contacts that don't corrode.
+
+203
+00:11:04,537 --> 00:11:06,117
+So it makes the handle thicker and heavier.
+
+204
+00:11:06,257 --> 00:11:07,497
+And more expensive to manufacture.
+
+205
+00:11:08,057 --> 00:11:13,597
+And when consumers are in the aisle, comparing a bulky $50 toothbrush to a sleek sealed $30 one,
+
+206
+00:11:14,017 --> 00:11:16,057
+they almost always buy the cheap sealed one.
+
+207
+00:11:16,297 --> 00:11:17,057
+Yeah, that's frustrating.
+
+208
+00:11:17,397 --> 00:11:20,597
+It's like a stalemate between what we say we want and what we actually buy.
+
+209
+00:11:20,797 --> 00:11:21,237
+Exactly.
+
+210
+00:11:21,437 --> 00:11:23,557
+We complain about disposable tech, but we buy it anyway.
+
+211
+00:11:24,097 --> 00:11:28,257
+Well, since consumers and companies are at the stalemate, lawmakers are finally stepping in.
+
+212
+00:11:28,457 --> 00:11:34,277
+And this is where things get really interesting, because the U.S. and Europe are taking very different approaches to fixing this.
+
+213
+00:11:34,277 --> 00:11:39,977
+Let's start with the U.S. approach. It's mostly focused on what happens after you already bought the device, right?
+
+214
+00:11:40,357 --> 00:11:48,137
+Right. The U.S. strategy revolves around right-to-repair laws. Nine states have passed them so far, and dozens more are proposed for 2026.
+
+215
+00:11:49,017 --> 00:11:51,857
+That sounds like a win. Right to repair means we can fix our stuff.
+
+216
+00:11:52,297 --> 00:11:54,637
+It's a step, but it has a huge limitation.
+
+217
+00:11:55,577 --> 00:12:01,797
+These laws usually only require companies to provide parts and manuals for devices as they are currently built.
+
+218
+00:12:02,277 --> 00:12:07,077
+As currently built. So wait, if my toothbrush is sealed shut with ultrasonic welding?
+
+219
+00:12:07,637 --> 00:12:08,537
+The law doesn't help you.
+
+220
+00:12:09,077 --> 00:12:14,057
+The manufacturer simply says it's not designed to be opened, so there are no parts to sell you.
+
+221
+00:12:14,057 --> 00:12:18,257
+Oh, that's such a loophole. It doesn't force them to change the bad design at all.
+
+222
+00:12:18,617 --> 00:12:24,237
+Not at all. And then you have places like California where their solution is charging a recycling fee at purchase.
+
+223
+00:12:24,597 --> 00:12:25,837
+Oh, yeah. The e-waste fee.
+
+224
+00:12:26,157 --> 00:12:30,857
+You pay a few extra bucks at the register so it can be safely ground up at the recycling plant later.
+
+225
+00:12:31,097 --> 00:12:34,817
+Exactly. It subsidizes the garbage truck, but the battery is still trapped inside.
+
+226
+00:12:35,017 --> 00:12:36,777
+It's just treating the symptom, not the disease.
+
+227
+00:12:37,337 --> 00:12:42,117
+Which is a perfect way to describe it. Now, let's contrast that with the European Union's approach.
+
+228
+00:12:42,117 --> 00:12:47,377
+Yes. The EU's eco-design mandate. This is the part that genuinely blew my mind.
+
+229
+00:12:47,957 --> 00:12:49,157
+It is incredibly strict.
+
+230
+00:12:49,877 --> 00:12:59,477
+So starting February 18th, 2027, batteries in most portable consumer products, phones, laptops, toothbrushes, must be user replaceable.
+
+231
+00:13:00,077 --> 00:13:03,417
+They are literally rewriting the rulebook on how things can be engineered.
+
+232
+00:13:03,757 --> 00:13:04,057
+Right.
+
+233
+00:13:04,477 --> 00:13:10,977
+If a device has an expiration date tied to one part, the EU says that specific part has to be replaceable.
+
+234
+00:13:10,977 --> 00:13:13,237
+It forces modular design.
+
+235
+00:13:13,777 --> 00:13:16,417
+You can't just glue everything together anymore if you want to sell it in Europe.
+
+236
+00:13:16,677 --> 00:13:17,177
+I love that.
+
+237
+00:13:17,517 --> 00:13:24,217
+And you know, while we wait for laws to change, the author also talked about how the culture itself is changing at a community level.
+
+238
+00:13:24,577 --> 00:13:25,857
+You're talking about the repair cafes?
+
+239
+00:13:26,277 --> 00:13:27,477
+Yes, repair cafes.
+
+240
+00:13:27,637 --> 00:13:31,137
+Basically, neighbors gather at a local library or something on a weekend.
+
+241
+00:13:31,397 --> 00:13:31,617
+Right.
+
+242
+00:13:31,697 --> 00:13:34,377
+They bring their broken stuff, radios, blenders, whatever.
+
+243
+00:13:34,757 --> 00:13:39,617
+And people who know how to use a soldering iron or a multimeter help them fix it.
+
+244
+00:13:39,617 --> 00:13:42,077
+it completely removes the intimidation factor.
+
+245
+00:13:42,517 --> 00:13:43,857
+Because doing it alone is scary.
+
+246
+00:13:44,617 --> 00:13:45,637
+You don't want to break it worse.
+
+247
+00:13:45,917 --> 00:13:46,297
+Exactly.
+
+248
+00:13:46,837 --> 00:13:49,377
+But with a neighbor helping you find the hidden screws,
+
+249
+00:13:49,517 --> 00:13:50,357
+it's totally doable.
+
+250
+00:13:50,797 --> 00:13:53,277
+And the success rate is staggering.
+
+251
+00:13:53,717 --> 00:13:54,857
+What were the numbers on that again?
+
+252
+00:13:55,457 --> 00:13:59,037
+They successfully fix about half of all the electronics brought to them.
+
+253
+00:13:59,417 --> 00:13:59,897
+50%.
+
+254
+00:13:59,897 --> 00:14:03,437
+That is a massive amount of e-waste saved from a landfill
+
+255
+00:14:03,437 --> 00:14:04,537
+just by sharing knowledge.
+
+256
+00:14:04,917 --> 00:14:05,537
+It really is.
+
+257
+00:14:06,117 --> 00:14:07,597
+And you know, speaking of sharing knowledge,
+
+258
+00:14:07,597 --> 00:14:11,637
+the author gave us a really practical checklist to use before we buy our next gadget.
+
+259
+00:14:12,057 --> 00:14:14,717
+Oh, I think this is my favorite takeaway from the whole deep dive.
+
+260
+00:14:14,977 --> 00:14:17,397
+It's so useful, especially if you're buying a gift.
+
+261
+00:14:17,877 --> 00:14:18,837
+It's just three questions.
+
+262
+00:14:19,217 --> 00:14:20,537
+Okay, what's question number one?
+
+263
+00:14:20,997 --> 00:14:21,477
+Question one.
+
+264
+00:14:21,897 --> 00:14:24,197
+What part of this device is going to wear out first?
+
+265
+00:14:24,557 --> 00:14:25,917
+And usually that's the battery, right?
+
+266
+00:14:26,017 --> 00:14:27,957
+Yep, almost always the lithium-ion battery.
+
+267
+00:14:28,477 --> 00:14:29,257
+So then question two.
+
+268
+00:14:29,917 --> 00:14:32,377
+Can that part come out with an ordinary screwdriver?
+
+269
+00:14:32,897 --> 00:14:33,257
+Ah.
+
+270
+00:14:33,957 --> 00:14:36,837
+So if you need a heat gun or chemical solvents to get it open,
+
+271
+00:14:36,837 --> 00:14:41,557
+you shouldn't buy it. Exactly. That means it's a disposable product. And question three,
+
+272
+00:14:41,977 --> 00:14:46,297
+does the maker actually sell the replacement part or have a guide on a site like iFixit?
+
+273
+00:14:46,537 --> 00:14:51,497
+Those three questions alone could save you so much frustration. And a lot of money. Okay,
+
+274
+00:14:51,817 --> 00:14:57,057
+before we wrap up, let's practice three short phrases from today's story. The first phrase is,
+
+275
+00:14:57,537 --> 00:15:04,017
+wear out. Take a moment to repeat it. Wear out. The second phrase is, write to repair.
+
+276
+00:15:04,017 --> 00:15:05,677
+Go ahead and say it out loud.
+
+277
+00:15:05,997 --> 00:15:06,637
+Right to repair.
+
+278
+00:15:07,177 --> 00:15:09,137
+And the final phrase is, throw it away.
+
+279
+00:15:09,437 --> 00:15:10,097
+One last time.
+
+280
+00:15:10,237 --> 00:15:10,917
+Throw it away.
+
+281
+00:15:11,117 --> 00:15:11,377
+Awesome.
+
+282
+00:15:12,197 --> 00:15:17,997
+You know, to close out today, I really want to leave you with a final thought inspired by a quote from the author.
+
+283
+00:15:18,877 --> 00:15:22,617
+He wrote that repair is a quiet form of care.
+
+284
+00:15:23,277 --> 00:15:23,657
+Hmm.
+
+285
+00:15:24,417 --> 00:15:26,257
+That's a really beautiful way to frame it.
+
+286
+00:15:26,897 --> 00:15:28,337
+A quiet form of care.
+
+287
+00:15:28,837 --> 00:15:29,137
+Right.
+
+288
+00:15:29,137 --> 00:15:32,297
+we've spent this whole time talking about
+
+289
+00:15:32,297 --> 00:15:34,117
+electronics and batteries
+
+290
+00:15:34,117 --> 00:15:35,917
+but I want you to mull over
+
+291
+00:15:35,917 --> 00:15:38,277
+whether this mindset of repair
+
+292
+00:15:38,277 --> 00:15:40,497
+over replace could be applied elsewhere
+
+293
+00:15:40,497 --> 00:15:42,177
+like outside of our gadgets
+
+294
+00:15:42,177 --> 00:15:42,797
+yeah
+
+295
+00:15:42,797 --> 00:15:45,357
+in a world that feels so disposable
+
+296
+00:15:45,357 --> 00:15:48,597
+where it's so easy to just toss things out
+
+297
+00:15:48,597 --> 00:15:50,477
+what if we applied that
+
+298
+00:15:50,477 --> 00:15:52,877
+exact same quiet form of care
+
+299
+00:15:52,877 --> 00:15:54,597
+to our relationships
+
+300
+00:15:54,597 --> 00:15:55,977
+or our communities
+
+301
+00:15:55,977 --> 00:15:56,957
+oh I see what you mean
+
+302
+00:15:56,957 --> 00:15:59,877
+instead of abandoning something
+
+303
+00:15:59,877 --> 00:16:03,137
+the second it gets difficult or frays a little bit.
+
+304
+00:16:03,797 --> 00:16:04,217
+Exactly.
+
+305
+00:16:04,817 --> 00:16:06,757
+What if we took the time to open things up,
+
+306
+00:16:07,417 --> 00:16:08,897
+understand how the pieces connect,
+
+307
+00:16:08,897 --> 00:16:11,597
+and actually do the hard work of fixing them?
+
+308
+00:16:12,597 --> 00:16:13,997
+That is definitely something worth thinking about.
+
+309
+00:16:14,897 --> 00:16:15,517
+Thanks for listening.
+
+310
+00:16:16,117 --> 00:16:17,117
+We'll catch you next time.

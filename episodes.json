@@ -184,5 +184,25 @@
     "audio": "audio/ep10.mp3",
     "srt": "subtitles/ep10.srt",
     "notes": "notes/ep10.md"
+  },
+  {
+    "number": 11,
+    "slug": "ep11",
+    "guid": "haiou-ep11",
+    "title": "EP11｜烟雾报警器像牛奶一样「过期」：120 美元的 Nest 只能整机扔掉？",
+    "summary": "Google Nest 烟雾报警器 10 年到期就得整机换新，拆开全是好的只有一个焊死的传感器老化。三件家电三种结局，聊维修权与生态设计：当设备绑着一个零件的有效期，那它就该可换。",
+    "phrases": [
+      "wear out",
+      "right to repair",
+      "throw it away"
+    ],
+    "source_label": "Ars Technica: My smoke alarm expired like a carton of milk—your holiday gadgets don't have to",
+    "source_url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    "pub_date": "2026-12-28T08:45:14+08:00",
+    "echo_start_s": 891.8,
+    "outro_start_s": 974.5,
+    "audio": "audio/ep11.mp3",
+    "srt": "subtitles/ep11.srt",
+    "notes": "notes/ep11.md"
   }
 ]
