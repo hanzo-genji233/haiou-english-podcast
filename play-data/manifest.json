@@ -1,11 +1,57 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-27T23:21:30+08:00",
+  "generatedAt": "2026-12-28T08:39:42+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
   },
   "episodes": [
+    {
+      "number": 10,
+      "slug": "ep10",
+      "title": "EP10｜特朗普拒签 AI 芯片出口限制法案：国会 331-0 通过，他说「没必要」",
+      "shortTitle": "特朗普拒签 AI 芯片出口限",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep10.mp3",
+      "gameAudio": "audio-game/ep10.mp3",
+      "notesHtml": "notes/ep10.html",
+      "duration_s": 967.42,
+      "echo_start_s": 881.7,
+      "phrases": [
+        "national security",
+        "move forward",
+        "take countermeasures"
+      ],
+      "dataFile": "play-data/ep10.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      },
+      "arcadeV2": {
+        "ready": true,
+        "rev": "554081ed",
+        "starter": "p_c62_c71_majority",
+        "switch": 14,
+        "court": 14,
+        "stealth": 8,
+        "noteHits": 2,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "53877592",
+        "press": 69,
+        "bell": 7,
+        "bellDisjoint": 6,
+        "topicHard": 2,
+        "reason": ""
+      }
+    },
     {
       "number": 9,
       "slug": "ep09",

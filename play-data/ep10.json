@@ -1,0 +1,2828 @@
+{
+  "slug": "ep10",
+  "number": 10,
+  "title": "EP10｜特朗普拒签 AI 芯片出口限制法案：国会 331-0 通过，他说「没必要」",
+  "shortTitle": "特朗普拒签 AI 芯片出口限",
+  "audio": "audio/ep10.mp3",
+  "gameAudio": "audio-game/ep10.mp3",
+  "notesHtml": "notes/ep10.html",
+  "sourceLabel": "BBC Business: Trump says he will not sign bill that puts tight limits on AI chip exports",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+  "sniper": [
+    {
+      "id": "ep10-s1",
+      "clipStart": 367.99,
+      "clipEnd": 374.39,
+      "sentence": "He argued forcefully that it intrudes on autonomous decisions regarding export controls and ____.",
+      "fullSentence": "He argued forcefully that it intrudes on autonomous decisions regarding export controls and national security.",
+      "answer": "national security",
+      "choices": [
+        {
+          "text": "national security",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "nashunal security",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「national security」，不是「nashunal security」，耳朵该清灰啦。"
+        },
+        {
+          "text": "security national",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「国家安全」结果冒出「security national」，老外当场皱眉。"
+        },
+        {
+          "text": "semiconductor chip manufacturing equipment",
+          "tag": "context",
+          "roast": "串台啦！「semiconductor chip manufacturing equipment」意思是「半导体芯片制造设备」，语境对不上。"
+        }
+      ],
+      "meaningZh": "国家安全",
+      "tipZh": "`national` 重音在 `ná`，`security` 重音在 `cú`，`t` 轻收"
+    },
+    {
+      "id": "ep10-s2",
+      "clipStart": 304.51,
+      "clipEnd": 310.99,
+      "sentence": "Right. So he takes the third option. By stepping back and doing nothing, he just allows the legislation to ____.",
+      "fullSentence": "Right. So he takes the third option. By stepping back and doing nothing, he just allows the legislation to move forward.",
+      "answer": "move forward",
+      "choices": [
+        {
+          "text": "move forward",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "move forwahrd",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「move forward」，不是「move forwahrd」，耳朵该清灰啦。"
+        },
+        {
+          "text": "forward move",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「继续推进 / 往前走」结果冒出「forward move」，老外当场皱眉。"
+        },
+        {
+          "text": "hostile and insulting",
+          "tag": "context",
+          "roast": "串台啦！「hostile and insulting」意思是「敌对且侮辱性的（特朗普原话）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "继续推进 / 往前走",
+      "tipZh": "`move` 的 `/v/` 连上 `forward`，重音在 `for`"
+    },
+    {
+      "id": "ep10-s3",
+      "clipStart": 843.93,
+      "clipEnd": 849.67,
+      "sentence": "They declared they will resolutely ____ to protect their interests.",
+      "fullSentence": "They declared they will resolutely take countermeasures to protect their interests.",
+      "answer": "take countermeasures",
+      "choices": [
+        {
+          "text": "take countermeasures",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "take kountermeasures",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「take countermeasures」，不是「take kountermeasures」，耳朵该清灰啦。"
+        },
+        {
+          "text": "countermeasures take",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「采取反制措施」结果冒出「countermeasures take」，老外当场皱眉。"
+        },
+        {
+          "text": "spark a broader trade war",
+          "tag": "context",
+          "roast": "串台啦！「spark a broader trade war」意思是「引发更大规模的贸易战」，语境对不上。"
+        }
+      ],
+      "meaningZh": "采取反制措施",
+      "tipZh": "`take` 后 `counter` 轻起，`countermeasures` 重音在 `cóun`，`measures` 的 `/ʒərz/` 弱读"
+    },
+    {
+      "id": "ep10-s4",
+      "clipStart": 82.15,
+      "clipEnd": 88.63,
+      "sentence": "unpack the sources on this new legislation, officially called the ____ Modernization",
+      "fullSentence": "unpack the sources on this new legislation, officially called the export controls Modernization",
+      "answer": "export controls",
+      "choices": [
+        {
+          "text": "export controls",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "export kontrols",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「export controls」，不是「export kontrols」，耳朵该清灰啦。"
+        },
+        {
+          "text": "controls export",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「出口管制」结果冒出「controls export」，老外当场皱眉。"
+        },
+        {
+          "text": "semiconductor chip manufacturing equipment",
+          "tag": "context",
+          "roast": "串台啦！「semiconductor chip manufacturing equipment」意思是「半导体芯片制造设备」，语境对不上。"
+        }
+      ],
+      "meaningZh": "出口管制",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep10-s5",
+      "clipStart": 244.51,
+      "clipEnd": 249.51,
+      "sentence": "Yeah. That unanimous consensus creates what is known as a ____.",
+      "fullSentence": "Yeah. That unanimous consensus creates what is known as a veto-proof majority.",
+      "answer": "veto-proof majority",
+      "choices": [
+        {
+          "text": "veto-proof majority",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "veto-proof majority-ish",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「veto-proof majority」，不是「veto-proof majority-ish」，耳朵该清灰啦。"
+        },
+        {
+          "text": "majority veto-proof",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「可推翻否决的多数（国会两院通过后总统否决也会被推翻）」结果冒出「majority veto-proof」，老外当场皱眉。"
+        },
+        {
+          "text": "hostile and insulting",
+          "tag": "context",
+          "roast": "串台啦！「hostile and insulting」意思是「敌对且侮辱性的（特朗普原话）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "可推翻否决的多数（国会两院通过后总统否决也会被推翻）",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep10-s6",
+      "clipStart": 127.71,
+      "clipEnd": 132.83,
+      "sentence": "The speaker said the phrase \"____\" in this episode.",
+      "fullSentence": "The speaker said the phrase \"consolidate five bills into one\" in this episode.",
+      "answer": "consolidate five bills into one",
+      "choices": [
+        {
+          "text": "consolidate five bills into one",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "konsolidate five bills into one",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「consolidate five bills into one」，不是「konsolidate five bills into one」，耳朵该清灰啦。"
+        },
+        {
+          "text": "one into bills five consolidate",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「把五项法案合并成一部」结果冒出「one into bills five consolidate」，老外当场皱眉。"
+        },
+        {
+          "text": "spark a broader trade war",
+          "tag": "context",
+          "roast": "串台啦！「spark a broader trade war」意思是「引发更大规模的贸易战」，语境对不上。"
+        }
+      ],
+      "meaningZh": "把五项法案合并成一部",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "特朗普拒签 AI 芯片出口限制法案：国会 331-0 通过，他说「没必要」｜海鸥法庭",
+    "caseIntro": "美国国会 331-0 通过《出口管制现代化法案》限制对华芯片制造设备出口，特朗普周日改口拒签却放行生效，称会伤害美中关系、逼中国自研芯片。出口管制到底在管谁？",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep10-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 264.79,
+          "end": 274.83,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "national security",
+            "cardEn": "He argued forcefully that it intrudes on autonomous decisions regarding export controls and national security.",
+            "cardZh": "节目原声重点：「national security」——国家安全。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"national security\" against me?!",
+            "reactionZh": "等等——你居然用「national security」反将我一军？！",
+            "explanationZh": "用本期真实表达 national security（国家安全）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "forward move",
+            "cardEn": "forward move — is that the right wording?",
+            "cardZh": "「forward move」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「forward move」是中式硬拼，地道说法是 move forward。"
+          },
+          {
+            "id": "c",
+            "phrase": "take countermeasures",
+            "cardEn": "Let's talk about \"take countermeasures\" instead — 采取反制措施!",
+            "cardZh": "不如聊聊「take countermeasures」——采取反制措施！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "take countermeasures 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep10-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 367.99,
+          "end": 374.39,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "move forward",
+            "cardEn": "Right. So he takes the third option. By stepping back and doing nothing, he just allows the legislation to move forward.",
+            "cardZh": "节目原声重点：「move forward」——继续推进 / 往前走。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"move forward\" against me?!",
+            "reactionZh": "等等——你居然用「move forward」反将我一军？！",
+            "explanationZh": "用本期真实表达 move forward（继续推进 / 往前走）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "countermeasures take",
+            "cardEn": "countermeasures take — is that the right wording?",
+            "cardZh": "「countermeasures take」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「countermeasures take」是中式硬拼，地道说法是 take countermeasures。"
+          },
+          {
+            "id": "c",
+            "phrase": "export controls",
+            "cardEn": "Let's talk about \"export controls\" instead — 出口管制!",
+            "cardZh": "不如聊聊「export controls」——出口管制！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "export controls 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep10-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 665.05,
+          "end": 674.59,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "take countermeasures",
+            "cardEn": "They declared they will resolutely take countermeasures to protect their interests.",
+            "cardZh": "节目原声重点：「take countermeasures」——采取反制措施。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"take countermeasures\" against me?!",
+            "reactionZh": "等等——你居然用「take countermeasures」反将我一军？！",
+            "explanationZh": "用本期真实表达 take countermeasures（采取反制措施）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "controls export",
+            "cardEn": "controls export — is that the right wording?",
+            "cardZh": "「controls export」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「controls export」是中式硬拼，地道说法是 export controls。"
+          },
+          {
+            "id": "c",
+            "phrase": "veto-proof majority",
+            "cardEn": "Let's talk about \"veto-proof majority\" instead — 可推翻否决的多数（国会两院通过后总统否决也会被推翻）!",
+            "cardZh": "不如聊聊「veto-proof majority」——可推翻否决的多数（国会两院通过后总统否决也会被推翻）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "veto-proof majority 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep10-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 689.79,
+          "end": 699.55,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "export controls",
+            "cardEn": "unpack the sources on this new legislation, officially called the export controls Modernization",
+            "cardZh": "节目原声重点：「export controls」——出口管制。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"export controls\" against me?!",
+            "reactionZh": "等等——你居然用「export controls」反将我一军？！",
+            "explanationZh": "用本期真实表达 export controls（出口管制）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "majority veto-proof",
+            "cardEn": "majority veto-proof — is that the right wording?",
+            "cardZh": "「majority veto-proof」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「majority veto-proof」是中式硬拼，地道说法是 veto-proof majority。"
+          },
+          {
+            "id": "c",
+            "phrase": "consolidate five bills into one",
+            "cardEn": "Let's talk about \"consolidate five bills into one\" instead — 把五项法案合并成一部!",
+            "cardZh": "不如聊聊「consolidate five bills into one」——把五项法案合并成一部！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "consolidate five bills into one 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep10-e1",
+      "phrase": "national security",
+      "meaningZh": "国家安全",
+      "phoneticTip": "`national` 重音在 `ná`，`security` 重音在 `cú`，`t` 轻收",
+      "exampleEn": "Lawmakers say the bill would help protect national security.",
+      "clipStart": 367.99,
+      "clipEnd": 374.39,
+      "tiles": [
+        "national",
+        "security"
+      ]
+    },
+    {
+      "id": "ep10-e2",
+      "phrase": "move forward",
+      "meaningZh": "继续推进 / 往前走",
+      "phoneticTip": "`move` 的 `/v/` 连上 `forward`，重音在 `for`",
+      "exampleEn": "He will allow the legislation to move forward without his signature.",
+      "clipStart": 304.51,
+      "clipEnd": 310.99,
+      "tiles": [
+        "move",
+        "forward"
+      ]
+    },
+    {
+      "id": "ep10-e3",
+      "phrase": "take countermeasures",
+      "meaningZh": "采取反制措施",
+      "phoneticTip": "`take` 后 `counter` 轻起，`countermeasures` 重音在 `cóun`，`measures` 的 `/ʒərz/` 弱读",
+      "exampleEn": "China said it will resolutely take countermeasures to protect its interests.",
+      "clipStart": 843.93,
+      "clipEnd": 849.67,
+      "tiles": [
+        "take",
+        "countermeasures"
+      ]
+    },
+    {
+      "id": "ep10-e4",
+      "phrase": "export controls",
+      "meaningZh": "出口管制",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "unpack the sources on this new legislation, officially called the export controls Modernization",
+      "clipStart": 82.15,
+      "clipEnd": 88.63,
+      "tiles": [
+        "export",
+        "controls"
+      ]
+    },
+    {
+      "id": "ep10-e5",
+      "phrase": "veto-proof majority",
+      "meaningZh": "可推翻否决的多数（国会两院通过后总统否决也会被推翻）",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "Yeah. That unanimous consensus creates what is known as a veto-proof majority.",
+      "clipStart": 244.51,
+      "clipEnd": 249.23,
+      "tiles": [
+        "veto",
+        "proof",
+        "majority"
+      ]
+    },
+    {
+      "id": "ep10-e6",
+      "phrase": "consolidate five bills into one",
+      "meaningZh": "把五项法案合并成一部",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "The speaker said the phrase \"consolidate five bills into one\" in this episode.",
+      "clipStart": 127.71,
+      "clipEnd": 132.83,
+      "tiles": [
+        "consolidate",
+        "five",
+        "bills",
+        "into",
+        "one"
+      ]
+    }
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "554081ed",
+    "clips": {
+      "c112_112": {
+        "startSec": 532.02,
+        "endSec": 536.56,
+        "cueIds": [
+          112
+        ],
+        "text": "Which places international companies like ASML in a completely impossible dilemma."
+      },
+      "c114_114": {
+        "startSec": 538.6,
+        "endSec": 542.04,
+        "cueIds": [
+          114
+        ],
+        "text": "The EU Chamber of Commerce in China spelled this out very clearly."
+      },
+      "c124_124": {
+        "startSec": 598.02,
+        "endSec": 602.42,
+        "cueIds": [
+          124
+        ],
+        "text": "So we have to look at the underlying arguments driving this massive legislative fracture."
+      },
+      "c133_133": {
+        "startSec": 647.14,
+        "endSec": 651.94,
+        "cueIds": [
+          133
+        ],
+        "text": "by deliberately choking off the specialized hardware required to build those advanced models."
+      },
+      "c134_134": {
+        "startSec": 652.22,
+        "endSec": 656.48,
+        "cueIds": [
+          134
+        ],
+        "text": "But on the other hand, the president is operating on a completely different calculus."
+      },
+      "c136_136": {
+        "startSec": 657.32,
+        "endSec": 661.96,
+        "cueIds": [
+          136
+        ],
+        "text": "In his Truth Social post on Sunday, Trump called the bill hostile and insulting to China."
+      },
+      "c154_154": {
+        "startSec": 768.96,
+        "endSec": 773.12,
+        "cueIds": [
+          154
+        ],
+        "text": "Which perfectly highlights the mechanics of how modern trade wars are actually fought."
+      },
+      "c156_156": {
+        "startSec": 776.9,
+        "endSec": 780.08,
+        "cueIds": [
+          156
+        ],
+        "text": "China does not typically retaliate by restricting their own tech exports."
+      },
+      "c158_158": {
+        "startSec": 784.02,
+        "endSec": 787.96,
+        "cueIds": [
+          158
+        ],
+        "text": "Exactly. China is one of the massive global buyers of American soybeans."
+      },
+      "c160_160": {
+        "startSec": 794.3,
+        "endSec": 798.96,
+        "cueIds": [
+          160
+        ],
+        "text": "Which inflicts severe, immediate economic pain on American farmers."
+      },
+      "c169_169": {
+        "startSec": 835.7,
+        "endSec": 840.4,
+        "cueIds": [
+          169
+        ],
+        "text": "They warned that this law will cause massive disruption and chaos in international supply chains."
+      },
+      "c174_174": {
+        "startSec": 856.46,
+        "endSec": 861.4,
+        "cueIds": [
+          174
+        ],
+        "text": "It validates the widespread fears of both the EU Chamber of Commerce and the American agricultural sector."
+      },
+      "c178_178": {
+        "startSec": 873.96,
+        "endSec": 877.36,
+        "cueIds": [
+          178
+        ],
+        "text": "Well, since we are unpacking some pretty dense geopolitical sources today,"
+      },
+      "c20_20": {
+        "startSec": 95.62,
+        "endSec": 100.24,
+        "cueIds": [
+          20
+        ],
+        "text": "And then we'll examine the mechanics of the legislation itself to understand why a U.S."
+      },
+      "c21_21": {
+        "startSec": 100.26,
+        "endSec": 104.3,
+        "cueIds": [
+          21
+        ],
+        "text": "law is triggering like a massive uproar across Europe, Japan and China."
+      },
+      "c28_28": {
+        "startSec": 115.64,
+        "endSec": 119.64,
+        "cueIds": [
+          28
+        ],
+        "text": "We're just looking at the mechanics of the policy and, you know, the reality of the global reaction."
+      },
+      "c30_30": {
+        "startSec": 120.52,
+        "endSec": 125.26,
+        "cueIds": [
+          30
+        ],
+        "text": "So to understand the political shockwaves, we first need to look at what this act actually does."
+      },
+      "c33_33": {
+        "startSec": 128.06,
+        "endSec": 132.38,
+        "cueIds": [
+          33
+        ],
+        "text": "The legislation actually consolidates five separate bills into one massive package."
+      },
+      "c39_39": {
+        "startSec": 147.5,
+        "endSec": 151.08,
+        "cueIds": [
+          39
+        ],
+        "text": "And the sources emphasize that lawmakers aren't just banning direct sales, right?"
+      },
+      "c42_42": {
+        "startSec": 158.02,
+        "endSec": 162.74,
+        "cueIds": [
+          42
+        ],
+        "text": "Like tech firms are required to actively maintain a chain of custody for their products."
+      },
+      "c62_62": {
+        "startSec": 244.86,
+        "endSec": 248.78,
+        "cueIds": [
+          62
+        ],
+        "text": "Yeah. That unanimous consensus creates what is known as a veto-proof majority."
+      },
+      "c70_70": {
+        "startSec": 286.1,
+        "endSec": 290.54,
+        "cueIds": [
+          70
+        ],
+        "text": "Normally, a president either signs a bill into law or vetoes it, sending it back to Congress."
+      },
+      "c71_71": {
+        "startSec": 291.22,
+        "endSec": 295.06,
+        "cueIds": [
+          71
+        ],
+        "text": "And if they veto it, Congress can override that veto with a two-thirds majority, right?"
+      },
+      "c74_74": {
+        "startSec": 300.78,
+        "endSec": 304.6,
+        "cueIds": [
+          74
+        ],
+        "text": "which frankly is a politically embarrassing defeat for any sitting president."
+      },
+      "c7_7": {
+        "startSec": 43.78,
+        "endSec": 47.7,
+        "cueIds": [
+          7
+        ],
+        "text": "A law that essentially dictates, you know, who gets to participate in the future of global technology."
+      },
+      "c8_8": {
+        "startSec": 48.0,
+        "endSec": 51.98,
+        "cueIds": [
+          8
+        ],
+        "text": "Yeah. And then the U.S. president outright refuses to sign it."
+      },
+      "c91_91": {
+        "startSec": 397.18,
+        "endSec": 400.6,
+        "cueIds": [
+          91
+        ],
+        "text": "The U.S. is basically trying to build a unifying global blockade."
+      },
+      "c97_97": {
+        "startSec": 431.5,
+        "endSec": 434.86,
+        "cueIds": [
+          97
+        ],
+        "text": "And the undisputed bottleneck of the entire global semiconductor industry."
+      }
+    },
+    "notes": {
+      "hostile_and_insulting": {
+        "en": "hostile and insulting",
+        "zh": "敌对且侮辱性的（特朗普原话）",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "In his Truth Social post on Sunday, Trump called the bill hostile and insulting to China."
+      },
+      "veto_proof_majority": {
+        "en": "veto-proof majority",
+        "zh": "可推翻否决的多数（国会两院通过后总统否决也会被推翻）",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "Yeah. That unanimous consensus creates what is known as a veto-proof majority."
+      }
+    },
+    "pairs": {
+      "p_c112_c169_international": {
+        "anchor": "international",
+        "clipIds": [
+          "c112_112",
+          "c169_169"
+        ],
+        "windows": [
+          "which places international companies",
+          "chaos in international supply"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c114_c156_china": {
+        "anchor": "china",
+        "clipIds": [
+          "c114_114",
+          "c156_156"
+        ],
+        "windows": [
+          "commerce in china spelled",
+          "china does not typically"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c160_c174_american": {
+        "anchor": "american",
+        "clipIds": [
+          "c160_160",
+          "c174_174"
+        ],
+        "windows": [
+          "economic pain on american",
+          "commerce and the american"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c20_c30_understand": {
+        "anchor": "understand",
+        "clipIds": [
+          "c20_20",
+          "c30_30"
+        ],
+        "windows": [
+          "legislation itself to understand",
+          "understand the political shockwaves"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c21_c136_china": {
+        "anchor": "china",
+        "clipIds": [
+          "c21_21",
+          "c136_136"
+        ],
+        "windows": [
+          "across europe japan and china",
+          "hostile and insulting to china"
+        ],
+        "noteIds": [
+          null,
+          "hostile_and_insulting"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c28_c154_mechanics": {
+        "anchor": "mechanics",
+        "clipIds": [
+          "c28_28",
+          "c154_154"
+        ],
+        "windows": [
+          "looking at the mechanics",
+          "perfectly highlights the mechanics"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c33_c124_massive": {
+        "anchor": "massive",
+        "clipIds": [
+          "c33_33",
+          "c124_124"
+        ],
+        "windows": [
+          "bills into one massive",
+          "arguments driving this massive"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c39_c178_sources": {
+        "anchor": "sources",
+        "clipIds": [
+          "c39_39",
+          "c178_178"
+        ],
+        "windows": [
+          "sources emphasize that lawmakers",
+          "pretty dense geopolitical sources"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c42_c133_required": {
+        "anchor": "required",
+        "clipIds": [
+          "c42_42",
+          "c133_133"
+        ],
+        "windows": [
+          "tech firms are required",
+          "the specialized hardware required"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c62_c71_majority": {
+        "anchor": "majority",
+        "clipIds": [
+          "c62_62",
+          "c71_71"
+        ],
+        "windows": [
+          "as a veto-proof majority",
+          "with a two-thirds majority"
+        ],
+        "noteIds": [
+          "veto_proof_majority",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c70_c134_president": {
+        "anchor": "president",
+        "clipIds": [
+          "c70_70",
+          "c134_134"
+        ],
+        "windows": [
+          "normally a president either",
+          "other hand the president"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c7_c158_global": {
+        "anchor": "global",
+        "clipIds": [
+          "c7_7",
+          "c158_158"
+        ],
+        "windows": [
+          "the future of global",
+          "the massive global buyers"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c8_c74_president": {
+        "anchor": "president",
+        "clipIds": [
+          "c8_8",
+          "c74_74"
+        ],
+        "windows": [
+          "then the u s president",
+          "defeat for any sitting president"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c91_c97_global": {
+        "anchor": "global",
+        "clipIds": [
+          "c91_91",
+          "c97_97"
+        ],
+        "windows": [
+          "build a unifying global",
+          "the entire global semiconductor"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c62_c71_majority",
+      "p_c21_c136_china",
+      "p_c7_c158_global",
+      "p_c91_c97_global",
+      "p_c33_c124_massive",
+      "p_c42_c133_required",
+      "p_c20_c30_understand",
+      "p_c112_c169_international",
+      "p_c28_c154_mechanics",
+      "p_c8_c74_president",
+      "p_c70_c134_president",
+      "p_c39_c178_sources",
+      "p_c114_c156_china",
+      "p_c160_c174_american"
+    ],
+    "court": [
+      "p_c62_c71_majority",
+      "p_c21_c136_china",
+      "p_c7_c158_global",
+      "p_c91_c97_global",
+      "p_c33_c124_massive",
+      "p_c42_c133_required",
+      "p_c20_c30_understand",
+      "p_c112_c169_international",
+      "p_c28_c154_mechanics",
+      "p_c8_c74_president",
+      "p_c70_c134_president",
+      "p_c39_c178_sources",
+      "p_c114_c156_china",
+      "p_c160_c174_american"
+    ],
+    "stealth": [
+      "p_c62_c71_majority",
+      "p_c21_c136_china",
+      "p_c7_c158_global",
+      "p_c91_c97_global",
+      "p_c33_c124_massive",
+      "p_c42_c133_required",
+      "p_c20_c30_understand",
+      "p_c112_c169_international"
+    ],
+    "starter": "p_c62_c71_majority"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "53877592",
+    "press": [
+      {
+        "id": "ep10-p01",
+        "startSec": 43.78,
+        "endSec": 47.7,
+        "cueIds": [
+          7
+        ],
+        "text": "A law that essentially dictates, you know, who gets to participate in the future of global technology.",
+        "tiles": [
+          "defeat",
+          "essentially",
+          "sunday",
+          "gets",
+          "dictates",
+          "perfectly"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p02",
+        "startSec": 48.0,
+        "endSec": 51.98,
+        "cueIds": [
+          8
+        ],
+        "text": "Yeah. And then the U.S. president outright refuses to sign it.",
+        "tiles": [
+          "outright",
+          "attempting",
+          "continuous",
+          "refuses",
+          "president",
+          "instead"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p03",
+        "startSec": 66.84,
+        "endSec": 72.04,
+        "cueIds": [
+          12
+        ],
+        "text": "one that completely alters global tech trade, moving forward while the commander in chief",
+        "tiles": [
+          "global",
+          "government",
+          "sensors",
+          "side",
+          "completely",
+          "alters"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": [
+          "move_forward"
+        ]
+      },
+      {
+        "id": "ep10-p04",
+        "startSec": 72.04,
+        "endSec": 77.12,
+        "cueIds": [
+          13
+        ],
+        "text": "basically, well, washes his hands of the entire thing. Right. And the geopolitical friction this",
+        "tiles": [
+          "crash",
+          "absolute",
+          "entire",
+          "washes",
+          "break",
+          "hands"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p05",
+        "startSec": 77.12,
+        "endSec": 82.5,
+        "cueIds": [
+          14
+        ],
+        "text": "is generating, it really cannot be overstated. So today, our mission for this deep dive is to",
+        "tiles": [
+          "fracture",
+          "overstated",
+          "leverage",
+          "generating",
+          "political",
+          "cannot"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p06",
+        "startSec": 82.5,
+        "endSec": 88.18,
+        "cueIds": [
+          15
+        ],
+        "text": "unpack the sources on this new legislation, officially called the Export Controls Modernization",
+        "tiles": [
+          "legislation",
+          "component",
+          "intrudes",
+          "sources",
+          "operating",
+          "unpack"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": [
+          "export_controls"
+        ]
+      },
+      {
+        "id": "ep10-p07",
+        "startSec": 89.02,
+        "endSec": 93.14,
+        "cueIds": [
+          17
+        ],
+        "text": "Yeah, we're going to break down how a bill actually becomes law through this really rare",
+        "tiles": [
+          "support",
+          "revealing",
+          "boxes",
+          "becomes",
+          "break",
+          "bill"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p08",
+        "startSec": 95.62,
+        "endSec": 100.24,
+        "cueIds": [
+          20
+        ],
+        "text": "And then we'll examine the mechanics of the legislation itself to understand why a U.S.",
+        "tiles": [
+          "loudly",
+          "mechanics",
+          "manufacturer",
+          "legislation",
+          "examine",
+          "subordinate"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p09",
+        "startSec": 100.26,
+        "endSec": 104.3,
+        "cueIds": [
+          21
+        ],
+        "text": "law is triggering like a massive uproar across Europe, Japan and China.",
+        "tiles": [
+          "massive",
+          "impossible",
+          "triggering",
+          "uproar",
+          "quietly",
+          "spark"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p10",
+        "startSec": 106.64,
+        "endSec": 110.44,
+        "cueIds": [
+          24
+        ],
+        "text": "And just to set the ground rules at the top, we are strictly analyzing the facts and statements",
+        "tiles": [
+          "strictly",
+          "easily",
+          "businesses",
+          "rules",
+          "almost",
+          "ground"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p11",
+        "startSec": 115.64,
+        "endSec": 119.64,
+        "cueIds": [
+          28
+        ],
+        "text": "We're just looking at the mechanics of the policy and, you know, the reality of the global reaction.",
+        "tiles": [
+          "supposed",
+          "looking",
+          "signs",
+          "dangerous",
+          "mechanics",
+          "policy"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p12",
+        "startSec": 120.52,
+        "endSec": 125.26,
+        "cueIds": [
+          30
+        ],
+        "text": "So to understand the political shockwaves, we first need to look at what this act actually does.",
+        "tiles": [
+          "motivation",
+          "understand",
+          "example",
+          "objective",
+          "political",
+          "shockwaves"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p13",
+        "startSec": 128.06,
+        "endSec": 132.38,
+        "cueIds": [
+          33
+        ],
+        "text": "The legislation actually consolidates five separate bills into one massive package.",
+        "tiles": [
+          "costa",
+          "five",
+          "legislation",
+          "consolidates",
+          "calibration",
+          "replacement"
+        ],
+        "targets": [
+          2,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p14",
+        "startSec": 147.5,
+        "endSec": 151.08,
+        "cueIds": [
+          39
+        ],
+        "text": "And the sources emphasize that lawmakers aren't just banning direct sales, right?",
+        "tiles": [
+          "lawmakers",
+          "imagine",
+          "regarding",
+          "sources",
+          "emphasize",
+          "blowback"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p15",
+        "startSec": 154.36,
+        "endSec": 157.7,
+        "cueIds": [
+          41
+        ],
+        "text": "There's this massive tracking component embedded in the law now.",
+        "tiles": [
+          "partners",
+          "access",
+          "tracking",
+          "component",
+          "choking",
+          "massive"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p16",
+        "startSec": 158.02,
+        "endSec": 162.74,
+        "cueIds": [
+          42
+        ],
+        "text": "Like tech firms are required to actively maintain a chain of custody for their products.",
+        "tiles": [
+          "tech",
+          "disrupt",
+          "aimed",
+          "firms",
+          "refusal",
+          "required"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p17",
+        "startSec": 162.74,
+        "endSec": 168.52,
+        "cueIds": [
+          43
+        ],
+        "text": "Exactly. And that tracking mechanism is crucial because of how global smuggling actually operates.",
+        "tiles": [
+          "exactly",
+          "mechanism",
+          "bolton",
+          "reality",
+          "tracking",
+          "magnitude"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p18",
+        "startSec": 177.58,
+        "endSec": 182.32,
+        "cueIds": [
+          46
+        ],
+        "text": "A manufacturer might legally sell a machine to a supposed civilian buyer in a neutral country.",
+        "tiles": [
+          "sell",
+          "older",
+          "industry",
+          "fundamentally",
+          "legally",
+          "manufacturer"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p19",
+        "startSec": 184.72,
+        "endSec": 190.04,
+        "cueIds": [
+          48
+        ],
+        "text": "But once it arrives, that buyer quietly reroutes the shipment to the restricted adversary.",
+        "tiles": [
+          "scale",
+          "arrives",
+          "agree",
+          "involves",
+          "quietly",
+          "buyer"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p20",
+        "startSec": 199.4,
+        "endSec": 203.82,
+        "cueIds": [
+          51
+        ],
+        "text": "They want to know exactly where every single Bolton circuit board ultimately ends up.",
+        "tiles": [
+          "bolton",
+          "alike",
+          "write",
+          "antonio",
+          "single",
+          "exactly"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p21",
+        "startSec": 244.86,
+        "endSec": 248.78,
+        "cueIds": [
+          62
+        ],
+        "text": "Yeah. That unanimous consensus creates what is known as a veto-proof majority.",
+        "tiles": [
+          "consensus",
+          "risks",
+          "calculus",
+          "unanimous",
+          "loopholes",
+          "creates"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p22",
+        "startSec": 259.72,
+        "endSec": 264.84,
+        "cueIds": [
+          64
+        ],
+        "text": "Well, it is highly unusual to see the 10-day no signature rule invoked in modern politics.",
+        "tiles": [
+          "signature",
+          "crucially",
+          "highly",
+          "branches",
+          "unusual",
+          "becomes"
+        ],
+        "targets": [
+          2,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p23",
+        "startSec": 274.86,
+        "endSec": 278.56,
+        "cueIds": [
+          67
+        ],
+        "text": "Yeah, he made his stance incredibly clear in a truth social post on Sunday.",
+        "tiles": [
+          "clear",
+          "unusual",
+          "stance",
+          "opposes",
+          "egregious",
+          "incredibly"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p24",
+        "startSec": 281.02,
+        "endSec": 285.4,
+        "cueIds": [
+          69
+        ],
+        "text": "The mechanics of the U.S. Constitution actually offer a specific pathway for this.",
+        "tiles": [
+          "tracking",
+          "offer",
+          "secure",
+          "mechanics",
+          "constitution",
+          "diplomatic"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p25",
+        "startSec": 286.1,
+        "endSec": 290.54,
+        "cueIds": [
+          70
+        ],
+        "text": "Normally, a president either signs a bill into law or vetoes it, sending it back to Congress.",
+        "tiles": [
+          "either",
+          "normally",
+          "president",
+          "restriction",
+          "suggests",
+          "specific"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p26",
+        "startSec": 291.22,
+        "endSec": 295.06,
+        "cueIds": [
+          71
+        ],
+        "text": "And if they veto it, Congress can override that veto with a two-thirds majority, right?",
+        "tiles": [
+          "triggering",
+          "congress",
+          "coming",
+          "lawmakers",
+          "veto",
+          "override"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p27",
+        "startSec": 296.18,
+        "endSec": 300.32,
+        "cueIds": [
+          73
+        ],
+        "text": "Since this bill had unanimous support, the veto would have been immediately overridden,",
+        "tiles": [
+          "unanimous",
+          "since",
+          "foreign",
+          "authorities",
+          "size",
+          "bill"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p28",
+        "startSec": 300.78,
+        "endSec": 304.6,
+        "cueIds": [
+          74
+        ],
+        "text": "which frankly is a politically embarrassing defeat for any sitting president.",
+        "tiles": [
+          "unpacking",
+          "frankly",
+          "embarrassing",
+          "highlighting",
+          "signals",
+          "politically"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p29",
+        "startSec": 356.34,
+        "endSec": 361.6,
+        "cueIds": [
+          82
+        ],
+        "text": "The sources show deep friction coming from key global partners who really feel their independence is being threatened.",
+        "tiles": [
+          "chaos",
+          "sources",
+          "story",
+          "show",
+          "passed",
+          "deep"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p30",
+        "startSec": 361.6,
+        "endSec": 367.16,
+        "cueIds": [
+          83
+        ],
+        "text": "Yeah, for example, Antonio Costa, the president of the European Council, publicly criticized the legislation.",
+        "tiles": [
+          "costa",
+          "midwest",
+          "antonio",
+          "stated",
+          "further",
+          "example"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p31",
+        "startSec": 368.34,
+        "endSec": 373.94,
+        "cueIds": [
+          85
+        ],
+        "text": "He argued forcefully that it intrudes on autonomous decisions regarding export controls and national security.",
+        "tiles": [
+          "limits",
+          "house",
+          "intrudes",
+          "happened",
+          "argued",
+          "forcefully"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": [
+          "export_controls",
+          "national_security"
+        ]
+      },
+      {
+        "id": "ep10-p32",
+        "startSec": 374.32,
+        "endSec": 377.36,
+        "cueIds": [
+          86
+        ],
+        "text": "He is drawing a hard line in the sand regarding European sovereignty.",
+        "tiles": [
+          "hard",
+          "embedded",
+          "drawing",
+          "either",
+          "line",
+          "tokyo"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p33",
+        "startSec": 378.3,
+        "endSec": 381.78,
+        "cueIds": [
+          87
+        ],
+        "text": "And we see that exact same sentiment echoing out of Japan, too.",
+        "tiles": [
+          "manufacture",
+          "exact",
+          "sentiment",
+          "machine",
+          "deny",
+          "same"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p34",
+        "startSec": 382.26,
+        "endSec": 387.62,
+        "cueIds": [
+          88
+        ],
+        "text": "Japan's trade minister, Ryosei Akazawa, warned that Tokyo is deeply concerned.",
+        "tiles": [
+          "trade",
+          "ryosei",
+          "changes",
+          "minister",
+          "echoing",
+          "examine"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p35",
+        "startSec": 397.18,
+        "endSec": 400.6,
+        "cueIds": [
+          91
+        ],
+        "text": "The U.S. is basically trying to build a unifying global blockade.",
+        "tiles": [
+          "unifying",
+          "trying",
+          "future",
+          "japanese",
+          "build",
+          "allies"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p36",
+        "startSec": 431.5,
+        "endSec": 434.86,
+        "cueIds": [
+          97
+        ],
+        "text": "And the undisputed bottleneck of the entire global semiconductor industry.",
+        "tiles": [
+          "bottleneck",
+          "undisputed",
+          "entire",
+          "avoids",
+          "installed",
+          "conflict"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p37",
+        "startSec": 517.14,
+        "endSec": 522.86,
+        "cueIds": [
+          109
+        ],
+        "text": "They need specialized replacement parts and the continuous presence of highly trained engineers just to stay operational.",
+        "tiles": [
+          "pads",
+          "economies",
+          "need",
+          "disruption",
+          "replacement",
+          "specialized"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p38",
+        "startSec": 532.02,
+        "endSec": 536.56,
+        "cueIds": [
+          112
+        ],
+        "text": "Which places international companies like ASML in a completely impossible dilemma.",
+        "tiles": [
+          "participate",
+          "places",
+          "council",
+          "international",
+          "companies",
+          "complex"
+        ],
+        "targets": [
+          1,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p39",
+        "startSec": 538.6,
+        "endSec": 542.04,
+        "cueIds": [
+          114
+        ],
+        "text": "The EU Chamber of Commerce in China spelled this out very clearly.",
+        "tiles": [
+          "typically",
+          "chamber",
+          "tech",
+          "multiple",
+          "commerce",
+          "china"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p40",
+        "startSec": 542.3,
+        "endSec": 546.16,
+        "cueIds": [
+          115
+        ],
+        "text": "Their member businesses are essentially trapped in a geopolitical vice.",
+        "tiles": [
+          "distance",
+          "essentially",
+          "member",
+          "manufacturing",
+          "billions",
+          "businesses"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p41",
+        "startSec": 576.16,
+        "endSec": 579.44,
+        "cueIds": [
+          120
+        ],
+        "text": "Which is historically one of their largest and most lucrative markets.",
+        "tiles": [
+          "historically",
+          "largest",
+          "lucrative",
+          "custody",
+          "impact",
+          "artificial"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p42",
+        "startSec": 594.14,
+        "endSec": 597.48,
+        "cueIds": [
+          123
+        ],
+        "text": "Which would negatively impact the economies of the U.S., Europe, and Asia alike.",
+        "tiles": [
+          "mechanics",
+          "negatively",
+          "entirely",
+          "pass",
+          "economies",
+          "impact"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p43",
+        "startSec": 598.02,
+        "endSec": 602.42,
+        "cueIds": [
+          124
+        ],
+        "text": "So we have to look at the underlying arguments driving this massive legislative fracture.",
+        "tiles": [
+          "validates",
+          "arguments",
+          "neutral",
+          "look",
+          "move",
+          "underlying"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p44",
+        "startSec": 610.44,
+        "endSec": 615.28,
+        "cueIds": [
+          126
+        ],
+        "text": "Well, from the lawmakers' perspective, the primary concern is the global race for artificial intelligence dominance.",
+        "tiles": [
+          "providing",
+          "primary",
+          "china",
+          "lawmakers",
+          "western",
+          "perspective"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p45",
+        "startSec": 630.42,
+        "endSec": 634.44,
+        "cueIds": [
+          129
+        ],
+        "text": "They believe the current export control system is just far too leaky, right?",
+        "tiles": [
+          "stay",
+          "military",
+          "history",
+          "current",
+          "export",
+          "believe"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": [
+          "export_controls"
+        ]
+      },
+      {
+        "id": "ep10-p46",
+        "startSec": 634.68,
+        "endSec": 638.42,
+        "cueIds": [
+          130
+        ],
+        "text": "And that advanced manufacturing equipment is still being illegally diverted to adversaries.",
+        "tiles": [
+          "equipment",
+          "advanced",
+          "address",
+          "constitution",
+          "diagnostic",
+          "manufacturing"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p47",
+        "startSec": 639.3,
+        "endSec": 642.5,
+        "cueIds": [
+          131
+        ],
+        "text": "Exactly. Their legislative calculus is actually pretty straightforward.",
+        "tiles": [
+          "legislative",
+          "exactly",
+          "industries",
+          "calculus",
+          "chamber",
+          "wondering"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p48",
+        "startSec": 643.08,
+        "endSec": 647.14,
+        "cueIds": [
+          132
+        ],
+        "text": "They want to delay China's AI and military development for as long as possible",
+        "tiles": [
+          "ground",
+          "firms",
+          "development",
+          "destructive",
+          "military",
+          "delay"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p49",
+        "startSec": 647.14,
+        "endSec": 651.94,
+        "cueIds": [
+          133
+        ],
+        "text": "by deliberately choking off the specialized hardware required to build those advanced models.",
+        "tiles": [
+          "intentions",
+          "overridden",
+          "deliberately",
+          "sense",
+          "specialized",
+          "choking"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p50",
+        "startSec": 652.22,
+        "endSec": 656.48,
+        "cueIds": [
+          134
+        ],
+        "text": "But on the other hand, the president is operating on a completely different calculus.",
+        "tiles": [
+          "president",
+          "undermining",
+          "operating",
+          "grasp",
+          "hand",
+          "supremacy"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p51",
+        "startSec": 657.32,
+        "endSec": 661.96,
+        "cueIds": [
+          136
+        ],
+        "text": "In his Truth Social post on Sunday, Trump called the bill hostile and insulting to China.",
+        "tiles": [
+          "prices",
+          "social",
+          "demand",
+          "truth",
+          "vote",
+          "post"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": [
+          "hostile_and_insulting"
+        ]
+      },
+      {
+        "id": "ep10-p52",
+        "startSec": 674.14,
+        "endSec": 677.42,
+        "cueIds": [
+          140
+        ],
+        "text": "It is a fascinating juxtaposition of priorities, isn't it?",
+        "tiles": [
+          "operates",
+          "priorities",
+          "dominance",
+          "juxtaposition",
+          "coordinated",
+          "fascinating"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p53",
+        "startSec": 706.08,
+        "endSec": 709.76,
+        "cueIds": [
+          145
+        ],
+        "text": "Because his argument focuses heavily on the long term blowback.",
+        "tiles": [
+          "comply",
+          "focuses",
+          "heavily",
+          "continue",
+          "brake",
+          "argument"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p54",
+        "startSec": 768.96,
+        "endSec": 773.12,
+        "cueIds": [
+          154
+        ],
+        "text": "Which perfectly highlights the mechanics of how modern trade wars are actually fought.",
+        "tiles": [
+          "passing",
+          "mechanics",
+          "highlights",
+          "civilian",
+          "perfectly",
+          "exacerbate"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p55",
+        "startSec": 776.9,
+        "endSec": 780.08,
+        "cueIds": [
+          156
+        ],
+        "text": "China does not typically retaliate by restricting their own tech exports.",
+        "tiles": [
+          "undisputed",
+          "china",
+          "retaliate",
+          "trapped",
+          "shortages",
+          "typically"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p56",
+        "startSec": 780.52,
+        "endSec": 783.76,
+        "cueIds": [
+          157
+        ],
+        "text": "Right. Instead, they target the political vulnerabilities of the United States.",
+        "tiles": [
+          "political",
+          "hardware",
+          "word",
+          "instead",
+          "target",
+          "absolutely"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p57",
+        "startSec": 784.02,
+        "endSec": 787.96,
+        "cueIds": [
+          158
+        ],
+        "text": "Exactly. China is one of the massive global buyers of American soybeans.",
+        "tiles": [
+          "exact",
+          "exactly",
+          "powerful",
+          "massive",
+          "uproar",
+          "china"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p58",
+        "startSec": 788.78,
+        "endSec": 794.3,
+        "cueIds": [
+          159
+        ],
+        "text": "By abruptly cutting off those purchases, they can instantly crash commodity prices in the American Midwest.",
+        "tiles": [
+          "invoked",
+          "abruptly",
+          "cutting",
+          "purchases",
+          "forces",
+          "arriving"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p59",
+        "startSec": 794.3,
+        "endSec": 798.96,
+        "cueIds": [
+          160
+        ],
+        "text": "Which inflicts severe, immediate economic pain on American farmers.",
+        "tiles": [
+          "massive",
+          "severe",
+          "biggest",
+          "immediate",
+          "inflicts",
+          "careful"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p60",
+        "startSec": 799.22,
+        "endSec": 804.84,
+        "cueIds": [
+          161
+        ],
+        "text": "And that generates massive domestic political pressure on U.S. lawmakers from their own constituents.",
+        "tiles": [
+          "massive",
+          "possible",
+          "december",
+          "generates",
+          "domestic",
+          "penalties"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p61",
+        "startSec": 815.22,
+        "endSec": 820.84,
+        "cueIds": [
+          165
+        ],
+        "text": "The official response from the Chinese government characterized the legislation as egregious in nature.",
+        "tiles": [
+          "official",
+          "affecting",
+          "response",
+          "underlying",
+          "borders",
+          "chinese"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": [
+          "egregious"
+        ]
+      },
+      {
+        "id": "ep10-p62",
+        "startSec": 835.7,
+        "endSec": 840.4,
+        "cueIds": [
+          169
+        ],
+        "text": "They warned that this law will cause massive disruption and chaos in international supply chains.",
+        "tiles": [
+          "cause",
+          "asks",
+          "publicly",
+          "driving",
+          "massive",
+          "warned"
+        ],
+        "targets": [
+          5,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p63",
+        "startSec": 844.28,
+        "endSec": 849.22,
+        "cueIds": [
+          171
+        ],
+        "text": "They declared they will resolutely take countermeasures to protect their interests.",
+        "tiles": [
+          "take",
+          "member",
+          "resolutely",
+          "geopolitical",
+          "delay",
+          "declared"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": [
+          "take_countermeasures"
+        ]
+      },
+      {
+        "id": "ep10-p64",
+        "startSec": 850.84,
+        "endSec": 855.56,
+        "cueIds": [
+          173
+        ],
+        "text": "That specific phrase is the geopolitical green light for retaliation.",
+        "tiles": [
+          "geopolitical",
+          "specific",
+          "historically",
+          "track",
+          "trigger",
+          "phrase"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p65",
+        "startSec": 856.46,
+        "endSec": 861.4,
+        "cueIds": [
+          174
+        ],
+        "text": "It validates the widespread fears of both the EU Chamber of Commerce and the American agricultural sector.",
+        "tiles": [
+          "mandate",
+          "fears",
+          "security",
+          "validates",
+          "widespread",
+          "valuable"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p66",
+        "startSec": 861.98,
+        "endSec": 867.04,
+        "cueIds": [
+          175
+        ],
+        "text": "So we're essentially observing a scenario where a United States law aimed strictly at securing technology",
+        "tiles": [
+          "observing",
+          "unanimous",
+          "essentially",
+          "historic",
+          "senate",
+          "scenario"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p67",
+        "startSec": 867.04,
+        "endSec": 872.56,
+        "cueIds": [
+          176
+        ],
+        "text": "could easily trigger a cascading global trade conflict affecting multiple interconnected industries.",
+        "tiles": [
+          "trigger",
+          "cascading",
+          "hostile",
+          "everyone",
+          "receives",
+          "easily"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p68",
+        "startSec": 873.96,
+        "endSec": 877.36,
+        "cueIds": [
+          178
+        ],
+        "text": "Well, since we are unpacking some pretty dense geopolitical sources today,",
+        "tiles": [
+          "since",
+          "thousands",
+          "dense",
+          "core",
+          "trying",
+          "unpacking"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep10-p69",
+        "startSec": 877.36,
+        "endSec": 881.66,
+        "cueIds": [
+          179
+        ],
+        "text": "let's take a quick moment to isolate three essential English phrases from this story that",
+        "tiles": [
+          "single",
+          "math",
+          "moment",
+          "reroutes",
+          "take",
+          "quick"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep10-b01",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 38,
+        "answerCueId": 39,
+        "promptStartSec": 144.06,
+        "promptEndSec": 146.88,
+        "promptText": "So it's basically attempting to build a technological fortress.",
+        "answerStartSec": 147.5,
+        "answerEndSec": 151.08,
+        "answerText": "And the sources emphasize that lawmakers aren't just banning direct sales, right?",
+        "choices": [
+          "And the sources emphasize that lawmakers aren't just banning direct sales, right?",
+          "And we see that exact same sentiment echoing out of Japan, too.",
+          "And most importantly, they delivered a very direct warning."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep10-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 68,
+        "answerCueId": 69,
+        "promptStartSec": 278.7,
+        "promptEndSec": 280.96,
+        "promptText": "He basically described the bill as not necessary.",
+        "answerStartSec": 281.02,
+        "answerEndSec": 285.4,
+        "answerText": "The mechanics of the U.S. Constitution actually offer a specific pathway for this.",
+        "choices": [
+          "The mechanics of the U.S. Constitution actually offer a specific pathway for this.",
+          "China does not typically retaliate by restricting their own tech exports.",
+          "Because his argument focuses heavily on the long term blowback."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep10-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 86,
+        "answerCueId": 87,
+        "promptStartSec": 374.32,
+        "promptEndSec": 377.36,
+        "promptText": "He is drawing a hard line in the sand regarding European sovereignty.",
+        "answerStartSec": 378.3,
+        "answerEndSec": 381.78,
+        "answerText": "And we see that exact same sentiment echoing out of Japan, too.",
+        "choices": [
+          "And we see that exact same sentiment echoing out of Japan, too.",
+          "And that advanced manufacturing equipment is still being illegally diverted to adversaries.",
+          "And Beijing is not being subtle about their intentions here either."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep10-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 87,
+        "answerCueId": 88,
+        "promptStartSec": 378.3,
+        "promptEndSec": 381.78,
+        "promptText": "And we see that exact same sentiment echoing out of Japan, too.",
+        "answerStartSec": 382.26,
+        "answerEndSec": 387.62,
+        "answerText": "Japan's trade minister, Ryosei Akazawa, warned that Tokyo is deeply concerned.",
+        "choices": [
+          "Japan's trade minister, Ryosei Akazawa, warned that Tokyo is deeply concerned.",
+          "They believe the current export control system is just far too leaky, right?",
+          "Which inflicts severe, immediate economic pain on American farmers."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep10-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 96,
+        "answerCueId": 97,
+        "promptStartSec": 428.54,
+        "promptEndSec": 431.36,
+        "promptText": "They are Europe's most valuable tech company.",
+        "answerStartSec": 431.5,
+        "answerEndSec": 434.86,
+        "answerText": "And the undisputed bottleneck of the entire global semiconductor industry.",
+        "choices": [
+          "And the undisputed bottleneck of the entire global semiconductor industry.",
+          "And we see that exact same sentiment echoing out of Japan, too.",
+          "And the sources emphasize that lawmakers aren't just banning direct sales, right?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep10-b06",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 129,
+        "answerCueId": 130,
+        "promptStartSec": 630.42,
+        "promptEndSec": 634.44,
+        "promptText": "They believe the current export control system is just far too leaky, right?",
+        "answerStartSec": 634.68,
+        "answerEndSec": 638.42,
+        "answerText": "And that advanced manufacturing equipment is still being illegally diverted to adversaries.",
+        "choices": [
+          "And that advanced manufacturing equipment is still being illegally diverted to adversaries.",
+          "And the undisputed bottleneck of the entire global semiconductor industry.",
+          "And if they veto it, Congress can override that veto with a two-thirds majority, right?"
+        ],
+        "answer": 0,
+        "noteIds": [
+          "export_controls"
+        ]
+      },
+      {
+        "id": "ep10-b07",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 170,
+        "answerCueId": 171,
+        "promptStartSec": 840.62,
+        "promptEndSec": 843.54,
+        "promptText": "And most importantly, they delivered a very direct warning.",
+        "answerStartSec": 844.28,
+        "answerEndSec": 849.22,
+        "answerText": "They declared they will resolutely take countermeasures to protect their interests.",
+        "choices": [
+          "They declared they will resolutely take countermeasures to protect their interests.",
+          "Japan's trade minister, Ryosei Akazawa, warned that Tokyo is deeply concerned.",
+          "He basically described the bill as not necessary."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "take_countermeasures"
+        ]
+      }
+    ]
+  }
+}

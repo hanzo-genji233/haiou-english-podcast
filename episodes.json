@@ -164,5 +164,25 @@
     "audio": "audio/ep09.mp3",
     "srt": "subtitles/ep09.srt",
     "notes": "notes/ep09.md"
+  },
+  {
+    "number": 10,
+    "slug": "ep10",
+    "guid": "haiou-ep10",
+    "title": "EP10｜特朗普拒签 AI 芯片出口限制法案：国会 331-0 通过，他说「没必要」",
+    "summary": "美国国会 331-0 通过《出口管制现代化法案》限制对华芯片制造设备出口，特朗普周日改口拒签却放行生效，称会伤害美中关系、逼中国自研芯片。出口管制到底在管谁？",
+    "phrases": [
+      "national security",
+      "move forward",
+      "take countermeasures"
+    ],
+    "source_label": "BBC Business: Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "source_url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+    "pub_date": "2026-12-28T08:39:42+08:00",
+    "echo_start_s": 881.7,
+    "outro_start_s": 958.2,
+    "audio": "audio/ep10.mp3",
+    "srt": "subtitles/ep10.srt",
+    "notes": "notes/ep10.md"
   }
 ]

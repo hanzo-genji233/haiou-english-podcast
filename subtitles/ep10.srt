@@ -1,0 +1,807 @@
+1
+00:00:00,388 --> 00:00:08,834
+欢迎来到海鸥英语，把你本来就想看的热点，换成英文对谈再听一遍。话不多说，直接开聊。
+
+2
+00:00:08,897 --> 00:00:13,637
+Look at the smartphone in your hand or maybe the laptop you're using right now.
+
+3
+00:00:14,117 --> 00:00:16,457
+Or even just consider the modern car parked outside.
+
+4
+00:00:16,717 --> 00:00:24,917
+Right, exactly. Which, you know, likely contains thousands of tiny, incredibly powerful microchips just to manage its sensors and engine.
+
+5
+00:00:25,357 --> 00:00:33,217
+Yeah, those chips are modern miracles of engineering. I mean, they require billions of dollars and some of the most complex machinery in human history to manufacture.
+
+6
+00:00:33,217 --> 00:00:42,957
+They really do. Now, I want you to imagine passing a sweeping historic law that fundamentally changes the global supply chain for those exact machines.
+
+7
+00:00:43,777 --> 00:00:47,697
+A law that essentially dictates, you know, who gets to participate in the future of global technology.
+
+8
+00:00:47,997 --> 00:00:51,977
+Yeah. And then the U.S. president outright refuses to sign it.
+
+9
+00:00:52,197 --> 00:00:52,537
+Wow.
+
+10
+00:00:52,537 --> 00:01:00,317
+But wait, it gets weirder. He somehow allows it to become law anyway. And on Sunday, December 27th,
+
+11
+00:01:00,337 --> 00:01:06,597
+2026, that exact political anomaly actually happened. It's just a massive piece of legislation,
+
+12
+00:01:06,837 --> 00:01:12,037
+one that completely alters global tech trade, moving forward while the commander in chief
+
+13
+00:01:12,037 --> 00:01:17,117
+basically, well, washes his hands of the entire thing. Right. And the geopolitical friction this
+
+14
+00:01:17,117 --> 00:01:22,497
+is generating, it really cannot be overstated. So today, our mission for this deep dive is to
+
+15
+00:01:22,497 --> 00:01:28,177
+unpack the sources on this new legislation, officially called the Export Controls Modernization
+
+16
+00:01:28,177 --> 00:01:28,617
+Act.
+
+17
+00:01:29,017 --> 00:01:33,137
+Yeah, we're going to break down how a bill actually becomes law through this really rare
+
+18
+00:01:33,137 --> 00:01:34,237
+constitutional loophole.
+
+19
+00:01:34,517 --> 00:01:34,817
+Exactly.
+
+20
+00:01:35,617 --> 00:01:40,237
+And then we'll examine the mechanics of the legislation itself to understand why a U.S.
+
+21
+00:01:40,257 --> 00:01:44,297
+law is triggering like a massive uproar across Europe, Japan and China.
+
+22
+00:01:44,557 --> 00:01:44,837
+Right.
+
+23
+00:01:45,137 --> 00:01:46,637
+A very coordinated uproar.
+
+24
+00:01:46,637 --> 00:01:50,437
+And just to set the ground rules at the top, we are strictly analyzing the facts and statements
+
+25
+00:01:50,437 --> 00:01:52,417
+found in our sources today.
+
+26
+00:01:52,497 --> 00:01:54,617
+We're not endorsing any political side here.
+
+27
+00:01:55,017 --> 00:01:55,517
+Absolutely not.
+
+28
+00:01:55,637 --> 00:01:59,637
+We're just looking at the mechanics of the policy and, you know, the reality of the global reaction.
+
+29
+00:01:59,937 --> 00:02:00,057
+Yeah.
+
+30
+00:02:00,517 --> 00:02:05,257
+So to understand the political shockwaves, we first need to look at what this act actually does.
+
+31
+00:02:05,717 --> 00:02:06,957
+Well, it is not a minor tweak.
+
+32
+00:02:07,117 --> 00:02:07,657
+I'll tell you that.
+
+33
+00:02:08,057 --> 00:02:12,377
+The legislation actually consolidates five separate bills into one massive package.
+
+34
+00:02:12,857 --> 00:02:13,437
+Five bills.
+
+35
+00:02:13,577 --> 00:02:13,697
+Yeah.
+
+36
+00:02:13,897 --> 00:02:14,137
+Wow.
+
+37
+00:02:14,137 --> 00:02:23,597
+Yeah, and the core objective is heavily restricting the sale of semiconductor chip manufacturing equipment to China, as well as other nations designated as U.S. adversaries.
+
+38
+00:02:24,057 --> 00:02:26,877
+So it's basically attempting to build a technological fortress.
+
+39
+00:02:27,497 --> 00:02:31,077
+And the sources emphasize that lawmakers aren't just banning direct sales, right?
+
+40
+00:02:31,077 --> 00:02:33,817
+Right. They are explicitly targeting the smuggling loopholes.
+
+41
+00:02:34,357 --> 00:02:37,697
+There's this massive tracking component embedded in the law now.
+
+42
+00:02:38,017 --> 00:02:42,737
+Like tech firms are required to actively maintain a chain of custody for their products.
+
+43
+00:02:42,737 --> 00:02:48,517
+Exactly. And that tracking mechanism is crucial because of how global smuggling actually operates.
+
+44
+00:02:49,077 --> 00:02:49,377
+How so?
+
+45
+00:02:50,257 --> 00:02:57,077
+Well, getting restricted high-tech machinery into a heavily sanctioned country usually involves like a total maze of shell companies.
+
+46
+00:02:57,577 --> 00:03:02,317
+A manufacturer might legally sell a machine to a supposed civilian buyer in a neutral country.
+
+47
+00:03:02,717 --> 00:03:04,437
+Okay, that makes sense.
+
+48
+00:03:04,717 --> 00:03:10,037
+But once it arrives, that buyer quietly reroutes the shipment to the restricted adversary.
+
+49
+00:03:10,677 --> 00:03:16,617
+So this new law forces tech companies to meticulously track the final destination of their equipment.
+
+50
+00:03:17,357 --> 00:03:19,197
+Ah, to completely shut down that shadow network.
+
+51
+00:03:19,397 --> 00:03:23,817
+They want to know exactly where every single Bolton circuit board ultimately ends up.
+
+52
+00:03:24,157 --> 00:03:24,517
+Exactly.
+
+53
+00:03:24,857 --> 00:03:33,877
+And to enforce this invisible border, the bill explicitly asks international allies to match U.S. actions and impose the exact same export limits.
+
+54
+00:03:34,377 --> 00:03:35,417
+Which is a huge ask.
+
+55
+00:03:35,417 --> 00:03:41,857
+It is. But before we get into the heavy global pushback on that demand, we need to address the domestic political maneuvering here.
+
+56
+00:03:42,077 --> 00:03:44,557
+Oh, the legislative math is staggering.
+
+57
+00:03:44,937 --> 00:03:51,157
+It really is. In the House of Representatives, this passed on December 21st with a vote of 331 to zero.
+
+58
+00:03:51,617 --> 00:03:53,517
+Not a single representative voted against it.
+
+59
+00:03:53,677 --> 00:03:56,477
+Right. And the Senate passed the package unanimously as well.
+
+60
+00:03:56,737 --> 00:04:03,897
+Which, you know, in modern Washington politics, achieving absolute unanimity on legislation of this magnitude is incredibly rare.
+
+61
+00:04:03,897 --> 00:04:04,857
+Unheard of almost.
+
+62
+00:04:04,857 --> 00:04:08,777
+Yeah. That unanimous consensus creates what is known as a veto-proof majority.
+
+63
+00:04:09,657 --> 00:04:19,137
+And this is where the rare political chess move comes into play, because I was reading this and wondering, if Congress passed this unanimously, how can Trump just say no thanks but let it pass anyway?
+
+64
+00:04:19,717 --> 00:04:24,837
+Well, it is highly unusual to see the 10-day no signature rule invoked in modern politics.
+
+65
+00:04:24,957 --> 00:04:25,137
+Right.
+
+66
+00:04:25,137 --> 00:04:34,377
+Because it's a veto-proof majority, Trump knows he cannot stop the legislation from passing, but he's weaponizing his refusal to sign it as a massive political statement.
+
+67
+00:04:34,857 --> 00:04:38,557
+Yeah, he made his stance incredibly clear in a truth social post on Sunday.
+
+68
+00:04:38,697 --> 00:04:40,957
+He basically described the bill as not necessary.
+
+69
+00:04:41,017 --> 00:04:45,397
+The mechanics of the U.S. Constitution actually offer a specific pathway for this.
+
+70
+00:04:46,097 --> 00:04:50,537
+Normally, a president either signs a bill into law or vetoes it, sending it back to Congress.
+
+71
+00:04:51,217 --> 00:04:55,057
+And if they veto it, Congress can override that veto with a two-thirds majority, right?
+
+72
+00:04:55,297 --> 00:04:55,657
+Exactly.
+
+73
+00:04:56,177 --> 00:05:00,317
+Since this bill had unanimous support, the veto would have been immediately overridden,
+
+74
+00:05:00,777 --> 00:05:04,597
+which frankly is a politically embarrassing defeat for any sitting president.
+
+75
+00:05:04,857 --> 00:05:10,537
+Right. So he takes the third option. By stepping back and doing nothing, he just allows the legislation to move forward.
+
+76
+00:05:10,857 --> 00:05:19,697
+Yep. If the president receives a bill and simply refuses to sign or veto it for 10 days and Congress is still in session, it automatically becomes law.
+
+77
+00:05:20,077 --> 00:05:33,097
+Wow. So he avoids the embarrassment of a veto override from his own party while loudly broadcasting to his base and to authorities in Beijing that he fundamentally opposes the policy.
+
+78
+00:05:33,757 --> 00:05:41,757
+It allows him to distance himself from the consequences of the law while, you know, acknowledging the reality that he just doesn't have the legislative power to kill it.
+
+79
+00:05:42,357 --> 00:05:49,097
+But that strategic posturing in Washington kind of crashes into a brick wall when you look at the physical reality in Europe and Asia.
+
+80
+00:05:49,177 --> 00:05:49,757
+Oh, absolutely.
+
+81
+00:05:49,757 --> 00:05:55,797
+I mean, the law demands that international allies fall in line and the pushback is intense.
+
+82
+00:05:56,337 --> 00:06:01,597
+The sources show deep friction coming from key global partners who really feel their independence is being threatened.
+
+83
+00:06:01,597 --> 00:06:07,157
+Yeah, for example, Antonio Costa, the president of the European Council, publicly criticized the legislation.
+
+84
+00:06:07,477 --> 00:06:07,817
+What did he say?
+
+85
+00:06:08,337 --> 00:06:13,937
+He argued forcefully that it intrudes on autonomous decisions regarding export controls and national security.
+
+86
+00:06:14,317 --> 00:06:17,357
+He is drawing a hard line in the sand regarding European sovereignty.
+
+87
+00:06:18,297 --> 00:06:21,777
+And we see that exact same sentiment echoing out of Japan, too.
+
+88
+00:06:22,257 --> 00:06:27,617
+Japan's trade minister, Ryosei Akazawa, warned that Tokyo is deeply concerned.
+
+89
+00:06:27,817 --> 00:06:28,037
+Right.
+
+90
+00:06:28,037 --> 00:06:36,557
+He stated the legislation risks undermining the premise that each country conducts export controls while exercising its own sovereignty.
+
+91
+00:06:37,177 --> 00:06:40,597
+The U.S. is basically trying to build a unifying global blockade.
+
+92
+00:06:40,997 --> 00:06:49,317
+But these allied nations are, well, they're bristling at being treated like subordinate branches of the U.S. government rather than independent partners.
+
+93
+00:06:49,317 --> 00:06:58,177
+Yeah, the tension here is rooted in extraterritoriality, the idea that U.S. law is attempting to govern actions outside of U.S. borders.
+
+94
+00:06:58,517 --> 00:07:06,957
+And to truly grasp the scale of the economic disruption this causes, we really have to look at the Dutch technology giant ASML.
+
+95
+00:07:07,197 --> 00:07:08,177
+Right, ASML.
+
+96
+00:07:08,537 --> 00:07:11,357
+They are Europe's most valuable tech company.
+
+97
+00:07:11,497 --> 00:07:14,857
+And the undisputed bottleneck of the entire global semiconductor industry.
+
+98
+00:07:14,857 --> 00:07:21,677
+They're the only company on the planet capable of manufacturing the most advanced EUV lithography machines.
+
+99
+00:07:22,117 --> 00:07:28,757
+These are what, machines the size of buses that use highly calibrated lasers to print microscopic circuits onto silicon wafers?
+
+100
+00:07:28,877 --> 00:07:37,777
+Exactly. Now, our sources are careful to note that ASML's most advanced machines were actually already restricted from being sold to China under previous regulations.
+
+101
+00:07:37,977 --> 00:07:39,057
+Okay, so what's new here?
+
+102
+00:07:39,057 --> 00:07:51,497
+Well, this new act goes much further down the technology ladder. It imposes strict limits on their older generation machines. And crucially, it heavily restricts the servicing of machines that have already been sold and installed.
+
+103
+00:07:51,497 --> 00:08:13,177
+And this restriction on servicing is where the policy becomes highly disruptive. It's kind of like imagine an American automaker, say Ford, selling thousands of heavy duty trucks to a foreign country. And then the U.S. government suddenly bans Ford from ever sending mechanics to do oil changes or providing replacement brake pads or even running diagnostic software updates.
+
+104
+00:08:13,177 --> 00:08:19,977
+The trucks are already sitting in the buyer's country, but without ongoing maintenance, they'll eventually just break down and become completely useless.
+
+105
+00:08:20,557 --> 00:08:20,977
+Exactly.
+
+106
+00:08:21,497 --> 00:08:29,257
+And that mechanical analogy perfectly illustrates the crisis in semiconductor manufacturing, but on a hyper-accelerated timeline.
+
+107
+00:08:29,757 --> 00:08:32,717
+Because these lithography machines operate at the atomic level, right?
+
+108
+00:08:32,977 --> 00:08:36,597
+Yes. They require constant daily calibration.
+
+109
+00:08:37,137 --> 00:08:42,857
+They need specialized replacement parts and the continuous presence of highly trained engineers just to stay operational.
+
+110
+00:08:42,857 --> 00:08:43,317
+Wow.
+
+111
+00:08:44,057 --> 00:08:51,837
+If you legally cut off the servicing, these multi-million dollar manufacturing plants essentially become useless metal boxes in a matter of months.
+
+112
+00:08:52,017 --> 00:08:56,557
+Which places international companies like ASML in a completely impossible dilemma.
+
+113
+00:08:56,817 --> 00:08:58,097
+A total nightmare for them.
+
+114
+00:08:58,597 --> 00:09:02,037
+The EU Chamber of Commerce in China spelled this out very clearly.
+
+115
+00:09:02,297 --> 00:09:06,157
+Their member businesses are essentially trapped in a geopolitical vice.
+
+116
+00:09:06,157 --> 00:09:17,457
+Right. Because if European or Japanese technology firms ignore the new U.S. law and continue to service their equipment in China, they face devastating secondary penalties from Washington.
+
+117
+00:09:17,717 --> 00:09:18,637
+Like what kind of penalties?
+
+118
+00:09:19,057 --> 00:09:26,897
+They could be locked out of the U.S. financial system or lose access to essential American software and components that they actually rely on for their own manufacturing.
+
+119
+00:09:27,397 --> 00:09:35,937
+But the flip side is just as dangerous. If they do comply with the U.S. mandate, they face immediate, severe retaliation from China.
+
+120
+00:09:36,157 --> 00:09:39,437
+Which is historically one of their largest and most lucrative markets.
+
+121
+00:09:39,437 --> 00:09:46,437
+Right. ASML explicitly warned that this legislation threatens to further disrupt global supply chains.
+
+122
+00:09:46,997 --> 00:09:53,417
+They noted the squeeze could exacerbate existing vulnerabilities and spark another massive wave of global chip shortages.
+
+123
+00:09:54,137 --> 00:09:57,477
+Which would negatively impact the economies of the U.S., Europe, and Asia alike.
+
+124
+00:09:58,017 --> 00:10:02,417
+So we have to look at the underlying arguments driving this massive legislative fracture.
+
+125
+00:10:02,417 --> 00:10:09,937
+Like, why did 331 representatives in the House and the entire Senate agree to trigger such intense global blowback?
+
+126
+00:10:10,437 --> 00:10:15,277
+Well, from the lawmakers' perspective, the primary concern is the global race for artificial intelligence dominance.
+
+127
+00:10:15,537 --> 00:10:22,117
+Right. They see advanced semiconductor chips as the foundational infrastructure for future military capabilities and economic supremacy.
+
+128
+00:10:22,457 --> 00:10:30,417
+Yeah, that unanimous vote signals a deep bipartisan consensus in Congress that restricting this technology is a vital national security imperative.
+
+129
+00:10:30,417 --> 00:10:34,437
+They believe the current export control system is just far too leaky, right?
+
+130
+00:10:34,677 --> 00:10:38,417
+And that advanced manufacturing equipment is still being illegally diverted to adversaries.
+
+131
+00:10:39,297 --> 00:10:42,497
+Exactly. Their legislative calculus is actually pretty straightforward.
+
+132
+00:10:43,077 --> 00:10:47,137
+They want to delay China's AI and military development for as long as possible
+
+133
+00:10:47,137 --> 00:10:51,937
+by deliberately choking off the specialized hardware required to build those advanced models.
+
+134
+00:10:52,217 --> 00:10:56,477
+But on the other hand, the president is operating on a completely different calculus.
+
+135
+00:10:56,857 --> 00:10:57,317
+He really is.
+
+136
+00:10:57,317 --> 00:11:01,957
+In his Truth Social post on Sunday, Trump called the bill hostile and insulting to China.
+
+137
+00:11:02,297 --> 00:11:03,997
+His exact quote is highly revealing.
+
+138
+00:11:04,417 --> 00:11:04,957
+What did he write?
+
+139
+00:11:05,397 --> 00:11:14,137
+He wrote, I will allow this misguided legislation to move forward, but will not sign it because it is so bad and dangerous for our country and its national security.
+
+140
+00:11:14,137 --> 00:11:17,417
+It is a fascinating juxtaposition of priorities, isn't it?
+
+141
+00:11:18,237 --> 00:11:24,097
+Both Congress and the president are citing, quote unquote, national security as their primary motivation here.
+
+142
+00:11:24,097 --> 00:11:30,137
+Yeah. Yet they are arriving at diametrically opposed conclusions about what actually keeps the country secure.
+
+143
+00:11:30,137 --> 00:11:39,097
+It's so ironic. I mean, Congress defines national security as technological containment, basically keeping the physical machines out of the hands of an adversary.
+
+144
+00:11:39,517 --> 00:11:45,737
+Right. And Trump defines national security as avoiding a massive destructive economic conflict.
+
+145
+00:11:46,077 --> 00:11:49,757
+Because his argument focuses heavily on the long term blowback.
+
+146
+00:11:49,757 --> 00:12:01,737
+Exactly. He argues that by cutting off access to Western technology, the U.S. will basically force China into a hyper-accelerated crash course to build their own domestic shipmaking industry from scratch.
+
+147
+00:12:02,317 --> 00:12:08,977
+And if you deny a global superpower access to a critical resource, they will mobilize immense state funding to replicate it.
+
+148
+00:12:09,377 --> 00:12:18,957
+Yeah. Trump's argument suggests that if China becomes entirely self-sufficient in semiconductor manufacturing, the U.S. and its allies permanently lose all of their leverage.
+
+149
+00:12:18,957 --> 00:12:25,897
+And American tech companies lose their biggest global customer base, which, you know, ultimately harms American workers in the long run.
+
+150
+00:12:26,517 --> 00:12:33,817
+It's the classic fear of unintended consequences. But the immediate short-term economic danger is the threat of a broader trade war.
+
+151
+00:12:34,377 --> 00:12:40,817
+Yeah, it is wild that a conflict over microscopic AI chips immediately threatens the American agricultural sector.
+
+152
+00:12:41,097 --> 00:12:41,717
+It really is.
+
+153
+00:12:41,717 --> 00:12:48,577
+Trump specifically pointed out that Beijing could end its pledges to buy American agricultural exports, highlighting soybeans and corn.
+
+154
+00:12:48,957 --> 00:12:53,117
+Which perfectly highlights the mechanics of how modern trade wars are actually fought.
+
+155
+00:12:53,677 --> 00:12:56,317
+When the U.S. restricts high-tech semiconductor exports,
+
+156
+00:12:56,897 --> 00:13:00,077
+China does not typically retaliate by restricting their own tech exports.
+
+157
+00:13:00,517 --> 00:13:03,757
+Right. Instead, they target the political vulnerabilities of the United States.
+
+158
+00:13:04,017 --> 00:13:07,957
+Exactly. China is one of the massive global buyers of American soybeans.
+
+159
+00:13:08,777 --> 00:13:14,297
+By abruptly cutting off those purchases, they can instantly crash commodity prices in the American Midwest.
+
+160
+00:13:14,297 --> 00:13:18,957
+Which inflicts severe, immediate economic pain on American farmers.
+
+161
+00:13:19,217 --> 00:13:24,837
+And that generates massive domestic political pressure on U.S. lawmakers from their own constituents.
+
+162
+00:13:25,377 --> 00:13:30,977
+Yeah. As Trump stated in his post, farmers and everyone else will be forced to pay a very big price.
+
+163
+00:13:31,397 --> 00:13:34,197
+And Beijing is not being subtle about their intentions here either.
+
+164
+00:13:34,317 --> 00:13:34,857
+Not at all.
+
+165
+00:13:35,217 --> 00:13:40,837
+The official response from the Chinese government characterized the legislation as egregious in nature.
+
+166
+00:13:41,077 --> 00:13:41,617
+Egregious.
+
+167
+00:13:41,617 --> 00:13:49,137
+Yeah. When diplomatic channels utilize a word like egregious, they aren't merely expressing disagreement with a policy choice.
+
+168
+00:13:49,397 --> 00:13:55,317
+They're actively framing the legislation as an outrageous, shocking violation of international trade norms.
+
+169
+00:13:55,697 --> 00:14:00,397
+They warned that this law will cause massive disruption and chaos in international supply chains.
+
+170
+00:14:00,617 --> 00:14:03,537
+And most importantly, they delivered a very direct warning.
+
+171
+00:14:04,277 --> 00:14:09,217
+They declared they will resolutely take countermeasures to protect their interests.
+
+172
+00:14:09,617 --> 00:14:10,837
+Take countermeasures.
+
+173
+00:14:10,837 --> 00:14:15,557
+That specific phrase is the geopolitical green light for retaliation.
+
+174
+00:14:16,457 --> 00:14:21,397
+It validates the widespread fears of both the EU Chamber of Commerce and the American agricultural sector.
+
+175
+00:14:21,977 --> 00:14:27,037
+So we're essentially observing a scenario where a United States law aimed strictly at securing technology
+
+176
+00:14:27,037 --> 00:14:32,557
+could easily trigger a cascading global trade conflict affecting multiple interconnected industries.
+
+177
+00:14:32,797 --> 00:14:33,197
+Absolutely.
+
+178
+00:14:33,957 --> 00:14:37,357
+Well, since we are unpacking some pretty dense geopolitical sources today,
+
+179
+00:14:37,357 --> 00:14:41,657
+let's take a quick moment to isolate three essential English phrases from this story that
+
+180
+00:14:41,657 --> 00:14:45,937
+you can take with you. Before we wrap up, let's practice three short phrases from today's story.
+
+181
+00:14:46,837 --> 00:14:50,857
+We will review these slowly, exactly as they were used in the context of the political and
+
+182
+00:14:50,857 --> 00:14:55,597
+economic friction we just analyzed. First, the core concept that both Congress and the
+
+183
+00:14:55,597 --> 00:14:59,537
+President claim to be fiercely protecting, despite having completely opposite strategies
+
+184
+00:14:59,537 --> 00:15:06,837
+on how to achieve it. National security. Again, national security. Second, the phrase used to
+
+185
+00:15:06,837 --> 00:15:11,457
+describe what the president allowed the legislation to do despite flatly refusing to sign it himself.
+
+186
+00:15:11,897 --> 00:15:12,477
+Move forward.
+
+187
+00:15:13,017 --> 00:15:13,477
+Once more.
+
+188
+00:15:13,877 --> 00:15:14,617
+Move forward.
+
+189
+00:15:15,557 --> 00:15:19,837
+And third, the explicit diplomatic warning from China regarding how they plan to respond to this
+
+190
+00:15:19,837 --> 00:15:22,017
+legislation to protect their economic interests.
+
+191
+00:15:22,557 --> 00:15:23,537
+Take countermeasures.
+
+192
+00:15:24,097 --> 00:15:24,657
+One last time.
+
+193
+00:15:24,897 --> 00:15:25,937
+Take countermeasures.
+
+194
+00:15:26,597 --> 00:15:26,937
+Excellent.
+
+195
+00:15:26,937 --> 00:15:32,117
+You know, the mechanisms of global trade are incredibly complex, and this single piece of
+
+196
+00:15:32,117 --> 00:15:36,737
+legislation is pulling on threads that connect political boardrooms in Washington, high-tech
+
+197
+00:15:36,737 --> 00:15:42,337
+factories in Europe and Asia, and agricultural fields in America. Yeah. When one single country
+
+198
+00:15:42,337 --> 00:15:47,937
+attempts to write export rules that apply to the entire globe, it creates a massive, unpredictable
+
+199
+00:15:47,937 --> 00:15:53,037
+ripple effect. And it really leads you with a critical question to mull over. What's up?
+
+200
+00:15:53,277 --> 00:15:58,617
+When these superpowers collide over the technology of the future, who ultimately pays the price in
+
+201
+00:15:58,617 --> 00:16:06,117
+the end. Tech giants, allied nations, farmers, or you, the everyday consumer. Thanks for listening.
+
+202
+00:16:06,377 --> 00:16:07,177
+We'll catch you next time.
