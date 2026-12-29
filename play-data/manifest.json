@@ -1,11 +1,57 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-28T08:45:14+08:00",
+  "generatedAt": "2026-12-29T09:57:17+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
   },
   "episodes": [
+    {
+      "number": 12,
+      "slug": "ep12",
+      "title": "EP12｜圣诞礼物尺码不对想退货？英国消费者权益：线上 14 天无理由、线下没法定权利",
+      "shortTitle": "圣诞礼物尺码不对想退货？英国",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep12.mp3",
+      "gameAudio": "audio-game/ep12.mp3",
+      "notesHtml": "notes/ep12.html",
+      "duration_s": 1147.27,
+      "echo_start_s": 1122.1,
+      "phrases": [
+        "full refund",
+        "proof of purchase",
+        "gift receipt"
+      ],
+      "dataFile": "play-data/ep12.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      },
+      "arcadeV2": {
+        "ready": true,
+        "rev": "54098318",
+        "starter": "p_c202_c323_receipt",
+        "switch": 14,
+        "court": 14,
+        "stealth": 8,
+        "noteHits": 4,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "7f12bae9",
+        "press": 98,
+        "bell": 20,
+        "bellDisjoint": 18,
+        "topicHard": 4,
+        "reason": ""
+      }
+    },
     {
       "number": 11,
       "slug": "ep11",

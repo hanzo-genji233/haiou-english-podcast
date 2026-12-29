@@ -204,5 +204,25 @@
     "audio": "audio/ep11.mp3",
     "srt": "subtitles/ep11.srt",
     "notes": "notes/ep11.md"
+  },
+  {
+    "number": 12,
+    "slug": "ep12",
+    "guid": "haiou-ep12",
+    "title": "EP12｜圣诞礼物尺码不对想退货？英国消费者权益：线上 14 天无理由、线下没法定权利",
+    "summary": "圣诞礼物不合身想退货？英国法律上拥有权利的是买礼物的人：有缺陷 30 天内全额退款、责任在零售商；实体店「只是不合身」没有法定退换权，网购则有送达起 14 天无理由退货。这件圣诞毛衣该怎么退？",
+    "phrases": [
+      "full refund",
+      "proof of purchase",
+      "gift receipt"
+    ],
+    "source_label": "BBC Business: 'I'm not a size 10!' - Your rights to return Christmas presents",
+    "source_url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+    "pub_date": "2026-12-29T09:57:17+08:00",
+    "echo_start_s": 1122.1,
+    "outro_start_s": 1144.7,
+    "audio": "audio/ep12.mp3",
+    "srt": "subtitles/ep12.srt",
+    "notes": "notes/ep12.md"
   }
 ]

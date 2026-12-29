@@ -1,0 +1,3761 @@
+{
+  "slug": "ep12",
+  "number": 12,
+  "title": "EP12｜圣诞礼物尺码不对想退货？英国消费者权益：线上 14 天无理由、线下没法定权利",
+  "shortTitle": "圣诞礼物尺码不对想退货？英国",
+  "audio": "audio/ep12.mp3",
+  "gameAudio": "audio-game/ep12.mp3",
+  "notesHtml": "notes/ep12.html",
+  "sourceLabel": "BBC Business: 'I'm not a size 10!' - Your rights to return Christmas presents",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
+  "sniper": [
+    {
+      "id": "ep12-s1",
+      "clipStart": 284.31,
+      "clipEnd": 294.01,
+      "sentence": "And within those 30 days, they are legally entitled to a ____, not store credit, not a forced exchange, but their actual money back.",
+      "fullSentence": "And within those 30 days, they are legally entitled to a full refund, not store credit, not a forced exchange, but their actual money back.",
+      "answer": "full refund",
+      "choices": [
+        {
+          "text": "full refund",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "full rehfund",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「full refund」，不是「full rehfund」，耳朵该清灰啦。"
+        },
+        {
+          "text": "refund full",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「全额退款」结果冒出「refund full」，老外当场皱眉。"
+        },
+        {
+          "text": "ombudsman service",
+          "tag": "context",
+          "roast": "串台啦！「ombudsman service」意思是「申诉专员服务（消费纠纷独立调解机构）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "全额退款",
+      "tipZh": "`full` 的 `/l/` 轻收，`refund` 重音在 `fúnd`（名词）"
+    },
+    {
+      "id": "ep12-s2",
+      "clipStart": 671.89,
+      "clipEnd": 676.89,
+      "sentence": "But the law actually requires ____.",
+      "fullSentence": "But the law actually requires proof of purchase.",
+      "answer": "proof of purchase",
+      "choices": [
+        {
+          "text": "proof of purchase",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "proof of purchahse",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「proof of purchase」，不是「proof of purchahse」，耳朵该清灰啦。"
+        },
+        {
+          "text": "purchase of proof",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「购买证明」结果冒出「purchase of proof」，老外当场皱眉。"
+        },
+        {
+          "text": "get fobbed off",
+          "tag": "context",
+          "roast": "串台啦！「get fobbed off」意思是「被敷衍、被打发走（英式口语）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "购买证明",
+      "tipZh": "`proof‿of` 连读，`purchase` 重音在 `púr`，`chase` 轻收"
+    },
+    {
+      "id": "ep12-s3",
+      "clipStart": 712.81,
+      "clipEnd": 718.09,
+      "sentence": "And this is exactly why the invention of the ____ was so vital for the retail industry.",
+      "fullSentence": "And this is exactly why the invention of the gift receipt was so vital for the retail industry.",
+      "answer": "gift receipt",
+      "choices": [
+        {
+          "text": "gift receipt",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "gift reseipt",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「gift receipt」，不是「gift reseipt」，耳朵该清灰啦。"
+        },
+        {
+          "text": "receipt gift",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「礼物小票（不显示价格、方便收礼人退换）」结果冒出「receipt gift」，老外当场皱眉。"
+        },
+        {
+          "text": "re-gift",
+          "tag": "context",
+          "roast": "串台啦！「re-gift」意思是「把收到的礼物转送别人」，语境对不上。"
+        }
+      ],
+      "meaningZh": "礼物小票（不显示价格、方便收礼人退换）",
+      "tipZh": "`gift` 的 `/t/` 轻收，`receipt` 中 `p` 不发音，读 `/rɪˈsiːt/`"
+    },
+    {
+      "id": "ep12-s4",
+      "clipStart": 906.63,
+      "clipEnd": 914.43,
+      "sentence": "The speaker said the phrase \"____\" in this episode.",
+      "fullSentence": "The speaker said the phrase \"returns and exchanges\" in this episode.",
+      "answer": "returns and exchanges",
+      "choices": [
+        {
+          "text": "returns and exchanges",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "returns and exchahnges",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「returns and exchanges」，不是「returns and exchahnges」，耳朵该清灰啦。"
+        },
+        {
+          "text": "exchanges and returns",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「退货与换货」结果冒出「exchanges and returns」，老外当场皱眉。"
+        },
+        {
+          "text": "customer loyalty",
+          "tag": "context",
+          "roast": "串台啦！「customer loyalty」意思是「顾客忠诚度」，语境对不上。"
+        }
+      ],
+      "meaningZh": "退货与换货",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep12-s5",
+      "clipStart": 263.43,
+      "clipEnd": 271.41,
+      "sentence": "If an item is damaged, faulty, ____, or simply not fit for its basic purpose, the law is incredibly strict.",
+      "fullSentence": "If an item is damaged, faulty, not as described, or simply not fit for its basic purpose, the law is incredibly strict.",
+      "answer": "not as described",
+      "choices": [
+        {
+          "text": "not as described",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "not as deskribed",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「not as described」，不是「not as deskribed」，耳朵该清灰啦。"
+        },
+        {
+          "text": "described as not",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「与描述不符」结果冒出「described as not」，老外当场皱眉。"
+        },
+        {
+          "text": "a written complaint",
+          "tag": "context",
+          "roast": "串台啦！「a written complaint」意思是「书面投诉」，语境对不上。"
+        }
+      ],
+      "meaningZh": "与描述不符",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep12-s6",
+      "clipStart": 624.09,
+      "clipEnd": 629.51,
+      "sentence": "You also cannot return ____, like a bouquet of flowers or a box of fresh food.",
+      "fullSentence": "You also cannot return perishable goods, like a bouquet of flowers or a box of fresh food.",
+      "answer": "perishable goods",
+      "choices": [
+        {
+          "text": "perishable goods",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "perishahble goods",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「perishable goods」，不是「perishahble goods」，耳朵该清灰啦。"
+        },
+        {
+          "text": "goods perishable",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「易腐商品」结果冒出「goods perishable」，老外当场皱眉。"
+        },
+        {
+          "text": "ombudsman service",
+          "tag": "context",
+          "roast": "串台啦！「ombudsman service」意思是「申诉专员服务（消费纠纷独立调解机构）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "易腐商品",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "圣诞礼物尺码不对想退货？英国消费者权益：线上 14 天无理由、线下没法定权利｜海鸥法庭",
+    "caseIntro": "圣诞礼物不合身想退货？英国法律上拥有权利的是买礼物的人：有缺陷 30 天内全额退款、责任在零售商；实体店「只是不合身」没有法定退换权，网购则有送达起 14 天无理由退货。这件圣诞毛衣该怎么退？",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep12-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 263.43,
+          "end": 271.41,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "full refund",
+            "cardEn": "And within those 30 days, they are legally entitled to a full refund, not store credit, not a forced exchange, but their actual money back.",
+            "cardZh": "节目原声重点：「full refund」——全额退款。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"full refund\" against me?!",
+            "reactionZh": "等等——你居然用「full refund」反将我一军？！",
+            "explanationZh": "用本期真实表达 full refund（全额退款）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "purchase of proof",
+            "cardEn": "purchase of proof — is that the right wording?",
+            "cardZh": "「purchase of proof」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「purchase of proof」是中式硬拼，地道说法是 proof of purchase。"
+          },
+          {
+            "id": "c",
+            "phrase": "gift receipt",
+            "cardEn": "Let's talk about \"gift receipt\" instead — 礼物小票（不显示价格、方便收礼人退换）!",
+            "cardZh": "不如聊聊「gift receipt」——礼物小票（不显示价格、方便收礼人退换）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "gift receipt 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep12-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 284.31,
+          "end": 294.01,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "proof of purchase",
+            "cardEn": "But the law actually requires proof of purchase.",
+            "cardZh": "节目原声重点：「proof of purchase」——购买证明。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"proof of purchase\" against me?!",
+            "reactionZh": "等等——你居然用「proof of purchase」反将我一军？！",
+            "explanationZh": "用本期真实表达 proof of purchase（购买证明）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "receipt gift",
+            "cardEn": "receipt gift — is that the right wording?",
+            "cardZh": "「receipt gift」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「receipt gift」是中式硬拼，地道说法是 gift receipt。"
+          },
+          {
+            "id": "c",
+            "phrase": "returns and exchanges",
+            "cardEn": "Let's talk about \"returns and exchanges\" instead — 退货与换货!",
+            "cardZh": "不如聊聊「returns and exchanges」——退货与换货！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "returns and exchanges 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep12-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 489.03,
+          "end": 495.57,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "gift receipt",
+            "cardEn": "And this is exactly why the invention of the gift receipt was so vital for the retail industry.",
+            "cardZh": "节目原声重点：「gift receipt」——礼物小票（不显示价格、方便收礼人退换）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"gift receipt\" against me?!",
+            "reactionZh": "等等——你居然用「gift receipt」反将我一军？！",
+            "explanationZh": "用本期真实表达 gift receipt（礼物小票（不显示价格、方便收礼人退换））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "exchanges and returns",
+            "cardEn": "exchanges and returns — is that the right wording?",
+            "cardZh": "「exchanges and returns」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「exchanges and returns」是中式硬拼，地道说法是 returns and exchanges。"
+          },
+          {
+            "id": "c",
+            "phrase": "not as described",
+            "cardEn": "Let's talk about \"not as described\" instead — 与描述不符!",
+            "cardZh": "不如聊聊「not as described」——与描述不符！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "not as described 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep12-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 718.45,
+          "end": 727.95,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "returns and exchanges",
+            "cardEn": "The speaker said the phrase \"returns and exchanges\" in this episode.",
+            "cardZh": "节目原声重点：「returns and exchanges」——退货与换货。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"returns and exchanges\" against me?!",
+            "reactionZh": "等等——你居然用「returns and exchanges」反将我一军？！",
+            "explanationZh": "用本期真实表达 returns and exchanges（退货与换货）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "described as not",
+            "cardEn": "described as not — is that the right wording?",
+            "cardZh": "「described as not」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「described as not」是中式硬拼，地道说法是 not as described。"
+          },
+          {
+            "id": "c",
+            "phrase": "perishable goods",
+            "cardEn": "Let's talk about \"perishable goods\" instead — 易腐商品!",
+            "cardZh": "不如聊聊「perishable goods」——易腐商品！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "perishable goods 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep12-e1",
+      "phrase": "full refund",
+      "meaningZh": "全额退款",
+      "phoneticTip": "`full` 的 `/l/` 轻收，`refund` 重音在 `fúnd`（名词）",
+      "exampleEn": "By law, you can get a full refund within 30 days of it being bought.",
+      "clipStart": 284.31,
+      "clipEnd": 294.01,
+      "tiles": [
+        "full",
+        "refund"
+      ]
+    },
+    {
+      "id": "ep12-e2",
+      "phrase": "proof of purchase",
+      "meaningZh": "购买证明",
+      "phoneticTip": "`proof‿of` 连读，`purchase` 重音在 `púr`，`chase` 轻收",
+      "exampleEn": "A shop might ask for proof of purchase, such as a bank statement.",
+      "clipStart": 671.89,
+      "clipEnd": 675.39,
+      "tiles": [
+        "proof",
+        "of",
+        "purchase"
+      ]
+    },
+    {
+      "id": "ep12-e3",
+      "phrase": "gift receipt",
+      "meaningZh": "礼物小票（不显示价格、方便收礼人退换）",
+      "phoneticTip": "`gift` 的 `/t/` 轻收，`receipt` 中 `p` 不发音，读 `/rɪˈsiːt/`",
+      "exampleEn": "Lots of shops give gift receipts, so the receiver can return the item.",
+      "clipStart": 712.81,
+      "clipEnd": 718.09,
+      "tiles": [
+        "gift",
+        "receipt"
+      ]
+    },
+    {
+      "id": "ep12-e4",
+      "phrase": "returns and exchanges",
+      "meaningZh": "退货与换货",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "The speaker said the phrase \"returns and exchanges\" in this episode.",
+      "clipStart": 906.63,
+      "clipEnd": 914.43,
+      "tiles": [
+        "returns",
+        "and",
+        "exchanges"
+      ]
+    },
+    {
+      "id": "ep12-e5",
+      "phrase": "not as described",
+      "meaningZh": "与描述不符",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "If an item is damaged, faulty, not as described, or simply not fit for its basic purpose, the law is incredibly strict.",
+      "clipStart": 263.43,
+      "clipEnd": 271.41,
+      "tiles": [
+        "not",
+        "as",
+        "described"
+      ]
+    },
+    {
+      "id": "ep12-e6",
+      "phrase": "perishable goods",
+      "meaningZh": "易腐商品",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "You also cannot return perishable goods, like a bouquet of flowers or a box of fresh food.",
+      "clipStart": 624.09,
+      "clipEnd": 629.51,
+      "tiles": [
+        "perishable",
+        "goods"
+      ]
+    }
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "54098318",
+    "clips": {
+      "c103_103": {
+        "startSec": 384.12,
+        "endSec": 387.22,
+        "cueIds": [
+          103
+        ],
+        "text": "the buyer is no longer automatically entitled to demand a full refund."
+      },
+      "c109_109": {
+        "startSec": 404.62,
+        "endSec": 409.24,
+        "cueIds": [
+          109
+        ],
+        "text": "So we have been focusing heavily on faulty goods, broken screens, ripped seams, that sort of thing."
+      },
+      "c132_132": {
+        "startSec": 485.8,
+        "endSec": 488.98,
+        "cueIds": [
+          132
+        ],
+        "text": "The article notes that if that exact same jacket was bought online,"
+      },
+      "c168_168": {
+        "startSec": 591.28,
+        "endSec": 594.46,
+        "cueIds": [
+          168
+        ],
+        "text": "But there have to be limits to this 14-day online rule."
+      },
+      "c169_169": {
+        "startSec": 594.68,
+        "endSec": 599.26,
+        "cueIds": [
+          169
+        ],
+        "text": "I mean, you can't just buy and return absolutely anything on the Internet, right?"
+      },
+      "c180_180": {
+        "startSec": 624.44,
+        "endSec": 629.06,
+        "cueIds": [
+          180
+        ],
+        "text": "You also cannot return perishable goods, like a bouquet of flowers or a box of fresh food."
+      },
+      "c189_189": {
+        "startSec": 659.42,
+        "endSec": 663.22,
+        "cueIds": [
+          189
+        ],
+        "text": "Technically, you do not need a traditional paper receipt to get a refund."
+      },
+      "c193_193": {
+        "startSec": 672.24,
+        "endSec": 674.88,
+        "cueIds": [
+          193
+        ],
+        "text": "But the law actually requires proof of purchase."
+      },
+      "c197_197": {
+        "startSec": 686.12,
+        "endSec": 688.24,
+        "cueIds": [
+          197
+        ],
+        "text": "But think about the social nightmare that creates."
+      },
+      "c202_202": {
+        "startSec": 713.16,
+        "endSec": 717.64,
+        "cueIds": [
+          202
+        ],
+        "text": "And this is exactly why the invention of the gift receipt was so vital for the retail industry."
+      },
+      "c208_208": {
+        "startSec": 734.9,
+        "endSec": 737.02,
+        "cueIds": [
+          208
+        ],
+        "text": "removing all of that social friction we just talked about."
+      },
+      "c233_233": {
+        "startSec": 816.94,
+        "endSec": 821.2,
+        "cueIds": [
+          233
+        ],
+        "text": "Imagine your relative buys you a 200-pound coffee machine on their credit card."
+      },
+      "c246_246": {
+        "startSec": 860.78,
+        "endSec": 865.02,
+        "cueIds": [
+          246
+        ],
+        "text": "So the buyer can file a claim directly with their credit card provider to get the 200 pounds refunded."
+      },
+      "c252_252": {
+        "startSec": 882.92,
+        "endSec": 886.12,
+        "cueIds": [
+          252
+        ],
+        "text": "the vast difference between in-store and online rights."
+      },
+      "c27_27": {
+        "startSec": 91.44,
+        "endSec": 95.46,
+        "cueIds": [
+          27
+        ],
+        "text": "The piece lays out the exact UK consumer rights for returning Christmas presents."
+      },
+      "c305_305": {
+        "startSec": 1052.38,
+        "endSec": 1055.24,
+        "cueIds": [
+          305
+        ],
+        "text": "The law protects me from being scammed with a broken gadget,"
+      },
+      "c307_307": {
+        "startSec": 1060.92,
+        "endSec": 1064.8,
+        "cueIds": [
+          307
+        ],
+        "text": "The system balances strict legal protections against objective failures"
+      },
+      "c320_320": {
+        "startSec": 1103.88,
+        "endSec": 1107.4,
+        "cueIds": [
+          320
+        ],
+        "text": "Will you track down the proof of purchase and brave the customer service desk?"
+      },
+      "c323_323": {
+        "startSec": 1114.56,
+        "endSec": 1118.22,
+        "cueIds": [
+          323
+        ],
+        "text": "Will you be the hero who proactively asks the cashier for a gift receipt?"
+      },
+      "c33_33": {
+        "startSec": 116.46,
+        "endSec": 120.48,
+        "cueIds": [
+          33
+        ],
+        "text": "But the reality of consumer law works on a completely different mechanism entirely."
+      },
+      "c37_37": {
+        "startSec": 131.28,
+        "endSec": 135.14,
+        "cueIds": [
+          37
+        ],
+        "text": "Like, who actually holds the legal power to take an item back to the shop?"
+      },
+      "c38_38": {
+        "startSec": 136.16,
+        "endSec": 139.4,
+        "cueIds": [
+          38
+        ],
+        "text": "Technically, the legal rights belong strictly to the buyer."
+      },
+      "c46_46": {
+        "startSec": 171.22,
+        "endSec": 173.26,
+        "cueIds": [
+          46
+        ],
+        "text": "Oh, so the contract is just with her."
+      },
+      "c53_53": {
+        "startSec": 201.66,
+        "endSec": 203.68,
+        "cueIds": [
+          53
+        ],
+        "text": "The contract is between me and the concert venue."
+      },
+      "c56_56": {
+        "startSec": 215.76,
+        "endSec": 218.94,
+        "cueIds": [
+          56
+        ],
+        "text": "The retailer's legal and financial obligation is tethered to the person who paid them."
+      },
+      "c66_66": {
+        "startSec": 255.34,
+        "endSec": 258.24,
+        "cueIds": [
+          66
+        ],
+        "text": "The gadget is totally broken or the sweater has a massive hole in the sleeve."
+      },
+      "c72_72": {
+        "startSec": 274.16,
+        "endSec": 277.4,
+        "cueIds": [
+          72
+        ],
+        "text": "The shop or the online retailer absolutely must take it back."
+      },
+      "c82_82": {
+        "startSec": 313.78,
+        "endSec": 318.4,
+        "cueIds": [
+          82
+        ],
+        "text": "It absolutely is a deflection tactic, and the law explicitly prohibits it."
+      }
+    },
+    "notes": {
+      "full_refund": {
+        "en": "full refund",
+        "zh": "全额退款",
+        "tip": "`full` 的 `/l/` 轻收，`refund` 重音在 `fúnd`（名词）",
+        "example": "By law, you can get a full refund within 30 days of it being bought."
+      },
+      "gift_receipt": {
+        "en": "gift receipt",
+        "zh": "礼物小票（不显示价格、方便收礼人退换）",
+        "tip": "`gift` 的 `/t/` 轻收，`receipt` 中 `p` 不发音，读 `/rɪˈsiːt/`",
+        "example": "Lots of shops give gift receipts, so the receiver can return the item."
+      },
+      "perishable_goods": {
+        "en": "perishable goods",
+        "zh": "易腐商品",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "You also cannot return perishable goods, like a bouquet of flowers or a box of fresh food."
+      },
+      "proof_of_purchase": {
+        "en": "proof of purchase",
+        "zh": "购买证明",
+        "tip": "`proof‿of` 连读，`purchase` 重音在 `púr`，`chase` 轻收",
+        "example": "A shop might ask for proof of purchase, such as a bank statement."
+      }
+    },
+    "pairs": {
+      "p_c103_c189_refund": {
+        "anchor": "refund",
+        "clipIds": [
+          "c103_103",
+          "c189_189"
+        ],
+        "windows": [
+          "a full refund",
+          "get a refund"
+        ],
+        "noteIds": [
+          "full_refund",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c109_c180_goods": {
+        "anchor": "goods",
+        "clipIds": [
+          "c109_109",
+          "c180_180"
+        ],
+        "windows": [
+          "heavily on faulty goods",
+          "return perishable goods like"
+        ],
+        "noteIds": [
+          null,
+          "perishable_goods"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c132_c168_online": {
+        "anchor": "online",
+        "clipIds": [
+          "c132_132",
+          "c168_168"
+        ],
+        "windows": [
+          "jacket was bought online",
+          "this 14-day online rule"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c193_c320_proof": {
+        "anchor": "proof",
+        "clipIds": [
+          "c193_193",
+          "c320_320"
+        ],
+        "windows": [
+          "requires proof of purchase",
+          "the proof of purchase"
+        ],
+        "noteIds": [
+          "proof_of_purchase",
+          "proof_of_purchase"
+        ],
+        "match": [
+          "exact",
+          "exact"
+        ]
+      },
+      "p_c197_c208_social": {
+        "anchor": "social",
+        "clipIds": [
+          "c197_197",
+          "c208_208"
+        ],
+        "windows": [
+          "think about the social",
+          "all of that social"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c202_c323_receipt": {
+        "anchor": "receipt",
+        "clipIds": [
+          "c202_202",
+          "c323_323"
+        ],
+        "windows": [
+          "invention of the gift receipt",
+          "cashier for a gift receipt"
+        ],
+        "noteIds": [
+          "gift_receipt",
+          "gift_receipt"
+        ],
+        "match": [
+          "exact",
+          "exact"
+        ]
+      },
+      "p_c233_c246_credit": {
+        "anchor": "credit",
+        "clipIds": [
+          "c233_233",
+          "c246_246"
+        ],
+        "windows": [
+          "machine on their credit",
+          "directly with their credit"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c27_c33_consumer": {
+        "anchor": "consumer",
+        "clipIds": [
+          "c27_27",
+          "c33_33"
+        ],
+        "windows": [
+          "the exact uk consumer",
+          "the reality of consumer"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c37_c307_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c37_37",
+          "c307_307"
+        ],
+        "windows": [
+          "holds the legal power",
+          "system balances strict legal"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c38_c56_legal": {
+        "anchor": "legal",
+        "clipIds": [
+          "c38_38",
+          "c56_56"
+        ],
+        "windows": [
+          "technically the legal rights",
+          "retailer's legal and financial"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c46_c53_contract": {
+        "anchor": "contract",
+        "clipIds": [
+          "c46_46",
+          "c53_53"
+        ],
+        "windows": [
+          "the contract is just",
+          "the contract is between"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c66_c305_broken": {
+        "anchor": "broken",
+        "clipIds": [
+          "c66_66",
+          "c305_305"
+        ],
+        "windows": [
+          "gadget is totally broken",
+          "scammed with a broken"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c72_c252_online": {
+        "anchor": "online",
+        "clipIds": [
+          "c72_72",
+          "c252_252"
+        ],
+        "windows": [
+          "shop or the online",
+          "between in-store and online"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c82_c169_absolutely": {
+        "anchor": "absolutely",
+        "clipIds": [
+          "c82_82",
+          "c169_169"
+        ],
+        "windows": [
+          "absolutely is a deflection",
+          "buy and return absolutely"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c202_c323_receipt",
+      "p_c193_c320_proof",
+      "p_c109_c180_goods",
+      "p_c103_c189_refund",
+      "p_c27_c33_consumer",
+      "p_c132_c168_online",
+      "p_c197_c208_social",
+      "p_c46_c53_contract",
+      "p_c233_c246_credit",
+      "p_c37_c307_legal",
+      "p_c82_c169_absolutely",
+      "p_c66_c305_broken",
+      "p_c72_c252_online",
+      "p_c38_c56_legal"
+    ],
+    "court": [
+      "p_c202_c323_receipt",
+      "p_c193_c320_proof",
+      "p_c109_c180_goods",
+      "p_c103_c189_refund",
+      "p_c27_c33_consumer",
+      "p_c132_c168_online",
+      "p_c197_c208_social",
+      "p_c46_c53_contract",
+      "p_c233_c246_credit",
+      "p_c37_c307_legal",
+      "p_c82_c169_absolutely",
+      "p_c66_c305_broken",
+      "p_c72_c252_online",
+      "p_c38_c56_legal"
+    ],
+    "stealth": [
+      "p_c202_c323_receipt",
+      "p_c193_c320_proof",
+      "p_c109_c180_goods",
+      "p_c103_c189_refund",
+      "p_c27_c33_consumer",
+      "p_c132_c168_online",
+      "p_c197_c208_social",
+      "p_c46_c53_contract"
+    ],
+    "starter": "p_c202_c323_receipt"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "7f12bae9",
+    "press": [
+      {
+        "id": "ep12-p01",
+        "startSec": 51.34,
+        "endSec": 54.62,
+        "cueIds": [
+          12
+        ],
+        "text": "You're sitting there with a frozen smile on your face, weighing your options.",
+        "tiles": [
+          "knowing",
+          "sitting",
+          "anyone",
+          "frozen",
+          "cashier",
+          "smile"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p02",
+        "startSec": 58.96,
+        "endSec": 62.58,
+        "cueIds": [
+          16
+        ],
+        "text": "Do you ask for the receipt and completely ruin the magic of the moment?",
+        "tiles": [
+          "standing",
+          "completely",
+          "prove",
+          "receipt",
+          "coffee",
+          "ruin"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p03",
+        "startSec": 75.52,
+        "endSec": 80.9,
+        "cueIds": [
+          21
+        ],
+        "text": "And trying to navigate return policies often feels like taking a pop quiz in consumer law.",
+        "tiles": [
+          "navigate",
+          "trying",
+          "solves",
+          "scenario",
+          "return",
+          "choose"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p04",
+        "startSec": 84.34,
+        "endSec": 87.52,
+        "cueIds": [
+          23
+        ],
+        "text": "We are looking at a BBC News business article by Kevin Peachy.",
+        "tiles": [
+          "absorbed",
+          "business",
+          "news",
+          "today",
+          "change",
+          "looking"
+        ],
+        "targets": [
+          5,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p05",
+        "startSec": 91.44,
+        "endSec": 95.46,
+        "cueIds": [
+          27
+        ],
+        "text": "The piece lays out the exact UK consumer rights for returning Christmas presents.",
+        "tiles": [
+          "purely",
+          "exact",
+          "lays",
+          "piece",
+          "decades",
+          "brings"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p06",
+        "startSec": 106.72,
+        "endSec": 110.66,
+        "cueIds": [
+          30
+        ],
+        "text": "Understanding these rules is crucial because people frequently operate on assumptions.",
+        "tiles": [
+          "understanding",
+          "value",
+          "historically",
+          "apply",
+          "crucial",
+          "rules"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p07",
+        "startSec": 116.46,
+        "endSec": 120.48,
+        "cueIds": [
+          33
+        ],
+        "text": "But the reality of consumer law works on a completely different mechanism entirely.",
+        "tiles": [
+          "tickets",
+          "share",
+          "works",
+          "reality",
+          "consumer",
+          "refund"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p08",
+        "startSec": 123.36,
+        "endSec": 127.5,
+        "cueIds": [
+          35
+        ],
+        "text": "Because before we can even think about putting on a coat and driving back to the shopping center,",
+        "tiles": [
+          "driving",
+          "forms",
+          "listening",
+          "returning",
+          "putting",
+          "coat"
+        ],
+        "targets": [
+          4,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p09",
+        "startSec": 127.5,
+        "endSec": 131.06,
+        "cueIds": [
+          36
+        ],
+        "text": "we have to establish the foundational rule of returns.",
+        "tiles": [
+          "foundational",
+          "facilitated",
+          "rule",
+          "holidays",
+          "takes",
+          "establish"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p10",
+        "startSec": 131.28,
+        "endSec": 135.14,
+        "cueIds": [
+          37
+        ],
+        "text": "Like, who actually holds the legal power to take an item back to the shop?",
+        "tiles": [
+          "holds",
+          "returns",
+          "year",
+          "power",
+          "shake",
+          "legal"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p11",
+        "startSec": 136.16,
+        "endSec": 139.4,
+        "cueIds": [
+          38
+        ],
+        "text": "Technically, the legal rights belong strictly to the buyer.",
+        "tiles": [
+          "shift",
+          "technically",
+          "rights",
+          "shiny",
+          "legal",
+          "conversation"
+        ],
+        "targets": [
+          1,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p12",
+        "startSec": 139.92,
+        "endSec": 144.8,
+        "cueIds": [
+          39
+        ],
+        "text": "They do not transfer to the receiver of the gift just because the physical box changed hands.",
+        "tiles": [
+          "receiver",
+          "painless",
+          "strict",
+          "transfer",
+          "gift",
+          "donate"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p13",
+        "startSec": 157.96,
+        "endSec": 162.68,
+        "cueIds": [
+          43
+        ],
+        "text": "Legally speaking, no, they don't. You see, consumer law is built around the concept of a financial contract.",
+        "tiles": [
+          "consumer",
+          "speaking",
+          "pounds",
+          "legally",
+          "absolute",
+          "sleeve"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p14",
+        "startSec": 173.54,
+        "endSec": 177.14,
+        "cueIds": [
+          47
+        ],
+        "text": "Exactly. The store made an agreement with her, not with you.",
+        "tiles": [
+          "store",
+          "shopper",
+          "anxiety",
+          "exactly",
+          "wild",
+          "agreement"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p15",
+        "startSec": 188.12,
+        "endSec": 191.7,
+        "cueIds": [
+          50
+        ],
+        "text": "I think of it kind of like buying a concert ticket for a friend.",
+        "tiles": [
+          "concert",
+          "kind",
+          "arrives",
+          "distance",
+          "buying",
+          "signs"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p16",
+        "startSec": 215.76,
+        "endSec": 218.94,
+        "cueIds": [
+          56
+        ],
+        "text": "The retailer's legal and financial obligation is tethered to the person who paid them.",
+        "tiles": [
+          "legal",
+          "obligation",
+          "financial",
+          "executing",
+          "heavily",
+          "living"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p17",
+        "startSec": 220.74,
+        "endSec": 226.34,
+        "cueIds": [
+          58
+        ],
+        "text": "Yeah. Historically, this actually traces back to the old principle of caveat emptor or buyer beware.",
+        "tiles": [
+          "principle",
+          "importantly",
+          "traces",
+          "historically",
+          "frustration",
+          "selling"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p18",
+        "startSec": 226.78,
+        "endSec": 231.02,
+        "cueIds": [
+          59
+        ],
+        "text": "Over the decades, governments stepped in to create consumer protection laws to balance the scales.",
+        "tiles": [
+          "mortar",
+          "stepped",
+          "governments",
+          "means",
+          "experience",
+          "decades"
+        ],
+        "targets": [
+          5,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p19",
+        "startSec": 231.02,
+        "endSec": 235.4,
+        "cueIds": [
+          60
+        ],
+        "text": "but they built those laws around the person actually making the purchase.",
+        "tiles": [
+          "jacket",
+          "realize",
+          "laws",
+          "unpacked",
+          "built",
+          "making"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p20",
+        "startSec": 244.16,
+        "endSec": 248.98,
+        "cueIds": [
+          63
+        ],
+        "text": "So let's shift from who holds the rights to what those rights actually look like in practice.",
+        "tiles": [
+          "retail",
+          "holds",
+          "hands",
+          "high",
+          "rights",
+          "shift"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p21",
+        "startSec": 249.38,
+        "endSec": 254.5,
+        "cueIds": [
+          64
+        ],
+        "text": "I want to start with objective failures. Let's say the product is just bad.",
+        "tiles": [
+          "start",
+          "thought",
+          "ownership",
+          "failures",
+          "november",
+          "objective"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p22",
+        "startSec": 258.64,
+        "endSec": 262.7,
+        "cueIds": [
+          67
+        ],
+        "text": "The BBC article is very specific about the rules for faulty goods.",
+        "tiles": [
+          "article",
+          "rules",
+          "penalizing",
+          "saves",
+          "specific",
+          "sweater"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p23",
+        "startSec": 274.16,
+        "endSec": 277.4,
+        "cueIds": [
+          72
+        ],
+        "text": "The shop or the online retailer absolutely must take it back.",
+        "tiles": [
+          "mechanics",
+          "shop",
+          "online",
+          "ripped",
+          "need",
+          "retailer"
+        ],
+        "targets": [
+          1,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p24",
+        "startSec": 277.56,
+        "endSec": 282.92,
+        "cueIds": [
+          73
+        ],
+        "text": "By law, the buyer has a 30-day window from the date of purchase to reject the item completely.",
+        "tiles": [
+          "works",
+          "tire",
+          "window",
+          "issue",
+          "date",
+          "buyer"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p25",
+        "startSec": 294.14,
+        "endSec": 297.98,
+        "cueIds": [
+          77
+        ],
+        "text": "So what does this all mean for the consumer standing at the customer service desk?",
+        "tiles": [
+          "landscape",
+          "consumer",
+          "customer",
+          "liable",
+          "actual",
+          "standing"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p26",
+        "startSec": 310.08,
+        "endSec": 313.78,
+        "cueIds": [
+          81
+        ],
+        "text": "It feels like a deliberate tactic to just tire the customer out, you know.",
+        "tiles": [
+          "vital",
+          "field",
+          "function",
+          "deliberate",
+          "feels",
+          "tactic"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p27",
+        "startSec": 313.78,
+        "endSec": 318.4,
+        "cueIds": [
+          82
+        ],
+        "text": "It absolutely is a deflection tactic, and the law explicitly prohibits it.",
+        "tiles": [
+          "absolutely",
+          "tactic",
+          "deflection",
+          "awkwardness",
+          "shopped",
+          "commitment"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p28",
+        "startSec": 319.1,
+        "endSec": 323.86,
+        "cueIds": [
+          83
+        ],
+        "text": "The burden to resolve a faulty product lies entirely with the retailer, not the manufacturer.",
+        "tiles": [
+          "faulty",
+          "name",
+          "starts",
+          "resolve",
+          "burden",
+          "concept"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p29",
+        "startSec": 335.14,
+        "endSec": 339.86,
+        "cueIds": [
+          87
+        ],
+        "text": "The buyer handed their cash to the local electronics shop, not to a factory overseas.",
+        "tiles": [
+          "cash",
+          "center",
+          "hold",
+          "handed",
+          "none",
+          "buyer"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p30",
+        "startSec": 344.26,
+        "endSec": 348.26,
+        "cueIds": [
+          89
+        ],
+        "text": "the retailer absorbed the legal responsibility to provide a working product.",
+        "tiles": [
+          "retailer",
+          "tear",
+          "legal",
+          "social",
+          "analogy",
+          "absorbed"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p31",
+        "startSec": 354.2,
+        "endSec": 357.46,
+        "cueIds": [
+          93
+        ],
+        "text": "when they are within that 30-day window for a faulty item.",
+        "tiles": [
+          "genuine",
+          "faulty",
+          "window",
+          "normal",
+          "item",
+          "always"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p32",
+        "startSec": 368.38,
+        "endSec": 372.46,
+        "cueIds": [
+          98
+        ],
+        "text": "but your relative actually bought it during a Black Friday sale back in November.",
+        "tiles": [
+          "bought",
+          "factory",
+          "relative",
+          "black",
+          "transfer",
+          "easier"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p33",
+        "startSec": 384.12,
+        "endSec": 387.22,
+        "cueIds": [
+          103
+        ],
+        "text": "the buyer is no longer automatically entitled to demand a full refund.",
+        "tiles": [
+          "longer",
+          "caught",
+          "automatically",
+          "replacement",
+          "buyer",
+          "current"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": [
+          "full_refund"
+        ]
+      },
+      {
+        "id": "ep12-p34",
+        "startSec": 389.42,
+        "endSec": 394.44,
+        "cueIds": [
+          105
+        ],
+        "text": "Instead, the retailer gets the option to offer a repair or a replacement first.",
+        "tiles": [
+          "bankrupt",
+          "gets",
+          "instead",
+          "buys",
+          "resolve",
+          "retailer"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p35",
+        "startSec": 394.94,
+        "endSec": 398.88,
+        "cueIds": [
+          106
+        ],
+        "text": "Only if they cannot repair or replace the item can you then push for a refund.",
+        "tiles": [
+          "recipient",
+          "repair",
+          "cannot",
+          "replace",
+          "date",
+          "trying"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p36",
+        "startSec": 399.3,
+        "endSec": 403.18,
+        "cueIds": [
+          107
+        ],
+        "text": "Wow. Time really is ticking the exact moment that receipt is printed.",
+        "tiles": [
+          "friday",
+          "ticking",
+          "reasoning",
+          "kevin",
+          "exact",
+          "moment"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p37",
+        "startSec": 404.62,
+        "endSec": 409.24,
+        "cueIds": [
+          109
+        ],
+        "text": "So we have been focusing heavily on faulty goods, broken screens, ripped seams, that sort of thing.",
+        "tiles": [
+          "mentions",
+          "focusing",
+          "heavily",
+          "ruling",
+          "return",
+          "faulty"
+        ],
+        "targets": [
+          1,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p38",
+        "startSec": 411.18,
+        "endSec": 415.1,
+        "cueIds": [
+          111
+        ],
+        "text": "But I want to pivot to the psychological shift of buyer remorse.",
+        "tiles": [
+          "handing",
+          "pivot",
+          "opportunity",
+          "shift",
+          "valid",
+          "psychological"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p39",
+        "startSec": 439.14,
+        "endSec": 443.46,
+        "cueIds": [
+          121
+        ],
+        "text": "The rules split entirely based on how the buyer shopped.",
+        "tiles": [
+          "split",
+          "mechanism",
+          "sued",
+          "entirely",
+          "review",
+          "rules"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p40",
+        "startSec": 476.54,
+        "endSec": 481.78,
+        "cueIds": [
+          129
+        ],
+        "text": "Buying the wrong size or experiencing regret is not the retailer's legal problem to solve.",
+        "tiles": [
+          "desire",
+          "wrong",
+          "form",
+          "sounds",
+          "buying",
+          "size"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p41",
+        "startSec": 485.8,
+        "endSec": 488.98,
+        "cueIds": [
+          132
+        ],
+        "text": "The article notes that if that exact same jacket was bought online,",
+        "tiles": [
+          "article",
+          "faulty",
+          "exact",
+          "shrugs",
+          "notes",
+          "buyer"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p42",
+        "startSec": 496.6,
+        "endSec": 500.34,
+        "cueIds": [
+          135
+        ],
+        "text": "You can literally just say, I changed my mind, and they are forced to take it back.",
+        "tiles": [
+          "cannot",
+          "changed",
+          "forced",
+          "ground",
+          "sense",
+          "mind"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p43",
+        "startSec": 500.72,
+        "endSec": 505.28,
+        "cueIds": [
+          136
+        ],
+        "text": "Furthermore, that 14-day clock starts from when the physical item arrives in the buyer's hands,",
+        "tiles": [
+          "starts",
+          "furthermore",
+          "sets",
+          "clock",
+          "proactively",
+          "lays"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p44",
+        "startSec": 520.04,
+        "endSec": 524.16,
+        "cueIds": [
+          145
+        ],
+        "text": "I mean, why does the in-store shopper get zero rights to change their mind",
+        "tiles": [
+          "amount",
+          "play",
+          "shopper",
+          "rights",
+          "zero",
+          "gone"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p45",
+        "startSec": 533.26,
+        "endSec": 537.06,
+        "cueIds": [
+          149
+        ],
+        "text": "You have to look at the underlying logic of distance selling regulations.",
+        "tiles": [
+          "look",
+          "strips",
+          "underlying",
+          "destroyed",
+          "bought",
+          "logic"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p46",
+        "startSec": 553.36,
+        "endSec": 557.54,
+        "cueIds": [
+          157
+        ],
+        "text": "Yes, you have the full opportunity to inspect the goods before you make the financial commitment.",
+        "tiles": [
+          "full",
+          "opportunity",
+          "bank",
+          "inspect",
+          "essentially",
+          "escalate"
+        ],
+        "targets": [
+          0,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p47",
+        "startSec": 563.2,
+        "endSec": 567.28,
+        "cueIds": [
+          161
+        ],
+        "text": "A picture on a website may look bright red, but it arrives looking dull orange.",
+        "tiles": [
+          "website",
+          "picture",
+          "modern",
+          "look",
+          "demand",
+          "beware"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p48",
+        "startSec": 568.38,
+        "endSec": 571.56,
+        "cueIds": [
+          163
+        ],
+        "text": "Or a sweater looks soft on a model but feels like sandpaper in reality.",
+        "tiles": [
+          "sweater",
+          "looks",
+          "charity",
+          "create",
+          "soft",
+          "power"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p49",
+        "startSec": 582.78,
+        "endSec": 588.36,
+        "cueIds": [
+          166
+        ],
+        "text": "Okay, when you lay out the sensory aspect of shopping like that, the legal distinction does make sense.",
+        "tiles": [
+          "sensory",
+          "aspect",
+          "blind",
+          "guarantor",
+          "magic",
+          "shopping"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p50",
+        "startSec": 591.28,
+        "endSec": 594.46,
+        "cueIds": [
+          168
+        ],
+        "text": "But there have to be limits to this 14-day online rule.",
+        "tiles": [
+          "limits",
+          "looking",
+          "same",
+          "online",
+          "rule",
+          "local"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p51",
+        "startSec": 594.68,
+        "endSec": 599.26,
+        "cueIds": [
+          169
+        ],
+        "text": "I mean, you can't just buy and return absolutely anything on the Internet, right?",
+        "tiles": [
+          "copy",
+          "functioning",
+          "internet",
+          "engraved",
+          "return",
+          "absolutely"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p52",
+        "startSec": 605.26,
+        "endSec": 609.48,
+        "cueIds": [
+          173
+        ],
+        "text": "If your relative ordered you a leather wallet with your initials permanently engraved into it,",
+        "tiles": [
+          "leather",
+          "relative",
+          "paperwork",
+          "friend",
+          "solve",
+          "ordered"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p53",
+        "startSec": 615.5,
+        "endSec": 620.32,
+        "cueIds": [
+          177
+        ],
+        "text": "The retailer cannot realistically resell a wallet with your specific initials to another customer.",
+        "tiles": [
+          "cannot",
+          "retailer",
+          "discrepancy",
+          "realistically",
+          "remember",
+          "tend"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p54",
+        "startSec": 624.44,
+        "endSec": 629.06,
+        "cueIds": [
+          180
+        ],
+        "text": "You also cannot return perishable goods, like a bouquet of flowers or a box of fresh food.",
+        "tiles": [
+          "cannot",
+          "screens",
+          "perishable",
+          "return",
+          "dive",
+          "confirmation"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p55",
+        "startSec": 636.98,
+        "endSec": 642.64,
+        "cueIds": [
+          183
+        ],
+        "text": "So let's say the item isn't personalized, it isn't perishable, and we are within the correct time frames.",
+        "tiles": [
+          "item",
+          "closed",
+          "december",
+          "perishable",
+          "personalized",
+          "explicitly"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p56",
+        "startSec": 652.12,
+        "endSec": 655.46,
+        "cueIds": [
+          187
+        ],
+        "text": "How do you actually prove the item was bought at that specific store?",
+        "tiles": [
+          "item",
+          "money",
+          "bought",
+          "prove",
+          "options",
+          "answer"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p57",
+        "startSec": 659.42,
+        "endSec": 663.22,
+        "cueIds": [
+          189
+        ],
+        "text": "Technically, you do not need a traditional paper receipt to get a refund.",
+        "tiles": [
+          "dramatically",
+          "standpoint",
+          "assume",
+          "traditional",
+          "need",
+          "technically"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p58",
+        "startSec": 663.46,
+        "endSec": 667.52,
+        "cueIds": [
+          190
+        ],
+        "text": "Really? I always thought the paper receipt was the absolute golden ticket.",
+        "tiles": [
+          "always",
+          "easily",
+          "thought",
+          "tied",
+          "paper",
+          "christmas"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p59",
+        "startSec": 713.16,
+        "endSec": 717.64,
+        "cueIds": [
+          202
+        ],
+        "text": "And this is exactly why the invention of the gift receipt was so vital for the retail industry.",
+        "tiles": [
+          "invention",
+          "exactly",
+          "dark",
+          "operational",
+          "gift",
+          "sandpaper"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": [
+          "gift_receipt"
+        ]
+      },
+      {
+        "id": "ep12-p60",
+        "startSec": 731.02,
+        "endSec": 734.34,
+        "cueIds": [
+          207
+        ],
+        "text": "It transfers the practical ability to return the item over to the receiver,",
+        "tiles": [
+          "refunded",
+          "practical",
+          "ability",
+          "transfers",
+          "already",
+          "internet"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p61",
+        "startSec": 740.42,
+        "endSec": 743.54,
+        "cueIds": [
+          212
+        ],
+        "text": "You go to the store within 30 days because the item is faulty,",
+        "tiles": [
+          "days",
+          "exploit",
+          "home",
+          "store",
+          "order",
+          "item"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p62",
+        "startSec": 743.72,
+        "endSec": 746.8,
+        "cueIds": [
+          213
+        ],
+        "text": "and the retailer flat out refuses to help you.",
+        "tiles": [
+          "retailer",
+          "refuses",
+          "actions",
+          "golden",
+          "flat",
+          "bracket"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p63",
+        "startSec": 749.78,
+        "endSec": 754.4,
+        "cueIds": [
+          216
+        ],
+        "text": "The BBC article mentions you can make a formal written complaint or use an ombudsman.",
+        "tiles": [
+          "sorry",
+          "mentions",
+          "important",
+          "formal",
+          "article",
+          "opposite"
+        ],
+        "targets": [
+          4,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p64",
+        "startSec": 756.8,
+        "endSec": 760.78,
+        "cueIds": [
+          218
+        ],
+        "text": "An ombudsman is basically an independent, neutral referee.",
+        "tiles": [
+          "absolutely",
+          "protections",
+          "independent",
+          "ombudsman",
+          "picked",
+          "neutral"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p65",
+        "startSec": 761.52,
+        "endSec": 766.02,
+        "cueIds": [
+          219
+        ],
+        "text": "They are appointed to investigate complaints between consumers and organizations.",
+        "tiles": [
+          "specialized",
+          "especially",
+          "complaints",
+          "terrible",
+          "appointed",
+          "investigate"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p66",
+        "startSec": 773.28,
+        "endSec": 777.44,
+        "cueIds": [
+          222
+        ],
+        "text": "They will review the law, review the store's actions, and make a ruling.",
+        "tiles": [
+          "weighing",
+          "free",
+          "principle",
+          "ruling",
+          "actions",
+          "review"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p67",
+        "startSec": 789.38,
+        "endSec": 793.18,
+        "cueIds": [
+          226
+        ],
+        "text": "And the article also mentions a safety net for really expensive gifts.",
+        "tiles": [
+          "safety",
+          "replace",
+          "mentions",
+          "favors",
+          "scheme",
+          "article"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p68",
+        "startSec": 801.92,
+        "endSec": 805.84,
+        "cueIds": [
+          229
+        ],
+        "text": "I hear this term thrown around a lot in consumer advice, but how does it actually function?",
+        "tiles": [
+          "hear",
+          "thrown",
+          "level",
+          "huge",
+          "buying",
+          "term"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p69",
+        "startSec": 816.94,
+        "endSec": 821.2,
+        "cueIds": [
+          233
+        ],
+        "text": "Imagine your relative buys you a 200-pound coffee machine on their credit card.",
+        "tiles": [
+          "terms",
+          "longer",
+          "relative",
+          "questions",
+          "imagine",
+          "buys"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p70",
+        "startSec": 821.7,
+        "endSec": 825.06,
+        "cueIds": [
+          234
+        ],
+        "text": "They give it to you, but the machine is heavily defective.",
+        "tiles": [
+          "ombudsman",
+          "yours",
+          "heavily",
+          "machine",
+          "give",
+          "purpose"
+        ],
+        "targets": [
+          4,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p71",
+        "startSec": 825.58,
+        "endSec": 829.9,
+        "cueIds": [
+          236
+        ],
+        "text": "When you try to return it, you find out the store has gone bankrupt and closed its doors.",
+        "tiles": [
+          "return",
+          "find",
+          "store",
+          "peachy",
+          "smile",
+          "classic"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p72",
+        "startSec": 834.38,
+        "endSec": 839.82,
+        "cueIds": [
+          239
+        ],
+        "text": "Under Section 75, the credit card company is equally responsible for a breach of contract or misrepresentation.",
+        "tiles": [
+          "entry",
+          "card",
+          "credit",
+          "section",
+          "rule",
+          "news"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p73",
+        "startSec": 843.32,
+        "endSec": 848.1,
+        "cueIds": [
+          241
+        ],
+        "text": "Breach of contract simply means the store failed to provide what was paid for, a working coffee machine.",
+        "tiles": [
+          "automatic",
+          "contract",
+          "bigger",
+          "breach",
+          "simply",
+          "contact"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p74",
+        "startSec": 867.88,
+        "endSec": 872.08,
+        "cueIds": [
+          248
+        ],
+        "text": "The credit card company essentially acts as an ultimate guarantor of the purchase.",
+        "tiles": [
+          "requires",
+          "fitting",
+          "card",
+          "credit",
+          "sharp",
+          "company"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p75",
+        "startSec": 878.78,
+        "endSec": 882.78,
+        "cueIds": [
+          251
+        ],
+        "text": "we have 30 days for this, 14 days for that, the friction between the buyer and the receiver,",
+        "tiles": [
+          "buyer",
+          "point",
+          "days",
+          "friction",
+          "operate",
+          "catch"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p76",
+        "startSec": 882.92,
+        "endSec": 886.12,
+        "cueIds": [
+          252
+        ],
+        "text": "the vast difference between in-store and online rights.",
+        "tiles": [
+          "reality",
+          "safety",
+          "vast",
+          "online",
+          "wrapping",
+          "difference"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p77",
+        "startSec": 894.5,
+        "endSec": 897.96,
+        "cueIds": [
+          255
+        ],
+        "text": "Well, it depends entirely on whose perspective you take in the retail ecosystem.",
+        "tiles": [
+          "purchasing",
+          "entirely",
+          "depends",
+          "connect",
+          "immediate",
+          "perspective"
+        ],
+        "targets": [
+          2,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p78",
+        "startSec": 898.3,
+        "endSec": 903.58,
+        "cueIds": [
+          256
+        ],
+        "text": "I will take the critical stance because the system feels deeply unfair and burdensome to the consumer.",
+        "tiles": [
+          "theory",
+          "stance",
+          "apple",
+          "take",
+          "product",
+          "critical"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p79",
+        "startSec": 914.92,
+        "endSec": 919.22,
+        "cueIds": [
+          261
+        ],
+        "text": "Furthermore, the 14-day online rule is creating an environmental disaster.",
+        "tiles": [
+          "online",
+          "help",
+          "rule",
+          "correspondent",
+          "regret",
+          "furthermore"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p80",
+        "startSec": 919.76,
+        "endSec": 924.08,
+        "cueIds": [
+          262
+        ],
+        "text": "People exploit the law by ordering three sizes of the same coat, keeping one and returning two.",
+        "tiles": [
+          "exploit",
+          "everywhere",
+          "ordering",
+          "holiday",
+          "three",
+          "present"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p81",
+        "startSec": 926.38,
+        "endSec": 930.84,
+        "cueIds": [
+          266
+        ],
+        "text": "The logistics and carbon footprint of shipping those unwanted items back and forth is massive.",
+        "tiles": [
+          "picture",
+          "footprint",
+          "carbon",
+          "ultimate",
+          "logistics",
+          "desk"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p82",
+        "startSec": 939.52,
+        "endSec": 943.32,
+        "cueIds": [
+          269
+        ],
+        "text": "I see the frustration, I really do, but we have to look at the economic reality.",
+        "tiles": [
+          "complain",
+          "different",
+          "frustration",
+          "reach",
+          "look",
+          "economic"
+        ],
+        "targets": [
+          2,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p83",
+        "startSec": 977.9,
+        "endSec": 983.48,
+        "cueIds": [
+          286
+        ],
+        "text": "If we connect this to the bigger picture, the law only sets the floor, not the ceiling.",
+        "tiles": [
+          "customers",
+          "seams",
+          "neutral",
+          "picture",
+          "connect",
+          "bigger"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p84",
+        "startSec": 985.74,
+        "endSec": 990.92,
+        "cueIds": [
+          289
+        ],
+        "text": "The law dictates the absolute bare minimum a store must do to not get sued.",
+        "tiles": [
+          "dictates",
+          "absolute",
+          "bare",
+          "flow",
+          "flexible",
+          "definitely"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p85",
+        "startSec": 1009.34,
+        "endSec": 1013.36,
+        "cueIds": [
+          294
+        ],
+        "text": "They will extend their return windows well into late January to account for the holiday rush.",
+        "tiles": [
+          "return",
+          "windows",
+          "extend",
+          "private",
+          "driving",
+          "simply"
+        ],
+        "targets": [
+          2,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p86",
+        "startSec": 1035.04,
+        "endSec": 1039.6,
+        "cueIds": [
+          301
+        ],
+        "text": "they might save 20 pounds today, but they will lose you as a customer for the next decade.",
+        "tiles": [
+          "save",
+          "couch",
+          "built",
+          "else",
+          "today",
+          "pounds"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p87",
+        "startSec": 1041.6,
+        "endSec": 1046.26,
+        "cueIds": [
+          303
+        ],
+        "text": "I actively avoid certain stores because the return process is an absolute nightmare.",
+        "tiles": [
+          "suppliers",
+          "resell",
+          "positive",
+          "avoid",
+          "actively",
+          "certain"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p88",
+        "startSec": 1046.94,
+        "endSec": 1051.1,
+        "cueIds": [
+          304
+        ],
+        "text": "I gladly pay slightly higher prices at retailers who make the process frictionless.",
+        "tiles": [
+          "gladly",
+          "cash",
+          "clicked",
+          "economic",
+          "slightly",
+          "higher"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p89",
+        "startSec": 1055.24,
+        "endSec": 1060.4,
+        "cueIds": [
+          306
+        ],
+        "text": "but the free market and the desire for brand loyalty takes care of getting me a bigger sweater.",
+        "tiles": [
+          "coat",
+          "free",
+          "family",
+          "market",
+          "desire",
+          "playing"
+        ],
+        "targets": [
+          1,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p90",
+        "startSec": 1060.92,
+        "endSec": 1064.8,
+        "cueIds": [
+          307
+        ],
+        "text": "The system balances strict legal protections against objective failures",
+        "tiles": [
+          "balances",
+          "aspect",
+          "call",
+          "system",
+          "referee",
+          "strict"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p91",
+        "startSec": 1080.06,
+        "endSec": 1085.06,
+        "cueIds": [
+          313
+        ],
+        "text": "and navigated the mechanics of ombudsman and Section 75 claims.",
+        "tiles": [
+          "ombudsman",
+          "navigated",
+          "mandatory",
+          "deliberate",
+          "mechanics",
+          "fascinating"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p92",
+        "startSec": 1085.24,
+        "endSec": 1089.86,
+        "cueIds": [
+          314
+        ],
+        "text": "And hopefully we have demystified some of the anxiety around the holiday season.",
+        "tiles": [
+          "demystified",
+          "aggressively",
+          "initial",
+          "hopefully",
+          "designed",
+          "anxiety"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p93",
+        "startSec": 1094.58,
+        "endSec": 1098.14,
+        "cueIds": [
+          317
+        ],
+        "text": "Think about an unwanted gift sitting in your house right now.",
+        "tiles": [
+          "looks",
+          "sitting",
+          "unwanted",
+          "receipt",
+          "refuses",
+          "gift"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p94",
+        "startSec": 1098.56,
+        "endSec": 1102.72,
+        "cueIds": [
+          318
+        ],
+        "text": "What will your strategy be now that you know the underlying mechanics of consumer law?",
+        "tiles": [
+          "legally",
+          "electronic",
+          "underlying",
+          "strategy",
+          "mechanics",
+          "entirely"
+        ],
+        "targets": [
+          3,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p95",
+        "startSec": 1103.88,
+        "endSec": 1107.4,
+        "cueIds": [
+          320
+        ],
+        "text": "Will you track down the proof of purchase and brave the customer service desk?",
+        "tiles": [
+          "give",
+          "navigate",
+          "proof",
+          "track",
+          "crucial",
+          "purchase"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": [
+          "proof_of_purchase"
+        ]
+      },
+      {
+        "id": "ep12-p96",
+        "startSec": 1110.24,
+        "endSec": 1114.0,
+        "cueIds": [
+          322
+        ],
+        "text": "And more importantly, when you are out buying presents for others next year,",
+        "tiles": [
+          "retailers",
+          "burden",
+          "buying",
+          "gifts",
+          "presents",
+          "importantly"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep12-p97",
+        "startSec": 1114.56,
+        "endSec": 1118.22,
+        "cueIds": [
+          323
+        ],
+        "text": "Will you be the hero who proactively asks the cashier for a gift receipt?",
+        "tiles": [
+          "lifestyle",
+          "acts",
+          "sort",
+          "hero",
+          "asks",
+          "proactively"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": [
+          "gift_receipt"
+        ]
+      },
+      {
+        "id": "ep12-p98",
+        "startSec": 1118.6,
+        "endSec": 1121.7,
+        "cueIds": [
+          324
+        ],
+        "text": "A little foresight saves everyone a lot of awkwardness.",
+        "tiles": [
+          "submit",
+          "foresight",
+          "logic",
+          "retailer",
+          "saves",
+          "everyone"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep12-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 12,
+        "answerCueId": 13,
+        "promptStartSec": 51.34,
+        "promptEndSec": 54.62,
+        "promptText": "You're sitting there with a frozen smile on your face, weighing your options.",
+        "answerStartSec": 54.76,
+        "answerEndSec": 57.66,
+        "answerText": "Like, do you tell the person who gave it to you?",
+        "choices": [
+          "Like, do you tell the person who gave it to you?",
+          "Which brings up the most important concept in all of this.",
+          "The rules split entirely based on how the buyer shopped."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 20,
+        "answerCueId": 21,
+        "promptStartSec": 73.08,
+        "promptEndSec": 75.28,
+        "promptText": "I mean, confronting the issue feels so ungrateful.",
+        "answerStartSec": 75.52,
+        "answerEndSec": 80.9,
+        "answerText": "And trying to navigate return policies often feels like taking a pop quiz in consumer law.",
+        "choices": [
+          "And trying to navigate return policies often feels like taking a pop quiz in consumer law.",
+          "And hopefully we have demystified some of the anxiety around the holiday season.",
+          "And the article also mentions a safety net for really expensive gifts."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b03",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 37,
+        "answerCueId": 38,
+        "promptStartSec": 131.28,
+        "promptEndSec": 135.14,
+        "promptText": "Like, who actually holds the legal power to take an item back to the shop?",
+        "answerStartSec": 136.16,
+        "answerEndSec": 139.4,
+        "answerText": "Technically, the legal rights belong strictly to the buyer.",
+        "choices": [
+          "Technically, the legal rights belong strictly to the buyer.",
+          "The classic I just don't like it dilemma.",
+          "They are appointed to investigate complaints between consumers and organizations."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 81,
+        "answerCueId": 82,
+        "promptStartSec": 310.08,
+        "promptEndSec": 313.78,
+        "promptText": "It feels like a deliberate tactic to just tire the customer out, you know.",
+        "answerStartSec": 313.78,
+        "answerEndSec": 318.4,
+        "answerText": "It absolutely is a deflection tactic, and the law explicitly prohibits it.",
+        "choices": [
+          "It absolutely is a deflection tactic, and the law explicitly prohibits it.",
+          "When you walk into a physical shop, you can hold the jacket.",
+          "I gladly pay slightly higher prices at retailers who make the process frictionless."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 105,
+        "answerCueId": 106,
+        "promptStartSec": 389.42,
+        "promptEndSec": 394.44,
+        "promptText": "Instead, the retailer gets the option to offer a repair or a replacement first.",
+        "answerStartSec": 394.94,
+        "answerEndSec": 398.88,
+        "answerText": "Only if they cannot repair or replace the item can you then push for a refund.",
+        "choices": [
+          "Only if they cannot repair or replace the item can you then push for a refund.",
+          "I think of it kind of like buying a concert ticket for a friend.",
+          "I actively avoid certain stores because the return process is an absolute nightmare."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b06",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 129,
+        "answerCueId": 130,
+        "promptStartSec": 476.54,
+        "promptEndSec": 481.78,
+        "promptText": "Buying the wrong size or experiencing regret is not the retailer's legal problem to solve.",
+        "answerStartSec": 482.3,
+        "answerEndSec": 484.84,
+        "answerText": "But the rule for online shopping is the complete opposite.",
+        "choices": [
+          "But the rule for online shopping is the complete opposite.",
+          "But the rigid rules just create angry customers, don't they?",
+          "But internet shoppers are essentially buying blind."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b07",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 160,
+        "answerCueId": 161,
+        "promptStartSec": 559.78,
+        "promptEndSec": 562.48,
+        "promptText": "But internet shoppers are essentially buying blind.",
+        "answerStartSec": 563.2,
+        "answerEndSec": 567.28,
+        "answerText": "A picture on a website may look bright red, but it arrives looking dull orange.",
+        "choices": [
+          "A picture on a website may look bright red, but it arrives looking dull orange.",
+          "How do you actually prove the item was bought at that specific store?",
+          "You have to look at the underlying logic of distance selling regulations."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b08",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 187,
+        "answerCueId": 188,
+        "promptStartSec": 652.12,
+        "promptEndSec": 655.46,
+        "promptText": "How do you actually prove the item was bought at that specific store?",
+        "answerStartSec": 656.1,
+        "answerEndSec": 658.64,
+        "answerText": "This is where we get into the mechanics of proof.",
+        "choices": [
+          "This is where we get into the mechanics of proof.",
+          "We established that the buyer holds the power.",
+          "We are looking at a BBC News business article by Kevin Peachy."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 191,
+        "answerCueId": 192,
+        "promptStartSec": 667.64,
+        "promptEndSec": 669.7,
+        "promptText": "Like, if you lose it, you are totally out of luck.",
+        "answerStartSec": 669.8,
+        "answerEndSec": 671.96,
+        "answerText": "It is the easiest form of proof, for sure.",
+        "choices": [
+          "It is the easiest form of proof, for sure.",
+          "The contract is between me and the concert venue.",
+          "Think about an unwanted gift sitting in your house right now."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 192,
+        "answerCueId": 193,
+        "promptStartSec": 669.8,
+        "promptEndSec": 671.96,
+        "promptText": "It is the easiest form of proof, for sure.",
+        "answerStartSec": 672.24,
+        "answerEndSec": 674.88,
+        "answerText": "But the law actually requires proof of purchase.",
+        "choices": [
+          "But the law actually requires proof of purchase.",
+          "But timing is everything here, isn't it?",
+          "But the rule for online shopping is the complete opposite."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "proof_of_purchase"
+        ]
+      },
+      {
+        "id": "ep12-b11",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 216,
+        "answerCueId": 217,
+        "promptStartSec": 749.78,
+        "promptEndSec": 754.4,
+        "promptText": "The BBC article mentions you can make a formal written complaint or use an ombudsman.",
+        "answerStartSec": 754.5,
+        "answerEndSec": 756.8,
+        "answerText": "Can you explain how an ombudsman actually works?",
+        "choices": [
+          "Can you explain how an ombudsman actually works?",
+          "As a recipient, you are basically a third party.",
+          "That goodwill builds long-term customer loyalty."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b12",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 217,
+        "answerCueId": 218,
+        "promptStartSec": 754.5,
+        "promptEndSec": 756.8,
+        "promptText": "Can you explain how an ombudsman actually works?",
+        "answerStartSec": 756.8,
+        "answerEndSec": 760.78,
+        "answerText": "An ombudsman is basically an independent, neutral referee.",
+        "choices": [
+          "An ombudsman is basically an independent, neutral referee.",
+          "Let's look at physical brick and mortar stores first.",
+          "The law is designed to level the sensory playing field."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b13",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 218,
+        "answerCueId": 219,
+        "promptStartSec": 756.8,
+        "promptEndSec": 760.78,
+        "promptText": "An ombudsman is basically an independent, neutral referee.",
+        "answerStartSec": 761.52,
+        "answerEndSec": 766.02,
+        "answerText": "They are appointed to investigate complaints between consumers and organizations.",
+        "choices": [
+          "They are appointed to investigate complaints between consumers and organizations.",
+          "Millions of items change hands during the holidays.",
+          "The law gives them that window to inspect the item at home."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b14",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 233,
+        "answerCueId": 234,
+        "promptStartSec": 816.94,
+        "promptEndSec": 821.2,
+        "promptText": "Imagine your relative buys you a 200-pound coffee machine on their credit card.",
+        "answerStartSec": 821.7,
+        "answerEndSec": 825.06,
+        "answerText": "They give it to you, but the machine is heavily defective.",
+        "choices": [
+          "They give it to you, but the machine is heavily defective.",
+          "The shop or the online retailer absolutely must take it back.",
+          "Understanding these rules is crucial because people frequently operate on assumptions."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b15",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 284,
+        "answerCueId": 285,
+        "promptStartSec": 971.56,
+        "promptEndSec": 974.34,
+        "promptText": "But the rigid rules just create angry customers, don't they?",
+        "answerStartSec": 974.5,
+        "answerEndSec": 977.28,
+        "answerText": "Which brings up the most important concept in all of this.",
+        "choices": [
+          "Which brings up the most important concept in all of this.",
+          "Like, do you tell the person who gave it to you?",
+          "You're sitting there with a frozen smile on your face, weighing your options."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b16",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 298,
+        "answerCueId": 299,
+        "promptStartSec": 1024.38,
+        "promptEndSec": 1027.02,
+        "promptText": "That goodwill builds long-term customer loyalty.",
+        "answerStartSec": 1027.46,
+        "answerEndSec": 1029.66,
+        "answerText": "That makes total sense from a business standpoint.",
+        "choices": [
+          "That makes total sense from a business standpoint.",
+          "Can you explain how an ombudsman actually works?",
+          "He is their cost of living correspondent."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "customer_loyalty"
+        ]
+      },
+      {
+        "id": "ep12-b17",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 303,
+        "answerCueId": 304,
+        "promptStartSec": 1041.6,
+        "promptEndSec": 1046.26,
+        "promptText": "I actively avoid certain stores because the return process is an absolute nightmare.",
+        "answerStartSec": 1046.94,
+        "answerEndSec": 1051.1,
+        "answerText": "I gladly pay slightly higher prices at retailers who make the process frictionless.",
+        "choices": [
+          "I gladly pay slightly higher prices at retailers who make the process frictionless.",
+          "Instead, the retailer gets the option to offer a repair or a replacement first.",
+          "Furthermore, the 14-day online rule is creating an environmental disaster."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b18",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 309,
+        "answerCueId": 310,
+        "promptStartSec": 1068.8,
+        "promptEndSec": 1071.34,
+        "promptText": "We have certainly covered a lot of ground today.",
+        "answerStartSec": 1071.6,
+        "answerEndSec": 1074.3,
+        "answerText": "We established that the buyer holds the power.",
+        "choices": [
+          "We established that the buyer holds the power.",
+          "That makes total sense from a business standpoint.",
+          "A little foresight saves everyone a lot of awkwardness."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b19",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 317,
+        "answerCueId": 318,
+        "promptStartSec": 1094.58,
+        "promptEndSec": 1098.14,
+        "promptText": "Think about an unwanted gift sitting in your house right now.",
+        "answerStartSec": 1098.56,
+        "answerEndSec": 1102.72,
+        "answerText": "What will your strategy be now that you know the underlying mechanics of consumer law?",
+        "choices": [
+          "What will your strategy be now that you know the underlying mechanics of consumer law?",
+          "The logistics and carbon footprint of shipping those unwanted items back and forth is massive.",
+          "It feels like a deliberate tactic to just tire the customer out, you know."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep12-b20",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 323,
+        "answerCueId": 324,
+        "promptStartSec": 1114.56,
+        "promptEndSec": 1118.22,
+        "promptText": "Will you be the hero who proactively asks the cashier for a gift receipt?",
+        "answerStartSec": 1118.6,
+        "answerEndSec": 1121.7,
+        "answerText": "A little foresight saves everyone a lot of awkwardness.",
+        "choices": [
+          "A little foresight saves everyone a lot of awkwardness.",
+          "It is the easiest form of proof, for sure.",
+          "This is where we get into the mechanics of proof."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "gift_receipt"
+        ]
+      }
+    ]
+  }
+}

@@ -8,7 +8,7 @@
     <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     <language>zh-cn</language>
     <copyright>© 2026 海鸥英语 · BGM City Sunshine (CC0 1.0)</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 00:45:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:57:17 +0000</lastBuildDate>
     <atom:link href="https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>欢迎来到《海鸥英语》！每期挑选一个你本来就想看的热门话题——消费商业、科技隐私、AI 前沿、生活争议——用 14–20 分钟地道美式双人英文对谈聊透背后逻辑，片尾附 3 个高频表达纯人声跟读与完整讲义。不背单词、不装老师，通勤路上轻松磨顺耳朵。片头与片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)。</description>
     <itunes:subtitle>听热点，磨耳朵，用英文对谈聊透今天的新鲜事</itunes:subtitle>
@@ -30,6 +30,30 @@
       <title>海鸥英语</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     </image>
+    <item>
+      <title>EP12｜圣诞礼物尺码不对想退货？英国消费者权益：线上 14 天无理由、线下没法定权利</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep12</link>
+      <guid isPermaLink="false">haiou-ep12</guid>
+      <pubDate>Tue, 29 Dec 2026 09:57:17 +0800</pubDate>
+      <description>圣诞礼物不合身想退货？英国法律上拥有权利的是买礼物的人：有缺陷 30 天内全额退款、责任在零售商；实体店「只是不合身」没有法定退换权，网购则有送达起 14 天无理由退货。这件圣诞毛衣该怎么退？
+
+⏱ 00:00 开场导读 · 18:42 片尾 3 个短语跟读
+🎯 片尾跟读：full refund / proof of purchase / gift receipt
+📰 参考：BBC Business: 'I'm not a size 10!' - Your rights to return Christmas presents (https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep12.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep12.html</description>
+      <content:encoded><![CDATA[<p>圣诞礼物不合身想退货？英国法律上拥有权利的是买礼物的人：有缺陷 30 天内全额退款、责任在零售商；实体店「只是不合身」没有法定退换权，网购则有送达起 14 天无理由退货。这件圣诞毛衣该怎么退？</p><p><strong>⏱ 章节时间轴：</strong>00:00 开场导读 · 18:42 片尾 3 个短语跟读</p><p><strong>🎯 片尾跟读：</strong><code>full refund</code> / <code>proof of purchase</code> / <code>gift receipt</code></p><p><strong>📰 原始参考：</strong><a href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro">BBC Business: &#x27;I&#x27;m not a size 10!&#x27; - Your rights to return Christmas presents</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep12.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep12.html">中文学习讲义（网页版）</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep12.mp3" length="18356983" type="audio/mpeg"/>
+      <itunes:title>EP12｜圣诞礼物尺码不对想退货？英国消费者权益：线上 14 天无理由、线下没法定权利</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>圣诞礼物不合身想退货？英国法律上拥有权利的是买礼物的人：有缺陷 30 天内全额退款、责任在零售商；实体店「只是不合身」没有法定退换权，网购则有送达起 14 天无理由退货。这件圣诞毛衣该怎么退？</itunes:summary>
+      <itunes:duration>00:19:07</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
     <item>
       <title>EP11｜烟雾报警器像牛奶一样「过期」：120 美元的 Nest 只能整机扔掉？</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep11</link>
