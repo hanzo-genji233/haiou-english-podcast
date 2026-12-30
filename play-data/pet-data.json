@@ -2,85 +2,2043 @@
   "stages": [
     {
       "level": 1,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 1,
       "name": "笨蛋海鸥蛋",
       "minFed": 0,
+      "needNext": 20,
       "badge": "🥚",
       "accessories": [
-        "shell"
+        "shell",
+        "egg",
+        "era-1"
       ],
       "lines": [
         "壳还没破，耳朵先开了！",
         "再听一句，给我热热身。"
-      ]
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "shell",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "egg",
+        "aura": 0
+      }
     },
     {
       "level": 2,
-      "name": "码头抢薯条雏鸥",
-      "minFed": 80,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 2,
+      "name": "裂纹小蛋壳",
+      "minFed": 20,
+      "needNext": 30,
+      "badge": "🐣",
+      "accessories": [
+        "shell",
+        "fries",
+        "era-1"
+      ],
+      "lines": [
+        "咔嚓！好像听懂了一个词。",
+        "再喂一点，我就钻出来了！"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "shell",
+        "eye": "happy",
+        "neck": "none",
+        "prop": "fries",
+        "aura": 0
+      }
+    },
+    {
+      "level": 3,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 3,
+      "name": "破壳探头鸥",
+      "minFed": 50,
+      "needNext": 40,
+      "badge": "🐥",
+      "accessories": [
+        "sprout",
+        "bucket",
+        "era-1"
+      ],
+      "lines": [
+        "你好世界，你好连读！",
+        "探头偷听一句原声。"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "sprout",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "bucket",
+        "aura": 0
+      }
+    },
+    {
+      "level": 4,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 4,
+      "name": "绒毛雏鸥",
+      "minFed": 90,
+      "needNext": 50,
+      "badge": "🪶",
+      "accessories": [
+        "beanie",
+        "lifebuoy",
+        "era-1"
+      ],
+      "lines": [
+        "羽毛还软，语感正在长。",
+        "慢慢来，先抓关键词。"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "beanie",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "lifebuoy",
+        "aura": 1
+      }
+    },
+    {
+      "level": 5,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 5,
+      "name": "海盐贝壳鸥",
+      "minFed": 140,
+      "needNext": 60,
+      "badge": "🐚",
+      "accessories": [
+        "cap",
+        "lens",
+        "era-1"
+      ],
+      "lines": [
+        "海风里都是地道表达。",
+        "捡一颗贝壳，存一个短语。"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "cap",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "lens",
+        "aura": 1
+      }
+    },
+    {
+      "level": 6,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 6,
+      "name": "沙滩小桶鸥",
+      "minFed": 200,
+      "needNext": 70,
+      "badge": "🪣",
+      "accessories": [
+        "beret",
+        "gavel",
+        "era-1"
+      ],
+      "lines": [
+        "小桶装满今天的生词。",
+        "听懂了？往桶里丢！"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "beret",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "gavel",
+        "aura": 1
+      }
+    },
+    {
+      "level": 7,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 7,
+      "name": "救生圈学徒",
+      "minFed": 270,
+      "needNext": 80,
+      "badge": "🛟",
+      "accessories": [
+        "detective",
+        "mic",
+        "era-1"
+      ],
+      "lines": [
+        "漂浮不慌，听不懂就慢放。",
+        "有救生圈，不怕语速快。"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "detective",
+        "eye": "shades",
+        "neck": "bowtie",
+        "prop": "mic",
+        "aura": 2
+      }
+    },
+    {
+      "level": 8,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 8,
+      "name": "贝雷帽雏鸥",
+      "minFed": 350,
+      "needNext": 90,
+      "badge": "🎨",
+      "accessories": [
+        "judge",
+        "chart",
+        "era-1"
+      ],
+      "lines": [
+        "戴上贝雷帽，文艺磨耳朵。",
+        "这句腔调真好看！"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "judge",
+        "eye": "shades",
+        "neck": "bowtie",
+        "prop": "chart",
+        "aura": 2
+      }
+    },
+    {
+      "level": 9,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 9,
+      "name": "海草围巾鸥",
+      "minFed": 440,
+      "needNext": 100,
+      "badge": "🧣",
+      "accessories": [
+        "crown",
+        "rocket",
+        "era-1"
+      ],
+      "lines": [
+        "围好海草围巾，暖暖开练。",
+        "连击开始升温啦。"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "crown",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "rocket",
+        "aura": 2
+      }
+    },
+    {
+      "level": 10,
+      "era": 1,
+      "eraName": "海岸萌蛋期",
+      "rank": 10,
+      "name": "萌蛋毕业冠",
+      "minFed": 540,
+      "needNext": 110,
+      "badge": "🎓",
+      "accessories": [
+        "captain",
+        "starwand",
+        "era-1"
+      ],
+      "lines": [
+        "萌蛋毕业！准备去码头抢薯条！",
+        "十阶纪念，贴图点亮！"
+      ],
+      "style": {
+        "bg": [
+          "#dff6ff",
+          "#8fd3ea"
+        ],
+        "ring": "#7ed6df",
+        "body": "#fffdf7",
+        "wing": "#a9d6e5",
+        "cheek": "#ff9f8e",
+        "hat": "captain",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "starwand",
+        "aura": 3
+      }
+    },
+    {
+      "level": 11,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 1,
+      "name": "抢薯条新手",
+      "minFed": 650,
+      "needNext": 120,
       "badge": "🍟",
       "accessories": [
-        "fries"
+        "shell",
+        "fries",
+        "era-2"
       ],
       "lines": [
         "薯条归我，满分归你！",
         "漏听的词，捞回来！"
-      ]
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "shell",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "fries",
+        "aura": 0
+      }
     },
     {
-      "level": 3,
-      "name": "冲浪侦探鸥",
-      "minFed": 220,
-      "badge": "🕶",
+      "level": 12,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 2,
+      "name": "番茄酱战士",
+      "minFed": 770,
+      "needNext": 130,
+      "badge": "🥫",
       "accessories": [
-        "hat",
-        "shades"
+        "sprout",
+        "lifebuoy",
+        "era-2"
       ],
       "lines": [
-        "别放过那个尾音！",
-        "线索就在下一句。"
-      ]
+        "红红番茄酱，暴击也要红！",
+        "冲啊，别让原声溜走。"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "sprout",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "lifebuoy",
+        "aura": 0
+      }
     },
     {
-      "level": 4,
-      "name": "逆转法庭大律师鸥",
-      "minFed": 450,
-      "badge": "⚖",
+      "level": 13,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 3,
+      "name": "盐醋老饕鸥",
+      "minFed": 900,
+      "needNext": 140,
+      "badge": "🧂",
       "accessories": [
-        "tie",
-        "gavel"
+        "beanie",
+        "lens",
+        "era-2"
       ],
       "lines": [
-        "反对！你明明能赢！",
-        "请播放原声证据。"
-      ]
+        "咸香地道，原汁原味！",
+        "这句比薯条还脆。"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "beanie",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "lens",
+        "aura": 0
+      }
     },
     {
-      "level": 5,
-      "name": "华尔街毒舌主播鸥",
-      "minFed": 800,
-      "badge": "🎙",
+      "level": 14,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 4,
+      "name": "灯塔巡警鸥",
+      "minFed": 1040,
+      "needNext": 150,
+      "badge": "🚨",
       "accessories": [
+        "cap",
+        "gavel",
+        "era-2"
+      ],
+      "lines": [
+        "灯塔值班，盯紧尾音。",
+        "发现高频表达！"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "cap",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "gavel",
+        "aura": 1
+      }
+    },
+    {
+      "level": 15,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 5,
+      "name": "渔网少年鸥",
+      "minFed": 1190,
+      "needNext": 160,
+      "badge": "🕸️",
+      "accessories": [
+        "beret",
         "mic",
-        "headphones"
+        "era-2"
+      ],
+      "lines": [
+        "撒网一捞，全是好词。",
+        "这期重点都在网里了。"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "beret",
+        "eye": "shades",
+        "neck": "bowtie",
+        "prop": "mic",
+        "aura": 1
+      }
+    },
+    {
+      "level": 16,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 6,
+      "name": "帆布水手鸥",
+      "minFed": 1350,
+      "needNext": 170,
+      "badge": "⚓",
+      "accessories": [
+        "detective",
+        "chart",
+        "era-2"
+      ],
+      "lines": [
+        "起锚出发，保持语速。",
+        "水手从不怕长难句。"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "detective",
+        "eye": "shades",
+        "neck": "bowtie",
+        "prop": "chart",
+        "aura": 1
+      }
+    },
+    {
+      "level": 17,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 7,
+      "name": "望远镜哨兵",
+      "minFed": 1520,
+      "needNext": 180,
+      "badge": "🔭",
+      "accessories": [
+        "judge",
+        "rocket",
+        "era-2"
+      ],
+      "lines": [
+        "望远镜已锁定核心动词！",
+        "前方 3 秒有精彩反转。"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "judge",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "rocket",
+        "aura": 2
+      }
+    },
+    {
+      "level": 18,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 8,
+      "name": "海风滑板鸥",
+      "minFed": 1700,
+      "needNext": 190,
+      "badge": "🛹",
+      "accessories": [
+        "crown",
+        "starwand",
+        "era-2"
+      ],
+      "lines": [
+        "踩着海风，顺滑跟读！",
+        "连击像滑板一样飞起。"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "crown",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "starwand",
+        "aura": 2
+      }
+    },
+    {
+      "level": 19,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 9,
+      "name": "码头小霸王",
+      "minFed": 1890,
+      "needNext": 200,
+      "badge": "😎",
+      "accessories": [
+        "captain",
+        "egg",
+        "era-2"
+      ],
+      "lines": [
+        "码头这一片，听我口音！",
+        "谁敢抢我词卡？"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "captain",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "egg",
+        "aura": 2
+      }
+    },
+    {
+      "level": 20,
+      "era": 2,
+      "eraName": "码头薯条侠",
+      "rank": 10,
+      "name": "黄金薯条王",
+      "minFed": 2090,
+      "needNext": 210,
+      "badge": "👑",
+      "accessories": [
+        "none",
+        "fries",
+        "era-2"
+      ],
+      "lines": [
+        "黄金薯条加冕！冲浪侦探见！",
+        "二十阶满彩达成！"
+      ],
+      "style": {
+        "bg": [
+          "#fff1cc",
+          "#f6c96c"
+        ],
+        "ring": "#f59e0b",
+        "body": "#fffaf0",
+        "wing": "#93c5d8",
+        "cheek": "#ff8775",
+        "hat": "none",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "fries",
+        "aura": 3
+      }
+    },
+    {
+      "level": 21,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 1,
+      "name": "冲浪板新兵",
+      "minFed": 2300,
+      "needNext": 220,
+      "badge": "🏄",
+      "accessories": [
+        "sprout",
+        "lens",
+        "era-3"
+      ],
+      "lines": [
+        "踏浪而行，稳住听力节奏。",
+        "浪越大，耳朵越稳。"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "sprout",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "lens",
+        "aura": 0
+      }
+    },
+    {
+      "level": 22,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 2,
+      "name": "墨镜见习鸥",
+      "minFed": 2520,
+      "needNext": 230,
+      "badge": "🕶️",
+      "accessories": [
+        "beanie",
+        "gavel",
+        "era-3"
+      ],
+      "lines": [
+        "戴上墨镜，气场先赢一半。",
+        "别放过那个尾音！"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "beanie",
+        "eye": "happy",
+        "neck": "scarf",
+        "prop": "gavel",
+        "aura": 0
+      }
+    },
+    {
+      "level": 23,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 3,
+      "name": "放大镜学徒",
+      "minFed": 2750,
+      "needNext": 240,
+      "badge": "🔍",
+      "accessories": [
+        "cap",
+        "mic",
+        "era-3"
+      ],
+      "lines": [
+        "线索就在下一句！",
+        "让我放大看看这个搭配。"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "cap",
+        "eye": "shades",
+        "neck": "bowtie",
+        "prop": "mic",
+        "aura": 0
+      }
+    },
+    {
+      "level": 24,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 4,
+      "name": "耳机密探鸥",
+      "minFed": 2990,
+      "needNext": 250,
+      "badge": "🎧",
+      "accessories": [
+        "beret",
+        "chart",
+        "era-3"
+      ],
+      "lines": [
+        "耳机已接入加密频道。",
+        "这句潜台词被我听到了。"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "beret",
+        "eye": "shades",
+        "neck": "bowtie",
+        "prop": "chart",
+        "aura": 1
+      }
+    },
+    {
+      "level": 25,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 5,
+      "name": "暗号破译员",
+      "minFed": 3240,
+      "needNext": 260,
+      "badge": "🗝️",
+      "accessories": [
+        "detective",
+        "rocket",
+        "era-3"
+      ],
+      "lines": [
+        "连读弱读？密码已破译。",
+        "真相藏在重音里。"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "detective",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "rocket",
+        "aura": 1
+      }
+    },
+    {
+      "level": 26,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 6,
+      "name": "雷达追踪者",
+      "minFed": 3500,
+      "needNext": 270,
+      "badge": "📡",
+      "accessories": [
+        "judge",
+        "starwand",
+        "era-3"
+      ],
+      "lines": [
+        "雷达全开，捕获陌生词！",
+        "信号强度满格。"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "judge",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "starwand",
+        "aura": 1
+      }
+    },
+    {
+      "level": 27,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 7,
+      "name": "夜幕潜行鸥",
+      "minFed": 3770,
+      "needNext": 280,
+      "badge": "🌙",
+      "accessories": [
+        "crown",
+        "egg",
+        "era-3"
+      ],
+      "lines": [
+        "夜风吹过，照样盲听。",
+        "关掉字幕也能跟上！"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "crown",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "egg",
+        "aura": 2
+      }
+    },
+    {
+      "level": 28,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 8,
+      "name": "证据收集家",
+      "minFed": 4050,
+      "needNext": 290,
+      "badge": "🗂️",
+      "accessories": [
+        "captain",
+        "fries",
+        "era-3"
+      ],
+      "lines": [
+        "证物袋已收好这条原声。",
+        "复盘时一查就到。"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "captain",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "fries",
+        "aura": 2
+      }
+    },
+    {
+      "level": 29,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 9,
+      "name": "热点头版官",
+      "minFed": 4340,
+      "needNext": 300,
+      "badge": "📰",
+      "accessories": [
+        "none",
+        "bucket",
+        "era-3"
+      ],
+      "lines": [
+        "明天头版就是这句表达！",
+        "热点背后都是好英文。"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "none",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "bucket",
+        "aura": 2
+      }
+    },
+    {
+      "level": 30,
+      "era": 3,
+      "eraName": "冲浪侦探社",
+      "rank": 10,
+      "name": "首席大侦探",
+      "minFed": 4640,
+      "needNext": 310,
+      "badge": "🕵️",
+      "accessories": [
+        "shell",
+        "lifebuoy",
+        "era-3"
+      ],
+      "lines": [
+        "案件告破！升任逆转法庭！",
+        "三十阶传奇侦探达成！"
+      ],
+      "style": {
+        "bg": [
+          "#d0f5ee",
+          "#53b8b2"
+        ],
+        "ring": "#14b8a6",
+        "body": "#fefeff",
+        "wing": "#6fb3d2",
+        "cheek": "#ff8ca0",
+        "hat": "shell",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "lifebuoy",
+        "aura": 3
+      }
+    },
+    {
+      "level": 31,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 1,
+      "name": "见习书记鸥",
+      "minFed": 4950,
+      "needNext": 320,
+      "badge": "📝",
+      "accessories": [
+        "beanie",
+        "mic",
+        "era-4"
+      ],
+      "lines": [
+        "记下对方漏洞，待会反击！",
+        "每句话都值得留证。"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "beanie",
+        "eye": "shades",
+        "neck": "bowtie",
+        "prop": "mic",
+        "aura": 0
+      }
+    },
+    {
+      "level": 32,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 2,
+      "name": "领带辩护生",
+      "minFed": 5270,
+      "needNext": 330,
+      "badge": "👔",
+      "accessories": [
+        "cap",
+        "chart",
+        "era-4"
+      ],
+      "lines": [
+        "领带拉直，准备开庭。",
+        "冷静输出，逻辑制胜。"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "cap",
+        "eye": "happy",
+        "neck": "bowtie",
+        "prop": "chart",
+        "aura": 0
+      }
+    },
+    {
+      "level": 33,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 3,
+      "name": "卷宗护卫鸥",
+      "minFed": 5600,
+      "needNext": 340,
+      "badge": "📚",
+      "accessories": [
+        "beret",
+        "rocket",
+        "era-4"
+      ],
+      "lines": [
+        "整整一摞原声证据！",
+        "查一下播客时间戳。"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "beret",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "rocket",
+        "aura": 0
+      }
+    },
+    {
+      "level": 34,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 4,
+      "name": "异议新星鸥",
+      "minFed": 5940,
+      "needNext": 350,
+      "badge": "✋",
+      "accessories": [
+        "detective",
+        "starwand",
+        "era-4"
+      ],
+      "lines": [
+        "异议！这里可以更地道！",
+        "反对！你明明能赢！"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "detective",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "starwand",
+        "aura": 1
+      }
+    },
+    {
+      "level": 35,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 5,
+      "name": "交叉质询手",
+      "minFed": 6290,
+      "needNext": 360,
+      "badge": "⚡",
+      "accessories": [
+        "judge",
+        "egg",
+        "era-4"
+      ],
+      "lines": [
+        "连环追问，对手冒汗了。",
+        "请播放原声证据！"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "judge",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "egg",
+        "aura": 1
+      }
+    },
+    {
+      "level": 36,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 6,
+      "name": "金口辩论王",
+      "minFed": 6650,
+      "needNext": 370,
+      "badge": "🗣️",
+      "accessories": [
+        "crown",
+        "fries",
+        "era-4"
+      ],
+      "lines": [
+        "一开口就是法庭金句。",
+        "这波措辞直接满分。"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "crown",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "fries",
+        "aura": 1
+      }
+    },
+    {
+      "level": 37,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 7,
+      "name": "法槌掌门鸥",
+      "minFed": 7020,
+      "needNext": 380,
+      "badge": "🔨",
+      "accessories": [
+        "captain",
+        "gavel",
+        "era-4"
+      ],
+      "lines": [
+        "砰！法槌落下，全场安静！",
+        "本回合漂亮拿下。"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "captain",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "gavel",
+        "aura": 2
+      }
+    },
+    {
+      "level": 38,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 8,
+      "name": "证据铁壁鸥",
+      "minFed": 7400,
+      "needNext": 390,
+      "badge": "🛡️",
+      "accessories": [
+        "none",
+        "lifebuoy",
+        "era-4"
+      ],
+      "lines": [
+        "无懈可击，反驳弹回！",
+        "防御和输出同时拉满。"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "none",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "lifebuoy",
+        "aura": 2
+      }
+    },
+    {
+      "level": 39,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 9,
+      "name": "陪审团征服",
+      "minFed": 7790,
+      "needNext": 400,
+      "badge": "🏛️",
+      "accessories": [
+        "shell",
+        "lens",
+        "era-4"
+      ],
+      "lines": [
+        "陪审团全员起立鼓掌！",
+        "连赢几场不是偶然。"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "shell",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "lens",
+        "aura": 2
+      }
+    },
+    {
+      "level": 40,
+      "era": 4,
+      "eraName": "逆转大法庭",
+      "rank": 10,
+      "name": "传奇大法官",
+      "minFed": 8190,
+      "needNext": 410,
+      "badge": "⚖️",
+      "accessories": [
+        "sprout",
+        "gavel",
+        "era-4"
+      ],
+      "lines": [
+        "大法官加冕！进军播客演播室！",
+        "四十阶法庭之神达成！"
+      ],
+      "style": {
+        "bg": [
+          "#ffe4e0",
+          "#ea8679"
+        ],
+        "ring": "#ef4444",
+        "body": "#fffdf8",
+        "wing": "#7ca9c6",
+        "cheek": "#ff7675",
+        "hat": "sprout",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "gavel",
+        "aura": 3
+      }
+    },
+    {
+      "level": 41,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 1,
+      "name": "试音实习生",
+      "minFed": 8600,
+      "needNext": 420,
+      "badge": "🎚️",
+      "accessories": [
+        "cap",
+        "rocket",
+        "era-5"
+      ],
+      "lines": [
+        "One, two, check! 欢迎收听！",
+        "试音清晰，随时开录。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "cap",
+        "eye": "monocle",
+        "neck": "tie",
+        "prop": "rocket",
+        "aura": 0
+      }
+    },
+    {
+      "level": 42,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 2,
+      "name": "降噪耳机手",
+      "minFed": 9020,
+      "needNext": 430,
+      "badge": "🎧",
+      "accessories": [
+        "beret",
+        "starwand",
+        "era-5"
+      ],
+      "lines": [
+        "降噪一开，世界只有英文。",
+        "专注力拉满五颗星。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "beret",
+        "eye": "happy",
+        "neck": "tie",
+        "prop": "starwand",
+        "aura": 0
+      }
+    },
+    {
+      "level": 43,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 3,
+      "name": "麦架控场王",
+      "minFed": 9450,
+      "needNext": 440,
+      "badge": "🎤",
+      "accessories": [
+        "detective",
+        "egg",
+        "era-5"
+      ],
+      "lines": [
+        "话筒归我，节奏归我。",
+        "停顿和重音拿捏到位。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "detective",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "egg",
+        "aura": 0
+      }
+    },
+    {
+      "level": 44,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 4,
+      "name": "午夜电台客",
+      "minFed": 9890,
+      "needNext": 450,
+      "badge": "📻",
+      "accessories": [
+        "judge",
+        "fries",
+        "era-5"
+      ],
+      "lines": [
+        "午夜电台，耳朵最灵。",
+        "这句在深夜听特别上头。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "judge",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "fries",
+        "aura": 1
+      }
+    },
+    {
+      "level": 45,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 5,
+      "name": "财经快讯官",
+      "minFed": 10340,
+      "needNext": 460,
+      "badge": "📈",
+      "accessories": [
+        "crown",
+        "bucket",
+        "era-5"
       ],
       "lines": [
         "连击看涨，继续持有！",
         "你的听力刚刚涨停了。"
-      ]
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "crown",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "bucket",
+        "aura": 1
+      }
     },
     {
-      "level": 6,
-      "name": "传奇海鸥机长",
-      "minFed": 1300,
-      "badge": "👑",
+      "level": 46,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 6,
+      "name": "热搜狙击手",
+      "minFed": 10800,
+      "needNext": 470,
+      "badge": "🎯",
       "accessories": [
-        "cap",
-        "aura"
+        "captain",
+        "lifebuoy",
+        "era-5"
+      ],
+      "lines": [
+        "精准命中今天的热点梗！",
+        "又抓到一个母语者爱用的词。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "captain",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "lifebuoy",
+        "aura": 1
+      }
+    },
+    {
+      "level": 47,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 7,
+      "name": "双语魔术师",
+      "minFed": 11270,
+      "needNext": 480,
+      "badge": "🪄",
+      "accessories": [
+        "none",
+        "lens",
+        "era-5"
+      ],
+      "lines": [
+        "中英切换丝滑无卡顿。",
+        "把意思吃透，不死译。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "none",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "lens",
+        "aura": 2
+      }
+    },
+    {
+      "level": 48,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 8,
+      "name": "爆款制造机",
+      "minFed": 11750,
+      "needNext": 490,
+      "badge": "🔥",
+      "accessories": [
+        "shell",
+        "gavel",
+        "era-5"
+      ],
+      "lines": [
+        "这期金句直接预定爆款！",
+        "听完就能拿去聊天。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "shell",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "gavel",
+        "aura": 2
+      }
+    },
+    {
+      "level": 49,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 9,
+      "name": "金麦评论家",
+      "minFed": 12240,
+      "needNext": 500,
+      "badge": "🏆",
+      "accessories": [
+        "sprout",
+        "mic",
+        "era-5"
+      ],
+      "lines": [
+        "金麦评委给你打了满分。",
+        "表达自然又有观点。"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "sprout",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "mic",
+        "aura": 2
+      }
+    },
+    {
+      "level": 50,
+      "era": 5,
+      "eraName": "播客毒舌台",
+      "rank": 10,
+      "name": "华尔街毒舌",
+      "minFed": 12740,
+      "needNext": 510,
+      "badge": "🎙️",
+      "accessories": [
+        "beanie",
+        "mic",
+        "era-5"
+      ],
+      "lines": [
+        "毒舌皇加冕！飞向星际机长殿！",
+        "五十阶黄金主播达成！"
+      ],
+      "style": {
+        "bg": [
+          "#e9e2ff",
+          "#9b82f3"
+        ],
+        "ring": "#8b5cf6",
+        "body": "#ffffff",
+        "wing": "#8ea8e6",
+        "cheek": "#ff8ec7",
+        "hat": "beanie",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "mic",
+        "aura": 3
+      }
+    },
+    {
+      "level": 51,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 1,
+      "name": "云端领航员",
+      "minFed": 13250,
+      "needNext": 520,
+      "badge": "☁️",
+      "accessories": [
+        "beret",
+        "egg",
+        "era-6"
+      ],
+      "lines": [
+        "穿过云层，视野全开了！",
+        "英文世界已经很熟悉。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "beret",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "egg",
+        "aura": 2
+      }
+    },
+    {
+      "level": 52,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 2,
+      "name": "机长金翼鸥",
+      "minFed": 13770,
+      "needNext": 530,
+      "badge": "✈️",
+      "accessories": [
+        "detective",
+        "fries",
+        "era-6"
       ],
       "lines": [
         "欢迎登机，目的地是流利。",
-        "遇到生词，保持航向！"
-      ]
+        "双翼闪着金光！"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "detective",
+        "eye": "happy",
+        "neck": "cape",
+        "prop": "fries",
+        "aura": 2
+      }
+    },
+    {
+      "level": 53,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 3,
+      "name": "极光飞行家",
+      "minFed": 14300,
+      "needNext": 540,
+      "badge": "🌌",
+      "accessories": [
+        "judge",
+        "bucket",
+        "era-6"
+      ],
+      "lines": [
+        "在极光下听播客，浪漫满分。",
+        "保持巡航速度。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "judge",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "bucket",
+        "aura": 2
+      }
+    },
+    {
+      "level": 54,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 4,
+      "name": "星轨指挥官",
+      "minFed": 14840,
+      "needNext": 550,
+      "badge": "🧭",
+      "accessories": [
+        "crown",
+        "lifebuoy",
+        "era-6"
+      ],
+      "lines": [
+        "航线精准，零偏差落地。",
+        "复杂议题也能轻松跟上。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "crown",
+        "eye": "dot",
+        "neck": "none",
+        "prop": "lifebuoy",
+        "aura": 2
+      }
+    },
+    {
+      "level": 55,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 5,
+      "name": "银河译码者",
+      "minFed": 15390,
+      "needNext": 560,
+      "badge": "💫",
+      "accessories": [
+        "captain",
+        "lens",
+        "era-6"
+      ],
+      "lines": [
+        "银河电波也难不倒你！",
+        "跨口音听力同样稳定。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "captain",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "lens",
+        "aura": 2
+      }
+    },
+    {
+      "level": 56,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 6,
+      "name": "黑洞听音师",
+      "minFed": 15950,
+      "needNext": 570,
+      "badge": "🕳️",
+      "accessories": [
+        "none",
+        "gavel",
+        "era-6"
+      ],
+      "lines": [
+        "连黑洞边缘的弱读都听得清！",
+        "这就是耳朵进化的力量。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "none",
+        "eye": "happy",
+        "neck": "bib",
+        "prop": "gavel",
+        "aura": 2
+      }
+    },
+    {
+      "level": 57,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 7,
+      "name": "彗星传令官",
+      "minFed": 16520,
+      "needNext": 580,
+      "badge": "☄️",
+      "accessories": [
+        "shell",
+        "mic",
+        "era-6"
+      ],
+      "lines": [
+        "拖着彗星尾迹冲向终点。",
+        "每一天都比昨天更溜。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "shell",
+        "eye": "wink",
+        "neck": "scarf",
+        "prop": "mic",
+        "aura": 2
+      }
+    },
+    {
+      "level": 58,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 8,
+      "name": "星云总教官",
+      "minFed": 17100,
+      "needNext": 590,
+      "badge": "🪐",
+      "accessories": [
+        "sprout",
+        "chart",
+        "era-6"
+      ],
+      "lines": [
+        "星云总教官向你致敬！",
+        "已经能带飞新朋友了。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "sprout",
+        "eye": "star",
+        "neck": "scarf",
+        "prop": "chart",
+        "aura": 2
+      }
+    },
+    {
+      "level": 59,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 9,
+      "name": "宇宙流利王",
+      "minFed": 17690,
+      "needNext": 600,
+      "badge": "👑",
+      "accessories": [
+        "beanie",
+        "rocket",
+        "era-6"
+      ],
+      "lines": [
+        "全宇宙最会听播客的海鸥！",
+        "离传说只差最后一步。"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "beanie",
+        "eye": "star",
+        "neck": "bowtie",
+        "prop": "rocket",
+        "aura": 2
+      }
+    },
+    {
+      "level": 60,
+      "era": 6,
+      "eraName": "星际机长殿",
+      "rank": 10,
+      "name": "传说海鸥神",
+      "minFed": 18290,
+      "needNext": 0,
+      "badge": "🌟",
+      "accessories": [
+        "captain",
+        "starwand",
+        "era-6"
+      ],
+      "lines": [
+        "六十阶传说海鸥星神！无敌流利！",
+        "全图鉴点亮，恭喜金金！"
+      ],
+      "style": {
+        "bg": [
+          "#183459",
+          "#4f46a5"
+        ],
+        "ring": "#fbbf24",
+        "body": "#fffef9",
+        "wing": "#7dd3fc",
+        "cheek": "#fda4af",
+        "hat": "captain",
+        "eye": "star",
+        "neck": "cape",
+        "prop": "starwand",
+        "aura": 3
+      }
     }
   ],
   "achievements": [
@@ -124,7 +2082,7 @@
       "id": "gull_lv4",
       "icon": "🍟",
       "name": "饲养大师",
-      "desc": "把海鸥养到 Lv.4 逆转法庭大律师鸥"
+      "desc": "把海鸥养到 Lv.4 绒毛雏鸥以上"
     },
     {
       "id": "vocab_20",

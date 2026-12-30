@@ -3488,9 +3488,9 @@ def validate_arcade_v4_data(raw_eps: list[dict], errors: list[str]) -> dict:
     stats["pet_size"] = pet_size
     if isinstance(pet, dict):
         stages = pet.get("stages")
-        expected_min = [0, 80, 220, 450, 800, 1300]
-        if not isinstance(stages, list) or len(stages) != 6:
-            errors.append(f"pet-data.json: stages must have 6 items (got {len(stages) if isinstance(stages, list) else type(stages).__name__})")
+        expected_min = [0, 20, 50, 90, 140, 200, 270, 350, 440, 540, 650, 770, 900, 1040, 1190, 1350, 1520, 1700, 1890, 2090, 2300, 2520, 2750, 2990, 3240, 3500, 3770, 4050, 4340, 4640, 4950, 5270, 5600, 5940, 6290, 6650, 7020, 7400, 7790, 8190, 8600, 9020, 9450, 9890, 10340, 10800, 11270, 11750, 12240, 12740, 13250, 13770, 14300, 14840, 15390, 15950, 16520, 17100, 17690, 18290]
+        if not isinstance(stages, list) or len(stages) != 60:
+            errors.append(f"pet-data.json: stages must have 60 items (got {len(stages) if isinstance(stages, list) else type(stages).__name__})")
         else:
             for i, st in enumerate(stages):
                 if not isinstance(st, dict):
@@ -3500,6 +3500,9 @@ def validate_arcade_v4_data(raw_eps: list[dict], errors: list[str]) -> dict:
                     errors.append(f"pet-data.json: stages[{i}].level must be {i + 1} (got {st.get('level')!r})")
                 if st.get("minFed") != expected_min[i]:
                     errors.append(f"pet-data.json: stages[{i}].minFed must be {expected_min[i]} (got {st.get('minFed')!r})")
+                need_next = expected_min[i + 1] - expected_min[i] if i + 1 < len(expected_min) else 0
+                if st.get("needNext") != need_next:
+                    errors.append(f"pet-data.json: stages[{i}].needNext must be {need_next} (got {st.get('needNext')!r})")
                 for k in ("name", "badge"):
                     if not isinstance(st.get(k), str) or not st[k].strip():
                         errors.append(f"pet-data.json: stages[{i}].{k} missing/empty")

@@ -26,6 +26,7 @@ function tone(
   end = hz,
   volume = 0.45,
   fm = 0,
+  attack = 0.006,
 ) {
   if (!bus || muted || ctx.state !== 'running') return
   const osc = ctx.createOscillator(),
@@ -44,7 +45,7 @@ function tone(
     m.stop(t + duration)
   }
   gain.gain.setValueAtTime(0, t)
-  gain.gain.linearRampToValueAtTime(volume, t + 0.006)
+  gain.gain.linearRampToValueAtTime(volume, t + attack)
   gain.gain.exponentialRampToValueAtTime(0.0001, t + duration)
   osc.connect(gain).connect(bus)
   osc.start(t)
@@ -122,7 +123,6 @@ export const {
   crit,
   wrong,
   tileLock,
-  chirp,
   feed,
   fanfare,
 } = {
@@ -149,11 +149,6 @@ export const {
   wrong: () => play((t) => t(148, 0, 0.23, 0.038, 'sawtooth', 89)),
   tileLock: (i) =>
     play((t, a) => a(330 * 2 ** (i / 6), [0, 4, 7, 12], 0.055, 'sine')),
-  chirp: () =>
-    play((t) => {
-      t(790, 0, 0.17, 0.07, 'sine', 1760, 75)
-      t(1450, 0.12, 0.26, 0.05, 'sine', 730, 90)
-    }),
   feed: () =>
     play((t, a) => {
       ;[0, 0.044, 0.09].forEach((s) => t(490, s, 0.048, 0.033, 'square', 88))
@@ -164,4 +159,53 @@ export const {
       a(392, [0, 7, 12, 16, 19, 24], 0.098)
       a(196, [0, 12, 19], 0.19, 'sawtooth')
     }),
+}
+
+export function chirp(era = 1, rank = 1) {
+  const age = (Math.min(10, Math.max(1, rank)) - 1) / 9
+  const pitch = 1 - age * 0.13
+  const call = (hz, end, delay, duration, type = 'sine', volume = 0.18, fm = 0) =>
+    tone(hz * pitch, duration, type, delay * (1 + age * 0.08), end * pitch, volume, fm)
+  switch (era) {
+    case 2:
+      call(680, 1640, 0, 0.12, 'triangle', 0.31, 65)
+      call(1530, 580, 0.1, 0.16, 'triangle', 0.27, 84)
+      break
+    case 3:
+      call(1320, 760, 0, 0.16, 'sine', 0.19, 14)
+      call(970, 1910, 0.15, 0.1, 'triangle', 0.22)
+      break
+    case 4:
+      call(410, 80, 0, 0.075, 'triangle', 0.44)
+      call(1340, 320, 0, 0.028, 'square', 0.06)
+      call(890, 420, 0.075, 0.19, 'triangle', 0.32, 52)
+      break
+    case 5:
+      call(220, 52, 0, 0.05, 'sine', 0.45)
+      call(840, 1270, 0.042, 0.09)
+      call(1260, 920, 0.14, 0.115)
+      break
+    case 6:
+      for (const f of [880, 1320, 1760, 2640])
+        call(f, f * 1.12, 0, 0.21, 'sine', 0.085)
+      call(1760, 2930, 0.16, 0.09, 'triangle', 0.15)
+      break
+    default:
+      if (rank <= 2) {
+        for (const t of [0, 0.065]) call(620, 190, t, 0.05, 'triangle', 0.24)
+        call(1620, 2210, 0.15, 0.085, 'sine', 0.12)
+      } else {
+        call(1280, 2320, 0, 0.11, 'sine', 0.19, 35)
+        call(1930, 1350, 0.125, 0.125, 'sine', 0.17, 48)
+      }
+  }
+}
+
+export function evolve(isNewEra = false) {
+  if (!isNewEra) return play((_, arp) => arp(659, [0, 4, 7, 12], 0.07))
+  tone(196, 0.54, 'triangle', 0, 784, 0.24, 0, 0.36)
+  for (const [i, hz] of [392, 494, 587, 784].entries()) {
+    tone(hz, 0.64, 'triangle', 0.36 + i * 0.03, hz, 0.19)
+    tone(hz * 2, 0.24, 'sine', 0.46 + i * 0.11, hz * 2, 0.12)
+  }
 }

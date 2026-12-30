@@ -1381,11 +1381,7 @@ body:has(.night) {
   margin: 10px 0;
 }
 #pet:not(:empty) {
-  padding: 8px 16px;
-  display: grid;
-  grid-template-columns: 1fr auto;
-  align-items: center;
-  gap: 12px;
+  padding: 10px 16px;
 }
 .pod {
   display: grid;
@@ -1423,9 +1419,6 @@ body:has(.night) {
 .quip {
   font-size: 14px;
   color: #d7eaf4;
-}
-.badge-drawer[open] {
-  grid-column: 1/-1;
 }
 .badges,
 .tiles,
@@ -1665,23 +1658,6 @@ textarea {
     max-width: none;
     margin: 3px 0;
   }
-  .pod .feed {
-    grid-column: 1/-1;
-    width: 48%;
-  }
-  .badge-drawer {
-    margin-top: -40px;
-  }
-  .badge-drawer summary {
-    width: 49%;
-    margin-left: auto;
-  }
-  .badge-drawer summary,
-  .feed {
-    font-size: 14px;
-    min-height: 40px;
-    padding: 8px;
-  }
   .badges,
   .tiles {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1724,4 +1700,245 @@ textarea {
   .objection {
     animation: none;
   }
+}
+
+
+/* Seagull evolution drawer */
+.dex-eras {
+  margin-top: 10px;
+  display: grid;
+  gap: 12px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 4px;
+}
+.dex-era h4 {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: #cfe8f3;
+}
+.dex-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(76px, 1fr));
+  gap: 8px;
+}
+.dex-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 8px 4px;
+  overflow: visible;
+  border-radius: 12px;
+  border: 1px solid #ffffff1f;
+  background: #0b2234;
+  color: #e6f4fa;
+  cursor: pointer;
+  box-shadow: none;
+  min-height: 0;
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+.dex-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+}
+.dex-card svg {
+  position: static;
+  flex: 0 0 48px;
+  animation: none;
+  width: 48px;
+  height: 48px;
+  display: block;
+}
+.dex-card small,
+.dex-card span {
+  font-size: 11px;
+  line-height: 1.4;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.dex-card small {
+  color: var(--gold);
+  letter-spacing: normal;
+}
+.dex-card.unlocked {
+  background: linear-gradient(155deg, #173c56, #0d2638);
+}
+.dex-card.current {
+  border-color: var(--cyan);
+  box-shadow: inset 0 0 0 1px var(--gold), 0 0 8px #62e8ff44;
+}
+.dex-card.mystery {
+  border: 1px dashed var(--gold);
+  background: #07172c;
+  color: var(--gold);
+  box-shadow: inset 0 0 16px #ffd56b1f;
+}
+.dex-complete {
+  padding: 8px;
+  border: 1px solid #ffd56b66;
+  border-radius: 12px;
+  background: linear-gradient(90deg, transparent, #ffd56b22, transparent);
+  text-align: center;
+  color: var(--gold);
+  font-weight: 700;
+}
+@media (max-width: 640px) {
+  .dex-grid {
+    grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+    gap: 6px;
+  }
+}
+
+/* Companion controls */
+.pet-actions, .pet-tabs, .pet-grid {
+  display: grid;
+  gap: 7px;
+}
+.pet-actions { min-width: 168px }
+.pet-actions button, .pet-tabs button, .adventure-bar button,
+.perk-chip, .gull-quiz button, .pet-grid button {
+  min-height: 36px;
+  padding: 7px 9px;
+  box-shadow: none;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.pod progress {
+  accent-color: var(--cyan);
+  vertical-align: middle;
+  width: min(100%, 175px);
+}
+.perk-chip, .gull-quiz button {
+  display: inline-block;
+  width: auto;
+  min-height: 30px;
+  padding: 4px 8px;
+  margin: 3px;
+}
+.perk-chip, .pet-grid [aria-pressed="true"], .souvenir.gold {
+  color: var(--gold);
+  border-color: #ffc967b3;
+  background: linear-gradient(135deg, #553d23, #172e3c);
+}
+.gull-quiz {
+  padding: 8px;
+  background: #0b2234;
+  border-left: 3px solid var(--cyan);
+  border-radius: 8px;
+}
+.gull-quiz b { display: block; font-size: 16px }
+.batch, .pet-tabs [aria-expanded="true"] {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: #123d49;
+}
+.adventure-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 9px 0;
+  border-radius: 12px;
+  padding: 7px 10px;
+  background: #0b2234;
+  font-size: 13px;
+}
+.adventure-bar button { width: auto }
+.adventure-bar b { margin-right: auto }
+.adventure-bar span {
+  color: var(--cyan);
+  background: #193c50;
+  border-radius: 20px;
+  padding: 4px 8px;
+}
+.adventure-bar em { color: #aac0d0; font-style: normal }
+.adventure-bar .claim {
+  background: var(--gold);
+  border-color: #ffe2a8;
+  color: var(--ink);
+}
+.pet-tabs { grid-template-columns: repeat(4, 1fr) }
+#pet-panel:not(:empty) {
+  padding: 12px 2px 4px;
+  margin-top: 10px;
+  border-top: 1px solid #6792a855;
+}
+.pet-grid { grid-template-columns: repeat(auto-fit, minmax(min(125px, 100%), 1fr)) }
+.pet-grid.perks { grid-template-columns: repeat(auto-fit, minmax(min(185px, 100%), 1fr)) }
+.pet-grid > div {
+  background-color: #0b2234;
+  text-align: center;
+  padding: 10px 5px;
+  border-radius: 12px;
+  border: 1px solid #ffffff24;
+  font-size: 14px;
+}
+.pet-grid small { display: block; font-size: 12px; margin-top: 4px }
+.souvenir span { display: block; font-size: 30px }
+.souvenir.locked span { filter: brightness(0) opacity(.58) }
+.souvenir.locked small { color: #a4bbca }
+.pet-grid .gold { border-color: var(--gold) }
+.souvenir.gold span { animation: glint 2.6s ease-in-out infinite alternate }
+@keyframes glint {
+  to { filter: drop-shadow(0 0 7px #ffcb57) brightness(1.25) }
+}
+.pet-modal {
+  width: min(92%, 385px);
+  text-align: center;
+  background: radial-gradient(ellipse at top, #28566a, #0b2234 78%);
+}
+.pet-modal :is(h2, p) { margin: 0 }
+.evolve-modal svg {
+  width: min(58%, 195px);
+  margin: auto;
+  animation: hatch .84s ease-out both;
+}
+.evolve-modal strong {
+  border: 1px solid #ffca6877;
+  border-radius: 12px;
+  padding: 10px;
+  color: var(--gold);
+  background: #ffca6814;
+}
+@keyframes hatch {
+  0%, 36% { filter: brightness(0); transform: scale(.86) }
+  52% { filter: brightness(3) drop-shadow(0 0 24px #ffdf87); transform: scale(1.08) }
+  100% { filter: brightness(1); transform: scale(1) }
+}
+.coast-art {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 5px solid #fff1ce;
+  border-radius: 6px;
+  padding: 24px 0;
+  font-size: 64px;
+  background: radial-gradient(circle at 74% 49%, #fff4bc 13%, transparent 13.5%),
+    linear-gradient(#76bdd3, #ffae84 60%, #3fadb6 60%, #115076);
+}
+.coast-art::after {
+  content: '';
+  position: absolute;
+  inset: 62% 0 0;
+  z-index: -1;
+  background: repeating-linear-gradient(-4deg, transparent 0 9px, #ffefc844 10px 11px);
+}
+@media (max-width: 850px) {
+  .pet-actions { grid-column: 1 / -1; grid-auto-flow: column; grid-auto-columns: 1fr }
+  .pet-tabs button { padding: 5px 3px; font-size: 12px }
+  .adventure-bar { justify-content: center; padding: 7px }
+  .adventure-bar b { margin: 0 }
+}
+@media (max-width: 480px) {
+  .adventure-bar b { width: 100%; text-align: center }
+  .adventure-bar button:not(.claim) { flex: 1 1 42% }
+  .adventure-bar, .pet-tabs button, .pet-actions button { font-size: 12px }
+  .adventure-bar span { padding: 4px 6px }
+  .pet-tabs button, .pet-actions button { padding: 6px 3px }
+  .pet-tabs { gap: 5px; grid-template-columns: 1fr 1fr }
+}
+@media (prefers-reduced-motion: reduce) {
+  .evolve-modal svg, .souvenir.gold span, .gull svg { animation: none }
 }

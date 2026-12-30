@@ -7,6 +7,7 @@ import {
   dueCards,
   dueCount,
   reviewCard,
+  reviewReward,
   scheduleFSRS,
   formatInterval,
   initCloudSync,
@@ -53,6 +54,7 @@ document.addEventListener(
   },
   true,
 )
+window.addEventListener('pet-bonus', e => toast('天赋额外 +' + e.detail + ' 🐟'))
 function toast(msg) {
   clearTimeout(notice)
   const el = dialog.open ? $('#notice') : $('#toast')
@@ -211,6 +213,18 @@ function hub() {
     gate,
     fx,
     toast,
+    onLaunch: (id) => launch(id),
+    async onListen(word, button) {
+      gate.stop()
+      const token = ++version
+      try {
+        const { pack, cue } = await cardAudio(word)
+        if (token === version && button.isConnected && !dialog.open)
+          gate.play(gate.audioSrc(pack), cue, { onError: toast })
+      } catch {
+        if (token === version && button.isConnected) toast('这句暂时没有对应原声')
+      }
+    },
     onFishChange() {
       $('.balance').textContent = state.fish
     },
@@ -235,6 +249,14 @@ function hub() {
   }
 }
 async function launch(id, practice = false) {
+  if (Object.hasOwn(gamesV3, id) && !available(id)) {
+    const alternate = episodes.find(e => e.slug !== slug && e.arcadeV3?.[id + 'Ready'])
+    if (!alternate) return toast('本期暂时没有这个游戏，请换一集试试')
+    slug = alternate.slug
+    return tune(id)
+  }
+  if (!ep && !Object.hasOwn(extras, id)) return toast('信号中断，请重新选集')
+  version++
   mode = id
   address()
   app.onclick = null
@@ -280,6 +302,25 @@ function address() {
     '?' + new URLSearchParams(mode ? { ep: slug, mode } : { ep: slug }),
   )
 }
+async function cardAudio(c) {
+  const pack = await load(c.slug)
+  const v = pack.v2,
+    p = v.pairs[c.pairId]
+  let cue = c.endSec > c.startSec ? c : v.clips[p?.clipIds[c.side]]
+  if (!cue)
+    for (const x of Object.values(v.pairs)) {
+      const side = x.windows.findIndex(
+        (w, i) =>
+          normalize(v.notes[x.noteIds[i]]?.en || w) === normalize(c.en),
+      )
+      if (side >= 0) {
+        cue = v.clips[x.clipIds[side]]
+        break
+      }
+    }
+  if (!cue) throw Error()
+  return { pack, cue }
+}
 function drawer() {
   let review = false,
     revealed = false,
@@ -313,7 +354,7 @@ function drawer() {
         hasClip = c.endSec > c.startSec || Boolean(c.pairId)
       dialog.innerHTML =
         head +
-        `<div class="flash"><small>待复习 ${count} · 每张 +10 🐟</small><h2${c.en.length > 70 ? ' class="long"' : ''}>${esc(c.en)}</h2>
+        `<div class="flash"><small>待复习 ${count} · 每张 +${reviewReward()} 🐟</small><h2${c.en.length > 70 ? ' class="long"' : ''}>${esc(c.en)}</h2>
         <div${hasClip ? ' class="pair"' : ''}>${hasClip ? btn('play' + i, '▶ 原声') : ''}${btn('speak' + i, '🔊 朗读')}</div>
         ${
           revealed
@@ -391,7 +432,11 @@ function drawer() {
       fx.scoreTick()
       revealed = false
       draw()
-      if (result) toast('+10 🐟 · ' + result.intervalLabel + '后再见')
+      if (result) {
+        if ($('.balance')) $('.balance').textContent = state.fish
+        $('#pet')?.dispatchEvent(new Event('pet-refresh'))
+        toast('+' + result.fishAwarded + ' 🐟 · ' + result.intervalLabel + '后再见')
+      }
       return
     }
     if (a.startsWith('speak')) {
@@ -415,23 +460,8 @@ function drawer() {
       gate.stop()
       gate.drawerOpen(false)
       try {
-        const pack = await load(c.slug)
+        const { pack, cue } = await cardAudio(c)
         if (token !== version || !dialog.open) return
-        const v = pack.v2,
-          p = v.pairs[c.pairId]
-        let cue = c.endSec > c.startSec ? c : v.clips[p?.clipIds[c.side]]
-        if (!cue)
-          for (const x of Object.values(v.pairs)) {
-            const side = x.windows.findIndex(
-              (w, i) =>
-                normalize(v.notes[x.noteIds[i]]?.en || w) === normalize(c.en),
-            )
-            if (side >= 0) {
-              cue = v.clips[x.clipIds[side]]
-              break
-            }
-          }
-        if (!cue) throw Error()
         gate.play(gate.audioSrc(pack), cue, { onError: toast })
       } catch {
         if (token === version && dialog.open) toast('旧版收藏 · 暂无对应原声')

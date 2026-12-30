@@ -23,9 +23,105 @@ export const normalize = (s) =>
     .replace(/[’‘]/g, "'")
     .replace(/[^a-z0-9'一-龥]+/g, ' ')
     .trim()
+export const PET_PERKS = [
+  ['era1', 1, '🐣', '萌蛋热身', '首次投喂额外送 20 🐟'],
+  ['era2', 11, '🍟', '薯条暴击', '闯关结算鱼干 +15%'],
+  ['era3', 21, '🔎', '侦探复盘', '偷师本每复习一词额外 +5 🐟'],
+  ['era4', 31, '⚖️', '法庭铁嘴', '辩论胜诉或零失误连线额外 +40 🐟'],
+  ['era5', 41, '🎙️', '毒舌护体', '每天首局补 1 张 🛡️，最多 2 张'],
+  ['era6', 51, '✈️', '星际巡航', '所有模式结算鱼干 +25%'],
+].map(([id, level, icon, name, desc]) => ({ id, level, icon, name, desc }))
+
+export const NEST_ITEMS = [
+  ['rush', '📻', '夜班收音机', '今晚值班'],
+  ['switch', '🔌', '黄铜插头', '串线总机'],
+  ['court', '✂️', '剪辑金剪', '剪刀手公关部'],
+  ['stealth', '🛎️', '电梯铃', '末班电梯：老板还在吗？'],
+  ['sniper', '🎙️', '抢答话筒', '抢麦截胡'],
+  ['classic-court', '⚖️', '口袋天平', '热点法庭 · 经典版'],
+  ['echo', '🎧', '回声耳机', '回声节奏大师'],
+  ['classic-rush', '🎲', '盲盒骰子', '今日盲盒 Boss Rush'],
+  ['press', '🗞️', '油墨晨报', '凌晨头版台'],
+  ['bell', '🔔', '收盘铜钟', '海鸥收盘铃'],
+  ['connections', '🧶', '彩虹线团', '四色连线'],
+  ['debate', '🔨', '迷你法槌', '王牌辩论庭'],
+].map(([id, icon, name, gameName]) => ({ id, icon, name, gameName }))
+
+export const POSTCARDS = [
+  ['dawn', '🌅', '第一束光', 'First Light', '今天的片头曲，是浪花拍岸。', 'The waves played our opening theme.'],
+  ['pier', '🍟', '码头暗号', 'Pier Password', '你说加盐，我说多来一份。', 'You said salt. I said make it two.'],
+  ['shell', '🐚', '贝壳电台', 'Shell Radio', '贴近耳朵，海在说悄悄话。', 'Lean in. The sea has a secret.'],
+  ['boat', '⛵', '顺风捎信', 'By Sail', '我把新学的词写在帆上。', 'I wrote a new word on my sail.'],
+  ['light', '🗼', '灯塔值班', 'Night Watch', '每闪一下，就读一个音节。', 'One syllable per flash.'],
+  ['studio', '🎙️', '录音花絮', 'Outtakes', '那声喷嚏也录进去了。', 'We caught that sneeze on tape.'],
+  ['rain', '☔', '躲雨双人组', 'Under One Umbrella', '雨点替我们打着节拍。', 'The rain kept time for us.'],
+  ['crab', '🦀', '横着走的嘉宾', 'Sideways Guest', '螃蟹来访，尽聊题外话。', 'Our crab guest kept going sideways.'],
+  ['tape', '📼', '倒带一夏', 'Summer Rewind', '按下播放，沙子还烫脚。', 'Press play. The sand is still hot.'],
+  ['moon', '🌙', '月亮热线', 'Moon Hotline', '今晚，月亮点了一首摇篮曲。', 'The moon called in for a lullaby.'],
+  ['whale', '🐋', '深海低音', 'Deep Bass', '鲸鱼哼了一段，我跟不上。', 'I couldn’t hum as low as the whale.'],
+  ['star', '🌠', '星空收播', 'Signing Off', '明天，老时间，老海湾。', 'Tomorrow, same time, same bay.'],
+].map(([id, icon, titleZh, titleEn, textZh, textEn]) => ({
+  id, icon, titleZh, titleEn, textZh, textEn,
+}))
+
+const count = (n) => Number.isSafeInteger(n) && n >= 0 ? n : 0
+const list = (a) => Array.isArray(a) ? a : []
+const validDay = (d) => typeof d === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : ''
+function adventureFor(day) {
+  const games = []
+  if (day) {
+    const hash = [...day].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 0)
+    const ids = NEST_ITEMS.map(item => item.id)
+    const [first] = ids.splice(hash % ids.length, 1)
+    games.push(first, ids[hash % ids.length])
+  }
+  return { day, games, gamesDone: 0, reviewsDone: 0, claimed: false }
+}
+function freshPet() {
+  return {
+    fedTotal: 0, perk: 'auto', dailyGiftDate: '', welcomeBonus: false,
+    adventure: adventureFor(''), postcards: [], nest: {}, learnedWords: [],
+  }
+}
+function recentWords(words) {
+  const unique = new Map()
+  for (const w of words) {
+    const key = typeof w?.en === 'string' && normalize(w.en)
+    if (!key || unique.has(key)) continue
+    unique.set(key, {
+      en: w.en, zh: typeof w.zh === 'string' ? w.zh : '',
+      slug: typeof w.slug === 'string' ? w.slug : '',
+      startSec: Number.isFinite(w.startSec) ? w.startSec : 0,
+      endSec: Number.isFinite(w.endSec) ? w.endSec : 0,
+    })
+    if (unique.size === 24) break
+  }
+  return [...unique.values()]
+}
+function readPet(raw) {
+  const pet = freshPet()
+  if (!raw) return pet
+  pet.fedTotal = count(raw.fedTotal)
+  if (PET_PERKS.some(p => p.id === raw.perk)) pet.perk = raw.perk
+  pet.dailyGiftDate = validDay(raw.dailyGiftDate)
+  pet.welcomeBonus = !!raw.welcomeBonus
+  pet.postcards = [...new Set(list(raw.postcards).filter(id => POSTCARDS.some(p => p.id === id)))]
+  pet.learnedWords = recentWords(list(raw.learnedWords))
+  for (const { id } of NEST_ITEMS) {
+    const tier = raw.nest?.[id]
+    if (tier === 'gold' || tier === 'normal') pet.nest[id] = tier
+  }
+  const a = raw.adventure
+  if (validDay(a?.day)) pet.adventure = {
+    ...adventureFor(a.day), gamesDone: count(a.gamesDone),
+    reviewsDone: count(a.reviewsDone), claimed: !!a.claimed,
+  }
+  return pet
+}
+
 const fresh = () => ({
   v: 2,
-  pet: { fedTotal: 0 },
+  pet: freshPet(),
   achievements: [],
   connectionsSolved: [],
   connectionsPerfect: 0,
@@ -55,7 +151,9 @@ const fresh = () => ({
 })
 const saved = read(key)
 export const state = { ...fresh(), ...saved }
-state.pet = { fedTotal: 0, ...saved.pet }
+state.pet = readPet(saved.pet)
+state.fish = count(state.fish)
+state.shields = count(state.shields)
 for (const k of [
   'achievements',
   'connectionsSolved',
@@ -185,15 +283,23 @@ export function hit(run, v, d, won) {
 export function settle(run, finished = false) {
   if (!run || run.practice || state.settled.includes(run.id)) return ''
   state.settled = [...state.settled, run.id].slice(-32)
+  const perk = getActivePerk().id
+  const bonus = bonusFish(run.bank, perk)
+  run.bank = count(run.bank) + bonus
   state.fish += run.bank
+  // Classic and midnight runs have no mode. Their rank callbacks track play.
+  if (run.mode) {
+    const perfect = run.total > 0 && run.hits >= run.total
+    recordGame(run.mode, run.rank === 'S' || perfect)
+  } else dailyShield()
   state.run = null
   let msg = ''
   const today = date(day()),
     gap = (day() - Date.parse(state.lastDay)) / DAY
   state.daily = Object.fromEntries(week())
   const record = (state.daily[today] ??= { hits: 0, golds: 0 })
-  record.hits += run.hits
-  record.golds += run.golds
+  record.hits += count(run.hits)
+  record.golds += count(run.golds)
   if (finished) {
     if (today !== state.lastDay) {
       if (gap === 2 && state.shields) {
@@ -210,6 +316,7 @@ export function settle(run, finished = false) {
       msg += ' 首班礼物 · 🛡️ 断签护身符'
     }
   }
+  if (run.scene && !run.mode && bonus) msg += ' · 天赋 +' + bonus + ' 🐟'
   save()
   checkAchievements()
   return msg
@@ -244,7 +351,9 @@ function updateRank(slug, mode, rank) {
   if (order[rank] > (order[ranks[mode]] || 0)) ranks[mode] = rank
 }
 export function recordClassicRank(slug, mode, rank) {
+  if (!Object.hasOwn(order, rank)) return
   updateRank(slug, mode, rank)
+  recordGame(mode, rank === 'S')
   save()
 }
 if (!saved.ranksImported) {
@@ -301,8 +410,9 @@ export function recordV3Rank(slug, game, rank) {
   const ranks = state.v3Ranks[game]
   if (order[rank] > (order[ranks[slug]] || 0)) {
     ranks[slug] = rank
-    save()
   }
+  recordGame(game, rank === 'S')
+  save()
 }
 
 export function v3Hit(run, { slug, en, zh = '', startSec, endSec }) {
@@ -480,8 +590,11 @@ export function reviewCard(key, rating) {
   const card = state.cards[key]
   if (!card) return
   const nextFsrs = (card.fsrs = scheduleFSRS(card.fsrs, rating))
-  awardFish(10)
-  return { nextFsrs, intervalLabel: formatInterval(nextFsrs.intervalDays) }
+  getTodayAdventure().reviewsDone++
+  state.pet.learnedWords = recentWords([card, ...state.pet.learnedWords])
+  const fishAwarded = reviewReward()
+  awardFish(fishAwarded)
+  return { fishAwarded, nextFsrs, intervalLabel: formatInterval(nextFsrs.intervalDays) }
 }
 export function upsertCard({
   slug,
@@ -519,20 +632,90 @@ export function upsertCard({
   checkAchievements()
   return c
 }
-export const SEAGULL_THRESHOLDS = [0, 80, 220, 450, 800, 1300]
+export const SEAGULL_THRESHOLDS = [0, 20, 50, 90, 140, 200, 270, 350, 440, 540, 650, 770, 900, 1040, 1190, 1350, 1520, 1700, 1890, 2090, 2300, 2520, 2750, 2990, 3240, 3500, 3770, 4050, 4340, 4640, 4950, 5270, 5600, 5940, 6290, 6650, 7020, 7400, 7790, 8190, 8600, 9020, 9450, 9890, 10340, 10800, 11270, 11750, 12240, 12740, 13250, 13770, 14300, 14840, 15390, 15950, 16520, 17100, 17690, 18290]
 export const seagullLevel = (n) =>
   Math.max(1, SEAGULL_THRESHOLDS.filter((x) => n >= x).length)
+export function getActivePerk() {
+  const unlocked = PET_PERKS.filter(p => p.level <= seagullLevel(state.pet.fedTotal))
+  return unlocked.find(p => p.id === state.pet.perk) || unlocked.at(-1)
+}
+export function setActivePerk(id) {
+  if (id !== 'auto' && !PET_PERKS.some(p =>
+    p.id === id && p.level <= seagullLevel(state.pet.fedTotal))) return false
+  state.pet.perk = id
+  save()
+  return true
+}
+export const reviewReward = () => getActivePerk().id === 'era3' ? 15 : 10
+function bonusFish(bank, perk) {
+  const percent = perk === 'era6' ? 25 : perk === 'era2' ? 15 : 0
+  return Math.round(count(bank) * percent / 100)
+}
+function dailyShield() {
+  const today = date(day())
+  if (getActivePerk().id !== 'era5' || state.pet.dailyGiftDate === today) return
+  state.shields = Math.min(2, count(state.shields) + 1)
+  state.pet.dailyGiftDate = today
+}
+export function getTodayAdventure() {
+  const today = date(day())
+  if (state.pet.adventure.day !== today) {
+    state.pet.adventure = adventureFor(today)
+    // A read on startup must not make local balances newer than the cloud.
+    persist()
+  }
+  return state.pet.adventure
+}
+export function adventureReady(a) {
+  return !a.claimed && a.gamesDone >= 1 && a.reviewsDone >= 3
+}
+export function claimAdventure() {
+  const a = getTodayAdventure()
+  if (!adventureReady(a)) return { ok: false }
+  a.claimed = true
+  const album = state.pet.postcards
+  const postcard = POSTCARDS.find(p => !album.includes(p.id))
+    || POSTCARDS[(day() / DAY) % POSTCARDS.length]
+  if (!album.includes(postcard.id)) album.push(postcard.id)
+  awardFish(50)
+  return { ok: true, fishAwarded: 50, postcard }
+}
+export function getNestItems() {
+  return NEST_ITEMS.map(item => ({ ...item, tier: state.pet.nest[item.id] || 'locked' }))
+}
+function recordGame(id, gold) {
+  if (!NEST_ITEMS.some(item => item.id === id)) return
+  getTodayAdventure().gamesDone++
+  dailyShield()
+  if (state.pet.nest[id] !== 'gold') state.pet.nest[id] = gold ? 'gold' : 'normal'
+}
+export function feedToNextLevel() {
+  const { fedTotal } = state.pet
+  const level = seagullLevel(fedTotal)
+  const next = SEAGULL_THRESHOLDS[level]
+  if (next == null) return { ok: false, maxed: true, level, fedTotal, fish: state.fish }
+  return feedSeagull(Math.min(next - fedTotal, state.fish))
+}
 export function feedSeagull(cost = 20) {
-  const before = seagullLevel(state.pet.fedTotal),
-    ok = Number.isFinite(cost) && cost > 0 && state.fish >= cost
+  const before = seagullLevel(state.pet.fedTotal)
+  const ok = count(cost) > 0 && state.fish >= cost && before < SEAGULL_THRESHOLDS.length
+  const welcomeBonus = ok && !state.pet.welcomeBonus
   if (ok) {
     state.fish -= cost
     state.pet.fedTotal += cost
+    if (welcomeBonus) {
+      state.pet.welcomeBonus = true
+      state.fish += 20
+    }
     save()
   }
-  const fedTotal = state.pet.fedTotal,
-    level = seagullLevel(fedTotal)
-  return { ok, leveledUp: level > before, level, fedTotal, fish: state.fish }
+  const { fedTotal } = state.pet
+  const level = seagullLevel(fedTotal)
+  return {
+    ok, spent: ok ? cost : 0, leveledUp: level > before, before, level,
+    newEra: Math.floor((level - 1) / 10) > Math.floor((before - 1) / 10),
+    fedTotal, fish: state.fish, welcomeBonus,
+  }
 }
 export function awardFish(n) {
   if (Number.isFinite(n) && n > 0) {
@@ -556,12 +739,21 @@ export function recordCombo(n) {
 export function recordConnectionWin(id, mistakes) {
   if (!state.connectionsSolved.includes(id)) state.connectionsSolved.push(id)
   if (mistakes === 0) state.connectionsPerfect++
-  awardFish(mistakes === 0 ? 80 : 60)
+  recordGame('connections', mistakes === 0)
+  winReward(mistakes === 0 ? 80 : 60, mistakes === 0)
 }
 export function recordDebateWin(id, turns) {
   if (!state.debateWins.includes(id)) state.debateWins.push(id)
   state.debateTurns += turns
-  awardFish(80)
+  recordGame('debate', turns <= 3)
+  winReward(80, true)
+}
+function winReward(base, perfect) {
+  const perk = getActivePerk().id
+  const bonus = perk === 'era4' && perfect ? 40 : perk === 'era6' ? bonusFish(base, perk) : 0
+  awardFish(base + bonus)
+  if (bonus && typeof window !== 'undefined')
+    window.dispatchEvent(new CustomEvent('pet-bonus', { detail: bonus }))
 }
 export function checkAchievements() {
   const ids = unlockAchievements()
@@ -603,11 +795,35 @@ function hasBetterRank(local, remote) {
       : order[v] > (order[remote?.[k]] || 0),
   )
 }
+function mergedPet(remote) {
+  const local = state.pet
+  const other = readPet(remote.pet)
+  const newer = Number(remote.updatedAt) > state.updatedAt
+  const pet = readPet(local)
+  pet.fedTotal = Math.max(local.fedTotal, other.fedTotal)
+  if (newer && remote.pet?.perk != null) pet.perk = other.perk
+  pet.welcomeBonus ||= other.welcomeBonus
+  if (other.dailyGiftDate > pet.dailyGiftDate) pet.dailyGiftDate = other.dailyGiftDate
+  pet.postcards = [...new Set([...local.postcards, ...other.postcards])]
+  for (const [id, tier] of Object.entries(other.nest))
+    if (pet.nest[id] !== 'gold') pet.nest[id] = tier
+  pet.learnedWords = recentWords(newer
+    ? [...other.learnedWords, ...local.learnedWords]
+    : [...local.learnedWords, ...other.learnedWords])
+  const a = pet.adventure, b = other.adventure
+  if (b.day > a.day) pet.adventure = b
+  else if (b.day === a.day) {
+    a.gamesDone = Math.max(a.gamesDone, b.gamesDone)
+    a.reviewsDone = Math.max(a.reviewsDone, b.reviewsDone)
+    a.claimed ||= b.claimed
+  }
+  return pet
+}
 function hasLocalProgress(remote) {
   return (
     (Number(state.updatedAt) || 0) > (Number(remote.updatedAt) || 0) ||
     counters.some((k) => state[k] > (remote[k] || 0)) ||
-    state.pet.fedTotal > (remote.pet?.fedTotal || 0) ||
+    JSON.stringify(mergedPet(remote)) !== JSON.stringify(readPet(remote.pet)) ||
     (state.firstGift && !remote.firstGift) ||
     state.lastDay > (remote.lastDay || '') ||
     (state.lastDay === remote.lastDay && state.streak > remote.streak) ||
@@ -635,6 +851,7 @@ function hasLocalProgress(remote) {
 function mergeCloud(remote) {
   const remoteTs = Number(remote.updatedAt) || 0,
     localTs = Number(state.updatedAt) || 0
+  state.pet = mergedPet(remote)
   if (remoteTs > localTs) {
     for (const k of ['fish', 'shields'])
       if (Number.isFinite(remote[k]) && remote[k] >= 0) state[k] = remote[k]
@@ -650,10 +867,6 @@ function mergeCloud(remote) {
   }
   for (const k of counters)
     if (Number.isFinite(remote[k])) state[k] = Math.max(state[k], remote[k])
-  state.pet.fedTotal = Math.max(
-    state.pet.fedTotal,
-    Number(remote.pet?.fedTotal) || 0,
-  )
   for (const k of collections)
     if (Array.isArray(remote[k]))
       state[k] = [...new Set([...state[k], ...remote[k]])]
