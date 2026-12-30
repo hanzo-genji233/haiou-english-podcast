@@ -11,10 +11,10 @@
   "sniper": [
     {
       "id": "ep08-s1",
-      "clipStart": 128.52,
-      "clipEnd": 139.5,
-      "sentence": "Dozens of faith leaders released a massive ____ warning against AI personhood.",
-      "fullSentence": "Dozens of faith leaders released a massive open letter warning against AI personhood.",
+      "clipStart": 128.75,
+      "clipEnd": 139.27,
+      "sentence": "Because just this month, in December 2026, dozens of faith leaders from across all these different religions and like the entire political spectrum, they released a massive ____.",
+      "fullSentence": "Because just this month, in December 2026, dozens of faith leaders from across all these different religions and like the entire political spectrum, they released a massive open letter.",
       "answer": "open letter",
       "choices": [
         {

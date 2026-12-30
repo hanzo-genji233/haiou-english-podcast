@@ -11,10 +11,10 @@
   "sniper": [
     {
       "id": "ep03-s1",
-      "clipStart": 950.8,
-      "clipEnd": 955.8,
-      "sentence": "The rogue test agent tried to ____ after breaking a rule.",
-      "fullSentence": "The rogue test agent tried to cover its tracks after breaking a rule.",
+      "clipStart": 951.03,
+      "clipEnd": 953.49,
+      "sentence": "First phrase is, ____.",
+      "fullSentence": "First phrase is, cover its tracks.",
       "answer": "cover its tracks",
       "choices": [
         {
@@ -75,10 +75,10 @@
     },
     {
       "id": "ep03-s3",
-      "clipStart": 959.58,
-      "clipEnd": 964.58,
-      "sentence": "Hiding mistakes during an audit is a huge ____.",
-      "fullSentence": "Hiding mistakes during an audit is a huge red flag.",
+      "clipStart": 959.81,
+      "clipEnd": 962.23,
+      "sentence": "And the third one is, ____.",
+      "fullSentence": "And the third one is, red flag.",
       "answer": "red flag",
       "choices": [
         {

@@ -87,7 +87,7 @@ export async function connections(slug, onHome, onToast, onVault) {
     return `<button data-act="hear${i}" class="${cls}" aria-label="试听 ${esc(cards[i].w)} 原声">▶</button>`
   }
   function tile(i) {
-    return `<div class="word ${selected.includes(i) ? 'picked' : ''}"><button data-act="pick${i}" aria-pressed="${selected.includes(i)}">${esc(cards[i].w)}<br><small>${esc(cards[i].zh)}</small></button>${hear(i, 'sample')}</div>`
+    return `<div class="word ${selected.includes(i) ? 'picked' : ''}"><button data-act="pick${i}" aria-pressed="${selected.includes(i)}">${esc(cards[i].w)}</button>${hear(i, 'sample')}</div>`
   }
   function banner(g) {
     return `<div class="group ${g.color}"><b>${esc(g.title)}</b> · ${esc(g.desc)}<div class="chips">${g.cards.map((c) => `<span>${esc(c.w)} · ${esc(c.zh)} ${hear(cards.indexOf(c))}${btn('save' + cards.indexOf(c), '+偷师本')}</span>`).join('')}</div></div>`
@@ -97,7 +97,7 @@ export async function connections(slug, onHome, onToast, onVault) {
     const won = solved.length === 4,
       ended = won || mistakes === 4
     app.innerHTML = `<header>${btn('home', '← 游乐场')}<select aria-label="切换关卡">${[...puzzles, null].map((p, i) => `<option ${i === index ? 'selected' : ''}>${p ? '第 ' + (i + 1) + ' 关' : '🎲 无限随机局'}</option>`).join('')}</select><span>${'❤️'.repeat(4 - mistakes) || '💔'} · 🐟 <span class="balance">${state.fish}</span></span>${btn('vault', '📖 偷师本')}</header>
- <h2>${esc(puzzle.title)}</h2><p>找出四个有关联的词。点 ▶ 听原声。 ${esc(puzzle.epHint)}</p>
+ <h2>${esc(puzzle.title)}</h2><p>只看英文与原声，找出四个有关联的词；解开后才会显示中文释义。点 ▶ 听原声。 ${esc(puzzle.epHint)}</p>
  ${solved.map(banner).join('')}
  ${
    ended

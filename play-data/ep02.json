@@ -107,10 +107,10 @@
     },
     {
       "id": "ep02-s4",
-      "clipStart": 1216.0,
-      "clipEnd": 1224.88,
-      "sentence": "The court said Meta's smart glasses lacked strong ____.",
-      "fullSentence": "The court said Meta's smart glasses lacked strong privacy safeguards.",
+      "clipStart": 1216.23,
+      "clipEnd": 1224.65,
+      "sentence": "First phrase, ____.",
+      "fullSentence": "First phrase, privacy safeguards.",
       "answer": "privacy safeguards",
       "choices": [
         {
@@ -139,10 +139,10 @@
     },
     {
       "id": "ep02-s5",
-      "clipStart": 1224.74,
-      "clipEnd": 1232.36,
-      "sentence": "Nobody wants to be ____ at the gym.",
-      "fullSentence": "Nobody wants to be secretly filmed at the gym.",
+      "clipStart": 1224.97,
+      "clipEnd": 1232.13,
+      "sentence": "____.",
+      "fullSentence": "secretly filmed.",
       "answer": "secretly filmed",
       "choices": [
         {

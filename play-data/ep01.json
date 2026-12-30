@@ -139,10 +139,10 @@
     },
     {
       "id": "ep01-s5",
-      "clipStart": 863.2,
-      "clipEnd": 868.2,
-      "sentence": "Vizio's numbers show a striking ____ — hardware lost money while the platform made millions.",
-      "fullSentence": "Vizio's numbers show a striking gross profit flip — hardware lost money while the platform made millions.",
+      "clipStart": 863.43,
+      "clipEnd": 864.75,
+      "sentence": "____.",
+      "fullSentence": "Gross profit flip.",
       "answer": "gross profit flip",
       "choices": [
         {

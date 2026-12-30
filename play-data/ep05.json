@@ -43,10 +43,10 @@
     },
     {
       "id": "ep05-s2",
-      "clipStart": 1131.14,
-      "clipEnd": 1136.14,
-      "sentence": "Mega-divorces often raise tough questions about ____.",
-      "fullSentence": "Mega-divorces often raise tough questions about corporate ownership.",
+      "clipStart": 1131.37,
+      "clipEnd": 1132.77,
+      "sentence": "____.",
+      "fullSentence": "Corporate ownership.",
       "answer": "corporate ownership",
       "choices": [
         {

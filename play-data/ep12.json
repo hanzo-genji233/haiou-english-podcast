@@ -107,34 +107,34 @@
     },
     {
       "id": "ep12-s4",
-      "clipStart": 906.63,
-      "clipEnd": 914.43,
-      "sentence": "The speaker said the phrase \"____\" in this episode.",
-      "fullSentence": "The speaker said the phrase \"returns and exchanges\" in this episode.",
-      "answer": "returns and exchanges",
+      "clipStart": 906.86,
+      "clipEnd": 914.2,
+      "sentence": "The fact that an in-store purchase has zero ____ for a simple size exchange feels totally prehistoric.",
+      "fullSentence": "The fact that an in-store purchase has zero automatic return rights for a simple size exchange feels totally prehistoric.",
+      "answer": "automatic return rights",
       "choices": [
         {
-          "text": "returns and exchanges",
+          "text": "automatic return rights",
           "tag": "exact",
           "roast": ""
         },
         {
-          "text": "returns and exchahnges",
+          "text": "automatic return writes",
           "tag": "misheard",
-          "roast": "空耳预警！原文说的是「returns and exchanges」，不是「returns and exchahnges」，耳朵该清灰啦。"
+          "roast": "writes 和 rights 同音陷阱！这里是消费者的「退货权」。"
         },
         {
-          "text": "exchanges and returns",
+          "text": "free return policy",
           "tag": "chinglish",
-          "roast": "中式直译翻车：想说「退货与换货」结果冒出「exchanges and returns」，老外当场皱眉。"
+          "roast": "原声强调的是法定「自动退货权利」，不是商家自愿政策。"
         },
         {
-          "text": "customer loyalty",
+          "text": "instant cash refunds",
           "tag": "context",
-          "roast": "串台啦！「customer loyalty」意思是「顾客忠诚度」，语境对不上。"
+          "roast": "串台啦，这句聊的是线下买错尺码没有自动退货权。"
         }
       ],
-      "meaningZh": "退货与换货",
+      "meaningZh": "自动退货权（法定无理由退货）",
       "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
     },
     {

@@ -11,10 +11,10 @@
   "sniper": [
     {
       "id": "ep04-s1",
-      "clipStart": 959.64,
-      "clipEnd": 964.64,
-      "sentence": "The new rules push clinics toward real ____.",
-      "fullSentence": "The new rules push clinics toward real price transparency.",
+      "clipStart": 959.87,
+      "clipEnd": 962.47,
+      "sentence": "First one is ____.",
+      "fullSentence": "First one is price transparency.",
       "answer": "price transparency",
       "choices": [
         {
@@ -75,10 +75,10 @@
     },
     {
       "id": "ep04-s3",
-      "clipStart": 968.42,
-      "clipEnd": 973.42,
-      "sentence": "Without a menu up front, every checkup feels like ____.",
-      "fullSentence": "Without a menu up front, every checkup feels like sticker shock.",
+      "clipStart": 968.65,
+      "clipEnd": 971.63,
+      "sentence": "And the last one, ____.",
+      "fullSentence": "And the last one, sticker shock.",
       "answer": "sticker shock",
       "choices": [
         {

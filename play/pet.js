@@ -268,8 +268,8 @@ export async function mountPet(
           <div class="quip">${esc(stage.lines?.[0] || '点我偷听一句原声')}</div>
         </div>
         <div class="pet-actions">
-          <button class="feed" ${maxed || state.fish < 20 ? 'disabled' : ''}>🐟 投喂 (-20)</button>
-          ${remaining > 20 ? `<button class="batch" ${!state.fish ? 'disabled' : ''}>⚡ ${batch} (-${Math.min(remaining, state.fish)})</button>` : ''}
+          <button class="feed" ${maxed || state.fish < 100 ? 'disabled' : ''}>🐟 投喂 (-100)</button>
+          ${remaining > 100 ? `<button class="batch" ${!state.fish ? 'disabled' : ''}>⚡ ${batch} (-${Math.min(remaining, state.fish)})</button>` : ''}
         </div>
       </div>
       <div class="adventure-bar"><b>🧭 今日带鸥出门</b>

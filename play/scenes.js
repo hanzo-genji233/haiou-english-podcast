@@ -389,13 +389,15 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
     const disabled = !(playing || answer || locked) || x.early || gate.waiting
     let body = ''
     if (sw) {
+      const hideOptions = sw && playing && !practice && !x.early
       const jack = (i) => {
         const side = x.shown ^ i
+        const label = hideOptions ? '🎧 先盲听原声…' : esc(p.windows[side])
         return btn(
           'pick' + i,
-          `<small>JACK 0${i + 1}</small>${esc(p.windows[side])}<span class="slots">${r.draws.map((a, j) => `<i class="${a.choice === side ? 'lit' + j : ''}"></i>`).join('')}</span>`,
+          `<small>JACK 0${i + 1}</small>${label}<span class="slots">${r.draws.map((a, j) => `<i class="${a.choice === side ? 'lit' + j : ''}"></i>`).join('')}</span>`,
           x.choice === side ? 'jack on' : 'jack',
-          disabled,
+          disabled || hideOptions,
         )
       }
       body =
@@ -431,23 +433,26 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
           '全对赢押额，失手扣押额返 40 🐟'
         )
     } else if (court) {
+      const stepTip = locked
+        ? '复核阶段：可点 Ⅰ / Ⅱ 改判，再点「落槌」扣对方血；也能用「书记员保一页」免除一次失误。'
+        : `第 ${r.index + 1}/2 页：听原声核对这句「印刷摘录」是否与原声一字不差。`
       body =
-        `<article>证物 ${x === r.draws[0] ? 'Ⅰ' : 'Ⅱ'} · 印刷摘录<strong>${esc(p.windows[x.shown])}</strong></article>` +
+        `<article>证物 ${x === r.draws[0] ? 'Ⅰ' : 'Ⅱ'} · 印刷摘录<strong>${esc(p.windows[x.shown])}</strong><br><small>${stepTip}</small></article>` +
         pair(
           btn(
             'pick0',
-            'Q 放行（一致）',
+            'Q 放行（与原声一致）',
             x.choice === x.shown ? 'on' : '',
             disabled,
           ),
           btn(
             'pick1',
-            'E 撕页（造假）',
+            'E 撕页（被篡改造假）',
             x.choice === 1 - x.shown ? 'on' : '',
             disabled,
           ),
         )
-      if (locked)
+      if (locked) {
         body += pair(
           ...r.draws.map((a, i) =>
             btn(
@@ -458,14 +463,15 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
             ),
           ),
         )
-      body += btn(
-        'clerk',
-        r.clerk
-          ? '书记员保一页 · ' + ['未选', 'Ⅰ', 'Ⅱ'][protectedPage + 1]
-          : '书记员已下班',
-        '',
-        !locked || !r.clerk,
-      )
+        body += btn(
+          'clerk',
+          r.clerk
+            ? '🛡 书记员保一页（免错不计分）· ' + ['未选', 'Ⅰ', 'Ⅱ'][protectedPage + 1]
+            : '书记员已下班',
+          '',
+          !r.clerk,
+        )
+      }
     } else {
       body =
         `<article class="${phase === 'flash' ? 'flash' : ''}">本门要录<strong>${esc(p.windows[x.shown])}</strong>放行 · ${esc(p.windows[1 - x.shown])}</article>` +
@@ -552,7 +558,12 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
               ? ''
               : '<del>' + esc(windows[printed]) + '</del> → '
           const bonus = x.reward ? '+' + x.reward + ' 🐟' : ''
-          return `<div class="diff">${i + 1} · ${tag} ${label} ${bonus} ${diff}<b>${esc(windows[x.side])}</b></div>`
+          const fullClip = clip(x)
+          const noteId = ticket(x).noteIds?.[x.side]
+          const noteZh = noteId ? v.notes?.[noteId]?.zh || '' : ''
+          const meaning = noteZh ? `<div class="hint">💡 ${esc(noteZh)}</div>` : ''
+          const sentence = fullClip?.text ? `<div class="hint">🎧 ${esc(fullClip.text)}</div>` : ''
+          return `<div class="diff">${i + 1} · ${tag} ${label} ${bonus} ${diff}<b>${esc(windows[x.side])}</b>${sentence}${meaning}</div>`
         })
         .join('') +
       report.map((t) => `<div class="paper">${t}</div>`).join('') +
@@ -591,7 +602,7 @@ export function game(ep, mode, practice, exit, summary, revenge = false) {
  ${court ? pair(hp('我方', 0), hp('公关', 1)) : ''}
  <small>${ep.slug.toUpperCase()} / ${lift ? r.round + ' F · 门 ' + Math.min(3, r.index + 1) + '/3' : 'ROUND 0' + r.round}</small>
  <h2>${modes[r.scene]}</h2>
- <div class="hint">${sw ? '同一插孔可插两通 · 听完点孔，通电前点线路改插' + (r.round === 1 ? ' · 首轮免扣' : '') : court ? '核对原声与摘录，两页标完可保一页，保页不计收益。' : '按 F 切换录放，听完确认 · 三门全对赢章'}</div></div>
+ <div class="hint">${sw ? '① 先盲听整句抓连读 → ② 播完再选正确插孔，通电前可点线路改插 → ③ 结算页查看完整原句和中文释义。' + (r.round === 1 ? '（首轮免扣）' : '') : court ? '玩法：① 听原声对照右侧「印刷摘录」 → ② 一致点【放行】，被篡改点【撕页】 → ③ 两页判完点【落槌】扣对方血（30 HP 清零即胜诉）。' : '按 F 切换录放，听完确认 · 三门全对赢章'}</div></div>
  <div class="console">${over ? result() : panel()}</div></section>`
   }
   function action(a) {

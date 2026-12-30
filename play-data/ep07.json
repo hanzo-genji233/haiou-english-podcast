@@ -75,10 +75,10 @@
     },
     {
       "id": "ep07-s3",
-      "clipStart": 975.48,
-      "clipEnd": 980.48,
-      "sentence": "Chatty, overly thorough bots are starting to ____.",
-      "fullSentence": "Chatty, overly thorough bots are starting to clog up the lines.",
+      "clipStart": 975.71,
+      "clipEnd": 979.49,
+      "sentence": "And the final phrase, ____.",
+      "fullSentence": "And the final phrase, clog up the lines.",
       "answer": "clog up the lines",
       "choices": [
         {
@@ -139,10 +139,10 @@
     },
     {
       "id": "ep07-s5",
-      "clipStart": 505.54,
-      "clipEnd": 510.54,
-      "sentence": "So if my AI hallucinates and authorizes a wire transfer, am I ____ for losing my own money?",
-      "fullSentence": "So if my AI hallucinates and authorizes a wire transfer, am I legally on the hook for losing my own money?",
+      "clipStart": 505.77,
+      "clipEnd": 508.89,
+      "sentence": "am I ____ for losing my own money?",
+      "fullSentence": "am I legally on the hook for losing my own money?",
       "answer": "legally on the hook",
       "choices": [
         {

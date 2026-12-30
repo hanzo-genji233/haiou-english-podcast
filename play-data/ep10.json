@@ -171,34 +171,34 @@
     },
     {
       "id": "ep10-s6",
-      "clipStart": 127.71,
-      "clipEnd": 132.83,
-      "sentence": "The speaker said the phrase \"____\" in this episode.",
-      "fullSentence": "The speaker said the phrase \"consolidate five bills into one\" in this episode.",
-      "answer": "consolidate five bills into one",
+      "clipStart": 127.94,
+      "clipEnd": 132.6,
+      "sentence": "The legislation actually ____ massive package.",
+      "fullSentence": "The legislation actually consolidates five separate bills into one massive package.",
+      "answer": "consolidates five separate bills into one",
       "choices": [
         {
-          "text": "consolidate five bills into one",
+          "text": "consolidates five separate bills into one",
           "tag": "exact",
           "roast": ""
         },
         {
-          "text": "konsolidate five bills into one",
+          "text": "consolidates five different bills as one",
           "tag": "misheard",
-          "roast": "空耳预警！原文说的是「consolidate five bills into one」，不是「konsolidate five bills into one」，耳朵该清灰啦。"
+          "roast": "空耳微差！原声说的是 separate bills into one，不是 different bills as one。"
         },
         {
-          "text": "one into bills five consolidate",
+          "text": "combines five bills to become one",
           "tag": "chinglish",
-          "roast": "中式直译翻车：想说「把五项法案合并成一部」结果冒出「one into bills five consolidate」，老外当场皱眉。"
+          "roast": "中式表达偏生硬，播客原话用的是更地道的 consolidate ... into one。"
         },
         {
-          "text": "spark a broader trade war",
+          "text": "splits one massive bill into five",
           "tag": "context",
-          "roast": "串台啦！「spark a broader trade war」意思是「引发更大规模的贸易战」，语境对不上。"
+          "roast": "意思完全说反啦！是合并成一揽子法案，不是拆分。"
         }
       ],
-      "meaningZh": "把五项法案合并成一部",
+      "meaningZh": "把五项独立法案合并成一项",
       "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
     }
   ],
