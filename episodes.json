@@ -224,5 +224,25 @@
     "audio": "audio/ep12.mp3",
     "srt": "subtitles/ep12.srt",
     "notes": "notes/ep12.md"
+  },
+  {
+    "number": 13,
+    "slug": "ep13",
+    "guid": "haiou-ep13",
+    "title": "EP13｜我们怎么知道找到了外星生命？50 年「狼来了」之后，科学家想重新定义「生命信号」",
+    "summary": "海盗 1 号火星实验 50 年前就出现矛盾结果；火星甲烷、金星磷化氢、K2-18b 的 DMS 都没成定论。科学家给生命信号打 1–7 分，至今没一个超过 2 级——科学证据该怎么说话？",
+    "phrases": [
+      "cry wolf",
+      "rule out",
+      "for the long haul"
+    ],
+    "source_label": "MIT Technology Review: How will we know when we've found life beyond Earth?",
+    "source_url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+    "pub_date": "2026-12-30T08:42:52+08:00",
+    "echo_start_s": 1034.3,
+    "outro_start_s": 1160.9,
+    "audio": "audio/ep13.mp3",
+    "srt": "subtitles/ep13.srt",
+    "notes": "notes/ep13.md"
   }
 ]

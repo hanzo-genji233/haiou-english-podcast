@@ -1,0 +1,1223 @@
+1
+00:00:00,388 --> 00:00:08,834
+欢迎来到海鸥英语，把你本来就想看的热点，换成英文对谈再听一遍。话不多说，直接开聊。
+
+2
+00:00:08,897 --> 00:00:12,977
+So, I want you to imagine a scenario for a second. Your phone buzzes, right?
+
+3
+00:00:12,997 --> 00:00:13,137
+Okay.
+
+4
+00:00:13,477 --> 00:00:21,957
+It's a text from a friend. And attached is this blurry, really grainy photo of a dark night sky. There's just this weird, bright smudge in the corner.
+
+5
+00:00:22,357 --> 00:00:23,477
+Oh, I know where this is going.
+
+6
+00:00:23,617 --> 00:00:37,277
+Right? And the text just says, UFO in all caps. So, do you believe them immediately? Or do you text back asking if maybe they just took a picture of a drone or an airplane or like a weird reflection on their camera lens?
+
+7
+00:00:37,977 --> 00:00:41,457
+I mean, it is totally human to want that secondary confirmation.
+
+8
+00:00:41,937 --> 00:00:45,277
+Before you completely rewrite your understanding of the universe, you want context.
+
+9
+00:00:45,437 --> 00:00:48,737
+You know, you want the high definition video, not just the blurry smudge.
+
+10
+00:00:49,197 --> 00:00:49,577
+Exactly.
+
+11
+00:00:50,097 --> 00:00:52,417
+And this brings us right to our mission for this deep dive.
+
+12
+00:00:52,817 --> 00:00:57,537
+Because astrobiologists face this exact same problem like every single day.
+
+13
+00:00:57,777 --> 00:00:58,877
+Yeah, they really do.
+
+14
+00:00:58,877 --> 00:01:01,817
+But their blurry photos aren't literal pictures on an iPhone.
+
+15
+00:01:01,817 --> 00:01:09,637
+They are incredibly complex chemical signals coming from Mars, from Venus, and from planets literally trillions of miles away.
+
+16
+00:01:10,217 --> 00:01:17,297
+And these scientists are desperately trying to figure out if what they are looking at is actually alien life or just a trick of the light.
+
+17
+00:01:17,557 --> 00:01:17,817
+Right.
+
+18
+00:01:17,917 --> 00:01:20,637
+Or, you know, maybe just a glitch in their telescope.
+
+19
+00:01:21,097 --> 00:01:26,437
+Which is why today we are exploring this massive shift happening right now in the scientific community.
+
+20
+00:01:26,437 --> 00:01:33,137
+because for 50 years, we have been trapped in this exhausting cycle of hyped up alien discoveries
+
+21
+00:01:33,137 --> 00:01:35,497
+that ultimately just turn out to be false alarms.
+
+22
+00:01:35,717 --> 00:01:36,777
+It's a constant loop.
+
+23
+00:01:36,857 --> 00:01:37,437
+It really is.
+
+24
+00:01:37,857 --> 00:01:43,297
+So researchers are now trying to completely redefine what actually counts as a signal of life.
+
+25
+00:01:43,437 --> 00:01:45,677
+Basically, they want to stop getting fooled.
+
+26
+00:01:46,457 --> 00:01:50,237
+And to understand why we desperately need new rules for finding life,
+
+27
+00:01:50,237 --> 00:01:52,977
+we should probably look at how this whole confusion started.
+
+28
+00:01:53,277 --> 00:01:53,897
+Yeah, let's go back.
+
+29
+00:01:53,897 --> 00:01:57,517
+Because the evidence for extraterrestrial life has always been incredibly murky.
+
+30
+00:01:57,737 --> 00:02:02,137
+We really have to go back 50 years to the cold, dry plains of Mars.
+
+31
+00:02:02,437 --> 00:02:05,737
+Okay. So this would be the Viking missions in the mid-1970s, right?
+
+32
+00:02:05,837 --> 00:02:06,397
+That's the one.
+
+33
+00:02:06,757 --> 00:02:16,977
+So picture this. You have an ungainly robotic lander sitting completely alone on this desolate red landscape called Creasy Planitia that was Viking 1.
+
+34
+00:02:17,437 --> 00:02:20,637
+Right. And it had a twin, Viking 2, on another part of the planet.
+
+35
+00:02:21,477 --> 00:02:26,697
+Yeah. And they reached out with these robotic scoops and just grabbed clumps of Martian dirt.
+
+36
+00:02:27,077 --> 00:02:30,637
+Right. Because they were running this test called a labeled release experiment.
+
+37
+00:02:31,277 --> 00:02:32,757
+And the design was actually brilliant.
+
+38
+00:02:33,317 --> 00:02:37,117
+They took that Martian dirt and added a liquid nutrient soup to it.
+
+39
+00:02:37,477 --> 00:02:38,237
+Like feeding it.
+
+40
+00:02:38,237 --> 00:02:42,397
+Exactly. But they laced those nutrients with radioactive carbon-14.
+
+41
+00:02:42,677 --> 00:02:45,297
+Wait, hold on. Why make the food radioactive?
+
+42
+00:02:45,737 --> 00:02:47,837
+Well, because it acts like a tracer.
+
+43
+00:02:47,837 --> 00:02:56,137
+The hypothesis was that if microscopic Martian life lived in that dirt, those microbes would eat the nutrient soup, digest it, and then exhale.
+
+44
+00:02:56,637 --> 00:02:56,977
+Oh, I see.
+
+45
+00:02:57,237 --> 00:02:59,737
+And when they exhaled, they would release carbon dioxide.
+
+46
+00:03:00,197 --> 00:03:06,037
+Because the food was laced with radioactive carbon-14, that exhaled gas would also be radioactive.
+
+47
+00:03:06,397 --> 00:03:08,777
+Which the Landers' sensors could easily detect.
+
+48
+00:03:09,297 --> 00:03:09,737
+Exactly.
+
+49
+00:03:10,237 --> 00:03:14,597
+So it's basically trying to detect a metabolic burp.
+
+50
+00:03:14,857 --> 00:03:16,557
+That is a great way to put it.
+
+51
+00:03:16,557 --> 00:03:21,297
+The wild part is those experiments actually detected radioactive carbon dioxide.
+
+52
+00:03:22,077 --> 00:03:27,437
+Like, it really looked like something unseen in that Martian soil was actively eating the food.
+
+53
+00:03:28,177 --> 00:03:31,197
+Which, you know, should have been the greatest discovery in human history.
+
+54
+00:03:31,437 --> 00:03:31,477
+Right.
+
+55
+00:03:31,897 --> 00:03:37,437
+But that same robotic lander carried another piece of equipment called a mass spectrometer.
+
+56
+00:03:37,897 --> 00:03:42,877
+And a mass spectrometer's entire job is to detect carbon-based or organic compounds.
+
+57
+00:03:43,517 --> 00:03:46,877
+Let me stop you there for a second, because when I read about mass spectrometers,
+
+58
+00:03:47,797 --> 00:03:50,397
+they are often described as sniffing the dirt.
+
+59
+00:03:50,897 --> 00:03:53,097
+But how does a robot actually do that?
+
+60
+00:03:53,457 --> 00:03:55,937
+Good question. I mean, it doesn't literally sniff.
+
+61
+00:03:56,317 --> 00:04:00,197
+What it does is it takes a sample of the dirt and heats it up to extreme temperatures.
+
+62
+00:04:00,197 --> 00:04:03,917
+It basically bakes it until the molecules break apart and turn into gas.
+
+63
+00:04:04,417 --> 00:04:05,357
+Okay. Sounds intense.
+
+64
+00:04:05,777 --> 00:04:08,957
+Very. Then it measures the weight and charge of those gas particles.
+
+65
+00:04:09,617 --> 00:04:14,997
+Since every chemical element has a specific weight, the machine can tell you exactly what ingredients are in the dirt.
+
+66
+00:04:15,457 --> 00:04:18,277
+Okay, so it's breaking the dirt down to read its chemical barcode.
+
+67
+00:04:18,657 --> 00:04:18,797
+Exactly.
+
+68
+00:04:19,397 --> 00:04:26,937
+And when the Viking lander baked that Martian dirt, the mass spectrometer found absolutely zero trace of organic carbon-based material.
+
+69
+00:04:27,317 --> 00:04:29,577
+Like, no building blocks of life whatsoever.
+
+70
+00:04:29,957 --> 00:04:32,557
+Which leaves science with a massive pounding headache.
+
+71
+00:04:32,697 --> 00:04:33,137
+I bet.
+
+72
+00:04:33,557 --> 00:04:36,357
+Because you have a clear sign of digestion from the first experiment,
+
+73
+00:04:36,637 --> 00:04:41,897
+but the second experiment says the biological material required to do the digesting doesn't even exist.
+
+74
+00:04:42,217 --> 00:04:45,057
+That's like finding a half-eaten sandwich on your kitchen counter,
+
+75
+00:04:45,577 --> 00:04:48,737
+but checking your security camera and seeing absolutely nobody entered the room.
+
+76
+00:04:49,297 --> 00:04:50,237
+That's a perfect analogy.
+
+77
+00:04:50,937 --> 00:04:54,457
+But which piece of evidence do you trust? The bite marks or the camera?
+
+78
+00:04:54,457 --> 00:04:59,337
+And that contradiction is exactly why scientists still argue about the Viking results today.
+
+79
+00:04:59,897 --> 00:05:03,837
+But more importantly, it kicked off 50 years of emotional whiplash for astronomers.
+
+80
+00:05:04,477 --> 00:05:07,917
+Yeah, we've had a long, exhausting history of these massive hype cycles.
+
+81
+00:05:08,137 --> 00:05:08,717
+Oh, absolutely.
+
+82
+00:05:09,017 --> 00:05:12,597
+Like in 1996. I actually remember seeing this on the front pages of newspapers.
+
+83
+00:05:13,517 --> 00:05:17,137
+NASA researchers found a meteorite from Mars that had landed on Earth.
+
+84
+00:05:17,557 --> 00:05:20,237
+Oh, the famous ALH 84001 rock.
+
+85
+00:05:20,237 --> 00:05:24,237
+Yeah, they cracked it open and took pictures with electron microscopes.
+
+86
+00:05:24,237 --> 00:05:31,097
+And the photos showed these thousands of tiny sausage-shaped blobs that looked exactly like fossilized bacteria.
+
+87
+00:05:31,477 --> 00:05:33,137
+And they really did look like bacteria.
+
+88
+00:05:33,497 --> 00:05:36,577
+But once again, the security camera didn't match the sandwich.
+
+89
+00:05:36,817 --> 00:05:36,997
+Right.
+
+90
+00:05:36,997 --> 00:05:45,317
+Other geologists quickly stepped in and demonstrated how plain old heat and pressure could form those exact same shapes in a rock without any biology involved at all.
+
+91
+00:05:46,157 --> 00:05:52,857
+Yeah, years later, a massive scientific review concluded the evidence for ancient Martian life in that rock was ambiguous at best.
+
+92
+00:05:53,037 --> 00:05:53,977
+And it just kept happening.
+
+93
+00:05:54,237 --> 00:05:58,457
+I mean, we got breathless headlines about plumes of methane gas found on Mars.
+
+94
+00:05:58,597 --> 00:05:58,777
+Yep.
+
+95
+00:05:59,037 --> 00:06:02,897
+Then a few years ago, astronomers found phosphine gas in the clouds of Venus.
+
+96
+00:06:03,417 --> 00:06:08,677
+Now, if you are listening to this, you might already know that Venus is a literal hellscape.
+
+97
+00:06:08,777 --> 00:06:09,777
+It really is.
+
+98
+00:06:09,857 --> 00:06:12,577
+The surface is about 467 degrees Celsius.
+
+99
+00:06:12,917 --> 00:06:13,597
+It melts lead.
+
+100
+00:06:13,797 --> 00:06:16,857
+The atmospheric pressure would crush a submarine.
+
+101
+00:06:17,317 --> 00:06:20,757
+So how could finding a gas there mean life?
+
+102
+00:06:21,117 --> 00:06:22,977
+Well, it's because of how phosphine behaves.
+
+103
+00:06:22,977 --> 00:06:29,137
+On Earth, phosphine is produced by anaerobic microorganisms, you know, bacteria that don't need oxygen.
+
+104
+00:06:29,677 --> 00:06:33,177
+But the key mechanism here is that phosphine is highly reactive.
+
+105
+00:06:33,797 --> 00:06:37,317
+In an atmosphere like Venus's, it breaks down and gets destroyed very quickly.
+
+106
+00:06:37,497 --> 00:06:38,177
+Ah, I see.
+
+107
+00:06:38,697 --> 00:06:44,577
+So if it breaks down quickly, but we are still detecting it, something must be actively replacing it right now.
+
+108
+00:06:44,717 --> 00:06:45,817
+That was the argument, yeah.
+
+109
+00:06:45,817 --> 00:06:53,077
+Yeah. The researchers published a paper claiming they couldn't think of any non-biological way for the planet to generate that much phosphine.
+
+110
+00:06:53,217 --> 00:06:54,217
+But I'm guessing there was a catch.
+
+111
+00:06:54,697 --> 00:07:01,537
+Of course. Just like Viking and just like the meteorite, other scientists jumped in with alternative chemical explanations.
+
+112
+00:07:01,977 --> 00:07:02,297
+Naturally.
+
+113
+00:07:02,917 --> 00:07:10,577
+To this day, none of these signals, the burps, the sausage blobs, the methane, the phosphine, none are considered definitive proof.
+
+114
+00:07:10,937 --> 00:07:13,817
+Which creates a massive real-world problem.
+
+115
+00:07:14,617 --> 00:07:21,537
+Jim Green, the former chief scientist at NASA, pointed out that every time one of these discoveries happens, it gets enormous press coverage.
+
+116
+00:07:22,077 --> 00:07:22,857
+Oh, it goes everywhere.
+
+117
+00:07:23,217 --> 00:07:25,137
+But then it quietly gets debunked months later.
+
+118
+00:07:25,597 --> 00:07:28,657
+And if this keeps happening, we enter a boy who cried wolf scenario.
+
+119
+00:07:29,257 --> 00:07:31,117
+The public will just stop believing the headlines.
+
+120
+00:07:31,457 --> 00:07:35,817
+And if the public stops caring, governments will absolutely stop funding the search.
+
+121
+00:07:35,817 --> 00:07:41,517
+And that threat to public trust is exactly why astrobiologists are realizing they need a new strategy.
+
+122
+00:07:41,517 --> 00:07:48,957
+Like if searching for specific Earth-like chemicals keeps triggering false alarms, they have to change what they are looking for entirely.
+
+123
+00:07:49,657 --> 00:07:53,857
+And this leads us to what might be the most mind-bending idea in this entire deep dive.
+
+124
+00:07:54,317 --> 00:07:56,517
+The concept of agnostic biosignatures.
+
+125
+00:07:57,437 --> 00:07:58,457
+Yeah, this is fascinating.
+
+126
+00:07:58,997 --> 00:08:04,277
+This concept was heavily detailed in a recent review by Heather Graham, who is an organic geochemist at NASA.
+
+127
+00:08:04,577 --> 00:08:04,817
+Right.
+
+128
+00:08:04,997 --> 00:08:08,077
+She argues that we are too biased by Earth.
+
+129
+00:08:08,077 --> 00:08:12,497
+We just assume aliens will have DNA or breathe oxygen or burp methane.
+
+130
+00:08:12,797 --> 00:08:13,597
+Because that's all we know.
+
+131
+00:08:13,697 --> 00:08:14,137
+Exactly.
+
+132
+00:08:14,577 --> 00:08:19,157
+But if an alien microbe uses a totally different chemical to carry its genetic code,
+
+133
+00:08:19,357 --> 00:08:22,017
+our current instruments wouldn't even recognize it as alive.
+
+134
+00:08:22,437 --> 00:08:26,977
+So an agnostic biosignature means we stop looking for specific chemicals
+
+135
+00:08:26,977 --> 00:08:30,857
+and start looking for the fundamental behavior of life itself.
+
+136
+00:08:30,997 --> 00:08:31,657
+Yes, precisely.
+
+137
+00:08:32,257 --> 00:08:35,817
+When I was reading the notes on this, the best way I could picture it was this.
+
+138
+00:08:35,817 --> 00:08:47,177
+So imagine you're walking through a dense, wild forest, and suddenly you find a perfectly smooth, shiny titanium cube sitting in the dirt.
+
+139
+00:08:47,797 --> 00:08:49,257
+You don't need to know who built it.
+
+140
+00:08:49,397 --> 00:08:52,797
+Right. You don't need to know if it was humans or aliens or whatever.
+
+141
+00:08:53,017 --> 00:08:58,617
+You just know that nature, on its own, does not naturally grow perfectly smooth titanium cubes.
+
+142
+00:08:58,637 --> 00:08:59,217
+No, it doesn't.
+
+143
+00:08:59,437 --> 00:09:02,657
+The object is just too organized and too complex to be an accident.
+
+144
+00:09:02,657 --> 00:09:06,397
+And that is the perfect analogy for an agnostic biosignature.
+
+145
+00:09:06,997 --> 00:09:09,077
+Living systems are highly organized.
+
+146
+00:09:09,477 --> 00:09:15,737
+So instead of looking for DNA, scientists look for unusual chemical complexity that just shouldn't happen by chance.
+
+147
+00:09:15,997 --> 00:09:16,457
+That makes sense.
+
+148
+00:09:16,937 --> 00:09:19,717
+Another great example is how organisms process elements.
+
+149
+00:09:20,217 --> 00:09:28,097
+Living things tend to accumulate certain chemical elements they need for energy while actively pumping out or rejecting others to maintain their internal balance.
+
+150
+00:09:28,097 --> 00:09:32,477
+Oh, like how our bodies hoard iron for our blood but filter out waste.
+
+151
+00:09:32,657 --> 00:09:46,677
+Yes, exactly. So if a rover on another planet finds a weird, highly selective concentration of elements in a microscopic area, a concentration that geological forces can't explain, that is an agnostic biosignature.
+
+152
+00:09:47,017 --> 00:09:50,937
+Okay, that makes total sense in theory, but here's my pushback.
+
+153
+00:09:51,297 --> 00:09:52,097
+Okay, let's hear it.
+
+154
+00:09:52,717 --> 00:10:02,097
+How do you actually know the titanium cube isn't just a weird space rock? Or, I guess in chemical terms, how do you rule out a non-biological cause?
+
+155
+00:10:02,097 --> 00:10:04,697
+because the universe is huge and it does weird things.
+
+156
+00:10:05,097 --> 00:10:07,817
+And Heather Graham completely acknowledges that this is the hardest part.
+
+157
+00:10:08,377 --> 00:10:11,197
+She says, to prove an agnostic biosignature,
+
+158
+00:10:11,337 --> 00:10:13,577
+you have to know everything else about your environment.
+
+159
+00:10:13,997 --> 00:10:14,777
+That sounds impossible.
+
+160
+00:10:15,137 --> 00:10:16,617
+It's incredibly hard.
+
+161
+00:10:16,817 --> 00:10:18,937
+If you don't fully understand the geology,
+
+162
+00:10:19,277 --> 00:10:21,737
+the weather, and the chemistry of the planet you are studying,
+
+163
+00:10:22,137 --> 00:10:24,917
+you can never confidently say a signal is biological.
+
+164
+00:10:25,477 --> 00:10:28,537
+Now to see how incredibly difficult it is to know a planet's environment,
+
+165
+00:10:28,817 --> 00:10:31,757
+let's look at the exoplanet K218b.
+
+166
+00:10:32,097 --> 00:10:32,957
+Ah, yes.
+
+167
+00:10:33,257 --> 00:10:35,937
+This is a planet 124 light years away from us.
+
+168
+00:10:36,137 --> 00:10:37,917
+It orbits a red dwarf star.
+
+169
+00:10:38,277 --> 00:10:43,737
+And a few years ago, researchers pointed the James Webb Space Telescope, the JWST, at this planet.
+
+170
+00:10:44,037 --> 00:10:44,297
+Okay.
+
+171
+00:10:44,297 --> 00:10:53,357
+They believe it might be a high-sean world, which means a rocky planet larger than Earth, covered in a massive liquid water ocean with a hydrogen-rich atmosphere.
+
+172
+00:10:53,897 --> 00:10:56,417
+Which sounds like an incredible place to look for alien fish.
+
+173
+00:10:56,637 --> 00:10:56,957
+Seriously.
+
+174
+00:10:56,957 --> 00:11:06,157
+Now, just to be clear on how the JWST actually searches a planet 124 light years away, it's just looking at light, right?
+
+175
+00:11:06,197 --> 00:11:11,497
+It waits for the planet to pass in front of its star and watches how the starlight filters through the planet's atmosphere.
+
+176
+00:11:11,857 --> 00:11:13,557
+That's spectroscopy, yes.
+
+177
+00:11:13,957 --> 00:11:16,057
+Different chemicals block different colors of light.
+
+178
+00:11:16,477 --> 00:11:21,237
+So by looking at the missing colors in the starlight, scientists can tell what gases are in the atmosphere.
+
+179
+00:11:21,237 --> 00:11:25,697
+And when they looked at K2-18b, they found methane and carbon dioxide.
+
+180
+00:11:25,697 --> 00:11:33,117
+But the real shocker was a tentative hint of a molecule called dimethyl sulfide or DMS.
+
+181
+00:11:33,537 --> 00:11:33,677
+Right.
+
+182
+00:11:34,037 --> 00:11:39,897
+Because on Earth, DMS is almost exclusively produced by marine life like plankton in the ocean.
+
+183
+00:11:40,237 --> 00:11:43,657
+And the excitement in the astronomy community was huge.
+
+184
+00:11:43,777 --> 00:11:44,297
+I can imagine.
+
+185
+00:11:44,637 --> 00:11:48,657
+But then the environment strikes back.
+
+186
+00:11:48,817 --> 00:11:52,637
+Further research revealed that DMS can also be found in comets.
+
+187
+00:11:52,857 --> 00:11:53,257
+Oh, no.
+
+188
+00:11:53,257 --> 00:11:58,097
+Yeah, which completely shatters the assumption that only life can make it.
+
+189
+00:11:58,297 --> 00:12:03,857
+The universe clearly has a geological, non-biological way to manufacture DMS.
+
+190
+00:12:03,997 --> 00:12:05,397
+So we are back to square one.
+
+191
+00:12:05,877 --> 00:12:14,517
+To make it even worse, independent studies of the JWST data suggested the DMS signal might just be random static noise in the telescope's sensors.
+
+192
+00:12:14,997 --> 00:12:18,777
+Wow. It's the security camera contradicting the bite marks all over again.
+
+193
+00:12:19,037 --> 00:12:20,297
+It really is.
+
+194
+00:12:20,297 --> 00:12:23,797
+Which brings up a very tough philosophical question for astrobiologists.
+
+195
+00:12:24,637 --> 00:12:30,677
+If you find a signal, but it's not definitive proof, can you even call it a biosignature?
+
+196
+00:12:31,377 --> 00:12:34,077
+Right now, every single discovery is just a maybe.
+
+197
+00:12:34,457 --> 00:12:38,337
+And this is where the scientific community is fracturing a bit,
+
+198
+00:12:38,477 --> 00:12:43,257
+because they are currently debating how to communicate these maybes to the public
+
+199
+00:12:43,257 --> 00:12:45,677
+without creating that false hype we talked about earlier.
+
+200
+00:12:46,057 --> 00:12:47,697
+So how do they fix it?
+
+201
+00:12:47,697 --> 00:12:58,037
+Well, by trying to measure and standardize their uncertainty. In 2021, Jim Green and his colleagues at NASA proposed the Confidence of Life Detection Scale, or the COLD scale.
+
+202
+00:12:58,157 --> 00:12:58,357
+Right.
+
+203
+00:12:58,737 --> 00:13:02,537
+It rates the certainty of an alien discovery from level one up to level seven.
+
+204
+00:13:03,037 --> 00:13:11,577
+And there is also a newer framework built by over 300 researchers that condenses this into five levels. But, you know, the core logic is the same.
+
+205
+00:13:11,577 --> 00:13:18,357
+Level 1 is just an initial detection, a blip on a screen like the JWST finding that DMS molecule.
+
+206
+00:13:18,957 --> 00:13:23,037
+So I'm guessing to move up the levels, you have to do the hard work of proving it's not a glitch?
+
+207
+00:13:23,357 --> 00:13:24,077
+That's level 2.
+
+208
+00:13:24,777 --> 00:13:27,437
+You prove the signal is authentic and not instrument noise.
+
+209
+00:13:28,017 --> 00:13:33,477
+Then to get to levels 3 and 4, you have to completely rule out non-biological sources.
+
+210
+00:13:33,817 --> 00:13:35,257
+Which we know is super hard.
+
+211
+00:13:35,457 --> 00:13:39,337
+Exactly. You have to prove a volcano or a comet couldn't have made the chemical.
+
+212
+00:13:39,337 --> 00:13:48,477
+And the absolute highest levels require independent observations from totally different telescopes actually watching the biological behavior happen in its environment.
+
+213
+00:13:49,257 --> 00:13:53,537
+And if you are listening right now, here is the most sobering fact of this entire deep dive.
+
+214
+00:13:54,057 --> 00:14:02,657
+On that five-level scale created by 300 experts, no biosignature ever discovered in human history has reached higher than a two.
+
+215
+00:14:02,857 --> 00:14:03,417
+That's right.
+
+216
+00:14:03,757 --> 00:14:06,037
+The methane on Mars, level two.
+
+217
+00:14:06,537 --> 00:14:09,017
+The phosphine on Venus, level one.
+
+218
+00:14:09,337 --> 00:14:13,277
+The ocean chemical on K218b, level one.
+
+219
+00:14:13,637 --> 00:14:21,437
+Which is why there is a very respectful but very intense debate about whether these scales actually do anything to solve the problem of hype.
+
+220
+00:14:21,717 --> 00:14:25,057
+I'll put my cards on the table here. I am strongly pro-scale.
+
+221
+00:14:25,557 --> 00:14:28,857
+I think this is exactly what the field needs to rebuild trust with the public.
+
+222
+00:14:28,997 --> 00:14:29,277
+Really?
+
+223
+00:14:29,757 --> 00:14:36,557
+Yeah, because Jim Green says science isn't done until you communicate it to the public, and a rigid scale forces honesty.
+
+224
+00:14:37,337 --> 00:14:39,497
+Imagine a scientist holding a press conference and saying,
+
+225
+00:14:40,077 --> 00:14:43,017
+we found methane on Mars and it is a solid level two.
+
+226
+00:14:43,157 --> 00:14:43,377
+Okay.
+
+227
+00:14:43,817 --> 00:14:46,037
+That instantly manages everyone's expectations.
+
+228
+00:14:46,597 --> 00:14:50,837
+The public learns that level two is cool, but it's not we found aliens yet.
+
+229
+00:14:51,237 --> 00:14:52,817
+It gives us a shared vocabulary.
+
+230
+00:14:53,917 --> 00:14:55,857
+Okay, I understand the appeal of a clean system,
+
+231
+00:14:56,017 --> 00:14:58,557
+but think about what that actually implies in the real world.
+
+232
+00:14:58,697 --> 00:14:59,037
+What do you mean?
+
+233
+00:14:59,397 --> 00:15:04,977
+Planetary scientist Adrian Lennardick argues that a scale like this is a flawed tool that is easily manipulated.
+
+234
+00:15:04,977 --> 00:15:08,577
+And his reasoning gets to the dark heart of modern science.
+
+235
+00:15:08,937 --> 00:15:09,557
+The funding culture?
+
+236
+00:15:09,917 --> 00:15:12,117
+Yes, the publish or perish environment.
+
+237
+00:15:12,777 --> 00:15:20,237
+Scientists are financially incentivized to overhype their findings because massive, world-changing headlines attract millions of dollars in grant money.
+
+238
+00:15:20,397 --> 00:15:20,977
+That makes sense.
+
+239
+00:15:21,377 --> 00:15:26,237
+Lenderdick points out that if the culture rewards hype, the label you stick on the hype doesn't matter.
+
+240
+00:15:26,777 --> 00:15:33,317
+A scientist might just aggressively argue that their level 2 discovery is actually a level 4 just to secure their next decade of funding.
+
+241
+00:15:34,017 --> 00:15:37,077
+Slapping a number on a bad habit doesn't cure the habit.
+
+242
+00:15:37,517 --> 00:15:38,577
+Okay, I can see that.
+
+243
+00:15:38,737 --> 00:15:43,357
+If the system rewards you for shouting UFO, you'll just start shouting Level 7 UFO.
+
+244
+00:15:43,677 --> 00:15:44,197
+Exactly.
+
+245
+00:15:44,737 --> 00:15:48,097
+Even some top NASA astrobiologists were initially skeptical of the scale,
+
+246
+00:15:48,097 --> 00:15:51,917
+feeling like it was just this rigid bureaucracy telling them how to talk.
+
+247
+00:15:52,277 --> 00:15:56,517
+But whether we use a scale or we magically fix the academic funding system,
+
+248
+00:15:56,817 --> 00:15:58,377
+we have to figure this out fast.
+
+249
+00:15:58,577 --> 00:16:00,697
+Because the technology is accelerating.
+
+250
+00:16:00,697 --> 00:16:04,737
+In the 2040s, NASA plans to launch the Habitable Worlds Observatory.
+
+251
+00:16:05,257 --> 00:16:11,197
+And unlike the JWST, this new telescope is explicitly designed to hunt for biosignatures on other planets.
+
+252
+00:16:11,757 --> 00:16:15,377
+When it powers on, we are going to see an absolute flood of data.
+
+253
+00:16:15,797 --> 00:16:21,277
+A flood of Level 1 and Level 2 discoveries that could easily overwhelm the public with false alarms.
+
+254
+00:16:22,017 --> 00:16:26,117
+Historian of science Jordan Bim says if astrobiology wants to survive this,
+
+255
+00:16:26,317 --> 00:16:29,917
+they need to look at how physicists discovered gravitational waves back in 2016.
+
+256
+00:16:30,497 --> 00:16:32,677
+That really is the gold standard of modern discovery.
+
+257
+00:16:33,197 --> 00:16:35,457
+It took decades of quiet, unhyped work.
+
+258
+00:16:35,977 --> 00:16:38,597
+Multiple observatories around the world verified the data.
+
+259
+00:16:39,037 --> 00:16:42,037
+When they finally announced it, they had undeniable statistical proof.
+
+260
+00:16:42,397 --> 00:16:44,557
+There was no debate, just Nobel Prizes.
+
+261
+00:16:44,877 --> 00:16:45,137
+Right.
+
+262
+00:16:45,377 --> 00:16:48,777
+Bim's point is that finding alien life has to be treated the exact same way.
+
+263
+00:16:49,237 --> 00:16:51,017
+It's not going to be a sudden blurry photo.
+
+264
+00:16:51,277 --> 00:16:53,417
+It's going to be a multi-generational grind.
+
+265
+00:16:53,697 --> 00:16:54,877
+It's a warning from history.
+
+266
+00:16:54,877 --> 00:16:59,177
+If we want to find out we aren't alone in the universe without losing the public's trust,
+
+267
+00:16:59,177 --> 00:17:03,337
+we have to prepare for a very slow methodical process.
+
+268
+00:17:03,937 --> 00:17:07,037
+We've thrown a lot of complex science, history, and debate at you today.
+
+269
+00:17:07,537 --> 00:17:10,477
+To make sure you can talk about these ideas clearly with your friends,
+
+270
+00:17:10,797 --> 00:17:13,657
+let's lock in some of the key vocabulary we use today.
+
+271
+00:17:14,257 --> 00:17:18,117
+Before we wrap up, let's practice three short phrases from today's story.
+
+272
+00:17:18,357 --> 00:17:18,917
+Sounds good.
+
+273
+00:17:19,137 --> 00:17:23,677
+I'll say the phrase, give a brief explanation of what it means so you can anchor it in your mind.
+
+274
+00:17:23,677 --> 00:17:28,177
+And then we'll pause and repeat it slowly so you can practice saying it out loud right along with us.
+
+275
+00:17:28,317 --> 00:17:28,537
+Perfect.
+
+276
+00:17:29,177 --> 00:17:38,117
+First phrase. When someone constantly raises false alarms so that people eventually stop believing them, we say they cry wolf. Cry wolf.
+
+277
+00:17:38,437 --> 00:17:39,157
+Cry wolf.
+
+278
+00:17:39,637 --> 00:17:47,997
+Second phrase. When scientists eliminate a possibility to prove it is not the cause of a signal, they rule out. Rule out.
+
+279
+00:17:48,377 --> 00:17:49,197
+Rule out.
+
+280
+00:17:49,597 --> 00:17:58,577
+Third phrase. When you commit to a difficult process that will take many years or decades to finish, you are in it for the long haul. For the long haul.
+
+281
+00:17:58,577 --> 00:17:59,737
+For the long haul.
+
+282
+00:18:00,277 --> 00:18:00,597
+Great job.
+
+283
+00:18:01,117 --> 00:18:04,617
+So we've talked about Mars, Venus, and planets light years away.
+
+284
+00:18:04,957 --> 00:18:08,877
+But I want to leave you with one final thought about something happening right now.
+
+285
+00:18:09,117 --> 00:18:09,377
+Okay.
+
+286
+00:18:09,657 --> 00:18:14,637
+In July 2024, the Mars Perseverance rover found a rock in an ancient crater.
+
+287
+00:18:15,077 --> 00:18:18,077
+And this rock is covered in little leopard spots.
+
+288
+00:18:18,437 --> 00:18:22,217
+And chemical analysis shows that rock is rich in organic compounds.
+
+289
+00:18:22,877 --> 00:18:28,377
+Those leopard spots actually contain tiny nodules laced with iron sulfides and iron phosphates,
+
+290
+00:18:28,517 --> 00:18:31,917
+which on Earth are often associated with microbial life.
+
+291
+00:18:32,657 --> 00:18:36,437
+Astrobiologists call this rock a legitimate potential biosignature.
+
+292
+00:18:37,157 --> 00:18:40,037
+It might be the closest thing to a smoking gun we have ever found.
+
+293
+00:18:40,157 --> 00:18:41,157
+But there is a catch.
+
+294
+00:18:41,477 --> 00:18:42,117
+A huge catch.
+
+295
+00:18:42,837 --> 00:18:45,897
+That rock is just sitting there, stranded on Mars.
+
+296
+00:18:46,237 --> 00:18:51,317
+The U.S. government recently declined to fund the multi-billion dollar mission required to launch a rocket,
+
+297
+00:18:51,317 --> 00:18:54,437
+pick that sample up and bring it back to Earth for testing.
+
+298
+00:18:54,817 --> 00:18:57,577
+It is the ultimate dilemma for this entire field of science.
+
+299
+00:18:57,897 --> 00:19:02,397
+It really leaves you wondering if the definitive proof of alien life,
+
+300
+00:19:02,877 --> 00:19:05,937
+the single discovery that would change human history and philosophy forever,
+
+301
+00:19:06,137 --> 00:19:11,217
+is sitting in a crater on Mars right now, how much is it worth to us to go pick it up?
+
+302
+00:19:11,217 --> 00:19:11,497
+Right.
+
+303
+00:19:12,017 --> 00:19:14,497
+Would you want your tax dollars paying to bring it back?
+
+304
+00:19:14,957 --> 00:19:19,497
+Or have the 50 years of false alarms and hype made you too tired to care?
+
+305
+00:19:19,857 --> 00:19:21,077
+That is a tough question.
+
+306
+00:19:21,317 --> 00:19:23,397
+Thanks for listening. We'll catch you next time.

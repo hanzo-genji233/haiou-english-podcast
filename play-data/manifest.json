@@ -1,11 +1,57 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-29T09:57:17+08:00",
+  "generatedAt": "2026-12-30T08:42:52+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
   },
   "episodes": [
+    {
+      "number": 13,
+      "slug": "ep13",
+      "title": "EP13｜我们怎么知道找到了外星生命？50 年「狼来了」之后，科学家想重新定义「生命信号」",
+      "shortTitle": "我们怎么知道找到了外星生命？",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep13.mp3",
+      "gameAudio": "audio-game/ep13.mp3",
+      "notesHtml": "notes/ep13.html",
+      "duration_s": 1163.68,
+      "echo_start_s": 1034.3,
+      "phrases": [
+        "cry wolf",
+        "rule out",
+        "for the long haul"
+      ],
+      "dataFile": "play-data/ep13.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      },
+      "arcadeV2": {
+        "ready": true,
+        "rev": "c92e89d1",
+        "starter": "p_c134_c144_agnostic",
+        "switch": 14,
+        "court": 14,
+        "stealth": 8,
+        "noteHits": 2,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "722e1309",
+        "press": 91,
+        "bell": 14,
+        "bellDisjoint": 13,
+        "topicHard": 2,
+        "reason": ""
+      }
+    },
     {
       "number": 12,
       "slug": "ep12",

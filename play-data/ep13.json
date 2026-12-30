@@ -1,0 +1,3469 @@
+{
+  "slug": "ep13",
+  "number": 13,
+  "title": "EP13｜我们怎么知道找到了外星生命？50 年「狼来了」之后，科学家想重新定义「生命信号」",
+  "shortTitle": "我们怎么知道找到了外星生命？",
+  "audio": "audio/ep13.mp3",
+  "gameAudio": "audio-game/ep13.mp3",
+  "notesHtml": "notes/ep13.html",
+  "sourceLabel": "MIT Technology Review: How will we know when we've found life beyond Earth?",
+  "sourceUrl": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+  "sniper": [
+    {
+      "id": "ep13-s1",
+      "clipStart": 1048.83,
+      "clipEnd": 1058.57,
+      "sentence": "First phrase. When someone constantly raises false alarms so that people eventually stop believing them, we say they ____. Cry wolf.",
+      "fullSentence": "First phrase. When someone constantly raises false alarms so that people eventually stop believing them, we say they cry wolf. Cry wolf.",
+      "answer": "cry wolf",
+      "choices": [
+        {
+          "text": "cry wolf",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "cry wohlf",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「cry wolf」，不是「cry wohlf」，耳朵该清灰啦。"
+        },
+        {
+          "text": "wolf cry",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「喊「狼来了」、虚张声势」结果冒出「wolf cry」，老外当场皱眉。"
+        },
+        {
+          "text": "overhype findings",
+          "tag": "context",
+          "roast": "串台啦！「overhype findings」意思是「过度炒作研究发现」，语境对不上。"
+        }
+      ],
+      "meaningZh": "喊「狼来了」、虚张声势",
+      "tipZh": "`cry` 的 `/aɪ/` 拉满，`wolf` 的 `/l/` 舌后轻收"
+    },
+    {
+      "id": "ep13-s2",
+      "clipStart": 592.37,
+      "clipEnd": 602.55,
+      "sentence": "How do you actually know the titanium cube isn't just a weird space rock? Or, I guess in chemical terms, how do you ____ a non-biological cause?",
+      "fullSentence": "How do you actually know the titanium cube isn't just a weird space rock? Or, I guess in chemical terms, how do you rule out a non-biological cause?",
+      "answer": "rule out",
+      "choices": [
+        {
+          "text": "rule out",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "ruleh out",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「rule out」，不是「ruleh out」，耳朵该清灰啦。"
+        },
+        {
+          "text": "out rule",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「排除（某种可能）」结果冒出「out rule」，老外当场皱眉。"
+        },
+        {
+          "text": "erode public trust",
+          "tag": "context",
+          "roast": "串台啦！「erode public trust」意思是「侵蚀公众信任」，语境对不上。"
+        }
+      ],
+      "meaningZh": "排除（某种可能）",
+      "tipZh": "`rule‿out` 连读，重音在 `out`"
+    },
+    {
+      "id": "ep13-s3",
+      "clipStart": 1069.25,
+      "clipEnd": 1079.03,
+      "sentence": "Third phrase. When you commit to a difficult process that will take many years or decades to finish, you are in it ____. For the long haul.",
+      "fullSentence": "Third phrase. When you commit to a difficult process that will take many years or decades to finish, you are in it for the long haul. For the long haul.",
+      "answer": "for the long haul",
+      "choices": [
+        {
+          "text": "for the long haul",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "for the lohng haul",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「for the long haul」，不是「for the lohng haul」，耳朵该清灰啦。"
+        },
+        {
+          "text": "haul long the for",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「长期地、打持久战」结果冒出「haul long the for」，老外当场皱眉。"
+        },
+        {
+          "text": "nonbiological origin",
+          "tag": "context",
+          "roast": "串台啦！「nonbiological origin」意思是「非生物来源」，语境对不上。"
+        }
+      ],
+      "meaningZh": "长期地、打持久战",
+      "tipZh": "`long` 与 `haul` 连读，`haul` 读 `/hɔːl/` 饱满"
+    },
+    {
+      "id": "ep13-s4",
+      "clipStart": 1112.31,
+      "clipEnd": 1117.31,
+      "sentence": "Astrobiologists call this rock a legitimate ____.",
+      "fullSentence": "Astrobiologists call this rock a legitimate potential biosignature.",
+      "answer": "potential biosignature",
+      "choices": [
+        {
+          "text": "potential biosignature",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "potential biosignahture",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「potential biosignature」，不是「potential biosignahture」，耳朵该清灰啦。"
+        },
+        {
+          "text": "biosignature potential",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「潜在的生物标志（可能来自生命的信号）」结果冒出「biosignature potential」，老外当场皱眉。"
+        },
+        {
+          "text": "multigenerational pursuit",
+          "tag": "context",
+          "roast": "串台啦！「multigenerational pursuit」意思是「需要几代人持续投入的探索」，语境对不上。"
+        }
+      ],
+      "meaningZh": "潜在的生物标志（可能来自生命的信号）",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep13-s5",
+      "clipStart": 502.09,
+      "clipEnd": 507.43,
+      "sentence": "So an ____ means we stop looking for specific chemicals",
+      "fullSentence": "So an agnostic biosignature means we stop looking for specific chemicals",
+      "answer": "agnostic biosignature",
+      "choices": [
+        {
+          "text": "agnostic biosignature",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "agnostic biosignahture",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「agnostic biosignature」，不是「agnostic biosignahture」，耳朵该清灰啦。"
+        },
+        {
+          "text": "biosignature agnostic",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「不可知生物标志（不预设生命形态）」结果冒出「biosignature agnostic」，老外当场皱眉。"
+        },
+        {
+          "text": "leopard spots",
+          "tag": "context",
+          "roast": "串台啦！「leopard spots」意思是「「豹斑」（毅力号火星岩石上的斑点结构）」，语境对不上。"
+        }
+      ],
+      "meaningZh": "不可知生物标志（不预设生命形态）",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep13-s6",
+      "clipStart": 211.55,
+      "clipEnd": 217.89,
+      "sentence": "But that same robotic lander carried another piece of equipment called a ____.",
+      "fullSentence": "But that same robotic lander carried another piece of equipment called a mass spectrometer.",
+      "answer": "mass spectrometer",
+      "choices": [
+        {
+          "text": "mass spectrometer",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "mass spektrometer",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「mass spectrometer」，不是「mass spektrometer」，耳朵该清灰啦。"
+        },
+        {
+          "text": "spectrometer mass",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「质谱仪」结果冒出「spectrometer mass」，老外当场皱眉。"
+        },
+        {
+          "text": "overhype findings",
+          "tag": "context",
+          "roast": "串台啦！「overhype findings」意思是「过度炒作研究发现」，语境对不上。"
+        }
+      ],
+      "meaningZh": "质谱仪",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "我们怎么知道找到了外星生命？50 年「狼来了」之后，科学家想重新定义「生命信号」｜海鸥法庭",
+    "caseIntro": "海盗 1 号火星实验 50 年前就出现矛盾结果；火星甲烷、金星磷化氢、K2-18b 的 DMS 都没成定论。科学家给生命信号打 1–7 分，至今没一个超过 2 级——科学证据该怎么说话？",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep13-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 572.31,
+          "end": 587.13,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "cry wolf",
+            "cardEn": "First phrase. When someone constantly raises false alarms so that people eventually stop believing them, we say they cry wolf. Cry wolf.",
+            "cardZh": "节目原声重点：「cry wolf」——喊「狼来了」、虚张声势。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"cry wolf\" against me?!",
+            "reactionZh": "等等——你居然用「cry wolf」反将我一军？！",
+            "explanationZh": "用本期真实表达 cry wolf（喊「狼来了」、虚张声势）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "out rule",
+            "cardEn": "out rule — is that the right wording?",
+            "cardZh": "「out rule」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「out rule」是中式硬拼，地道说法是 rule out。"
+          },
+          {
+            "id": "c",
+            "phrase": "for the long haul",
+            "cardEn": "Let's talk about \"for the long haul\" instead — 长期地、打持久战!",
+            "cardZh": "不如聊聊「for the long haul」——长期地、打持久战！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "for the long haul 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep13-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 592.37,
+          "end": 602.55,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "rule out",
+            "cardEn": "How do you actually know the titanium cube isn't just a weird space rock? Or, I guess in chemical terms, how do you rule out a non-biological cause?",
+            "cardZh": "节目原声重点：「rule out」——排除（某种可能）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"rule out\" against me?!",
+            "reactionZh": "等等——你居然用「rule out」反将我一军？！",
+            "explanationZh": "用本期真实表达 rule out（排除（某种可能））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "haul long the for",
+            "cardEn": "haul long the for — is that the right wording?",
+            "cardZh": "「haul long the for」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「haul long the for」是中式硬拼，地道说法是 for the long haul。"
+          },
+          {
+            "id": "c",
+            "phrase": "potential biosignature",
+            "cardEn": "Let's talk about \"potential biosignature\" instead — 潜在的生物标志（可能来自生命的信号）!",
+            "cardZh": "不如聊聊「potential biosignature」——潜在的生物标志（可能来自生命的信号）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "potential biosignature 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep13-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 1048.83,
+          "end": 1058.57,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "for the long haul",
+            "cardEn": "Third phrase. When you commit to a difficult process that will take many years or decades to finish, you are in it for the long haul. For the long haul.",
+            "cardZh": "节目原声重点：「for the long haul」——长期地、打持久战。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"for the long haul\" against me?!",
+            "reactionZh": "等等——你居然用「for the long haul」反将我一军？！",
+            "explanationZh": "用本期真实表达 for the long haul（长期地、打持久战）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "biosignature potential",
+            "cardEn": "biosignature potential — is that the right wording?",
+            "cardZh": "「biosignature potential」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「biosignature potential」是中式硬拼，地道说法是 potential biosignature。"
+          },
+          {
+            "id": "c",
+            "phrase": "agnostic biosignature",
+            "cardEn": "Let's talk about \"agnostic biosignature\" instead — 不可知生物标志（不预设生命形态）!",
+            "cardZh": "不如聊聊「agnostic biosignature」——不可知生物标志（不预设生命形态）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "agnostic biosignature 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep13-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 1069.25,
+          "end": 1079.03,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "potential biosignature",
+            "cardEn": "Astrobiologists call this rock a legitimate potential biosignature.",
+            "cardZh": "节目原声重点：「potential biosignature」——潜在的生物标志（可能来自生命的信号）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"potential biosignature\" against me?!",
+            "reactionZh": "等等——你居然用「potential biosignature」反将我一军？！",
+            "explanationZh": "用本期真实表达 potential biosignature（潜在的生物标志（可能来自生命的信号））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "biosignature agnostic",
+            "cardEn": "biosignature agnostic — is that the right wording?",
+            "cardZh": "「biosignature agnostic」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「biosignature agnostic」是中式硬拼，地道说法是 agnostic biosignature。"
+          },
+          {
+            "id": "c",
+            "phrase": "mass spectrometer",
+            "cardEn": "Let's talk about \"mass spectrometer\" instead — 质谱仪!",
+            "cardZh": "不如聊聊「mass spectrometer」——质谱仪！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "mass spectrometer 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep13-e1",
+      "phrase": "cry wolf",
+      "meaningZh": "喊「狼来了」、虚张声势",
+      "phoneticTip": "`cry` 的 `/aɪ/` 拉满，`wolf` 的 `/l/` 舌后轻收",
+      "exampleEn": "Green worried that astrobiologists had cried wolf too many times.",
+      "clipStart": 1048.83,
+      "clipEnd": 1058.57,
+      "tiles": [
+        "cry",
+        "wolf"
+      ]
+    },
+    {
+      "id": "ep13-e2",
+      "phrase": "rule out",
+      "meaningZh": "排除（某种可能）",
+      "phoneticTip": "`rule‿out` 连读，重音在 `out`",
+      "exampleEn": "To reach level 2, researchers must rule out contamination.",
+      "clipStart": 592.37,
+      "clipEnd": 602.55,
+      "tiles": [
+        "rule",
+        "out"
+      ]
+    },
+    {
+      "id": "ep13-e3",
+      "phrase": "for the long haul",
+      "meaningZh": "长期地、打持久战",
+      "phoneticTip": "`long` 与 `haul` 连读，`haul` 读 `/hɔːl/` 饱满",
+      "exampleEn": "History gives us the warning that we should be in this for the long haul.",
+      "clipStart": 1069.25,
+      "clipEnd": 1079.03,
+      "tiles": [
+        "for",
+        "the",
+        "long",
+        "haul"
+      ]
+    },
+    {
+      "id": "ep13-e4",
+      "phrase": "potential biosignature",
+      "meaningZh": "潜在的生物标志（可能来自生命的信号）",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "Astrobiologists call this rock a legitimate potential biosignature.",
+      "clipStart": 1112.31,
+      "clipEnd": 1116.89,
+      "tiles": [
+        "potential",
+        "biosignature"
+      ]
+    },
+    {
+      "id": "ep13-e5",
+      "phrase": "agnostic biosignature",
+      "meaningZh": "不可知生物标志（不预设生命形态）",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "So an agnostic biosignature means we stop looking for specific chemicals",
+      "clipStart": 502.09,
+      "clipEnd": 507.43,
+      "tiles": [
+        "agnostic",
+        "biosignature"
+      ]
+    },
+    {
+      "id": "ep13-e6",
+      "phrase": "mass spectrometer",
+      "meaningZh": "质谱仪",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "But that same robotic lander carried another piece of equipment called a mass spectrometer.",
+      "clipStart": 211.55,
+      "clipEnd": 217.89,
+      "tiles": [
+        "mass",
+        "spectrometer"
+      ]
+    }
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "c92e89d1",
+    "clips": {
+      "c101_101": {
+        "startSec": 377.32,
+        "endSec": 380.76,
+        "cueIds": [
+          101
+        ],
+        "text": "So how could finding a gas there mean life?"
+      },
+      "c129_129": {
+        "startSec": 488.08,
+        "endSec": 492.5,
+        "cueIds": [
+          129
+        ],
+        "text": "We just assume aliens will have DNA or breathe oxygen or burp methane."
+      },
+      "c134_134": {
+        "startSec": 502.44,
+        "endSec": 506.98,
+        "cueIds": [
+          134
+        ],
+        "text": "So an agnostic biosignature means we stop looking for specific chemicals"
+      },
+      "c144_144": {
+        "startSec": 542.66,
+        "endSec": 546.4,
+        "cueIds": [
+          144
+        ],
+        "text": "And that is the perfect analogy for an agnostic biosignature."
+      },
+      "c157_157": {
+        "startSec": 608.38,
+        "endSec": 611.2,
+        "cueIds": [
+          157
+        ],
+        "text": "She says, to prove an agnostic biosignature,"
+      },
+      "c179_179": {
+        "startSec": 681.24,
+        "endSec": 685.7,
+        "cueIds": [
+          179
+        ],
+        "text": "And when they looked at K2-18b, they found methane and carbon dioxide."
+      },
+      "c186_186": {
+        "startSec": 708.82,
+        "endSec": 712.64,
+        "cueIds": [
+          186
+        ],
+        "text": "Further research revealed that DMS can also be found in comets."
+      },
+      "c199_199": {
+        "startSec": 763.26,
+        "endSec": 765.68,
+        "cueIds": [
+          199
+        ],
+        "text": "without creating that false hype we talked about earlier."
+      },
+      "c208_208": {
+        "startSec": 804.78,
+        "endSec": 807.44,
+        "cueIds": [
+          208
+        ],
+        "text": "You prove the signal is authentic and not instrument noise."
+      },
+      "c211_211": {
+        "startSec": 815.46,
+        "endSec": 819.34,
+        "cueIds": [
+          211
+        ],
+        "text": "Exactly. You have to prove a volcano or a comet couldn't have made the chemical."
+      },
+      "c213_213": {
+        "startSec": 829.26,
+        "endSec": 833.54,
+        "cueIds": [
+          213
+        ],
+        "text": "And if you are listening right now, here is the most sobering fact of this entire deep dive."
+      },
+      "c218_218": {
+        "startSec": 849.34,
+        "endSec": 853.28,
+        "cueIds": [
+          218
+        ],
+        "text": "The ocean chemical on K218b, level one."
+      },
+      "c21_21": {
+        "startSec": 93.14,
+        "endSec": 95.5,
+        "cueIds": [
+          21
+        ],
+        "text": "that ultimately just turn out to be false alarms."
+      },
+      "c228_228": {
+        "startSec": 886.6,
+        "endSec": 890.84,
+        "cueIds": [
+          228
+        ],
+        "text": "The public learns that level two is cool, but it's not we found aliens yet."
+      },
+      "c231_231": {
+        "startSec": 896.02,
+        "endSec": 898.56,
+        "cueIds": [
+          231
+        ],
+        "text": "but think about what that actually implies in the real world."
+      },
+      "c258_258": {
+        "startSec": 995.98,
+        "endSec": 998.6,
+        "cueIds": [
+          258
+        ],
+        "text": "Multiple observatories around the world verified the data."
+      },
+      "c262_262": {
+        "startSec": 1005.38,
+        "endSec": 1008.78,
+        "cueIds": [
+          262
+        ],
+        "text": "Bim's point is that finding alien life has to be treated the exact same way."
+      },
+      "c268_268": {
+        "startSec": 1023.94,
+        "endSec": 1027.04,
+        "cueIds": [
+          268
+        ],
+        "text": "We've thrown a lot of complex science, history, and debate at you today."
+      },
+      "c29_29": {
+        "startSec": 113.9,
+        "endSec": 117.52,
+        "cueIds": [
+          29
+        ],
+        "text": "Because the evidence for extraterrestrial life has always been incredibly murky."
+      },
+      "c31_31": {
+        "startSec": 122.44,
+        "endSec": 125.74,
+        "cueIds": [
+          31
+        ],
+        "text": "Okay. So this would be the Viking missions in the mid-1970s, right?"
+      },
+      "c34_34": {
+        "startSec": 137.44,
+        "endSec": 140.64,
+        "cueIds": [
+          34
+        ],
+        "text": "Right. And it had a twin, Viking 2, on another part of the planet."
+      },
+      "c53_53": {
+        "startSec": 208.18,
+        "endSec": 211.2,
+        "cueIds": [
+          53
+        ],
+        "text": "Which, you know, should have been the greatest discovery in human history."
+      },
+      "c56_56": {
+        "startSec": 217.9,
+        "endSec": 222.88,
+        "cueIds": [
+          56
+        ],
+        "text": "And a mass spectrometer's entire job is to detect carbon-based or organic compounds."
+      },
+      "c75_75": {
+        "startSec": 285.58,
+        "endSec": 288.74,
+        "cueIds": [
+          75
+        ],
+        "text": "but checking your security camera and seeing absolutely nobody entered the room."
+      },
+      "c77_77": {
+        "startSec": 290.94,
+        "endSec": 294.46,
+        "cueIds": [
+          77
+        ],
+        "text": "But which piece of evidence do you trust? The bite marks or the camera?"
+      },
+      "c88_88": {
+        "startSec": 333.5,
+        "endSec": 336.58,
+        "cueIds": [
+          88
+        ],
+        "text": "But once again, the security camera didn't match the sandwich."
+      },
+      "c93_93": {
+        "startSec": 354.24,
+        "endSec": 358.46,
+        "cueIds": [
+          93
+        ],
+        "text": "I mean, we got breathless headlines about plumes of methane gas found on Mars."
+      },
+      "c95_95": {
+        "startSec": 359.04,
+        "endSec": 362.9,
+        "cueIds": [
+          95
+        ],
+        "text": "Then a few years ago, astronomers found phosphine gas in the clouds of Venus."
+      }
+    },
+    "notes": {
+      "agnostic_biosignature": {
+        "en": "agnostic biosignature",
+        "zh": "不可知生物标志（不预设生命形态）",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "So an agnostic biosignature means we stop looking for specific chemicals"
+      },
+      "mass_spectrometer": {
+        "en": "mass spectrometer",
+        "zh": "质谱仪",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "But that same robotic lander carried another piece of equipment called a mass spectrometer."
+      }
+    },
+    "pairs": {
+      "p_c101_c262_finding": {
+        "anchor": "finding",
+        "clipIds": [
+          "c101_101",
+          "c262_262"
+        ],
+        "windows": [
+          "could finding a gas",
+          "point is that finding"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c129_c179_methane": {
+        "anchor": "methane",
+        "clipIds": [
+          "c129_129",
+          "c179_179"
+        ],
+        "windows": [
+          "oxygen or burp methane",
+          "k2-18b they found methane"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c134_c144_agnostic": {
+        "anchor": "agnostic",
+        "clipIds": [
+          "c134_134",
+          "c144_144"
+        ],
+        "windows": [
+          "an agnostic biosignature means we",
+          "analogy for an agnostic biosignature"
+        ],
+        "noteIds": [
+          "agnostic_biosignature",
+          "agnostic_biosignature"
+        ],
+        "match": [
+          "exact",
+          "exact"
+        ]
+      },
+      "p_c157_c208_prove": {
+        "anchor": "prove",
+        "clipIds": [
+          "c157_157",
+          "c208_208"
+        ],
+        "windows": [
+          "prove an agnostic biosignature",
+          "you prove the signal"
+        ],
+        "noteIds": [
+          "agnostic_biosignature",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c211_c218_chemical": {
+        "anchor": "chemical",
+        "clipIds": [
+          "c211_211",
+          "c218_218"
+        ],
+        "windows": [
+          "have made the chemical",
+          "ocean chemical on k218b"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c21_c199_false": {
+        "anchor": "false",
+        "clipIds": [
+          "c21_21",
+          "c199_199"
+        ],
+        "windows": [
+          "out to be false",
+          "without creating that false"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c231_c258_world": {
+        "anchor": "world",
+        "clipIds": [
+          "c231_231",
+          "c258_258"
+        ],
+        "windows": [
+          "in the real world",
+          "observatories around the world"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c29_c77_evidence": {
+        "anchor": "evidence",
+        "clipIds": [
+          "c29_29",
+          "c77_77"
+        ],
+        "windows": [
+          "the evidence for extraterrestrial",
+          "which piece of evidence"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c31_c34_viking": {
+        "anchor": "viking",
+        "clipIds": [
+          "c31_31",
+          "c34_34"
+        ],
+        "windows": [
+          "would be the viking",
+          "had a twin viking"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c53_c268_history": {
+        "anchor": "history",
+        "clipIds": [
+          "c53_53",
+          "c268_268"
+        ],
+        "windows": [
+          "discovery in human history",
+          "science history and debate"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c56_c213_entire": {
+        "anchor": "entire",
+        "clipIds": [
+          "c56_56",
+          "c213_213"
+        ],
+        "windows": [
+          "a mass spectrometer's entire",
+          "fact of this entire"
+        ],
+        "noteIds": [
+          "mass_spectrometer",
+          null
+        ],
+        "match": [
+          "inflected",
+          "none"
+        ]
+      },
+      "p_c75_c88_camera": {
+        "anchor": "camera",
+        "clipIds": [
+          "c75_75",
+          "c88_88"
+        ],
+        "windows": [
+          "checking your security camera",
+          "again the security camera"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c93_c228_found": {
+        "anchor": "found",
+        "clipIds": [
+          "c93_93",
+          "c228_228"
+        ],
+        "windows": [
+          "gas found on mars",
+          "it's not we found"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c95_c186_found": {
+        "anchor": "found",
+        "clipIds": [
+          "c95_95",
+          "c186_186"
+        ],
+        "windows": [
+          "years ago astronomers found",
+          "can also be found"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c134_c144_agnostic",
+      "p_c157_c208_prove",
+      "p_c56_c213_entire",
+      "p_c93_c228_found",
+      "p_c101_c262_finding",
+      "p_c95_c186_found",
+      "p_c129_c179_methane",
+      "p_c211_c218_chemical",
+      "p_c21_c199_false",
+      "p_c75_c88_camera",
+      "p_c53_c268_history",
+      "p_c231_c258_world",
+      "p_c29_c77_evidence",
+      "p_c31_c34_viking"
+    ],
+    "court": [
+      "p_c134_c144_agnostic",
+      "p_c157_c208_prove",
+      "p_c56_c213_entire",
+      "p_c93_c228_found",
+      "p_c101_c262_finding",
+      "p_c95_c186_found",
+      "p_c129_c179_methane",
+      "p_c211_c218_chemical",
+      "p_c21_c199_false",
+      "p_c75_c88_camera",
+      "p_c53_c268_history",
+      "p_c231_c258_world",
+      "p_c29_c77_evidence",
+      "p_c31_c34_viking"
+    ],
+    "stealth": [
+      "p_c134_c144_agnostic",
+      "p_c157_c208_prove",
+      "p_c56_c213_entire",
+      "p_c93_c228_found",
+      "p_c101_c262_finding",
+      "p_c95_c186_found",
+      "p_c129_c179_methane",
+      "p_c211_c218_chemical"
+    ],
+    "starter": "p_c134_c144_agnostic"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "722e1309",
+    "press": [
+      {
+        "id": "ep13-p01",
+        "startSec": 37.98,
+        "endSec": 41.46,
+        "cueIds": [
+          7
+        ],
+        "text": "I mean, it is totally human to want that secondary confirmation.",
+        "tiles": [
+          "confirmation",
+          "headlines",
+          "human",
+          "threat",
+          "contradiction",
+          "secondary"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p02",
+        "startSec": 41.94,
+        "endSec": 45.28,
+        "cueIds": [
+          8
+        ],
+        "text": "Before you completely rewrite your understanding of the universe, you want context.",
+        "tiles": [
+          "understanding",
+          "planet",
+          "rewrite",
+          "greatest",
+          "completely",
+          "atmospheric"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p03",
+        "startSec": 45.44,
+        "endSec": 48.74,
+        "cueIds": [
+          9
+        ],
+        "text": "You know, you want the high definition video, not just the blurry smudge.",
+        "tiles": [
+          "precisely",
+          "video",
+          "water",
+          "counts",
+          "high",
+          "definition"
+        ],
+        "targets": [
+          4,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p04",
+        "startSec": 52.82,
+        "endSec": 57.54,
+        "cueIds": [
+          12
+        ],
+        "text": "Because astrobiologists face this exact same problem like every single day.",
+        "tiles": [
+          "exact",
+          "miles",
+          "face",
+          "number",
+          "same",
+          "human"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p05",
+        "startSec": 81.1,
+        "endSec": 86.44,
+        "cueIds": [
+          19
+        ],
+        "text": "Which is why today we are exploring this massive shift happening right now in the scientific community.",
+        "tiles": [
+          "argues",
+          "today",
+          "exploring",
+          "overwhelm",
+          "massive",
+          "astronomy"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p06",
+        "startSec": 97.86,
+        "endSec": 103.3,
+        "cueIds": [
+          24
+        ],
+        "text": "So researchers are now trying to completely redefine what actually counts as a signal of life.",
+        "tiles": [
+          "completely",
+          "confidence",
+          "researchers",
+          "balance",
+          "absolute",
+          "trying"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p07",
+        "startSec": 106.46,
+        "endSec": 110.24,
+        "cueIds": [
+          26
+        ],
+        "text": "And to understand why we desperately need new rules for finding life,",
+        "tiles": [
+          "desperately",
+          "acts",
+          "instantly",
+          "debunked",
+          "need",
+          "understand"
+        ],
+        "targets": [
+          5,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p08",
+        "startSec": 113.9,
+        "endSec": 117.52,
+        "cueIds": [
+          29
+        ],
+        "text": "Because the evidence for extraterrestrial life has always been incredibly murky.",
+        "tiles": [
+          "life",
+          "always",
+          "dirt",
+          "sobering",
+          "sausage",
+          "evidence"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p09",
+        "startSec": 117.74,
+        "endSec": 122.14,
+        "cueIds": [
+          30
+        ],
+        "text": "We really have to go back 50 years to the cold, dry plains of Mars.",
+        "tiles": [
+          "implies",
+          "cold",
+          "years",
+          "picture",
+          "plains",
+          "single"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p10",
+        "startSec": 137.44,
+        "endSec": 140.64,
+        "cueIds": [
+          34
+        ],
+        "text": "Right. And it had a twin, Viking 2, on another part of the planet.",
+        "tiles": [
+          "baked",
+          "part",
+          "twin",
+          "concept",
+          "viking",
+          "cubes"
+        ],
+        "targets": [
+          2,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p11",
+        "startSec": 141.48,
+        "endSec": 146.7,
+        "cueIds": [
+          35
+        ],
+        "text": "Yeah. And they reached out with these robotic scoops and just grabbed clumps of Martian dirt.",
+        "tiles": [
+          "specific",
+          "robotic",
+          "scoops",
+          "light",
+          "reached",
+          "scale"
+        ],
+        "targets": [
+          4,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p12",
+        "startSec": 147.08,
+        "endSec": 150.64,
+        "cueIds": [
+          36
+        ],
+        "text": "Right. Because they were running this test called a labeled release experiment.",
+        "tiles": [
+          "point",
+          "test",
+          "running",
+          "called",
+          "unhyped",
+          "today"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p13",
+        "startSec": 153.32,
+        "endSec": 157.12,
+        "cueIds": [
+          38
+        ],
+        "text": "They took that Martian dirt and added a liquid nutrient soup to it.",
+        "tiles": [
+          "living",
+          "martian",
+          "took",
+          "dirt",
+          "five",
+          "stepped"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p14",
+        "startSec": 158.24,
+        "endSec": 162.4,
+        "cueIds": [
+          40
+        ],
+        "text": "Exactly. But they laced those nutrients with radioactive carbon-14.",
+        "tiles": [
+          "random",
+          "waves",
+          "laced",
+          "revealed",
+          "exactly",
+          "nutrients"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p15",
+        "startSec": 190.24,
+        "endSec": 194.6,
+        "cueIds": [
+          49
+        ],
+        "text": "So it's basically trying to detect a metabolic burp.",
+        "tiles": [
+          "trying",
+          "imagine",
+          "started",
+          "detect",
+          "metabolic",
+          "assume"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p16",
+        "startSec": 196.56,
+        "endSec": 201.3,
+        "cueIds": [
+          51
+        ],
+        "text": "The wild part is those experiments actually detected radioactive carbon dioxide.",
+        "tiles": [
+          "experiments",
+          "wild",
+          "james",
+          "plans",
+          "biosignatures",
+          "part"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p17",
+        "startSec": 202.08,
+        "endSec": 207.44,
+        "cueIds": [
+          52
+        ],
+        "text": "Like, it really looked like something unseen in that Martian soil was actively eating the food.",
+        "tiles": [
+          "open",
+          "planets",
+          "martian",
+          "looked",
+          "unseen",
+          "noise"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p18",
+        "startSec": 208.18,
+        "endSec": 211.2,
+        "cueIds": [
+          53
+        ],
+        "text": "Which, you know, should have been the greatest discovery in human history.",
+        "tiles": [
+          "discovery",
+          "greatest",
+          "barcode",
+          "entire",
+          "human",
+          "searching"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p19",
+        "startSec": 211.9,
+        "endSec": 217.44,
+        "cueIds": [
+          55
+        ],
+        "text": "But that same robotic lander carried another piece of equipment called a mass spectrometer.",
+        "tiles": [
+          "exhaled",
+          "system",
+          "robotic",
+          "seeing",
+          "same",
+          "lander"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": [
+          "mass_spectrometer"
+        ]
+      },
+      {
+        "id": "ep13-p20",
+        "startSec": 217.9,
+        "endSec": 222.88,
+        "cueIds": [
+          56
+        ],
+        "text": "And a mass spectrometer's entire job is to detect carbon-based or organic compounds.",
+        "tiles": [
+          "alien",
+          "strikes",
+          "mass",
+          "data",
+          "entire",
+          "detect"
+        ],
+        "targets": [
+          2,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p21",
+        "startSec": 223.52,
+        "endSec": 226.88,
+        "cueIds": [
+          57
+        ],
+        "text": "Let me stop you there for a second, because when I read about mass spectrometers,",
+        "tiles": [
+          "read",
+          "mass",
+          "filter",
+          "video",
+          "dive",
+          "stop"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": [
+          "mass_spectrometer"
+        ]
+      },
+      {
+        "id": "ep13-p22",
+        "startSec": 236.32,
+        "endSec": 240.2,
+        "cueIds": [
+          61
+        ],
+        "text": "What it does is it takes a sample of the dirt and heats it up to extreme temperatures.",
+        "tiles": [
+          "takes",
+          "initial",
+          "rule",
+          "dirt",
+          "bacteria",
+          "sample"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p23",
+        "startSec": 240.2,
+        "endSec": 243.92,
+        "cueIds": [
+          62
+        ],
+        "text": "It basically bakes it until the molecules break apart and turn into gas.",
+        "tiles": [
+          "bakes",
+          "breathless",
+          "molecules",
+          "learns",
+          "intense",
+          "until"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p24",
+        "startSec": 245.78,
+        "endSec": 248.96,
+        "cueIds": [
+          64
+        ],
+        "text": "Very. Then it measures the weight and charge of those gas particles.",
+        "tiles": [
+          "tool",
+          "measures",
+          "weight",
+          "charge",
+          "results",
+          "trick"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p25",
+        "startSec": 276.64,
+        "endSec": 281.9,
+        "cueIds": [
+          73
+        ],
+        "text": "but the second experiment says the biological material required to do the digesting doesn't even exist.",
+        "tiles": [
+          "experiment",
+          "ultimately",
+          "involved",
+          "material",
+          "cycles",
+          "biological"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p26",
+        "startSec": 285.58,
+        "endSec": 288.74,
+        "cueIds": [
+          75
+        ],
+        "text": "but checking your security camera and seeing absolutely nobody entered the room.",
+        "tiles": [
+          "clumps",
+          "security",
+          "debating",
+          "checking",
+          "verified",
+          "camera"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p27",
+        "startSec": 290.94,
+        "endSec": 294.46,
+        "cueIds": [
+          77
+        ],
+        "text": "But which piece of evidence do you trust? The bite marks or the camera?",
+        "tiles": [
+          "piece",
+          "ever",
+          "trust",
+          "caring",
+          "blip",
+          "evidence"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p28",
+        "startSec": 294.46,
+        "endSec": 299.34,
+        "cueIds": [
+          78
+        ],
+        "text": "And that contradiction is exactly why scientists still argue about the Viking results today.",
+        "tiles": [
+          "press",
+          "scientists",
+          "contradiction",
+          "attached",
+          "environment",
+          "exactly"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p29",
+        "startSec": 299.9,
+        "endSec": 303.84,
+        "cueIds": [
+          79
+        ],
+        "text": "But more importantly, it kicked off 50 years of emotional whiplash for astronomers.",
+        "tiles": [
+          "instead",
+          "years",
+          "jwst",
+          "announced",
+          "kicked",
+          "importantly"
+        ],
+        "targets": [
+          5,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p30",
+        "startSec": 304.48,
+        "endSec": 307.92,
+        "cueIds": [
+          80
+        ],
+        "text": "Yeah, we've had a long, exhausting history of these massive hype cycles.",
+        "tiles": [
+          "worlds",
+          "history",
+          "exhausting",
+          "massive",
+          "hoard",
+          "detected"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p31",
+        "startSec": 309.02,
+        "endSec": 312.6,
+        "cueIds": [
+          82
+        ],
+        "text": "Like in 1996. I actually remember seeing this on the front pages of newspapers.",
+        "tiles": [
+          "front",
+          "call",
+          "seeing",
+          "grant",
+          "remember",
+          "maybes"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p32",
+        "startSec": 313.52,
+        "endSec": 317.14,
+        "cueIds": [
+          83
+        ],
+        "text": "NASA researchers found a meteorite from Mars that had landed on Earth.",
+        "tiles": [
+          "reading",
+          "explicitly",
+          "found",
+          "level",
+          "nasa",
+          "researchers"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p33",
+        "startSec": 320.24,
+        "endSec": 324.24,
+        "cueIds": [
+          85
+        ],
+        "text": "Yeah, they cracked it open and took pictures with electron microscopes.",
+        "tiles": [
+          "kept",
+          "burps",
+          "cracked",
+          "dioxide",
+          "took",
+          "open"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p34",
+        "startSec": 333.5,
+        "endSec": 336.58,
+        "cueIds": [
+          88
+        ],
+        "text": "But once again, the security camera didn't match the sandwich.",
+        "tiles": [
+          "camera",
+          "security",
+          "match",
+          "ocean",
+          "chemistry",
+          "means"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p35",
+        "startSec": 354.24,
+        "endSec": 358.46,
+        "cueIds": [
+          93
+        ],
+        "text": "I mean, we got breathless headlines about plumes of methane gas found on Mars.",
+        "tiles": [
+          "breathless",
+          "landers",
+          "plumes",
+          "incredibly",
+          "since",
+          "headlines"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p36",
+        "startSec": 359.04,
+        "endSec": 362.9,
+        "cueIds": [
+          95
+        ],
+        "text": "Then a few years ago, astronomers found phosphine gas in the clouds of Venus.",
+        "tiles": [
+          "newer",
+          "believe",
+          "physicists",
+          "astronomers",
+          "years",
+          "found"
+        ],
+        "targets": [
+          4,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p37",
+        "startSec": 363.42,
+        "endSec": 368.68,
+        "cueIds": [
+          96
+        ],
+        "text": "Now, if you are listening to this, you might already know that Venus is a literal hellscape.",
+        "tiles": [
+          "venus",
+          "already",
+          "listening",
+          "starlight",
+          "missing",
+          "viking"
+        ],
+        "targets": [
+          2,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p38",
+        "startSec": 389.68,
+        "endSec": 393.18,
+        "cueIds": [
+          104
+        ],
+        "text": "But the key mechanism here is that phosphine is highly reactive.",
+        "tiles": [
+          "analogy",
+          "scenario",
+          "measures",
+          "highly",
+          "phosphine",
+          "mechanism"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p39",
+        "startSec": 393.8,
+        "endSec": 397.32,
+        "cueIds": [
+          105
+        ],
+        "text": "In an atmosphere like Venus's, it breaks down and gets destroyed very quickly.",
+        "tiles": [
+          "gets",
+          "telling",
+          "atmosphere",
+          "breaks",
+          "jordan",
+          "replacing"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p40",
+        "startSec": 445.6,
+        "endSec": 448.66,
+        "cueIds": [
+          118
+        ],
+        "text": "And if this keeps happening, we enter a boy who cried wolf scenario.",
+        "tiles": [
+          "happening",
+          "keeps",
+          "molecules",
+          "match",
+          "enter",
+          "unusual"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": [
+          "cry_wolf"
+        ]
+      },
+      {
+        "id": "ep13-p41",
+        "startSec": 451.46,
+        "endSec": 455.82,
+        "cueIds": [
+          120
+        ],
+        "text": "And if the public stops caring, governments will absolutely stop funding the search.",
+        "tiles": [
+          "nobel",
+          "stops",
+          "complex",
+          "huge",
+          "public",
+          "caring"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p42",
+        "startSec": 455.82,
+        "endSec": 461.52,
+        "cueIds": [
+          121
+        ],
+        "text": "And that threat to public trust is exactly why astrobiologists are realizing they need a new strategy.",
+        "tiles": [
+          "elements",
+          "public",
+          "fully",
+          "threat",
+          "heather",
+          "trust"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p43",
+        "startSec": 469.66,
+        "endSec": 473.86,
+        "cueIds": [
+          123
+        ],
+        "text": "And this leads us to what might be the most mind-bending idea in this entire deep dive.",
+        "tiles": [
+          "idea",
+          "laced",
+          "redefine",
+          "alarms",
+          "leads",
+          "entire"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p44",
+        "startSec": 485.0,
+        "endSec": 488.08,
+        "cueIds": [
+          128
+        ],
+        "text": "She argues that we are too biased by Earth.",
+        "tiles": [
+          "argues",
+          "biased",
+          "methane",
+          "always",
+          "covered",
+          "earth"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p45",
+        "startSec": 488.08,
+        "endSec": 492.5,
+        "cueIds": [
+          129
+        ],
+        "text": "We just assume aliens will have DNA or breathe oxygen or burp methane.",
+        "tiles": [
+          "aliens",
+          "label",
+          "breathe",
+          "assume",
+          "recent",
+          "watching"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p46",
+        "startSec": 494.58,
+        "endSec": 499.16,
+        "cueIds": [
+          132
+        ],
+        "text": "But if an alien microbe uses a totally different chemical to carry its genetic code,",
+        "tiles": [
+          "microbe",
+          "dwarf",
+          "trace",
+          "uses",
+          "release",
+          "alien"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p47",
+        "startSec": 502.44,
+        "endSec": 506.98,
+        "cueIds": [
+          134
+        ],
+        "text": "So an agnostic biosignature means we stop looking for specific chemicals",
+        "tiles": [
+          "agnostic",
+          "completely",
+          "heat",
+          "biosignature",
+          "means",
+          "sensors"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": [
+          "agnostic_biosignature"
+        ]
+      },
+      {
+        "id": "ep13-p48",
+        "startSec": 506.98,
+        "endSec": 510.86,
+        "cueIds": [
+          135
+        ],
+        "text": "and start looking for the fundamental behavior of life itself.",
+        "tiles": [
+          "sense",
+          "fundamental",
+          "multiple",
+          "looking",
+          "accelerating",
+          "start"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p49",
+        "startSec": 512.26,
+        "endSec": 515.82,
+        "cueIds": [
+          137
+        ],
+        "text": "When I was reading the notes on this, the best way I could picture it was this.",
+        "tiles": [
+          "notes",
+          "best",
+          "cure",
+          "reading",
+          "robot",
+          "paper"
+        ],
+        "targets": [
+          3,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p50",
+        "startSec": 529.4,
+        "endSec": 532.8,
+        "cueIds": [
+          140
+        ],
+        "text": "Right. You don't need to know if it was humans or aliens or whatever.",
+        "tiles": [
+          "humans",
+          "aliens",
+          "need",
+          "alive",
+          "desolate",
+          "plankton"
+        ],
+        "targets": [
+          2,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p51",
+        "startSec": 533.02,
+        "endSec": 538.62,
+        "cueIds": [
+          141
+        ],
+        "text": "You just know that nature, on its own, does not naturally grow perfectly smooth titanium cubes.",
+        "tiles": [
+          "nature",
+          "naturally",
+          "grow",
+          "takes",
+          "entirely",
+          "complexity"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p52",
+        "startSec": 539.44,
+        "endSec": 542.66,
+        "cueIds": [
+          143
+        ],
+        "text": "The object is just too organized and too complex to be an accident.",
+        "tiles": [
+          "sounds",
+          "object",
+          "cried",
+          "complex",
+          "naturally",
+          "organized"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p53",
+        "startSec": 542.66,
+        "endSec": 546.4,
+        "cueIds": [
+          144
+        ],
+        "text": "And that is the perfect analogy for an agnostic biosignature.",
+        "tiles": [
+          "waste",
+          "analogy",
+          "dollars",
+          "standard",
+          "agnostic",
+          "perfect"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": [
+          "agnostic_biosignature"
+        ]
+      },
+      {
+        "id": "ep13-p54",
+        "startSec": 568.1,
+        "endSec": 572.48,
+        "cueIds": [
+          150
+        ],
+        "text": "Oh, like how our bodies hoard iron for our blood but filter out waste.",
+        "tiles": [
+          "years",
+          "hoard",
+          "weather",
+          "tracer",
+          "iron",
+          "bodies"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p55",
+        "startSec": 587.02,
+        "endSec": 590.94,
+        "cueIds": [
+          152
+        ],
+        "text": "Okay, that makes total sense in theory, but here's my pushback.",
+        "tiles": [
+          "zero",
+          "explain",
+          "claiming",
+          "sense",
+          "theory",
+          "total"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p56",
+        "startSec": 625.48,
+        "endSec": 628.54,
+        "cueIds": [
+          164
+        ],
+        "text": "Now to see how incredibly difficult it is to know a planet's environment,",
+        "tiles": [
+          "respectful",
+          "astronomers",
+          "expectations",
+          "environment",
+          "difficult",
+          "incredibly"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p57",
+        "startSec": 638.28,
+        "endSec": 643.74,
+        "cueIds": [
+          169
+        ],
+        "text": "And a few years ago, researchers pointed the James Webb Space Telescope, the JWST, at this planet.",
+        "tiles": [
+          "pointed",
+          "researchers",
+          "scientist",
+          "strongly",
+          "years",
+          "volcano"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p58",
+        "startSec": 681.24,
+        "endSec": 685.7,
+        "cueIds": [
+          179
+        ],
+        "text": "And when they looked at K2-18b, they found methane and carbon dioxide.",
+        "tiles": [
+          "wolf",
+          "orbits",
+          "found",
+          "looked",
+          "methane",
+          "creates"
+        ],
+        "targets": [
+          3,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p59",
+        "startSec": 700.24,
+        "endSec": 703.66,
+        "cueIds": [
+          183
+        ],
+        "text": "And the excitement in the astronomy community was huge.",
+        "tiles": [
+          "coverage",
+          "community",
+          "brilliant",
+          "astronomy",
+          "fundamental",
+          "excitement"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p60",
+        "startSec": 708.82,
+        "endSec": 712.64,
+        "cueIds": [
+          186
+        ],
+        "text": "Further research revealed that DMS can also be found in comets.",
+        "tiles": [
+          "research",
+          "running",
+          "further",
+          "grainy",
+          "revealed",
+          "accumulate"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p61",
+        "startSec": 713.26,
+        "endSec": 718.1,
+        "cueIds": [
+          188
+        ],
+        "text": "Yeah, which completely shatters the assumption that only life can make it.",
+        "tiles": [
+          "showed",
+          "planetary",
+          "assumption",
+          "building",
+          "shatters",
+          "completely"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p62",
+        "startSec": 718.3,
+        "endSec": 723.86,
+        "cueIds": [
+          189
+        ],
+        "text": "The universe clearly has a geological, non-biological way to manufacture DMS.",
+        "tiles": [
+          "universe",
+          "impossible",
+          "reflection",
+          "clearly",
+          "photo",
+          "geological"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p63",
+        "startSec": 735.0,
+        "endSec": 738.78,
+        "cueIds": [
+          192
+        ],
+        "text": "Wow. It's the security camera contradicting the bite marks all over again.",
+        "tiles": [
+          "camera",
+          "security",
+          "evidence",
+          "cause",
+          "gravitational",
+          "contradicting"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p64",
+        "startSec": 740.3,
+        "endSec": 743.8,
+        "cueIds": [
+          194
+        ],
+        "text": "Which brings up a very tough philosophical question for astrobiologists.",
+        "tiles": [
+          "philosophical",
+          "brings",
+          "solid",
+          "drone",
+          "tough",
+          "microscopic"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p65",
+        "startSec": 754.46,
+        "endSec": 758.34,
+        "cueIds": [
+          197
+        ],
+        "text": "And this is where the scientific community is fracturing a bit,",
+        "tiles": [
+          "everywhere",
+          "fracturing",
+          "whether",
+          "community",
+          "generate",
+          "scientific"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p66",
+        "startSec": 758.48,
+        "endSec": 763.26,
+        "cueIds": [
+          198
+        ],
+        "text": "because they are currently debating how to communicate these maybes to the public",
+        "tiles": [
+          "degrees",
+          "debating",
+          "currently",
+          "communicate",
+          "considered",
+          "lenderdick"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p67",
+        "startSec": 778.74,
+        "endSec": 782.54,
+        "cueIds": [
+          203
+        ],
+        "text": "It rates the certainty of an alien discovery from level one up to level seven.",
+        "tiles": [
+          "alien",
+          "discovered",
+          "piece",
+          "certainty",
+          "rates",
+          "marine"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p68",
+        "startSec": 808.02,
+        "endSec": 813.48,
+        "cueIds": [
+          209
+        ],
+        "text": "Then to get to levels 3 and 4, you have to completely rule out non-biological sources.",
+        "tiles": [
+          "completely",
+          "rule",
+          "months",
+          "work",
+          "levels",
+          "standardize"
+        ],
+        "targets": [
+          4,
+          0,
+          1
+        ],
+        "noteIds": [
+          "rule_out"
+        ]
+      },
+      {
+        "id": "ep13-p69",
+        "startSec": 815.46,
+        "endSec": 819.34,
+        "cueIds": [
+          211
+        ],
+        "text": "Exactly. You have to prove a volcano or a comet couldn't have made the chemical.",
+        "tiles": [
+          "blocks",
+          "different",
+          "prove",
+          "volcano",
+          "maintain",
+          "exactly"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p70",
+        "startSec": 829.26,
+        "endSec": 833.54,
+        "cueIds": [
+          213
+        ],
+        "text": "And if you are listening right now, here is the most sobering fact of this entire deep dive.",
+        "tiles": [
+          "sobering",
+          "attract",
+          "asking",
+          "fact",
+          "lead",
+          "listening"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p71",
+        "startSec": 861.72,
+        "endSec": 865.06,
+        "cueIds": [
+          220
+        ],
+        "text": "I'll put my cards on the table here. I am strongly pro-scale.",
+        "tiles": [
+          "happens",
+          "cards",
+          "watches",
+          "undeniable",
+          "strongly",
+          "table"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p72",
+        "startSec": 865.56,
+        "endSec": 868.86,
+        "cueIds": [
+          221
+        ],
+        "text": "I think this is exactly what the field needs to rebuild trust with the public.",
+        "tiles": [
+          "needs",
+          "scales",
+          "universe",
+          "exactly",
+          "photos",
+          "field"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p73",
+        "startSec": 886.6,
+        "endSec": 890.84,
+        "cueIds": [
+          228
+        ],
+        "text": "The public learns that level two is cool, but it's not we found aliens yet.",
+        "tiles": [
+          "level",
+          "learns",
+          "smudge",
+          "jumped",
+          "public",
+          "code"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p74",
+        "startSec": 899.4,
+        "endSec": 904.98,
+        "cueIds": [
+          233
+        ],
+        "text": "Planetary scientist Adrian Lennardick argues that a scale like this is a flawed tool that is easily manipulated.",
+        "tiles": [
+          "adrian",
+          "concluded",
+          "landed",
+          "quietly",
+          "scientist",
+          "planetary"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p75",
+        "startSec": 904.98,
+        "endSec": 908.58,
+        "cueIds": [
+          234
+        ],
+        "text": "And his reasoning gets to the dark heart of modern science.",
+        "tiles": [
+          "dark",
+          "brings",
+          "reasoning",
+          "soup",
+          "gets",
+          "published"
+        ],
+        "targets": [
+          2,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p76",
+        "startSec": 921.38,
+        "endSec": 926.24,
+        "cueIds": [
+          239
+        ],
+        "text": "Lenderdick points out that if the culture rewards hype, the label you stick on the hype doesn't matter.",
+        "tiles": [
+          "believing",
+          "modern",
+          "ancient",
+          "points",
+          "culture",
+          "lenderdick"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p77",
+        "startSec": 934.02,
+        "endSec": 937.08,
+        "cueIds": [
+          241
+        ],
+        "text": "Slapping a number on a bad habit doesn't cure the habit.",
+        "tiles": [
+          "unseen",
+          "habit",
+          "worse",
+          "slapping",
+          "number",
+          "melts"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p78",
+        "startSec": 938.74,
+        "endSec": 943.36,
+        "cueIds": [
+          243
+        ],
+        "text": "If the system rewards you for shouting UFO, you'll just start shouting Level 7 UFO.",
+        "tiles": [
+          "fooled",
+          "rewards",
+          "system",
+          "shouting",
+          "colleagues",
+          "solve"
+        ],
+        "targets": [
+          2,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p79",
+        "startSec": 944.74,
+        "endSec": 948.1,
+        "cueIds": [
+          245
+        ],
+        "text": "Even some top NASA astrobiologists were initially skeptical of the scale,",
+        "tiles": [
+          "skeptical",
+          "nasa",
+          "methodical",
+          "initially",
+          "perfectly",
+          "rigid"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p80",
+        "startSec": 948.1,
+        "endSec": 951.92,
+        "cueIds": [
+          246
+        ],
+        "text": "feeling like it was just this rigid bureaucracy telling them how to talk.",
+        "tiles": [
+          "molecule",
+          "robotic",
+          "scientists",
+          "feeling",
+          "rigid",
+          "bureaucracy"
+        ],
+        "targets": [
+          3,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p81",
+        "startSec": 952.28,
+        "endSec": 956.52,
+        "cueIds": [
+          247
+        ],
+        "text": "But whether we use a scale or we magically fix the academic funding system,",
+        "tiles": [
+          "slapping",
+          "shatters",
+          "gets",
+          "whether",
+          "magically",
+          "scale"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p82",
+        "startSec": 960.7,
+        "endSec": 964.74,
+        "cueIds": [
+          250
+        ],
+        "text": "In the 2040s, NASA plans to launch the Habitable Worlds Observatory.",
+        "tiles": [
+          "nasa",
+          "launch",
+          "survive",
+          "clean",
+          "plans",
+          "microbe"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p83",
+        "startSec": 971.76,
+        "endSec": 975.38,
+        "cueIds": [
+          252
+        ],
+        "text": "When it powers on, we are going to see an absolute flood of data.",
+        "tiles": [
+          "absolute",
+          "powers",
+          "flood",
+          "prepare",
+          "highest",
+          "sudden"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p84",
+        "startSec": 975.8,
+        "endSec": 981.28,
+        "cueIds": [
+          253
+        ],
+        "text": "A flood of Level 1 and Level 2 discoveries that could easily overwhelm the public with false alarms.",
+        "tiles": [
+          "flood",
+          "static",
+          "looking",
+          "discoveries",
+          "level",
+          "thousands"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p85",
+        "startSec": 982.02,
+        "endSec": 986.12,
+        "cueIds": [
+          254
+        ],
+        "text": "Historian of science Jordan Bim says if astrobiology wants to survive this,",
+        "tiles": [
+          "jordan",
+          "pounding",
+          "historian",
+          "science",
+          "stick",
+          "debate"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p86",
+        "startSec": 986.32,
+        "endSec": 989.92,
+        "cueIds": [
+          255
+        ],
+        "text": "they need to look at how physicists discovered gravitational waves back in 2016.",
+        "tiles": [
+          "look",
+          "need",
+          "physicists",
+          "comet",
+          "plumes",
+          "organized"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p87",
+        "startSec": 999.04,
+        "endSec": 1002.04,
+        "cueIds": [
+          259
+        ],
+        "text": "When they finally announced it, they had undeniable statistical proof.",
+        "tiles": [
+          "announced",
+          "scientific",
+          "question",
+          "undeniable",
+          "suggested",
+          "finally"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p88",
+        "startSec": 1005.38,
+        "endSec": 1008.78,
+        "cueIds": [
+          262
+        ],
+        "text": "Bim's point is that finding alien life has to be treated the exact same way.",
+        "tiles": [
+          "finding",
+          "surface",
+          "point",
+          "detailed",
+          "alone",
+          "alien"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p89",
+        "startSec": 1014.88,
+        "endSec": 1019.18,
+        "cueIds": [
+          266
+        ],
+        "text": "If we want to find out we aren't alone in the universe without losing the public's trust,",
+        "tiles": [
+          "mars",
+          "universe",
+          "easily",
+          "alone",
+          "decades",
+          "find"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p90",
+        "startSec": 1019.18,
+        "endSec": 1023.34,
+        "cueIds": [
+          267
+        ],
+        "text": "we have to prepare for a very slow methodical process.",
+        "tiles": [
+          "meteorite",
+          "prepare",
+          "oxygen",
+          "methodical",
+          "behavior",
+          "slow"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep13-p91",
+        "startSec": 1023.94,
+        "endSec": 1027.04,
+        "cueIds": [
+          268
+        ],
+        "text": "We've thrown a lot of complex science, history, and debate at you today.",
+        "tiles": [
+          "thrown",
+          "idea",
+          "equipment",
+          "complex",
+          "telescope",
+          "science"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep13-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 11,
+        "answerCueId": 12,
+        "promptStartSec": 50.1,
+        "promptEndSec": 52.42,
+        "promptText": "And this brings us right to our mission for this deep dive.",
+        "answerStartSec": 52.82,
+        "answerEndSec": 57.54,
+        "answerText": "Because astrobiologists face this exact same problem like every single day.",
+        "choices": [
+          "Because astrobiologists face this exact same problem like every single day.",
+          "The wild part is those experiments actually detected radioactive carbon dioxide.",
+          "Multiple observatories around the world verified the data."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b02",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 24,
+        "answerCueId": 25,
+        "promptStartSec": 97.86,
+        "promptEndSec": 103.3,
+        "promptText": "So researchers are now trying to completely redefine what actually counts as a signal of life.",
+        "answerStartSec": 103.44,
+        "answerEndSec": 105.68,
+        "answerText": "Basically, they want to stop getting fooled.",
+        "choices": [
+          "Basically, they want to stop getting fooled.",
+          "Like, no building blocks of life whatsoever.",
+          "Living systems are highly organized."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 51,
+        "answerCueId": 52,
+        "promptStartSec": 196.56,
+        "promptEndSec": 201.3,
+        "promptText": "The wild part is those experiments actually detected radioactive carbon dioxide.",
+        "answerStartSec": 202.08,
+        "answerEndSec": 207.44,
+        "answerText": "Like, it really looked like something unseen in that Martian soil was actively eating the food.",
+        "choices": [
+          "Like, it really looked like something unseen in that Martian soil was actively eating the food.",
+          "Bim's point is that finding alien life has to be treated the exact same way.",
+          "I mean, we got breathless headlines about plumes of methane gas found on Mars."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 55,
+        "answerCueId": 56,
+        "promptStartSec": 211.9,
+        "promptEndSec": 217.44,
+        "promptText": "But that same robotic lander carried another piece of equipment called a mass spectrometer.",
+        "answerStartSec": 217.9,
+        "answerEndSec": 222.88,
+        "answerText": "And a mass spectrometer's entire job is to detect carbon-based or organic compounds.",
+        "choices": [
+          "And a mass spectrometer's entire job is to detect carbon-based or organic compounds.",
+          "And this brings us right to our mission for this deep dive.",
+          "And his reasoning gets to the dark heart of modern science."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "mass_spectrometer"
+        ]
+      },
+      {
+        "id": "ep13-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 78,
+        "answerCueId": 79,
+        "promptStartSec": 294.46,
+        "promptEndSec": 299.34,
+        "promptText": "And that contradiction is exactly why scientists still argue about the Viking results today.",
+        "answerStartSec": 299.9,
+        "answerEndSec": 303.84,
+        "answerText": "But more importantly, it kicked off 50 years of emotional whiplash for astronomers.",
+        "choices": [
+          "But more importantly, it kicked off 50 years of emotional whiplash for astronomers.",
+          "But that same robotic lander carried another piece of equipment called a mass spectrometer.",
+          "But their blurry photos aren't literal pictures on an iPhone."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b06",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 104,
+        "answerCueId": 105,
+        "promptStartSec": 389.68,
+        "promptEndSec": 393.18,
+        "promptText": "But the key mechanism here is that phosphine is highly reactive.",
+        "answerStartSec": 393.8,
+        "answerEndSec": 397.32,
+        "answerText": "In an atmosphere like Venus's, it breaks down and gets destroyed very quickly.",
+        "choices": [
+          "In an atmosphere like Venus's, it breaks down and gets destroyed very quickly.",
+          "Okay, so it's breaking the dirt down to read its chemical barcode.",
+          "Which, you know, should have been the greatest discovery in human history."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 143,
+        "answerCueId": 144,
+        "promptStartSec": 539.44,
+        "promptEndSec": 542.66,
+        "promptText": "The object is just too organized and too complex to be an accident.",
+        "answerStartSec": 542.66,
+        "answerEndSec": 546.4,
+        "answerText": "And that is the perfect analogy for an agnostic biosignature.",
+        "choices": [
+          "And that is the perfect analogy for an agnostic biosignature.",
+          "And the excitement in the astronomy community was huge.",
+          "And when they looked at K2-18b, they found methane and carbon dioxide."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "agnostic_biosignature"
+        ]
+      },
+      {
+        "id": "ep13-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 182,
+        "answerCueId": 183,
+        "promptStartSec": 694.04,
+        "promptEndSec": 699.9,
+        "promptText": "Because on Earth, DMS is almost exclusively produced by marine life like plankton in the ocean.",
+        "answerStartSec": 700.24,
+        "answerEndSec": 703.66,
+        "answerText": "And the excitement in the astronomy community was huge.",
+        "choices": [
+          "And the excitement in the astronomy community was huge.",
+          "And when they exhaled, they would release carbon dioxide.",
+          "And Heather Graham completely acknowledges that this is the hardest part."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 185,
+        "answerCueId": 186,
+        "promptStartSec": 704.64,
+        "promptEndSec": 708.66,
+        "promptText": "But then the environment strikes back.",
+        "answerStartSec": 708.82,
+        "answerEndSec": 712.64,
+        "answerText": "Further research revealed that DMS can also be found in comets.",
+        "choices": [
+          "Further research revealed that DMS can also be found in comets.",
+          "In the 2040s, NASA plans to launch the Habitable Worlds Observatory.",
+          "Which brings up a very tough philosophical question for astrobiologists."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 216,
+        "answerCueId": 217,
+        "promptStartSec": 843.76,
+        "promptEndSec": 846.04,
+        "promptText": "The methane on Mars, level two.",
+        "answerStartSec": 846.54,
+        "answerEndSec": 849.02,
+        "answerText": "The phosphine on Venus, level one.",
+        "choices": [
+          "The phosphine on Venus, level one.",
+          "Which creates a massive real-world problem.",
+          "It's going to be a multi-generational grind."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b11",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 217,
+        "answerCueId": 218,
+        "promptStartSec": 846.54,
+        "promptEndSec": 849.02,
+        "promptText": "The phosphine on Venus, level one.",
+        "answerStartSec": 849.34,
+        "answerEndSec": 853.28,
+        "answerText": "The ocean chemical on K218b, level one.",
+        "choices": [
+          "The ocean chemical on K218b, level one.",
+          "There was no debate, just Nobel Prizes.",
+          "Which the Landers' sensors could easily detect."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b12",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 227,
+        "answerCueId": 228,
+        "promptStartSec": 883.82,
+        "promptEndSec": 886.04,
+        "promptText": "That instantly manages everyone's expectations.",
+        "answerStartSec": 886.6,
+        "answerEndSec": 890.84,
+        "answerText": "The public learns that level two is cool, but it's not we found aliens yet.",
+        "choices": [
+          "The public learns that level two is cool, but it's not we found aliens yet.",
+          "In an atmosphere like Venus's, it breaks down and gets destroyed very quickly.",
+          "Before you completely rewrite your understanding of the universe, you want context."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b13",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 256,
+        "answerCueId": 257,
+        "promptStartSec": 990.5,
+        "promptEndSec": 992.68,
+        "promptText": "That really is the gold standard of modern discovery.",
+        "answerStartSec": 993.2,
+        "answerEndSec": 995.46,
+        "answerText": "It took decades of quiet, unhyped work.",
+        "choices": [
+          "It took decades of quiet, unhyped work.",
+          "Another great example is how organisms process elements.",
+          "Which leaves science with a massive pounding headache."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep13-b14",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 258,
+        "answerCueId": 259,
+        "promptStartSec": 995.98,
+        "promptEndSec": 998.6,
+        "promptText": "Multiple observatories around the world verified the data.",
+        "answerStartSec": 999.04,
+        "answerEndSec": 1002.04,
+        "answerText": "When they finally announced it, they had undeniable statistical proof.",
+        "choices": [
+          "When they finally announced it, they had undeniable statistical proof.",
+          "Slapping a number on a bad habit doesn't cure the habit.",
+          "Basically, they want to stop getting fooled."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
+  }
+}
