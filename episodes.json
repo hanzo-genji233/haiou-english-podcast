@@ -244,5 +244,25 @@
     "audio": "audio/ep13.mp3",
     "srt": "subtitles/ep13.srt",
     "notes": "notes/ep13.md"
+  },
+  {
+    "number": 14,
+    "slug": "ep14",
+    "guid": "haiou-ep14",
+    "title": "EP14｜Gucci 母公司老板道歉：我们像「挤牛奶」一样榨大客户？",
+    "summary": "Gucci 母公司 Kering 老板内部会议称年花 20–100 万欧元的超级客户是疯子、像挤牛奶一样榨，12 月 30 日道歉称那天做得太过；Gucci CEO 本月还说过涨价是坑消费者。当品牌把忠诚客户当成理所当然，信任还能修吗？",
+    "phrases": [
+      "go too far",
+      "take for granted",
+      "rip off"
+    ],
+    "source_label": "BBC Business: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+    "source_url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+    "pub_date": "2026-12-31T08:16:08+08:00",
+    "echo_start_s": 1188.4,
+    "outro_start_s": 1318.8,
+    "audio": "audio/ep14.mp3",
+    "srt": "subtitles/ep14.srt",
+    "notes": "notes/ep14.md"
   }
 ]

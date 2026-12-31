@@ -1,0 +1,3509 @@
+{
+  "slug": "ep14",
+  "number": 14,
+  "title": "EP14｜Gucci 母公司老板道歉：我们像「挤牛奶」一样榨大客户？",
+  "shortTitle": "Gucci 母公司老板道歉：",
+  "audio": "audio/ep14.mp3",
+  "gameAudio": "audio-game/ep14.mp3",
+  "notesHtml": "notes/ep14.html",
+  "sourceLabel": "BBC Business: Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+  "sourceUrl": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+  "sniper": [
+    {
+      "id": "ep14-s1",
+      "clipStart": 1204.17,
+      "clipEnd": 1209.17,
+      "sentence": "Number one, ____.",
+      "fullSentence": "Number one, go too far.",
+      "answer": "go too far",
+      "choices": [
+        {
+          "text": "go too far",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "go too far-ish",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「go too far」，不是「go too far-ish」，耳朵该清灰啦。"
+        },
+        {
+          "text": "far too go",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「做得太过分、说过头」结果冒出「far too go」，老外当场皱眉。"
+        },
+        {
+          "text": "hike the price",
+          "tag": "context",
+          "roast": "串台啦！「hike the price」意思是「涨价」，语境对不上。"
+        }
+      ],
+      "meaningZh": "做得太过分、说过头",
+      "tipZh": "`go` 轻读，`too far` 的 `far` 重音拉长"
+    },
+    {
+      "id": "ep14-s2",
+      "clipStart": 1224.15,
+      "clipEnd": 1229.15,
+      "sentence": "Number two, ____.",
+      "fullSentence": "Number two, take for granted.",
+      "answer": "take for granted",
+      "choices": [
+        {
+          "text": "take for granted",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "take for grahnted",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「take for granted」，不是「take for grahnted」，耳朵该清灰啦。"
+        },
+        {
+          "text": "granted for take",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「把……当成理所当然」结果冒出「granted for take」，老外当场皱眉。"
+        },
+        {
+          "text": "flagging sales",
+          "tag": "context",
+          "roast": "串台啦！「flagging sales」意思是「疲软的销售」，语境对不上。"
+        }
+      ],
+      "meaningZh": "把……当成理所当然",
+      "tipZh": "`take` 后 `for` 弱读，`granted` 重音在 `grán`"
+    },
+    {
+      "id": "ep14-s3",
+      "clipStart": 690.65,
+      "clipEnd": 695.79,
+      "sentence": "She openly stated that they had managed to, quote, ____ the consumer.",
+      "fullSentence": "She openly stated that they had managed to, quote, rip off the consumer.",
+      "answer": "rip off",
+      "choices": [
+        {
+          "text": "rip off",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "rip off-ish",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「rip off」，不是「rip off-ish」，耳朵该清灰啦。"
+        },
+        {
+          "text": "off rip",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「坑钱、宰客」结果冒出「off rip」，老外当场皱眉。"
+        },
+        {
+          "text": "general downturn",
+          "tag": "context",
+          "roast": "串台啦！「general downturn」意思是「整体低迷」，语境对不上。"
+        }
+      ],
+      "meaningZh": "坑钱、宰客",
+      "tipZh": "`rip‿off` 连读，重音在 `off`"
+    },
+    {
+      "id": "ep14-s4",
+      "clipStart": 1235.55,
+      "clipEnd": 1246.41,
+      "sentence": "In our story, DeMeo confessed that Gucci had treated its loyal ____ this way, expecting them to keep spending without offering genuine appreciation in return.",
+      "fullSentence": "In our story, DeMeo confessed that Gucci had treated its loyal high-spending clients this way, expecting them to keep spending without offering genuine appreciation in return.",
+      "answer": "high-spending clients",
+      "choices": [
+        {
+          "text": "high-spending clients",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "high-spending clients-ish",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「high-spending clients」，不是「high-spending clients-ish」，耳朵该清灰啦。"
+        },
+        {
+          "text": "clients high-spending",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「高消费客户」结果冒出「clients high-spending」，老外当场皱眉。"
+        },
+        {
+          "text": "woo and schmooze",
+          "tag": "context",
+          "roast": "串台啦！「woo and schmooze」意思是「讨好、套近乎」，语境对不上。"
+        }
+      ],
+      "meaningZh": "高消费客户",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep14-s5",
+      "clipStart": 1005.03,
+      "clipEnd": 1010.03,
+      "sentence": "This was a private, ____.",
+      "fullSentence": "This was a private, internal meeting.",
+      "answer": "internal meeting",
+      "choices": [
+        {
+          "text": "internal meeting",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "internahl meeting",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「internal meeting」，不是「internahl meeting」，耳朵该清灰啦。"
+        },
+        {
+          "text": "meeting internal",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「内部会议」结果冒出「meeting internal」，老外当场皱眉。"
+        },
+        {
+          "text": "luxury client",
+          "tag": "context",
+          "roast": "串台啦！「luxury client」意思是「奢侈品牌客户」，语境对不上。"
+        }
+      ],
+      "meaningZh": "内部会议",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep14-s6",
+      "clipStart": 882.45,
+      "clipEnd": 887.45,
+      "sentence": "because a ____ has been firmly planted in the minds of these VIPs.",
+      "fullSentence": "because a seed of doubt has been firmly planted in the minds of these VIPs.",
+      "answer": "seed of doubt",
+      "choices": [
+        {
+          "text": "seed of doubt",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "seed of dohubt",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「seed of doubt」，不是「seed of dohubt」，耳朵该清灰啦。"
+        },
+        {
+          "text": "doubt of seed",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「怀疑的种子」结果冒出「doubt of seed」，老外当场皱眉。"
+        },
+        {
+          "text": "hike the price",
+          "tag": "context",
+          "roast": "串台啦！「hike the price」意思是「涨价」，语境对不上。"
+        }
+      ],
+      "meaningZh": "怀疑的种子",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "Gucci 母公司老板道歉：我们像「挤牛奶」一样榨大客户？｜海鸥法庭",
+    "caseIntro": "Gucci 母公司 Kering 老板内部会议称年花 20–100 万欧元的超级客户是疯子、像挤牛奶一样榨，12 月 30 日道歉称那天做得太过；Gucci CEO 本月还说过涨价是坑消费者。当品牌把忠诚客户当成理所当然，信任还能修吗？",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep14-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 882.45,
+          "end": 888.45,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "go too far",
+            "cardEn": "Number one, go too far.",
+            "cardZh": "节目原声重点：「go too far」——做得太过分、说过头。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"go too far\" against me?!",
+            "reactionZh": "等等——你居然用「go too far」反将我一军？！",
+            "explanationZh": "用本期真实表达 go too far（做得太过分、说过头）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "granted for take",
+            "cardEn": "granted for take — is that the right wording?",
+            "cardZh": "「granted for take」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「granted for take」是中式硬拼，地道说法是 take for granted。"
+          },
+          {
+            "id": "c",
+            "phrase": "rip off",
+            "cardEn": "Let's talk about \"rip off\" instead — 坑钱、宰客!",
+            "cardZh": "不如聊聊「rip off」——坑钱、宰客！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "rip off 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep14-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 1214.05,
+          "end": 1221.65,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "take for granted",
+            "cardEn": "Number two, take for granted.",
+            "cardZh": "节目原声重点：「take for granted」——把……当成理所当然。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"take for granted\" against me?!",
+            "reactionZh": "等等——你居然用「take for granted」反将我一军？！",
+            "explanationZh": "用本期真实表达 take for granted（把……当成理所当然）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "off rip",
+            "cardEn": "off rip — is that the right wording?",
+            "cardZh": "「off rip」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「off rip」是中式硬拼，地道说法是 rip off。"
+          },
+          {
+            "id": "c",
+            "phrase": "high-spending clients",
+            "cardEn": "Let's talk about \"high-spending clients\" instead — 高消费客户!",
+            "cardZh": "不如聊聊「high-spending clients」——高消费客户！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "high-spending clients 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep14-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 1235.55,
+          "end": 1246.41,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "rip off",
+            "cardEn": "She openly stated that they had managed to, quote, rip off the consumer.",
+            "cardZh": "节目原声重点：「rip off」——坑钱、宰客。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"rip off\" against me?!",
+            "reactionZh": "等等——你居然用「rip off」反将我一军？！",
+            "explanationZh": "用本期真实表达 rip off（坑钱、宰客）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "clients high-spending",
+            "cardEn": "clients high-spending — is that the right wording?",
+            "cardZh": "「clients high-spending」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「clients high-spending」是中式硬拼，地道说法是 high-spending clients。"
+          },
+          {
+            "id": "c",
+            "phrase": "internal meeting",
+            "cardEn": "Let's talk about \"internal meeting\" instead — 内部会议!",
+            "cardZh": "不如聊聊「internal meeting」——内部会议！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "internal meeting 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep14-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 1258.15,
+          "end": 1272.17,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "high-spending clients",
+            "cardEn": "In our story, DeMeo confessed that Gucci had treated its loyal high-spending clients this way, expecting them to keep spending without offering genuine appreciation in return.",
+            "cardZh": "节目原声重点：「high-spending clients」——高消费客户。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"high-spending clients\" against me?!",
+            "reactionZh": "等等——你居然用「high-spending clients」反将我一军？！",
+            "explanationZh": "用本期真实表达 high-spending clients（高消费客户）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "meeting internal",
+            "cardEn": "meeting internal — is that the right wording?",
+            "cardZh": "「meeting internal」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「meeting internal」是中式硬拼，地道说法是 internal meeting。"
+          },
+          {
+            "id": "c",
+            "phrase": "seed of doubt",
+            "cardEn": "Let's talk about \"seed of doubt\" instead — 怀疑的种子!",
+            "cardZh": "不如聊聊「seed of doubt」——怀疑的种子！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "seed of doubt 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep14-e1",
+      "phrase": "go too far",
+      "meaningZh": "做得太过分、说过头",
+      "phoneticTip": "`go` 轻读，`too far` 的 `far` 重音拉长",
+      "exampleEn": "He admitted that day he went too far.",
+      "clipStart": 1204.17,
+      "clipEnd": 1207.67,
+      "tiles": [
+        "go",
+        "too",
+        "far"
+      ]
+    },
+    {
+      "id": "ep14-e2",
+      "phrase": "take for granted",
+      "meaningZh": "把……当成理所当然",
+      "phoneticTip": "`take` 后 `for` 弱读，`granted` 重音在 `grán`",
+      "exampleEn": "The firm had often taken its most loyal clients for granted.",
+      "clipStart": 1224.15,
+      "clipEnd": 1227.65,
+      "tiles": [
+        "take",
+        "for",
+        "granted"
+      ]
+    },
+    {
+      "id": "ep14-e3",
+      "phrase": "rip off",
+      "meaningZh": "坑钱、宰客",
+      "phoneticTip": "`rip‿off` 连读，重音在 `off`",
+      "exampleEn": "The Gucci CEO said they had ripped off the consumer by hiking prices.",
+      "clipStart": 690.65,
+      "clipEnd": 695.79,
+      "tiles": [
+        "rip",
+        "off"
+      ]
+    },
+    {
+      "id": "ep14-e4",
+      "phrase": "high-spending clients",
+      "meaningZh": "高消费客户",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "In our story, DeMeo confessed that Gucci had treated its loyal high-spending clients this way, expecting them to keep spending without offering genuine appreciation in return.",
+      "clipStart": 1235.55,
+      "clipEnd": 1246.41,
+      "tiles": [
+        "high",
+        "spending",
+        "clients"
+      ]
+    },
+    {
+      "id": "ep14-e5",
+      "phrase": "internal meeting",
+      "meaningZh": "内部会议",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "This was a private, internal meeting.",
+      "clipStart": 1005.03,
+      "clipEnd": 1008.53,
+      "tiles": [
+        "internal",
+        "meeting"
+      ]
+    },
+    {
+      "id": "ep14-e6",
+      "phrase": "seed of doubt",
+      "meaningZh": "怀疑的种子",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "because a seed of doubt has been firmly planted in the minds of these VIPs.",
+      "clipStart": 882.45,
+      "clipEnd": 887.03,
+      "tiles": [
+        "seed",
+        "of",
+        "doubt"
+      ]
+    }
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "8a838e2b",
+    "clips": {
+      "c103_103": {
+        "startSec": 313.58,
+        "endSec": 318.46,
+        "cueIds": [
+          103
+        ],
+        "text": "And then he goes on to describe the whole courtship process for these specific clients."
+      },
+      "c139_139": {
+        "startSec": 430.94,
+        "endSec": 434.4,
+        "cueIds": [
+          139
+        ],
+        "text": "And the financial markets instantly recognized how dangerous that is."
+      },
+      "c149_149": {
+        "startSec": 477.86,
+        "endSec": 481.4,
+        "cueIds": [
+          149
+        ],
+        "text": "Did he even attempt to spin the milking like cows comment?"
+      },
+      "c185_185": {
+        "startSec": 620.54,
+        "endSec": 623.68,
+        "cueIds": [
+          185
+        ],
+        "text": "The people who will spend 100,000 euros no matter what the economy is doing."
+      },
+      "c190_190": {
+        "startSec": 644.8,
+        "endSec": 647.3,
+        "cueIds": [
+          190
+        ],
+        "text": "Reports say Dimeo didn't just insult the clients."
+      },
+      "c191_191": {
+        "startSec": 647.96,
+        "endSec": 651.52,
+        "cueIds": [
+          191
+        ],
+        "text": "He actually blamed Gucci's financial downturn on its depressed staff."
+      },
+      "c203_203": {
+        "startSec": 691.0,
+        "endSec": 695.34,
+        "cueIds": [
+          203
+        ],
+        "text": "She openly stated that they had managed to, quote, rip off the consumer."
+      },
+      "c207_207": {
+        "startSec": 702.32,
+        "endSec": 704.88,
+        "cueIds": [
+          207
+        ],
+        "text": "And the mechanics of what she was describing are fascinating."
+      },
+      "c222_222": {
+        "startSec": 739.62,
+        "endSec": 744.54,
+        "cueIds": [
+          222
+        ],
+        "text": "She said she regretted the remarks and that the expression was not fair to their clients."
+      },
+      "c238_238": {
+        "startSec": 791.66,
+        "endSec": 793.9,
+        "cueIds": [
+          238
+        ],
+        "text": "Yes, because the high price itself is the feature."
+      },
+      "c246_246": {
+        "startSec": 819.8,
+        "endSec": 823.6,
+        "cueIds": [
+          246
+        ],
+        "text": "Even if it feels internally like they are ripping people off."
+      },
+      "c266_266": {
+        "startSec": 887.62,
+        "endSec": 892.16,
+        "cueIds": [
+          266
+        ],
+        "text": "Yeah. Raj pointed out that clients will likely feel, quote, embarrassed as much as angry."
+      },
+      "c269_269": {
+        "startSec": 899.98,
+        "endSec": 904.06,
+        "cueIds": [
+          269
+        ],
+        "text": "Well, think about the psychology of someone spending 100,000 euros a year on clothes."
+      },
+      "c289_289": {
+        "startSec": 951.88,
+        "endSec": 956.38,
+        "cueIds": [
+          289
+        ],
+        "text": "Because these VICs are the absolute easiest customers in the world to lose."
+      },
+      "c291_291": {
+        "startSec": 958.44,
+        "endSec": 963.2,
+        "cueIds": [
+          291
+        ],
+        "text": "Yes. If you have that much disposable income, every single rival luxury house,"
+      },
+      "c312_312": {
+        "startSec": 1046.7,
+        "endSec": 1049.88,
+        "cueIds": [
+          312
+        ],
+        "text": "But doesn't the sheer contempt in his voice matter? Like the tone."
+      },
+      "c314_314": {
+        "startSec": 1052.88,
+        "endSec": 1056.68,
+        "cueIds": [
+          314
+        ],
+        "text": "But internally, look closely at what DeMeo was actually doing in that room."
+      },
+      "c319_319": {
+        "startSec": 1065.24,
+        "endSec": 1068.86,
+        "cueIds": [
+          319
+        ],
+        "text": "By saying they are milking the same 20 or 30 people like cows,"
+      },
+      "c327_327": {
+        "startSec": 1097.3,
+        "endSec": 1102.0,
+        "cueIds": [
+          327
+        ],
+        "text": "The main shareholding Pinot family? They are the billionaires who actually control caring."
+      },
+      "c344_344": {
+        "startSec": 1155.6,
+        "endSec": 1160.5,
+        "cueIds": [
+          344
+        ],
+        "text": "It really pulls back the curtain on what luxury actually is versus what it pretends to be."
+      },
+      "c39_39": {
+        "startSec": 127.5,
+        "endSec": 131.76,
+        "cueIds": [
+          39
+        ],
+        "text": "But today, well, we do not have to wonder about the quiet part anymore."
+      },
+      "c58_58": {
+        "startSec": 173.96,
+        "endSec": 178.48,
+        "cueIds": [
+          58
+        ],
+        "text": "In a leak of this magnitude, it is sending absolute shockwaves through the industry."
+      },
+      "c61_61": {
+        "startSec": 183.58,
+        "endSec": 186.12,
+        "cueIds": [
+          61
+        ],
+        "text": "So we are going to dig right into the mechanics of this."
+      },
+      "c64_64": {
+        "startSec": 190.14,
+        "endSec": 194.26,
+        "cueIds": [
+          64
+        ],
+        "text": "And then the frantic apology that was literally just issued today, December 30th."
+      },
+      "c68_68": {
+        "startSec": 202.9,
+        "endSec": 205.24,
+        "cueIds": [
+          68
+        ],
+        "text": "So let's start with the leak itself."
+      },
+      "c72_72": {
+        "startSec": 213.6,
+        "endSec": 216.2,
+        "cueIds": [
+          72
+        ],
+        "text": "So the person speaking in the video is Luca DiMeo, right?"
+      },
+      "c76_76": {
+        "startSec": 219.36,
+        "endSec": 224.0,
+        "cueIds": [
+          76
+        ],
+        "text": "And just to set the stage for you listening, caring is an absolute titan."
+      },
+      "c84_84": {
+        "startSec": 252.6,
+        "endSec": 256.56,
+        "cueIds": [
+          84
+        ],
+        "text": "Yeah. Let's talk about the numbers first. How much are these people actually spending?"
+      }
+    },
+    "notes": {
+      "rip_off": {
+        "en": "rip off",
+        "zh": "坑钱、宰客",
+        "tip": "`rip‿off` 连读，重音在 `off`",
+        "example": "The Gucci CEO said they had ripped off the consumer by hiking prices."
+      }
+    },
+    "pairs": {
+      "p_c103_c222_clients": {
+        "anchor": "clients",
+        "clipIds": [
+          "c103_103",
+          "c222_222"
+        ],
+        "windows": [
+          "process for these specific clients",
+          "not fair to their clients"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c139_c191_financial": {
+        "anchor": "financial",
+        "clipIds": [
+          "c139_139",
+          "c191_191"
+        ],
+        "windows": [
+          "the financial markets instantly",
+          "blamed gucci's financial downturn"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c149_c319_milking": {
+        "anchor": "milking",
+        "clipIds": [
+          "c149_149",
+          "c319_319"
+        ],
+        "windows": [
+          "spin the milking like",
+          "saying they are milking"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c185_c312_matter": {
+        "anchor": "matter",
+        "clipIds": [
+          "c185_185",
+          "c312_312"
+        ],
+        "windows": [
+          "000 euros no matter",
+          "in his voice matter"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c203_c266_quote": {
+        "anchor": "quote",
+        "clipIds": [
+          "c203_203",
+          "c266_266"
+        ],
+        "windows": [
+          "managed to quote rip off",
+          "clients will likely feel quote"
+        ],
+        "noteIds": [
+          "rip_off",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c246_c314_internally": {
+        "anchor": "internally",
+        "clipIds": [
+          "c246_246",
+          "c314_314"
+        ],
+        "windows": [
+          "even if it feels internally",
+          "internally look closely at what"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c291_c344_luxury": {
+        "anchor": "luxury",
+        "clipIds": [
+          "c291_291",
+          "c344_344"
+        ],
+        "windows": [
+          "every single rival luxury",
+          "curtain on what luxury"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c39_c64_today": {
+        "anchor": "today",
+        "clipIds": [
+          "c39_39",
+          "c64_64"
+        ],
+        "windows": [
+          "today well we do not",
+          "was literally just issued today"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c58_c289_absolute": {
+        "anchor": "absolute",
+        "clipIds": [
+          "c58_58",
+          "c289_289"
+        ],
+        "windows": [
+          "it is sending absolute",
+          "vics are the absolute"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c61_c207_mechanics": {
+        "anchor": "mechanics",
+        "clipIds": [
+          "c61_61",
+          "c207_207"
+        ],
+        "windows": [
+          "dig right into the mechanics",
+          "the mechanics of what she"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c68_c238_itself": {
+        "anchor": "itself",
+        "clipIds": [
+          "c68_68",
+          "c238_238"
+        ],
+        "windows": [
+          "with the leak itself",
+          "the high price itself"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c72_c190_dimeo": {
+        "anchor": "dimeo",
+        "clipIds": [
+          "c72_72",
+          "c190_190"
+        ],
+        "windows": [
+          "video is luca dimeo",
+          "reports say dimeo didn't"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c76_c327_caring": {
+        "anchor": "caring",
+        "clipIds": [
+          "c76_76",
+          "c327_327"
+        ],
+        "windows": [
+          "caring is an absolute",
+          "who actually control caring"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c84_c269_spending": {
+        "anchor": "spending",
+        "clipIds": [
+          "c84_84",
+          "c269_269"
+        ],
+        "windows": [
+          "these people actually spending",
+          "psychology of someone spending"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c203_c266_quote",
+      "p_c246_c314_internally",
+      "p_c58_c289_absolute",
+      "p_c61_c207_mechanics",
+      "p_c185_c312_matter",
+      "p_c103_c222_clients",
+      "p_c76_c327_caring",
+      "p_c149_c319_milking",
+      "p_c72_c190_dimeo",
+      "p_c139_c191_financial",
+      "p_c68_c238_itself",
+      "p_c84_c269_spending",
+      "p_c291_c344_luxury",
+      "p_c39_c64_today"
+    ],
+    "court": [
+      "p_c203_c266_quote",
+      "p_c246_c314_internally",
+      "p_c58_c289_absolute",
+      "p_c61_c207_mechanics",
+      "p_c185_c312_matter",
+      "p_c103_c222_clients",
+      "p_c76_c327_caring",
+      "p_c149_c319_milking",
+      "p_c72_c190_dimeo",
+      "p_c139_c191_financial",
+      "p_c68_c238_itself",
+      "p_c84_c269_spending",
+      "p_c291_c344_luxury",
+      "p_c39_c64_today"
+    ],
+    "stealth": [
+      "p_c203_c266_quote",
+      "p_c246_c314_internally",
+      "p_c58_c289_absolute",
+      "p_c61_c207_mechanics",
+      "p_c185_c312_matter",
+      "p_c103_c222_clients",
+      "p_c76_c327_caring",
+      "p_c149_c319_milking"
+    ],
+    "starter": "p_c203_c266_quote"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "d247cfa2",
+    "press": [
+      {
+        "id": "ep14-p01",
+        "startSec": 53.76,
+        "endSec": 58.16,
+        "cueIds": [
+          15
+        ],
+        "text": "or maybe like a perfect little espresso and a tiny porcelain cup.",
+        "tiles": [
+          "wake",
+          "espresso",
+          "tiny",
+          "innovating",
+          "expect",
+          "perfect"
+        ],
+        "targets": [
+          5,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p02",
+        "startSec": 58.88,
+        "endSec": 61.96,
+        "cueIds": [
+          16
+        ],
+        "text": "Yeah, and the sales associate is so incredibly attentive.",
+        "tiles": [
+          "sales",
+          "curtain",
+          "conversation",
+          "associate",
+          "maintain",
+          "incredibly"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p03",
+        "startSec": 75.56,
+        "endSec": 78.86,
+        "cueIds": [
+          23
+        ],
+        "text": "But as you walk out the door with that fancy shopping bag in your hand,",
+        "tiles": [
+          "door",
+          "tough",
+          "reason",
+          "raising",
+          "walk",
+          "fancy"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p04",
+        "startSec": 79.36,
+        "endSec": 82.38,
+        "cueIds": [
+          24
+        ],
+        "text": "have you ever caught yourself wondering if they actually respect you?",
+        "tiles": [
+          "valid",
+          "ever",
+          "stress",
+          "caught",
+          "yourself",
+          "gucci"
+        ],
+        "targets": [
+          1,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p05",
+        "startSec": 127.5,
+        "endSec": 131.76,
+        "cueIds": [
+          39
+        ],
+        "text": "But today, well, we do not have to wonder about the quiet part anymore.",
+        "tiles": [
+          "quiet",
+          "today",
+          "volume",
+          "else",
+          "proves",
+          "wonder"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p06",
+        "startSec": 136.78,
+        "endSec": 141.2,
+        "cueIds": [
+          42
+        ],
+        "text": "We are unpacking a really massive story for today's deep dive.",
+        "tiles": [
+          "story",
+          "massive",
+          "handful",
+          "managed",
+          "cooker",
+          "unpacking"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p07",
+        "startSec": 143.14,
+        "endSec": 148.04,
+        "cueIds": [
+          45
+        ],
+        "text": "The boss of Kering, which is the parent company of mega brands like Gucci, Balenciaga, YSL,",
+        "tiles": [
+          "thinking",
+          "parent",
+          "kering",
+          "stay",
+          "boss",
+          "stated"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p08",
+        "startSec": 154.5,
+        "endSec": 158.82,
+        "cueIds": [
+          49
+        ],
+        "text": "Calling their top tier spenders crazy and saying they are milked like cows.",
+        "tiles": [
+          "paying",
+          "calling",
+          "spenders",
+          "describing",
+          "company",
+          "tier"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p09",
+        "startSec": 160.46,
+        "endSec": 164.4,
+        "cueIds": [
+          52
+        ],
+        "text": "It is just such a stunning breach of the luxury world's most guarded secret.",
+        "tiles": [
+          "offers",
+          "shopper",
+          "breach",
+          "culture",
+          "stunning",
+          "luxury"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p10",
+        "startSec": 166.6,
+        "endSec": 171.76,
+        "cueIds": [
+          56
+        ],
+        "text": "We rarely get to hear how these executives actually talk about their clients behind closed doors.",
+        "tiles": [
+          "executives",
+          "scarcity",
+          "hear",
+          "comments",
+          "year",
+          "rarely"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p11",
+        "startSec": 173.96,
+        "endSec": 178.48,
+        "cueIds": [
+          58
+        ],
+        "text": "In a leak of this magnitude, it is sending absolute shockwaves through the industry.",
+        "tiles": [
+          "emerges",
+          "gigi",
+          "leak",
+          "sending",
+          "disastrous",
+          "magnitude"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p12",
+        "startSec": 190.14,
+        "endSec": 194.26,
+        "cueIds": [
+          64
+        ],
+        "text": "And then the frantic apology that was literally just issued today, December 30th.",
+        "tiles": [
+          "frantic",
+          "apology",
+          "secretly",
+          "rarely",
+          "insulted",
+          "issued"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p13",
+        "startSec": 219.36,
+        "endSec": 224.0,
+        "cueIds": [
+          76
+        ],
+        "text": "And just to set the stage for you listening, caring is an absolute titan.",
+        "tiles": [
+          "stage",
+          "brutal",
+          "caring",
+          "biggest",
+          "listening",
+          "door"
+        ],
+        "targets": [
+          0,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p14",
+        "startSec": 227.36,
+        "endSec": 232.62,
+        "cueIds": [
+          79
+        ],
+        "text": "And the people DiMeo is hawking about in this video, these aren't just, you know, casual holiday shoppers.",
+        "tiles": [
+          "months",
+          "hold",
+          "dimeo",
+          "problem",
+          "hawking",
+          "video"
+        ],
+        "targets": [
+          2,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p15",
+        "startSec": 232.62,
+        "endSec": 236.22,
+        "cueIds": [
+          80
+        ],
+        "text": "Right. He isn't talking about someone buying a belt or a wallet once a year.",
+        "tiles": [
+          "demeo",
+          "studio",
+          "fashion",
+          "belt",
+          "talking",
+          "buying"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p16",
+        "startSec": 236.44,
+        "endSec": 241.64,
+        "cueIds": [
+          81
+        ],
+        "text": "Exactly. He is specifically analyzing a group known in the industry as VICs.",
+        "tiles": [
+          "exactly",
+          "attentive",
+          "analyzing",
+          "specifically",
+          "understand",
+          "secretive"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p17",
+        "startSec": 252.6,
+        "endSec": 256.56,
+        "cueIds": [
+          84
+        ],
+        "text": "Yeah. Let's talk about the numbers first. How much are these people actually spending?",
+        "tiles": [
+          "never",
+          "talk",
+          "dream",
+          "spending",
+          "industries",
+          "numbers"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p18",
+        "startSec": 274.02,
+        "endSec": 278.16,
+        "cueIds": [
+          92
+        ],
+        "text": "I mean, for the average person, that is just a staggering amount of disposable income.",
+        "tiles": [
+          "average",
+          "staggering",
+          "amount",
+          "lens",
+          "magnitude",
+          "highly"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p19",
+        "startSec": 285.16,
+        "endSec": 289.02,
+        "cueIds": [
+          94
+        ],
+        "text": "Well, DeMeo actually offers his own diagnosis for that behavior in the video.",
+        "tiles": [
+          "offers",
+          "demeo",
+          "diagnosis",
+          "hiked",
+          "staring",
+          "struggling"
+        ],
+        "targets": [
+          1,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p20",
+        "startSec": 301.7,
+        "endSec": 306.98,
+        "cueIds": [
+          100
+        ],
+        "text": "He is essentially diagnosing the people who keep his company profitable with a mental disorder.",
+        "tiles": [
+          "retention",
+          "essentially",
+          "play",
+          "disappearing",
+          "keep",
+          "diagnosing"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p21",
+        "startSec": 313.58,
+        "endSec": 318.46,
+        "cueIds": [
+          103
+        ],
+        "text": "And then he goes on to describe the whole courtship process for these specific clients.",
+        "tiles": [
+          "doubt",
+          "standard",
+          "whole",
+          "goes",
+          "lights",
+          "describe"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p22",
+        "startSec": 320.9,
+        "endSec": 325.96,
+        "cueIds": [
+          106
+        ],
+        "text": "He says, they're the ones we know, the ones we go out with to dinner, the Venice Festival.",
+        "tiles": [
+          "ones",
+          "gone",
+          "week",
+          "dinner",
+          "apology",
+          "venice"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p23",
+        "startSec": 334.32,
+        "endSec": 337.54,
+        "cueIds": [
+          112
+        ],
+        "text": "But the real damage, I think, comes right after that, doesn't it?",
+        "tiles": [
+          "keep",
+          "festival",
+          "wings",
+          "real",
+          "comes",
+          "damage"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p24",
+        "startSec": 349.64,
+        "endSec": 353.3,
+        "cueIds": [
+          117
+        ],
+        "text": "That is the quote that is making headlines all over the globe today.",
+        "tiles": [
+          "written",
+          "making",
+          "porcelain",
+          "headlines",
+          "social",
+          "quote"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p25",
+        "startSec": 395.64,
+        "endSec": 400.22,
+        "cueIds": [
+          128
+        ],
+        "text": "Because their data shows they will extract millions from you at the Baccarat table eventually.",
+        "tiles": [
+          "shows",
+          "extract",
+          "honest",
+          "rich",
+          "loyal",
+          "data"
+        ],
+        "targets": [
+          5,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p26",
+        "startSec": 400.54,
+        "endSec": 403.72,
+        "cueIds": [
+          129
+        ],
+        "text": "Exactly. And luxury brands do the exact same thing.",
+        "tiles": [
+          "luxury",
+          "crazy",
+          "average",
+          "exactly",
+          "numbers",
+          "brands"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p27",
+        "startSec": 404.04,
+        "endSec": 409.38,
+        "cueIds": [
+          130
+        ],
+        "text": "They use private dinners and front row fashion show tickets to extract hundreds of thousands of euros.",
+        "tiles": [
+          "front",
+          "dinners",
+          "feels",
+          "milestone",
+          "private",
+          "pointed"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p28",
+        "startSec": 418.6,
+        "endSec": 422.34,
+        "cueIds": [
+          136
+        ],
+        "text": "And the hospitality is just the cost of customer acquisition and retention.",
+        "tiles": [
+          "hospitality",
+          "customer",
+          "depressed",
+          "known",
+          "cost",
+          "handbags"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p29",
+        "startSec": 430.94,
+        "endSec": 434.4,
+        "cueIds": [
+          139
+        ],
+        "text": "And the financial markets instantly recognized how dangerous that is.",
+        "tiles": [
+          "instantly",
+          "markets",
+          "everyone",
+          "financial",
+          "toxic",
+          "insulting"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p30",
+        "startSec": 434.48,
+        "endSec": 437.86,
+        "cueIds": [
+          140
+        ],
+        "text": "Oh, big time. Earlier today, Caring shares fell by 4%.",
+        "tiles": [
+          "earlier",
+          "today",
+          "yelling",
+          "notes",
+          "real",
+          "caring"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p31",
+        "startSec": 472.84,
+        "endSec": 477.86,
+        "cueIds": [
+          148
+        ],
+        "text": "Pretty much. But he did concede the main point. He admitted, quote, that day I went too far.",
+        "tiles": [
+          "concede",
+          "point",
+          "level",
+          "main",
+          "closely",
+          "noise"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p32",
+        "startSec": 477.86,
+        "endSec": 481.4,
+        "cueIds": [
+          149
+        ],
+        "text": "Did he even attempt to spin the milking like cows comment?",
+        "tiles": [
+          "spin",
+          "milking",
+          "hawking",
+          "attempt",
+          "goes",
+          "language"
+        ],
+        "targets": [
+          3,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p33",
+        "startSec": 498.18,
+        "endSec": 503.3,
+        "cueIds": [
+          157
+        ],
+        "text": "But then he added, what I intended to say about our clients was a criticism of ourselves.",
+        "tiles": [
+          "brilliant",
+          "familiar",
+          "clients",
+          "added",
+          "pattern",
+          "intended"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p34",
+        "startSec": 516.5,
+        "endSec": 521.3,
+        "cueIds": [
+          163
+        ],
+        "text": "So he is arguing that the milking comment wasn't meant to insult the client's intelligence.",
+        "tiles": [
+          "treatment",
+          "arguing",
+          "wider",
+          "almost",
+          "comment",
+          "milking"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p35",
+        "startSec": 534.3,
+        "endSec": 539.62,
+        "cueIds": [
+          167
+        ],
+        "text": "But, you know, when you realize how much money is at stake here, it makes you wonder.",
+        "tiles": [
+          "realize",
+          "look",
+          "criticize",
+          "stake",
+          "money",
+          "respect"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p36",
+        "startSec": 541.56,
+        "endSec": 546.04,
+        "cueIds": [
+          169
+        ],
+        "text": "What kind of pressure cooker environment creates a slip up like this in the first place?",
+        "tiles": [
+          "cooker",
+          "pressure",
+          "kind",
+          "perfect",
+          "designer",
+          "argues"
+        ],
+        "targets": [
+          2,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p37",
+        "startSec": 546.24,
+        "endSec": 550.74,
+        "cueIds": [
+          170
+        ],
+        "text": "Like, why would an executive at this level be speaking so cynically to his own staff?",
+        "tiles": [
+          "pragmatic",
+          "invisible",
+          "executive",
+          "speaking",
+          "level",
+          "sorry"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p38",
+        "startSec": 561.58,
+        "endSec": 566.24,
+        "cueIds": [
+          174
+        ],
+        "text": "They are desperately trying to turn around the fortunes of key brands, particularly Gucci.",
+        "tiles": [
+          "turn",
+          "trying",
+          "euros",
+          "went",
+          "billionaires",
+          "desperately"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p39",
+        "startSec": 566.76,
+        "endSec": 571.94,
+        "cueIds": [
+          175
+        ],
+        "text": "Because there is a general downturn across all of Europe's biggest luxury fashion houses right now.",
+        "tiles": [
+          "louis",
+          "equity",
+          "downturn",
+          "biggest",
+          "general",
+          "principle"
+        ],
+        "targets": [
+          4,
+          2,
+          3
+        ],
+        "noteIds": [
+          "general_downturn"
+        ]
+      },
+      {
+        "id": "ep14-p40",
+        "startSec": 578.42,
+        "endSec": 581.46,
+        "cueIds": [
+          177
+        ],
+        "text": "And a major piece of that shift is the slowdown in China, isn't it?",
+        "tiles": [
+          "major",
+          "piece",
+          "world",
+          "heavy",
+          "shift",
+          "dimeo"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p41",
+        "startSec": 581.62,
+        "endSec": 587.0,
+        "cueIds": [
+          178
+        ],
+        "text": "It is the biggest feast. There is a very noticeable sustained drop in demand from buyers in China.",
+        "tiles": [
+          "shatters",
+          "biggest",
+          "sort",
+          "figure",
+          "noticeable",
+          "feast"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p42",
+        "startSec": 587.0,
+        "endSec": 592.24,
+        "cueIds": [
+          179
+        ],
+        "text": "And they have traditionally been the massive engine for global luxury growth.",
+        "tiles": [
+          "engine",
+          "traditionally",
+          "massive",
+          "immense",
+          "accessories",
+          "place"
+        ],
+        "targets": [
+          1,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p43",
+        "startSec": 620.54,
+        "endSec": 623.68,
+        "cueIds": [
+          185
+        ],
+        "text": "The people who will spend 100,000 euros no matter what the economy is doing.",
+        "tiles": [
+          "euros",
+          "spend",
+          "past",
+          "funding",
+          "leave",
+          "matter"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p44",
+        "startSec": 647.96,
+        "endSec": 651.52,
+        "cueIds": [
+          191
+        ],
+        "text": "He actually blamed Gucci's financial downturn on its depressed staff.",
+        "tiles": [
+          "blamed",
+          "whole",
+          "birthday",
+          "downturn",
+          "corner",
+          "financial"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p45",
+        "startSec": 651.84,
+        "endSec": 656.12,
+        "cueIds": [
+          192
+        ],
+        "text": "Wow. Blaming your staff's mood for falling global revenues.",
+        "tiles": [
+          "mood",
+          "true",
+          "blaming",
+          "buying",
+          "fraction",
+          "falling"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p46",
+        "startSec": 657.88,
+        "endSec": 662.36,
+        "cueIds": [
+          194
+        ],
+        "text": "That is a classic indicator of a leadership team feeling completely backed into a corner.",
+        "tiles": [
+          "classic",
+          "psychology",
+          "grand",
+          "hundreds",
+          "indicator",
+          "leadership"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p47",
+        "startSec": 662.9,
+        "endSec": 668.38,
+        "cueIds": [
+          196
+        ],
+        "text": "When the macro environment turns against you, the internal culture often turns incredibly toxic.",
+        "tiles": [
+          "macro",
+          "costs",
+          "environment",
+          "turns",
+          "leaks",
+          "humiliation"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p48",
+        "startSec": 677.04,
+        "endSec": 681.12,
+        "cueIds": [
+          199
+        ],
+        "text": "I think it is a systemic culture issue at Caring.",
+        "tiles": [
+          "systemic",
+          "ready",
+          "issue",
+          "saving",
+          "matter",
+          "culture"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p49",
+        "startSec": 681.66,
+        "endSec": 686.94,
+        "cueIds": [
+          200
+        ],
+        "text": "Because earlier this very same month, another top executive caused a massive stir with her own blunt comments.",
+        "tiles": [
+          "earlier",
+          "month",
+          "demayo",
+          "footage",
+          "same",
+          "shares"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p50",
+        "startSec": 691.0,
+        "endSec": 695.34,
+        "cueIds": [
+          203
+        ],
+        "text": "She openly stated that they had managed to, quote, rip off the consumer.",
+        "tiles": [
+          "client",
+          "openly",
+          "turns",
+          "stated",
+          "espresso",
+          "managed"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": [
+          "rip_off"
+        ]
+      },
+      {
+        "id": "ep14-p51",
+        "startSec": 697.44,
+        "endSec": 701.0,
+        "cueIds": [
+          205
+        ],
+        "text": "That was another staggering moment of just saying the quiet part out loud.",
+        "tiles": [
+          "staggering",
+          "define",
+          "wondering",
+          "quiet",
+          "moment",
+          "reading"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p52",
+        "startSec": 711.3,
+        "endSec": 716.04,
+        "cueIds": [
+          211
+        ],
+        "text": "It retails anywhere from around 1,000 pounds to well over 2,000 pounds.",
+        "tiles": [
+          "pounds",
+          "lose",
+          "retails",
+          "exactly",
+          "anywhere",
+          "unfiltered"
+        ],
+        "targets": [
+          2,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p53",
+        "startSec": 728.08,
+        "endSec": 731.44,
+        "cueIds": [
+          217
+        ],
+        "text": "The actual cost of materials and labor to manufacture the bag was falling,",
+        "tiles": [
+          "cost",
+          "universal",
+          "reliable",
+          "actual",
+          "wins",
+          "materials"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p54",
+        "startSec": 739.62,
+        "endSec": 744.54,
+        "cueIds": [
+          222
+        ],
+        "text": "She said she regretted the remarks and that the expression was not fair to their clients.",
+        "tiles": [
+          "expression",
+          "regretted",
+          "align",
+          "definitely",
+          "remarks",
+          "business"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p55",
+        "startSec": 746.5,
+        "endSec": 750.5,
+        "cueIds": [
+          225
+        ],
+        "text": "But the underlying business strategy is just completely out in the open now.",
+        "tiles": [
+          "underlying",
+          "instantly",
+          "business",
+          "contrast",
+          "contempt",
+          "strategy"
+        ],
+        "targets": [
+          0,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p56",
+        "startSec": 751.12,
+        "endSec": 756.9,
+        "cueIds": [
+          226
+        ],
+        "text": "Well, the underlying strategy she described actually points to a really fundamental economic principle of the luxury industry.",
+        "tiles": [
+          "profitable",
+          "strategy",
+          "argument",
+          "described",
+          "brands",
+          "underlying"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p57",
+        "startSec": 766.76,
+        "endSec": 772.48,
+        "cueIds": [
+          230
+        ],
+        "text": "Sure. So in traditional economics, right, if you raise the price of a product, demand usually goes down.",
+        "tiles": [
+          "consumer",
+          "debate",
+          "economics",
+          "raise",
+          "afternoon",
+          "traditional"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p58",
+        "startSec": 783.42,
+        "endSec": 788.54,
+        "cueIds": [
+          236
+        ],
+        "text": "For certain luxury items, demand actually increases as the price increases.",
+        "tiles": [
+          "certain",
+          "items",
+          "fortunes",
+          "bought",
+          "luxury",
+          "pair"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p59",
+        "startSec": 798.66,
+        "endSec": 804.28,
+        "cueIds": [
+          242
+        ],
+        "text": "So when Gucci's manufacturing costs fall, they actually cannot lower the price of the bag.",
+        "tiles": [
+          "costs",
+          "loud",
+          "manufacturing",
+          "spreadsheet",
+          "fall",
+          "cash"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p60",
+        "startSec": 804.66,
+        "endSec": 809.16,
+        "cueIds": [
+          243
+        ],
+        "text": "Because if they make the bag cheaper and more accessible, it loses its status signaling power.",
+        "tiles": [
+          "balance",
+          "loses",
+          "cheaper",
+          "accessible",
+          "cannot",
+          "criticizing"
+        ],
+        "targets": [
+          2,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p61",
+        "startSec": 819.8,
+        "endSec": 823.6,
+        "cueIds": [
+          246
+        ],
+        "text": "Even if it feels internally like they are ripping people off.",
+        "tiles": [
+          "economic",
+          "pounds",
+          "baccarat",
+          "ripping",
+          "internally",
+          "feels"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p62",
+        "startSec": 852.64,
+        "endSec": 857.9,
+        "cueIds": [
+          254
+        ],
+        "text": "One argues that the fundamental relationship between the brand and the client is irrevocably broken now.",
+        "tiles": [
+          "fundamental",
+          "argues",
+          "analysis",
+          "embarrassment",
+          "inflation",
+          "relationship"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p63",
+        "startSec": 865.8,
+        "endSec": 869.42,
+        "cueIds": [
+          258
+        ],
+        "text": "Honestly, I have to side with the argument that the relationship is fundamentally broken.",
+        "tiles": [
+          "criticism",
+          "honestly",
+          "side",
+          "lower",
+          "argument",
+          "listening"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p64",
+        "startSec": 871.34,
+        "endSec": 874.84,
+        "cueIds": [
+          260
+        ],
+        "text": "I was reading these insights from a fashion buyer and blogger named Priya Raj.",
+        "tiles": [
+          "reading",
+          "increases",
+          "clients",
+          "insights",
+          "feeling",
+          "fashion"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p65",
+        "startSec": 875.0,
+        "endSec": 878.6,
+        "cueIds": [
+          261
+        ],
+        "text": "She spoke to the BBC about this, and her analysis was just brilliant.",
+        "tiles": [
+          "mood",
+          "spoke",
+          "analysis",
+          "downturn",
+          "identical",
+          "brilliant"
+        ],
+        "targets": [
+          1,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p66",
+        "startSec": 882.8,
+        "endSec": 886.58,
+        "cueIds": [
+          264
+        ],
+        "text": "because a seed of doubt has been firmly planted in the minds of these VIPs.",
+        "tiles": [
+          "operates",
+          "seed",
+          "idea",
+          "firmly",
+          "doubt",
+          "full"
+        ],
+        "targets": [
+          1,
+          4,
+          3
+        ],
+        "noteIds": [
+          "seed_of_doubt"
+        ]
+      },
+      {
+        "id": "ep14-p67",
+        "startSec": 887.62,
+        "endSec": 892.16,
+        "cueIds": [
+          266
+        ],
+        "text": "Yeah. Raj pointed out that clients will likely feel, quote, embarrassed as much as angry.",
+        "tiles": [
+          "trying",
+          "sending",
+          "likely",
+          "comp",
+          "clients",
+          "pointed"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p68",
+        "startSec": 892.86,
+        "endSec": 895.86,
+        "cueIds": [
+          267
+        ],
+        "text": "And I honestly think that humiliation factor is the fatal blow here.",
+        "tiles": [
+          "signals",
+          "background",
+          "factor",
+          "humiliation",
+          "describes",
+          "honestly"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p69",
+        "startSec": 899.98,
+        "endSec": 904.06,
+        "cueIds": [
+          269
+        ],
+        "text": "Well, think about the psychology of someone spending 100,000 euros a year on clothes.",
+        "tiles": [
+          "materials",
+          "diagnosing",
+          "remarks",
+          "euros",
+          "spending",
+          "psychology"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p70",
+        "startSec": 904.88,
+        "endSec": 908.16,
+        "cueIds": [
+          271
+        ],
+        "text": "As Raj notes, top clients know they are being sold to.",
+        "tiles": [
+          "anywhere",
+          "built",
+          "optics",
+          "notes",
+          "sold",
+          "clients"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p71",
+        "startSec": 914.2,
+        "endSec": 919.12,
+        "cueIds": [
+          276
+        ],
+        "text": "But they expect a relationship to carry a certain level of sincerity and mutual respect.",
+        "tiles": [
+          "relationship",
+          "expect",
+          "kept",
+          "carry",
+          "specifically",
+          "retails"
+        ],
+        "targets": [
+          1,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p72",
+        "startSec": 920.0,
+        "endSec": 924.02,
+        "cueIds": [
+          278
+        ],
+        "text": "So when the boss of the company compares you to a farm animal being milked,",
+        "tiles": [
+          "threatens",
+          "board",
+          "speaking",
+          "compares",
+          "company",
+          "boss"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p73",
+        "startSec": 927.9,
+        "endSec": 932.6,
+        "cueIds": [
+          281
+        ],
+        "text": "It proves that the lavish dinners and the private appointments were purely about extraction.",
+        "tiles": [
+          "years",
+          "lavish",
+          "always",
+          "execute",
+          "proves",
+          "dinners"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p74",
+        "startSec": 940.74,
+        "endSec": 945.72,
+        "cueIds": [
+          285
+        ],
+        "text": "And it makes the client feel incredibly naive for buying into the hospitality in the first place.",
+        "tiles": [
+          "client",
+          "charging",
+          "getting",
+          "work",
+          "incredibly",
+          "feel"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p75",
+        "startSec": 946.78,
+        "endSec": 951.0,
+        "cueIds": [
+          287
+        ],
+        "text": "And making your best customers feel naive is a disastrous business strategy.",
+        "tiles": [
+          "control",
+          "loses",
+          "making",
+          "explained",
+          "customers",
+          "best"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p76",
+        "startSec": 951.88,
+        "endSec": 956.38,
+        "cueIds": [
+          289
+        ],
+        "text": "Because these VICs are the absolute easiest customers in the world to lose.",
+        "tiles": [
+          "fair",
+          "arguably",
+          "easiest",
+          "vics",
+          "absolute",
+          "happens"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p77",
+        "startSec": 958.44,
+        "endSec": 963.2,
+        "cueIds": [
+          291
+        ],
+        "text": "Yes. If you have that much disposable income, every single rival luxury house,",
+        "tiles": [
+          "disposable",
+          "boutique",
+          "phrase",
+          "single",
+          "income",
+          "blunt"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p78",
+        "startSec": 963.38,
+        "endSec": 967.18,
+        "cueIds": [
+          292
+        ],
+        "text": "Dior, Chanel, Louis Vuitton, Hermes, they are all waiting in the wings.",
+        "tiles": [
+          "start",
+          "dior",
+          "louis",
+          "used",
+          "lavish",
+          "chanel"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p79",
+        "startSec": 969.1,
+        "endSec": 972.36,
+        "cueIds": [
+          294
+        ],
+        "text": "They are totally ready to woo you and treat you with respect.",
+        "tiles": [
+          "spoke",
+          "treat",
+          "watch",
+          "ready",
+          "respect",
+          "yielding"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p80",
+        "startSec": 980.8,
+        "endSec": 985.1,
+        "cueIds": [
+          296
+        ],
+        "text": "Look, I hear Priya Raj's point about the emotional betrayal. It is valid.",
+        "tiles": [
+          "talked",
+          "turn",
+          "hear",
+          "impact",
+          "look",
+          "priya"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p81",
+        "startSec": 985.56,
+        "endSec": 989.5,
+        "cueIds": [
+          297
+        ],
+        "text": "But we have to look at the cold hard math Kareem was facing that morning.",
+        "tiles": [
+          "hard",
+          "feast",
+          "look",
+          "cold",
+          "media",
+          "demand"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p82",
+        "startSec": 997.78,
+        "endSec": 1002.56,
+        "cueIds": [
+          300
+        ],
+        "text": "I'm struggling to see the pragmatism in insulting the people paying your salary, to be honest.",
+        "tiles": [
+          "treating",
+          "pragmatism",
+          "desperately",
+          "ourselves",
+          "insulting",
+          "struggling"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p83",
+        "startSec": 1007.82,
+        "endSec": 1011.58,
+        "cueIds": [
+          303
+        ],
+        "text": "It was meant for staff ears only during a brutally tough year for the sector.",
+        "tiles": [
+          "free",
+          "meant",
+          "staff",
+          "stands",
+          "ears",
+          "segment"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p84",
+        "startSec": 1033.86,
+        "endSec": 1038.24,
+        "cueIds": [
+          310
+        ],
+        "text": "Exactly. They ruthlessly discuss how to maximize revenue from that top tier.",
+        "tiles": [
+          "specific",
+          "manager",
+          "discuss",
+          "exact",
+          "exactly",
+          "ruthlessly"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p85",
+        "startSec": 1046.7,
+        "endSec": 1049.88,
+        "cueIds": [
+          312
+        ],
+        "text": "But doesn't the sheer contempt in his voice matter? Like the tone.",
+        "tiles": [
+          "explain",
+          "bespoke",
+          "voice",
+          "sheer",
+          "contempt",
+          "anger"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p86",
+        "startSec": 1052.88,
+        "endSec": 1056.68,
+        "cueIds": [
+          314
+        ],
+        "text": "But internally, look closely at what DeMeo was actually doing in that room.",
+        "tiles": [
+          "certain",
+          "animal",
+          "internally",
+          "look",
+          "regretted",
+          "closely"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p87",
+        "startSec": 1065.24,
+        "endSec": 1068.86,
+        "cueIds": [
+          319
+        ],
+        "text": "By saying they are milking the same 20 or 30 people like cows,",
+        "tiles": [
+          "meant",
+          "same",
+          "milking",
+          "break",
+          "cows",
+          "fancy"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p88",
+        "startSec": 1077.56,
+        "endSec": 1082.8,
+        "cueIds": [
+          323
+        ],
+        "text": "rather than doing the hard work of expanding the customer base or genuinely innovating new products.",
+        "tiles": [
+          "backing",
+          "work",
+          "price",
+          "rather",
+          "status",
+          "hard"
+        ],
+        "targets": [
+          3,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p89",
+        "startSec": 1088.9,
+        "endSec": 1094.5,
+        "cueIds": [
+          325
+        ],
+        "text": "Yes, exactly. And from a corporate governance perspective, his bosses seem to fully accept this explanation.",
+        "tiles": [
+          "exactly",
+          "corporate",
+          "model",
+          "intended",
+          "governance",
+          "intelligence"
+        ],
+        "targets": [
+          0,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p90",
+        "startSec": 1097.3,
+        "endSec": 1102.0,
+        "cueIds": [
+          327
+        ],
+        "text": "The main shareholding Pinot family? They are the billionaires who actually control caring.",
+        "tiles": [
+          "significant",
+          "main",
+          "pinot",
+          "found",
+          "part",
+          "shareholding"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p91",
+        "startSec": 1103.88,
+        "endSec": 1107.28,
+        "cueIds": [
+          329
+        ],
+        "text": "They issued a statement through a spokesperson saying they still have confidence in DeMeo.",
+        "tiles": [
+          "friendship",
+          "statement",
+          "spokesperson",
+          "issued",
+          "suit",
+          "governance"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p92",
+        "startSec": 1109.42,
+        "endSec": 1114.18,
+        "cueIds": [
+          333
+        ],
+        "text": "Yes. And crucially, they released that statement before the public apology was even issued today.",
+        "tiles": [
+          "statement",
+          "understands",
+          "entire",
+          "believe",
+          "released",
+          "crucially"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p93",
+        "startSec": 1119.92,
+        "endSec": 1125.46,
+        "cueIds": [
+          336
+        ],
+        "text": "In a severe economic downturn, basic economics dictates that you maximize revenue from your most reliable source.",
+        "tiles": [
+          "seem",
+          "brutally",
+          "economic",
+          "detail",
+          "severe",
+          "downturn"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p94",
+        "startSec": 1135.78,
+        "endSec": 1139.42,
+        "cueIds": [
+          339
+        ],
+        "text": "Wow. It is just such a stark contrast between the two sides.",
+        "tiles": [
+          "sides",
+          "slip",
+          "cows",
+          "contrast",
+          "products",
+          "stark"
+        ],
+        "targets": [
+          5,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep14-p95",
+        "startSec": 1155.6,
+        "endSec": 1160.5,
+        "cueIds": [
+          344
+        ],
+        "text": "It really pulls back the curtain on what luxury actually is versus what it pretends to be.",
+        "tiles": [
+          "family",
+          "customer",
+          "matters",
+          "pulls",
+          "luxury",
+          "curtain"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep14-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 37,
+        "answerCueId": 38,
+        "promptStartSec": 122.12,
+        "promptEndSec": 124.28,
+        "promptText": "And we usually just accept that unspoken tension.",
+        "answerStartSec": 124.96,
+        "answerEndSec": 127.1,
+        "answerText": "It is the quiet part of luxury shopping.",
+        "choices": [
+          "It is the quiet part of luxury shopping.",
+          "Or if they just love your wallet.",
+          "We have this leaked internal footage from December 4th."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 38,
+        "answerCueId": 39,
+        "promptStartSec": 124.96,
+        "promptEndSec": 127.1,
+        "promptText": "It is the quiet part of luxury shopping.",
+        "answerStartSec": 127.5,
+        "answerEndSec": 131.76,
+        "answerText": "But today, well, we do not have to wonder about the quiet part anymore.",
+        "choices": [
+          "But today, well, we do not have to wonder about the quiet part anymore.",
+          "But we have to look at the cold hard math Kareem was facing that morning.",
+          "But the real damage, I think, comes right after that, doesn't it?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 57,
+        "answerCueId": 58,
+        "promptStartSec": 171.92,
+        "promptEndSec": 173.96,
+        "promptText": "You know, unvarnished and unfiltered.",
+        "answerStartSec": 173.96,
+        "answerEndSec": 178.48,
+        "answerText": "In a leak of this magnitude, it is sending absolute shockwaves through the industry.",
+        "choices": [
+          "In a leak of this magnitude, it is sending absolute shockwaves through the industry.",
+          "I mean, for the average person, that is just a staggering amount of disposable income.",
+          "You know, the heavy glass doors close, shutting out all that street noise."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 58,
+        "answerCueId": 59,
+        "promptStartSec": 173.96,
+        "promptEndSec": 178.48,
+        "promptText": "In a leak of this magnitude, it is sending absolute shockwaves through the industry.",
+        "answerStartSec": 178.84,
+        "answerEndSec": 181.62,
+        "answerText": "Because it directly threatens that exact illusion we just talked about.",
+        "choices": [
+          "Because it directly threatens that exact illusion we just talked about.",
+          "We are basically paying for the feeling of being special.",
+          "Dior, Chanel, Louis Vuitton, Hermes, they are all waiting in the wings."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b05",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 61,
+        "answerCueId": 62,
+        "promptStartSec": 183.58,
+        "promptEndSec": 186.12,
+        "promptText": "So we are going to dig right into the mechanics of this.",
+        "answerStartSec": 186.44,
+        "answerEndSec": 188.96,
+        "answerText": "We have this leaked internal footage from December 4th.",
+        "choices": [
+          "We have this leaked internal footage from December 4th.",
+          "He was just caught on a leaked video.",
+          "We are basically paying for the feeling of being special."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b06",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 150,
+        "answerCueId": 151,
+        "promptStartSec": 482.12,
+        "promptEndSec": 484.6,
+        "promptText": "Well, he tried a very specific reframing tactic.",
+        "answerStartSec": 485.12,
+        "answerEndSec": 487.38,
+        "answerText": "Because that is incredibly hard to walk back.",
+        "choices": [
+          "Because that is incredibly hard to walk back.",
+          "The pressure on this company is immense right now.",
+          "This was a private, internal meeting."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b07",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 169,
+        "answerCueId": 170,
+        "promptStartSec": 541.56,
+        "promptEndSec": 546.04,
+        "promptText": "What kind of pressure cooker environment creates a slip up like this in the first place?",
+        "answerStartSec": 546.24,
+        "answerEndSec": 550.74,
+        "answerText": "Like, why would an executive at this level be speaking so cynically to his own staff?",
+        "choices": [
+          "Like, why would an executive at this level be speaking so cynically to his own staff?",
+          "She said she regretted the remarks and that the expression was not fair to their clients.",
+          "The people who will spend 100,000 euros no matter what the economy is doing."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 173,
+        "answerCueId": 174,
+        "promptStartSec": 558.66,
+        "promptEndSec": 561.58,
+        "promptText": "The pressure on this company is immense right now.",
+        "answerStartSec": 561.58,
+        "answerEndSec": 566.24,
+        "answerText": "They are desperately trying to turn around the fortunes of key brands, particularly Gucci.",
+        "choices": [
+          "They are desperately trying to turn around the fortunes of key brands, particularly Gucci.",
+          "You know, the heavy glass doors close, shutting out all that street noise.",
+          "She said she regretted the remarks and that the expression was not fair to their clients."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 242,
+        "answerCueId": 243,
+        "promptStartSec": 798.66,
+        "promptEndSec": 804.28,
+        "promptText": "So when Gucci's manufacturing costs fall, they actually cannot lower the price of the bag.",
+        "answerStartSec": 804.66,
+        "answerEndSec": 809.16,
+        "answerText": "Because if they make the bag cheaper and more accessible, it loses its status signaling power.",
+        "choices": [
+          "Because if they make the bag cheaper and more accessible, it loses its status signaling power.",
+          "Like, why would an executive at this level be speaking so cynically to his own staff?",
+          "Because these VICs are the absolute easiest customers in the world to lose."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 260,
+        "answerCueId": 261,
+        "promptStartSec": 871.34,
+        "promptEndSec": 874.84,
+        "promptText": "I was reading these insights from a fashion buyer and blogger named Priya Raj.",
+        "answerStartSec": 875.0,
+        "answerEndSec": 878.6,
+        "answerText": "She spoke to the BBC about this, and her analysis was just brilliant.",
+        "choices": [
+          "She spoke to the BBC about this, and her analysis was just brilliant.",
+          "Why do you think the embarrassment is more dangerous to Gucci than the anger?",
+          "Dior, Chanel, Louis Vuitton, Hermes, they are all waiting in the wings."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b11",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 268,
+        "answerCueId": 269,
+        "promptStartSec": 896.28,
+        "promptEndSec": 899.16,
+        "promptText": "Why do you think the embarrassment is more dangerous to Gucci than the anger?",
+        "answerStartSec": 899.98,
+        "answerEndSec": 904.06,
+        "answerText": "Well, think about the psychology of someone spending 100,000 euros a year on clothes.",
+        "choices": [
+          "Well, think about the psychology of someone spending 100,000 euros a year on clothes.",
+          "Well, DeMeo actually offers his own diagnosis for that behavior in the video.",
+          "Well, there are two very distinct schools of thought on this."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep14-b12",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 302,
+        "answerCueId": 303,
+        "promptStartSec": 1005.38,
+        "promptEndSec": 1007.42,
+        "promptText": "This was a private, internal meeting.",
+        "answerStartSec": 1007.82,
+        "answerEndSec": 1011.58,
+        "answerText": "It was meant for staff ears only during a brutally tough year for the sector.",
+        "choices": [
+          "It was meant for staff ears only during a brutally tough year for the sector.",
+          "It proves that the lavish dinners and the private appointments were purely about extraction.",
+          "Because if they make the bag cheaper and more accessible, it loses its status signaling power."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "internal_meeting"
+        ]
+      }
+    ]
+  }
+}

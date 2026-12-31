@@ -1,11 +1,57 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-30T08:42:52+08:00",
+  "generatedAt": "2026-12-31T08:16:08+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
   },
   "episodes": [
+    {
+      "number": 14,
+      "slug": "ep14",
+      "title": "EP14｜Gucci 母公司老板道歉：我们像「挤牛奶」一样榨大客户？",
+      "shortTitle": "Gucci 母公司老板道歉：",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep14.mp3",
+      "gameAudio": "audio-game/ep14.mp3",
+      "notesHtml": "notes/ep14.html",
+      "duration_s": 1321.35,
+      "echo_start_s": 1188.4,
+      "phrases": [
+        "go too far",
+        "take for granted",
+        "rip off"
+      ],
+      "dataFile": "play-data/ep14.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      },
+      "arcadeV2": {
+        "ready": true,
+        "rev": "8a838e2b",
+        "starter": "p_c203_c266_quote",
+        "switch": 14,
+        "court": 14,
+        "stealth": 8,
+        "noteHits": 1,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "d247cfa2",
+        "press": 95,
+        "bell": 12,
+        "bellDisjoint": 10,
+        "topicHard": 2,
+        "reason": ""
+      }
+    },
     {
       "number": 13,
       "slug": "ep13",

@@ -11,10 +11,10 @@
   "sniper": [
     {
       "id": "ep06-s1",
-      "clipStart": 983.31,
-      "clipEnd": 986.07,
-      "sentence": "The phrase is, ____.",
-      "fullSentence": "The phrase is, pull out all the stops.",
+      "clipStart": 983.08,
+      "clipEnd": 988.08,
+      "sentence": "Supermarkets will ____ to keep Christmas affordable.",
+      "fullSentence": "Supermarkets will pull out all the stops to keep Christmas affordable.",
       "answer": "pull out all the stops",
       "choices": [
         {
@@ -75,10 +75,10 @@
     },
     {
       "id": "ep06-s3",
-      "clipStart": 1013.37,
-      "clipEnd": 1015.65,
-      "sentence": "The phrase is, ____.",
-      "fullSentence": "The phrase is, break the bank.",
+      "clipStart": 1013.14,
+      "clipEnd": 1018.14,
+      "sentence": "You can cook a great holiday dinner and still not ____.",
+      "fullSentence": "You can cook a great holiday dinner and still not break the bank.",
       "answer": "break the bank",
       "choices": [
         {

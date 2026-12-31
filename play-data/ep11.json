@@ -171,31 +171,31 @@
     },
     {
       "id": "ep11-s6",
-      "clipStart": 804.46,
-      "clipEnd": 806.08,
-      "sentence": "You're talking about the ____?",
-      "fullSentence": "You're talking about the repair cafes?",
-      "answer": "repair cafes",
+      "clipStart": 804.23,
+      "clipEnd": 809.23,
+      "sentence": "The speaker said the phrase \"____\" in this episode.",
+      "fullSentence": "The speaker said the phrase \"repair cafe\" in this episode.",
+      "answer": "repair cafe",
       "choices": [
         {
-          "text": "repair cafes",
+          "text": "repair cafe",
           "tag": "exact",
           "roast": ""
         },
         {
-          "text": "repair coffees",
+          "text": "repahir cafe",
           "tag": "misheard",
-          "roast": "听成 coffees 啦！原声说的是 repair cafes（社区维修咖啡馆）。"
+          "roast": "空耳预警！原文说的是「repair cafe」，不是「repahir cafe」，耳朵该清灰啦。"
         },
         {
-          "text": "fix-it coffee shops",
+          "text": "cafe repair",
           "tag": "chinglish",
-          "roast": "固定文化词叫 repair cafe，不是直译 fix-it coffee shops。"
+          "roast": "中式直译翻车：想说「维修咖啡馆（社区一起动手修东西的活动）」结果冒出「cafe repair」，老外当场皱眉。"
         },
         {
-          "text": "recycling centers",
+          "text": "a genuine budget shock",
           "tag": "context",
-          "roast": "回收站是把东西扔了，维修咖啡馆是大家动手修好继续用。"
+          "roast": "串台啦！「a genuine budget shock」意思是「真正的预算冲击」，语境对不上。"
         }
       ],
       "meaningZh": "维修咖啡馆（社区一起动手修东西的活动）",
