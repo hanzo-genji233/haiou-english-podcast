@@ -1,0 +1,4079 @@
+{
+  "slug": "ep15",
+  "number": 15,
+  "title": "EP15｜亚马逊原住民面包其实是面包：被误认成真菌几十年，最老的来自 13 世纪",
+  "shortTitle": "亚马逊原住民面包其实是面包：",
+  "audio": "audio/ep15.mp3",
+  "gameAudio": "audio-game/ep15.mp3",
+  "notesHtml": "notes/ep15.html",
+  "sourceLabel": "Ars Technica: Amazon's indigenous breads, thought to be a fungus, were actually bread",
+  "sourceUrl": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+  "sniper": [
+    {
+      "id": "ep15-s1",
+      "clipStart": 19.37,
+      "clipEnd": 29.67,
+      "sentence": "Yeah, exactly. And suddenly, your shovel hits something unusual. You reach down, and you ____ this strange, dark lump.",
+      "fullSentence": "Yeah, exactly. And suddenly, your shovel hits something unusual. You reach down, and you dig up this strange, dark lump.",
+      "answer": "dig up",
+      "choices": [
+        {
+          "text": "dig up",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "dig up-ish",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「dig up」，不是「dig up-ish」，耳朵该清灰啦。"
+        },
+        {
+          "text": "up dig",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「挖出、掘出」结果冒出「up dig」，老外当场皱眉。"
+        },
+        {
+          "text": "starch grains",
+          "tag": "context",
+          "roast": "串台啦！「starch grains」意思是「淀粉颗粒」，语境对不上。"
+        }
+      ],
+      "meaningZh": "挖出、掘出",
+      "tipZh": "`dig‿up` 连读，重音在 `up`"
+    },
+    {
+      "id": "ep15-s2",
+      "clipStart": 1216.83,
+      "clipEnd": 1221.83,
+      "sentence": "Number two, ____.",
+      "fullSentence": "Number two, turn out.",
+      "answer": "turn out",
+      "choices": [
+        {
+          "text": "turn out",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "tuhrn out",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「turn out」，不是「tuhrn out」，耳朵该清灰啦。"
+        },
+        {
+          "text": "out turn",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「结果（是）、原来」结果冒出「out turn」，老外当场皱眉。"
+        },
+        {
+          "text": "fermented dough",
+          "tag": "context",
+          "roast": "串台啦！「fermented dough」意思是「发酵面团」，语境对不上。"
+        }
+      ],
+      "meaningZh": "结果（是）、原来",
+      "tipZh": "`turn‿out` 连读，`out` 重读"
+    },
+    {
+      "id": "ep15-s3",
+      "clipStart": 370.05,
+      "clipEnd": 375.87,
+      "sentence": "That testing showed the oldest loaves ____ between the 13th and 15th centuries.",
+      "fullSentence": "That testing showed the oldest loaves date to between the 13th and 15th centuries.",
+      "answer": "date to",
+      "choices": [
+        {
+          "text": "date to",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "dahte to",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「date to」，不是「dahte to」，耳朵该清灰啦。"
+        },
+        {
+          "text": "to date",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「追溯到（某年代）」结果冒出「to date」，老外当场皱眉。"
+        },
+        {
+          "text": "food insecurity",
+          "tag": "context",
+          "roast": "串台啦！「food insecurity」意思是「粮食不安全」，语境对不上。"
+        }
+      ],
+      "meaningZh": "追溯到（某年代）",
+      "tipZh": "`date` 的 `/t/` 轻收，`to` 弱读成 `/tə/`"
+    },
+    {
+      "id": "ep15-s4",
+      "clipStart": 8.55,
+      "clipEnd": 18.33,
+      "sentence": "The speaker said the phrase \"____\" in this episode.",
+      "fullSentence": "The speaker said the phrase \"forest trails\" in this episode.",
+      "answer": "forest trails",
+      "choices": [
+        {
+          "text": "forest trails",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "forehst trails",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「forest trails」，不是「forehst trails」，耳朵该清灰啦。"
+        },
+        {
+          "text": "trails forest",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「林间小路」结果冒出「trails forest」，老外当场皱眉。"
+        },
+        {
+          "text": "cultural recipe",
+          "tag": "context",
+          "roast": "串台啦！「cultural recipe」意思是「文化食谱」，语境对不上。"
+        }
+      ],
+      "meaningZh": "林间小路",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep15-s5",
+      "clipStart": 87.75,
+      "clipEnd": 92.75,
+      "sentence": "They said it was just an ____.",
+      "fullSentence": "They said it was just an underground fungus.",
+      "answer": "underground fungus",
+      "choices": [
+        {
+          "text": "underground fungus",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "undehrground fungus",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「underground fungus」，不是「undehrground fungus」，耳朵该清灰啦。"
+        },
+        {
+          "text": "fungus underground",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「地下真菌」结果冒出「fungus underground」，老外当场皱眉。"
+        },
+        {
+          "text": "colonial era",
+          "tag": "context",
+          "roast": "串台啦！「colonial era」意思是「殖民时代」，语境对不上。"
+        }
+      ],
+      "meaningZh": "地下真菌",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep15-s6",
+      "clipStart": 358.67,
+      "clipEnd": 363.67,
+      "sentence": "They turned to ____,",
+      "fullSentence": "They turned to radiocarbon dating,",
+      "answer": "radiocarbon dating",
+      "choices": [
+        {
+          "text": "radiocarbon dating",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "radiokarbon dating",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「radiocarbon dating」，不是「radiokarbon dating」，耳朵该清灰啦。"
+        },
+        {
+          "text": "dating radiocarbon",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「放射性碳定年」结果冒出「dating radiocarbon」，老外当场皱眉。"
+        },
+        {
+          "text": "starch grains",
+          "tag": "context",
+          "roast": "串台啦！「starch grains」意思是「淀粉颗粒」，语境对不上。"
+        }
+      ],
+      "meaningZh": "放射性碳定年",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "亚马逊原住民面包其实是面包：被误认成真菌几十年，最老的来自 13 世纪｜海鸥法庭",
+    "caseIntro": "亚马逊的 pães-de-índio 被科学家当成地下真菌几十年，圣保罗大学团队分析 44 块样本确认是 13 世纪起制作、故意埋藏储存的面包。当地人一直是对的——殖民史又如何抹掉了一套饮食传统？",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep15-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 19.37,
+          "end": 29.67,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "dig up",
+            "cardEn": "Yeah, exactly. And suddenly, your shovel hits something unusual. You reach down, and you dig up this strange, dark lump.",
+            "cardZh": "节目原声重点：「dig up」——挖出、掘出。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"dig up\" against me?!",
+            "reactionZh": "等等——你居然用「dig up」反将我一军？！",
+            "explanationZh": "用本期真实表达 dig up（挖出、掘出）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "out turn",
+            "cardEn": "out turn — is that the right wording?",
+            "cardZh": "「out turn」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「out turn」是中式硬拼，地道说法是 turn out。"
+          },
+          {
+            "id": "c",
+            "phrase": "date to",
+            "cardEn": "Let's talk about \"date to\" instead — 追溯到（某年代）!",
+            "cardZh": "不如聊聊「date to」——追溯到（某年代）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "date to 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep15-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 381.11,
+          "end": 390.45,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "turn out",
+            "cardEn": "Number two, turn out.",
+            "cardZh": "节目原声重点：「turn out」——结果（是）、原来。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"turn out\" against me?!",
+            "reactionZh": "等等——你居然用「turn out」反将我一军？！",
+            "explanationZh": "用本期真实表达 turn out（结果（是）、原来）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "to date",
+            "cardEn": "to date — is that the right wording?",
+            "cardZh": "「to date」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「to date」是中式硬拼，地道说法是 date to。"
+          },
+          {
+            "id": "c",
+            "phrase": "forest trails",
+            "cardEn": "Let's talk about \"forest trails\" instead — 林间小路!",
+            "cardZh": "不如聊聊「forest trails」——林间小路！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "forest trails 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep15-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 923.13,
+          "end": 929.67,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "date to",
+            "cardEn": "That testing showed the oldest loaves date to between the 13th and 15th centuries.",
+            "cardZh": "节目原声重点：「date to」——追溯到（某年代）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"date to\" against me?!",
+            "reactionZh": "等等——你居然用「date to」反将我一军？！",
+            "explanationZh": "用本期真实表达 date to（追溯到（某年代））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "trails forest",
+            "cardEn": "trails forest — is that the right wording?",
+            "cardZh": "「trails forest」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「trails forest」是中式硬拼，地道说法是 forest trails。"
+          },
+          {
+            "id": "c",
+            "phrase": "underground fungus",
+            "cardEn": "Let's talk about \"underground fungus\" instead — 地下真菌!",
+            "cardZh": "不如聊聊「underground fungus」——地下真菌！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "underground fungus 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep15-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 1230.71,
+          "end": 1237.51,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "forest trails",
+            "cardEn": "The speaker said the phrase \"forest trails\" in this episode.",
+            "cardZh": "节目原声重点：「forest trails」——林间小路。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"forest trails\" against me?!",
+            "reactionZh": "等等——你居然用「forest trails」反将我一军？！",
+            "explanationZh": "用本期真实表达 forest trails（林间小路）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "fungus underground",
+            "cardEn": "fungus underground — is that the right wording?",
+            "cardZh": "「fungus underground」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「fungus underground」是中式硬拼，地道说法是 underground fungus。"
+          },
+          {
+            "id": "c",
+            "phrase": "radiocarbon dating",
+            "cardEn": "Let's talk about \"radiocarbon dating\" instead — 放射性碳定年!",
+            "cardZh": "不如聊聊「radiocarbon dating」——放射性碳定年！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "radiocarbon dating 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep15-e1",
+      "phrase": "dig up",
+      "meaningZh": "挖出、掘出",
+      "phoneticTip": "`dig‿up` 连读，重音在 `up`",
+      "exampleEn": "People in the Amazon sometimes dig up strange lumps in their gardens.",
+      "clipStart": 19.37,
+      "clipEnd": 29.67,
+      "tiles": [
+        "dig",
+        "up"
+      ]
+    },
+    {
+      "id": "ep15-e2",
+      "phrase": "turn out",
+      "meaningZh": "结果（是）、原来",
+      "phoneticTip": "`turn‿out` 连读，`out` 重读",
+      "exampleEn": "Now, it turns out the locals were right.",
+      "clipStart": 1216.83,
+      "clipEnd": 1220.33,
+      "tiles": [
+        "turn",
+        "out"
+      ]
+    },
+    {
+      "id": "ep15-e3",
+      "phrase": "date to",
+      "meaningZh": "追溯到（某年代）",
+      "phoneticTip": "`date` 的 `/t/` 轻收，`to` 弱读成 `/tə/`",
+      "exampleEn": "Some of the breads date to the 13th century.",
+      "clipStart": 370.05,
+      "clipEnd": 375.87,
+      "tiles": [
+        "date",
+        "to"
+      ]
+    },
+    {
+      "id": "ep15-e4",
+      "phrase": "forest trails",
+      "meaningZh": "林间小路",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "The speaker said the phrase \"forest trails\" in this episode.",
+      "clipStart": 8.55,
+      "clipEnd": 18.33,
+      "tiles": [
+        "forest",
+        "trails"
+      ]
+    },
+    {
+      "id": "ep15-e5",
+      "phrase": "underground fungus",
+      "meaningZh": "地下真菌",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "They said it was just an underground fungus.",
+      "clipStart": 87.75,
+      "clipEnd": 91.25,
+      "tiles": [
+        "underground",
+        "fungus"
+      ]
+    },
+    {
+      "id": "ep15-e6",
+      "phrase": "radiocarbon dating",
+      "meaningZh": "放射性碳定年",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "They turned to radiocarbon dating,",
+      "clipStart": 358.67,
+      "clipEnd": 362.17,
+      "tiles": [
+        "radiocarbon",
+        "dating"
+      ]
+    }
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "b3816dfe",
+    "clips": {
+      "c102_102": {
+        "startSec": 409.82,
+        "endSec": 412.7,
+        "cueIds": [
+          102
+        ],
+        "text": "Because different plant species have uniquely shaped starch grains."
+      },
+      "c107_107": {
+        "startSec": 434.76,
+        "endSec": 438.14,
+        "cueIds": [
+          107
+        ],
+        "text": "And the forensic evidence revealed a massive variety of ingredients."
+      },
+      "c11_11": {
+        "startSec": 60.54,
+        "endSec": 65.54,
+        "cueIds": [
+          11
+        ],
+        "text": "But in the Amazon, local communities have been digging up these exact lumps for generations."
+      },
+      "c126_126": {
+        "startSec": 504.2,
+        "endSec": 508.62,
+        "cueIds": [
+          126
+        ],
+        "text": "Exactly. And the analysis showed that maize played almost no role in these breads."
+      },
+      "c128_128": {
+        "startSec": 512.46,
+        "endSec": 515.54,
+        "cueIds": [
+          128
+        ],
+        "text": "and our bread is related to the story of roots and tubers."
+      },
+      "c12_12": {
+        "startSec": 66.14,
+        "endSec": 70.96,
+        "cueIds": [
+          12
+        ],
+        "text": "They actually call them pies de indio, which translates directly to indigenous breads."
+      },
+      "c140_140": {
+        "startSec": 555.74,
+        "endSec": 559.34,
+        "cueIds": [
+          140
+        ],
+        "text": "They found traces of the enzyme amylase in some of the samples."
+      },
+      "c145_145": {
+        "startSec": 573.3,
+        "endSec": 577.74,
+        "cueIds": [
+          145
+        ],
+        "text": "And those simple sugars are what bacteria and wild yeast feed on to create fermentation."
+      },
+      "c14_14": {
+        "startSec": 73.28,
+        "endSec": 76.68,
+        "cueIds": [
+          14
+        ],
+        "text": "Which is fascinating because it sets up this massive historical conflict."
+      },
+      "c151_151": {
+        "startSec": 610.38,
+        "endSec": 614.86,
+        "cueIds": [
+          151
+        ],
+        "text": "Fahim suspects that sweet potato was a key addition to the recipe because its specific"
+      },
+      "c155_155": {
+        "startSec": 623.6,
+        "endSec": 625.9,
+        "cueIds": [
+          155
+        ],
+        "text": "Why bury the dough while it is still soft?"
+      },
+      "c156_156": {
+        "startSec": 626.42,
+        "endSec": 630.72,
+        "cueIds": [
+          156
+        ],
+        "text": "They buried it soft so the dough would expand and take the exact shape of the underground"
+      },
+      "c162_162": {
+        "startSec": 646.52,
+        "endSec": 650.64,
+        "cueIds": [
+          162
+        ],
+        "text": "It was a long-term preservation method, essentially canning food in the ground."
+      },
+      "c172_172": {
+        "startSec": 671.92,
+        "endSec": 674.28,
+        "cueIds": [
+          172
+        ],
+        "text": "it tasted like Brazil nuts and fermented dough."
+      },
+      "c17_17": {
+        "startSec": 88.1,
+        "endSec": 90.18,
+        "cueIds": [
+          17
+        ],
+        "text": "They said it was just an underground fungus."
+      },
+      "c236_236": {
+        "startSec": 1003.02,
+        "endSec": 1007.84,
+        "cueIds": [
+          236
+        ],
+        "text": "like these buried emergency breads, were heavily discouraged or outright banned."
+      },
+      "c244_244": {
+        "startSec": 1039.26,
+        "endSec": 1043.56,
+        "cueIds": [
+          244
+        ],
+        "text": "Modern botanists basically assumed the plant, or at least the knowledge of how to eat it, was gone."
+      },
+      "c253_253": {
+        "startSec": 1081.38,
+        "endSec": 1085.82,
+        "cueIds": [
+          253
+        ],
+        "text": "practices, especially anything involving fermentation by chewing and spitting,"
+      },
+      "c261_261": {
+        "startSec": 1125.0,
+        "endSec": 1128.84,
+        "cueIds": [
+          261
+        ],
+        "text": "And you need the advanced microscopy to analyze the starch grain damage."
+      },
+      "c269_269": {
+        "startSec": 1156.68,
+        "endSec": 1159.66,
+        "cueIds": [
+          269
+        ],
+        "text": "The radiocarbon dating showed the oldest of these breads"
+      },
+      "c271_271": {
+        "startSec": 1164.24,
+        "endSec": 1166.5,
+        "cueIds": [
+          271
+        ],
+        "text": "And the later loaves matched the colonial era,"
+      },
+      "c273_273": {
+        "startSec": 1169.46,
+        "endSec": 1173.36,
+        "cueIds": [
+          273
+        ],
+        "text": "Ferkum says they do not rule out that burying bread was related to food insecurity"
+      },
+      "c275_275": {
+        "startSec": 1177.76,
+        "endSec": 1181.9,
+        "cueIds": [
+          275
+        ],
+        "text": "She said, quote, it was a cultural choice. It is a cultural recipe."
+      },
+      "c30_30": {
+        "startSec": 148.14,
+        "endSec": 151.2,
+        "cueIds": [
+          30
+        ],
+        "text": "And predictably, a massive fungus grew all over the samples."
+      },
+      "c32_32": {
+        "startSec": 159.52,
+        "endSec": 163.64,
+        "cueIds": [
+          32
+        ],
+        "text": "Just to clarify, mycelium is essentially the root-like structure of a fungus, right?"
+      },
+      "c70_70": {
+        "startSec": 308.04,
+        "endSec": 312.32,
+        "cueIds": [
+          70
+        ],
+        "text": "Archaeologists generally assumed ancient Amazonians only made flatbreads."
+      },
+      "c88_88": {
+        "startSec": 354.46,
+        "endSec": 356.74,
+        "cueIds": [
+          88
+        ],
+        "text": "And how old the loaves actually were, yeah."
+      },
+      "c91_91": {
+        "startSec": 361.04,
+        "endSec": 364.66,
+        "cueIds": [
+          91
+        ],
+        "text": "but they made sure to take samples from deep inside of the loaves"
+      }
+    },
+    "notes": {
+      "colonial_era": {
+        "en": "colonial era",
+        "zh": "殖民时代",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "And the later loaves matched the colonial era,"
+      },
+      "cultural_recipe": {
+        "en": "cultural recipe",
+        "zh": "文化食谱",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "She said, quote, it was a cultural choice. It is a cultural recipe."
+      },
+      "dig_up": {
+        "en": "dig up",
+        "zh": "挖出、掘出",
+        "tip": "`dig‿up` 连读，重音在 `up`",
+        "example": "People in the Amazon sometimes dig up strange lumps in their gardens."
+      },
+      "fermented_dough": {
+        "en": "fermented dough",
+        "zh": "发酵面团",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "it tasted like Brazil nuts and fermented dough."
+      },
+      "food_insecurity": {
+        "en": "food insecurity",
+        "zh": "粮食不安全",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "Ferkum says they do not rule out that burying bread was related to food insecurity"
+      },
+      "radiocarbon_dating": {
+        "en": "radiocarbon dating",
+        "zh": "放射性碳定年",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "They turned to radiocarbon dating,"
+      },
+      "starch_grains": {
+        "en": "starch grains",
+        "zh": "淀粉颗粒",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "Yeah. Ferkum's team took a tiny scraping from a sample, put it under a microscope, and they found a massive concentration of starch grains."
+      },
+      "underground_fungus": {
+        "en": "underground fungus",
+        "zh": "地下真菌",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "They said it was just an underground fungus."
+      }
+    },
+    "pairs": {
+      "p_c102_c261_starch": {
+        "anchor": "starch",
+        "clipIds": [
+          "c102_102",
+          "c261_261"
+        ],
+        "windows": [
+          "uniquely shaped starch grains",
+          "analyze the starch grain"
+        ],
+        "noteIds": [
+          "starch_grains",
+          "starch_grains"
+        ],
+        "match": [
+          "exact",
+          "inflected"
+        ]
+      },
+      "p_c11_c156_exact": {
+        "anchor": "exact",
+        "clipIds": [
+          "c11_11",
+          "c156_156"
+        ],
+        "windows": [
+          "digging up these exact",
+          "take the exact shape"
+        ],
+        "noteIds": [
+          "dig_up",
+          null
+        ],
+        "match": [
+          "inflected",
+          "none"
+        ]
+      },
+      "p_c126_c269_showed": {
+        "anchor": "showed",
+        "clipIds": [
+          "c126_126",
+          "c269_269"
+        ],
+        "windows": [
+          "analysis showed that maize",
+          "the radiocarbon dating showed"
+        ],
+        "noteIds": [
+          null,
+          "radiocarbon_dating"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c128_c273_related": {
+        "anchor": "related",
+        "clipIds": [
+          "c128_128",
+          "c273_273"
+        ],
+        "windows": [
+          "our bread is related",
+          "related to food insecurity"
+        ],
+        "noteIds": [
+          null,
+          "food_insecurity"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c12_c236_breads": {
+        "anchor": "breads",
+        "clipIds": [
+          "c12_12",
+          "c236_236"
+        ],
+        "windows": [
+          "directly to indigenous breads",
+          "these buried emergency breads"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c145_c253_fermentation": {
+        "anchor": "fermentation",
+        "clipIds": [
+          "c145_145",
+          "c253_253"
+        ],
+        "windows": [
+          "on to create fermentation",
+          "especially anything involving fermentation"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c14_c107_massive": {
+        "anchor": "massive",
+        "clipIds": [
+          "c14_14",
+          "c107_107"
+        ],
+        "windows": [
+          "sets up this massive",
+          "evidence revealed a massive"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c151_c275_recipe": {
+        "anchor": "recipe",
+        "clipIds": [
+          "c151_151",
+          "c275_275"
+        ],
+        "windows": [
+          "addition to the recipe",
+          "is a cultural recipe"
+        ],
+        "noteIds": [
+          null,
+          "cultural_recipe"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c155_c172_dough": {
+        "anchor": "dough",
+        "clipIds": [
+          "c155_155",
+          "c172_172"
+        ],
+        "windows": [
+          "why bury the dough",
+          "nuts and fermented dough"
+        ],
+        "noteIds": [
+          null,
+          "fermented_dough"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c17_c30_fungus": {
+        "anchor": "fungus",
+        "clipIds": [
+          "c17_17",
+          "c30_30"
+        ],
+        "windows": [
+          "just an underground fungus",
+          "predictably a massive fungus"
+        ],
+        "noteIds": [
+          "underground_fungus",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c32_c162_essentially": {
+        "anchor": "essentially",
+        "clipIds": [
+          "c32_32",
+          "c162_162"
+        ],
+        "windows": [
+          "clarify mycelium is essentially",
+          "long-term preservation method essentially"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c70_c244_assumed": {
+        "anchor": "assumed",
+        "clipIds": [
+          "c70_70",
+          "c244_244"
+        ],
+        "windows": [
+          "archaeologists generally assumed ancient",
+          "modern botanists basically assumed"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c88_c271_loaves": {
+        "anchor": "loaves",
+        "clipIds": [
+          "c88_88",
+          "c271_271"
+        ],
+        "windows": [
+          "how old the loaves actually",
+          "loaves matched the colonial era"
+        ],
+        "noteIds": [
+          null,
+          "colonial_era"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c91_c140_samples": {
+        "anchor": "samples",
+        "clipIds": [
+          "c91_91",
+          "c140_140"
+        ],
+        "windows": [
+          "sure to take samples",
+          "some of the samples"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c102_c261_starch",
+      "p_c88_c271_loaves",
+      "p_c155_c172_dough",
+      "p_c151_c275_recipe",
+      "p_c11_c156_exact",
+      "p_c128_c273_related",
+      "p_c17_c30_fungus",
+      "p_c126_c269_showed",
+      "p_c12_c236_breads",
+      "p_c32_c162_essentially",
+      "p_c145_c253_fermentation",
+      "p_c70_c244_assumed",
+      "p_c14_c107_massive",
+      "p_c91_c140_samples"
+    ],
+    "court": [
+      "p_c102_c261_starch",
+      "p_c88_c271_loaves",
+      "p_c155_c172_dough",
+      "p_c151_c275_recipe",
+      "p_c11_c156_exact",
+      "p_c128_c273_related",
+      "p_c17_c30_fungus",
+      "p_c126_c269_showed",
+      "p_c12_c236_breads",
+      "p_c32_c162_essentially",
+      "p_c145_c253_fermentation",
+      "p_c70_c244_assumed",
+      "p_c14_c107_massive",
+      "p_c91_c140_samples"
+    ],
+    "stealth": [
+      "p_c102_c261_starch",
+      "p_c88_c271_loaves",
+      "p_c155_c172_dough",
+      "p_c151_c275_recipe",
+      "p_c11_c156_exact",
+      "p_c128_c273_related",
+      "p_c17_c30_fungus",
+      "p_c126_c269_showed"
+    ],
+    "starter": "p_c102_c261_starch"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "ebbbbd63",
+    "press": [
+      {
+        "id": "ep15-p01",
+        "startSec": 41.78,
+        "endSec": 46.26,
+        "cueIds": [
+          7
+        ],
+        "text": "It is dark and crested on the outside, but pale on the inside.",
+        "tiles": [
+          "stored",
+          "dark",
+          "contain",
+          "crested",
+          "failed",
+          "outside"
+        ],
+        "targets": [
+          1,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p02",
+        "startSec": 60.54,
+        "endSec": 65.54,
+        "cueIds": [
+          11
+        ],
+        "text": "But in the Amazon, local communities have been digging up these exact lumps for generations.",
+        "tiles": [
+          "blank",
+          "communities",
+          "lived",
+          "invention",
+          "amazon",
+          "local"
+        ],
+        "targets": [
+          4,
+          5,
+          1
+        ],
+        "noteIds": [
+          "dig_up"
+        ]
+      },
+      {
+        "id": "ep15-p03",
+        "startSec": 66.14,
+        "endSec": 70.96,
+        "cueIds": [
+          12
+        ],
+        "text": "They actually call them pies de indio, which translates directly to indigenous breads.",
+        "tiles": [
+          "indio",
+          "story",
+          "safe",
+          "pies",
+          "call",
+          "homes"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p04",
+        "startSec": 73.28,
+        "endSec": 76.68,
+        "cueIds": [
+          14
+        ],
+        "text": "Which is fascinating because it sets up this massive historical conflict.",
+        "tiles": [
+          "sets",
+          "forced",
+          "centuries",
+          "massive",
+          "perspectives",
+          "fascinating"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p05",
+        "startSec": 83.88,
+        "endSec": 88.1,
+        "cueIds": [
+          16
+        ],
+        "text": "Yeah. Scientists looked at these lumps and declared that they were absolutely not bread.",
+        "tiles": [
+          "preparation",
+          "place",
+          "laura",
+          "looked",
+          "lumps",
+          "scientists"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p06",
+        "startSec": 148.14,
+        "endSec": 151.2,
+        "cueIds": [
+          30
+        ],
+        "text": "And predictably, a massive fungus grew all over the samples.",
+        "tiles": [
+          "massive",
+          "predictably",
+          "goal",
+          "structure",
+          "walls",
+          "fungus"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p07",
+        "startSec": 159.52,
+        "endSec": 163.64,
+        "cueIds": [
+          32
+        ],
+        "text": "Just to clarify, mycelium is essentially the root-like structure of a fungus, right?",
+        "tiles": [
+          "clarify",
+          "foods",
+          "essentially",
+          "unearthing",
+          "whether",
+          "mycelium"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p08",
+        "startSec": 176.1,
+        "endSec": 179.18,
+        "cueIds": [
+          34
+        ],
+        "text": "I mean, I have to push back on the logic of that original experiment.",
+        "tiles": [
+          "push",
+          "today",
+          "moldy",
+          "mechanism",
+          "logic",
+          "original"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p09",
+        "startSec": 181.2,
+        "endSec": 185.26,
+        "cueIds": [
+          37
+        ],
+        "text": "Well, putting a mystery object in dark, damp, tropical soil and waiting for fungus to grow.",
+        "tiles": [
+          "object",
+          "known",
+          "somehow",
+          "mystery",
+          "putting",
+          "jungle"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p10",
+        "startSec": 200.22,
+        "endSec": 203.44,
+        "cueIds": [
+          43
+        ],
+        "text": "That analogy perfectly captures the flaw in their methodology.",
+        "tiles": [
+          "highlight",
+          "analogy",
+          "truffle",
+          "unburied",
+          "captures",
+          "perfectly"
+        ],
+        "targets": [
+          1,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p11",
+        "startSec": 203.44,
+        "endSec": 206.86,
+        "cueIds": [
+          44
+        ],
+        "text": "They confuse the decay process with the actual object itself.",
+        "tiles": [
+          "resources",
+          "confuse",
+          "decay",
+          "sealing",
+          "process",
+          "body"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p12",
+        "startSec": 207.38,
+        "endSec": 212.54,
+        "cueIds": [
+          45
+        ],
+        "text": "So if tropical soils are basically these giant compost piles that destroy most organic remains,",
+        "tiles": [
+          "soils",
+          "finally",
+          "century",
+          "giant",
+          "tropical",
+          "catching"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p13",
+        "startSec": 212.7,
+        "endSec": 216.16,
+        "cueIds": [
+          46
+        ],
+        "text": "and these lumps just looked like moldy rocks,",
+        "tiles": [
+          "always",
+          "exactly",
+          "looked",
+          "baking",
+          "lumps",
+          "moldy"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p14",
+        "startSec": 216.36,
+        "endSec": 219.98,
+        "cueIds": [
+          47
+        ],
+        "text": "how did a modern team finally realize they were actually baking ingredients?",
+        "tiles": [
+          "modern",
+          "finally",
+          "team",
+          "groves",
+          "ignored",
+          "lumps"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p15",
+        "startSec": 237.8,
+        "endSec": 240.88,
+        "cueIds": [
+          54
+        ],
+        "text": "Oh, wow. And fungi do not produce starch, right?",
+        "tiles": [
+          "produce",
+          "regional",
+          "sites",
+          "fungi",
+          "starch",
+          "hiding"
+        ],
+        "targets": [
+          3,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p16",
+        "startSec": 240.88,
+        "endSec": 246.4,
+        "cueIds": [
+          55
+        ],
+        "text": "Exactly. Fungal cell walls are made of chitin, which is the same stuff you find in crab shells.",
+        "tiles": [
+          "cell",
+          "brilliant",
+          "pulp",
+          "exactly",
+          "burying",
+          "fungal"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p17",
+        "startSec": 250.12,
+        "endSec": 253.24,
+        "cueIds": [
+          57
+        ],
+        "text": "So bread made from plant roots would just be absolutely packed with it?",
+        "tiles": [
+          "crested",
+          "bread",
+          "roots",
+          "plant",
+          "mixed",
+          "food"
+        ],
+        "targets": [
+          1,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p18",
+        "startSec": 263.02,
+        "endSec": 267.42,
+        "cueIds": [
+          60
+        ],
+        "text": "But, you know, tropical soils are absolutely teeming with microbes and hungry insects.",
+        "tiles": [
+          "absolutely",
+          "tropical",
+          "suppressed",
+          "plants",
+          "utilizing",
+          "soils"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p19",
+        "startSec": 270.64,
+        "endSec": 275.14,
+        "cueIds": [
+          62
+        ],
+        "text": "Yeah, the Amazon is pretty much the ultimate hostile environment for preservation.",
+        "tiles": [
+          "amazon",
+          "ultimate",
+          "hostile",
+          "fungal",
+          "passively",
+          "related"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p20",
+        "startSec": 275.46,
+        "endSec": 280.4,
+        "cueIds": [
+          63
+        ],
+        "text": "To give you a point of comparison, the oldest known bread in the world was found in Jordan.",
+        "tiles": [
+          "fighting",
+          "comparison",
+          "point",
+          "enzyme",
+          "give",
+          "lined"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p21",
+        "startSec": 284.48,
+        "endSec": 289.8,
+        "cueIds": [
+          66
+        ],
+        "text": "But that ancient bread only survived because it turned into charred crumbs that fell into a fire.",
+        "tiles": [
+          "survived",
+          "ferkum",
+          "growth",
+          "bread",
+          "ancient",
+          "straining"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p22",
+        "startSec": 290.36,
+        "endSec": 295.62,
+        "cueIds": [
+          67
+        ],
+        "text": "The carbonization, basically burning it to pure carbon, prevented bacteria from eating it.",
+        "tiles": [
+          "carbonization",
+          "pure",
+          "create",
+          "interesting",
+          "period",
+          "burning"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p23",
+        "startSec": 303.72,
+        "endSec": 307.56,
+        "cueIds": [
+          69
+        ],
+        "text": "Yeah, the archaeological record for soft food was essentially a blank page.",
+        "tiles": [
+          "level",
+          "fermentation",
+          "designed",
+          "archaeological",
+          "soft",
+          "record"
+        ],
+        "targets": [
+          3,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p24",
+        "startSec": 308.04,
+        "endSec": 312.32,
+        "cueIds": [
+          70
+        ],
+        "text": "Archaeologists generally assumed ancient Amazonians only made flatbreads.",
+        "tiles": [
+          "archaeologists",
+          "ingredients",
+          "archaeological",
+          "generally",
+          "itself",
+          "assumed"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p25",
+        "startSec": 315.66,
+        "endSec": 320.18,
+        "cueIds": [
+          73
+        ],
+        "text": "They make something called beijoux, which is like a thick tapioca flatbread that is still",
+        "tiles": [
+          "beijoux",
+          "called",
+          "fluffy",
+          "glue",
+          "sweet",
+          "thick"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p26",
+        "startSec": 321.82,
+        "endSec": 325.88,
+        "cueIds": [
+          75
+        ],
+        "text": "The scientists assumed this was the only baking method because they kept finding the large",
+        "tiles": [
+          "assumed",
+          "took",
+          "scientists",
+          "surprisingly",
+          "baking",
+          "negro"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p27",
+        "startSec": 325.88,
+        "endSec": 329.02,
+        "cueIds": [
+          76
+        ],
+        "text": "ceramic griddles used to bake beijoux at excavation sites.",
+        "tiles": [
+          "bowl",
+          "amazonas",
+          "used",
+          "technique",
+          "griddles",
+          "ceramic"
+        ],
+        "targets": [
+          5,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p28",
+        "startSec": 329.94,
+        "endSec": 333.5,
+        "cueIds": [
+          78
+        ],
+        "text": "So they found the heavy kitchen equipment that survives rot, but never the actual food",
+        "tiles": [
+          "found",
+          "racing",
+          "logic",
+          "whole",
+          "heavy",
+          "kitchen"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p29",
+        "startSec": 338.1,
+        "endSec": 341.2,
+        "cueIds": [
+          82
+        ],
+        "text": "Until they realized the stored food was staring them right in the face.",
+        "tiles": [
+          "knowledge",
+          "stored",
+          "realized",
+          "until",
+          "ratios",
+          "dried"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p30",
+        "startSec": 348.5,
+        "endSec": 352.4,
+        "cueIds": [
+          86
+        ],
+        "text": "specifically 44 of these intact lumps analyzed by Ferquim's team,",
+        "tiles": [
+          "lumps",
+          "baniwa",
+          "specifically",
+          "fascinating",
+          "errors",
+          "intact"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p31",
+        "startSec": 361.04,
+        "endSec": 364.66,
+        "cueIds": [
+          91
+        ],
+        "text": "but they made sure to take samples from deep inside of the loaves",
+        "tiles": [
+          "take",
+          "named",
+          "samples",
+          "creating",
+          "deep",
+          "argue"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p32",
+        "startSec": 364.66,
+        "endSec": 368.1,
+        "cueIds": [
+          92
+        ],
+        "text": "to avoid any contamination from the modern soil on the outside.",
+        "tiles": [
+          "allowed",
+          "contamination",
+          "avoid",
+          "dismantling",
+          "modern",
+          "reliance"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p33",
+        "startSec": 370.4,
+        "endSec": 375.42,
+        "cueIds": [
+          94
+        ],
+        "text": "That testing showed the oldest loaves date back to between the 13th and 15th centuries.",
+        "tiles": [
+          "kangasu",
+          "testing",
+          "showed",
+          "uncover",
+          "oldest",
+          "genuinely"
+        ],
+        "targets": [
+          1,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p34",
+        "startSec": 375.88,
+        "endSec": 381.28,
+        "cueIds": [
+          95
+        ],
+        "text": "Wow. That means people were baking this specific batch of bread over 800 years ago.",
+        "tiles": [
+          "please",
+          "chemistry",
+          "baking",
+          "specific",
+          "means",
+          "firkin"
+        ],
+        "targets": [
+          4,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p35",
+        "startSec": 424.3,
+        "endSec": 429.14,
+        "cueIds": [
+          104
+        ],
+        "text": "So they can actually see the physical scars of the baking process on a cellular level.",
+        "tiles": [
+          "scars",
+          "question",
+          "baking",
+          "employs",
+          "requires",
+          "physical"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p36",
+        "startSec": 429.6,
+        "endSec": 433.24,
+        "cueIds": [
+          105
+        ],
+        "text": "Like, they can tell if a grain was smashed by a tool versus boiled in a pot.",
+        "tiles": [
+          "grain",
+          "tell",
+          "almost",
+          "hindsight",
+          "manaus",
+          "smashed"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p37",
+        "startSec": 434.76,
+        "endSec": 438.14,
+        "cueIds": [
+          107
+        ],
+        "text": "And the forensic evidence revealed a massive variety of ingredients.",
+        "tiles": [
+          "revealed",
+          "evidence",
+          "cooking",
+          "regulation",
+          "forensic",
+          "declared"
+        ],
+        "targets": [
+          4,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p38",
+        "startSec": 451.1,
+        "endSec": 454.32,
+        "cueIds": [
+          113
+        ],
+        "text": "Yeah. Imagine unearthing a potato the size of a large motorcycle.",
+        "tiles": [
+          "soil",
+          "potato",
+          "unearthing",
+          "identifiable",
+          "imagine",
+          "vanished"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p39",
+        "startSec": 468.46,
+        "endSec": 471.9,
+        "cueIds": [
+          118
+        ],
+        "text": "It sounds a lot like preparing fugu, the Japanese puffer fish.",
+        "tiles": [
+          "meant",
+          "fugu",
+          "preparing",
+          "translates",
+          "sounds",
+          "fungus"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p40",
+        "startSec": 482.26,
+        "endSec": 485.88,
+        "cueIds": [
+          121
+        ],
+        "text": "And that deep botanical knowledge extended to their choice of crops, too.",
+        "tiles": [
+          "room",
+          "botanical",
+          "deep",
+          "japanese",
+          "knowledge",
+          "naturalist"
+        ],
+        "targets": [
+          2,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p41",
+        "startSec": 489.08,
+        "endSec": 493.72,
+        "cueIds": [
+          123
+        ],
+        "text": "They did. The researchers used chemical isotope analysis to check for other ingredients.",
+        "tiles": [
+          "researchers",
+          "shaped",
+          "disruption",
+          "chemical",
+          "used",
+          "tiny"
+        ],
+        "targets": [
+          0,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p42",
+        "startSec": 494.28,
+        "endSec": 499.64,
+        "cueIds": [
+          124
+        ],
+        "text": "Plants absorb different ratios of carbon isotopes from the atmosphere depending on how they photosynthesize.",
+        "tiles": [
+          "plants",
+          "absorb",
+          "shells",
+          "botanical",
+          "ignore",
+          "different"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p43",
+        "startSec": 499.9,
+        "endSec": 503.84,
+        "cueIds": [
+          125
+        ],
+        "text": "And corn or maize leaves a very distinct carbon-13 signature, right?",
+        "tiles": [
+          "maize",
+          "starches",
+          "ground",
+          "frickin",
+          "corn",
+          "leaves"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p44",
+        "startSec": 504.2,
+        "endSec": 508.62,
+        "cueIds": [
+          126
+        ],
+        "text": "Exactly. And the analysis showed that maize played almost no role in these breads.",
+        "tiles": [
+          "rocks",
+          "showed",
+          "texture",
+          "analysis",
+          "exactly",
+          "insisted"
+        ],
+        "targets": [
+          4,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p45",
+        "startSec": 509.2,
+        "endSec": 512.26,
+        "cueIds": [
+          127
+        ],
+        "text": "As Farkeem said, many breads are related to the story of grains,",
+        "tiles": [
+          "eaten",
+          "breads",
+          "related",
+          "farkeem",
+          "tradition",
+          "pointed"
+        ],
+        "targets": [
+          3,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p46",
+        "startSec": 512.46,
+        "endSec": 515.54,
+        "cueIds": [
+          128
+        ],
+        "text": "and our bread is related to the story of roots and tubers.",
+        "tiles": [
+          "value",
+          "looked",
+          "bread",
+          "related",
+          "story",
+          "show"
+        ],
+        "targets": [
+          2,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p47",
+        "startSec": 518.9,
+        "endSec": 523.28,
+        "cueIds": [
+          130
+        ],
+        "text": "Wheat bread gets its fluffy texture because gluten proteins stretch like balloons to trap gas.",
+        "tiles": [
+          "wheat",
+          "recipe",
+          "gets",
+          "bread",
+          "applied",
+          "ones"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p48",
+        "startSec": 529.22,
+        "endSec": 534.84,
+        "cueIds": [
+          133
+        ],
+        "text": "Well, the microscopic imaging revealed two distinct kinds of dough holding things together.",
+        "tiles": [
+          "microscopic",
+          "closely",
+          "chemically",
+          "imaging",
+          "practice",
+          "revealed"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p49",
+        "startSec": 535.34,
+        "endSec": 539.74,
+        "cueIds": [
+          134
+        ],
+        "text": "One was dense and fibrous, heavily mixed with charcoal and quartz greens.",
+        "tiles": [
+          "heavily",
+          "fibrous",
+          "dense",
+          "farkeem",
+          "culture",
+          "salvage"
+        ],
+        "targets": [
+          2,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p50",
+        "startSec": 539.92,
+        "endSec": 543.1,
+        "cueIds": [
+          135
+        ],
+        "text": "Probably because they were baked directly in ground ovens, absorbing the earth around them.",
+        "tiles": [
+          "degrade",
+          "baked",
+          "directly",
+          "ground",
+          "starch",
+          "huge"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p51",
+        "startSec": 555.74,
+        "endSec": 559.34,
+        "cueIds": [
+          140
+        ],
+        "text": "They found traces of the enzyme amylase in some of the samples.",
+        "tiles": [
+          "traces",
+          "found",
+          "check",
+          "turned",
+          "enzyme",
+          "addition"
+        ],
+        "targets": [
+          1,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p52",
+        "startSec": 559.76,
+        "endSec": 563.36,
+        "cueIds": [
+          141
+        ],
+        "text": "Which employs a very specific and very intimate preparation method.",
+        "tiles": [
+          "intimate",
+          "employs",
+          "review",
+          "chemical",
+          "imagine",
+          "specific"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p53",
+        "startSec": 563.36,
+        "endSec": 566.78,
+        "cueIds": [
+          142
+        ],
+        "text": "Yeah, because amylase is an enzyme found in human saliva.",
+        "tiles": [
+          "moment",
+          "found",
+          "amylase",
+          "shifts",
+          "herself",
+          "enzyme"
+        ],
+        "targets": [
+          2,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p54",
+        "startSec": 567.7,
+        "endSec": 572.68,
+        "cueIds": [
+          144
+        ],
+        "text": "It specifically breaks down complex starches, which do not ferment easily on their own, into simple sugars.",
+        "tiles": [
+          "complex",
+          "western",
+          "specifically",
+          "breaks",
+          "famine",
+          "microscopy"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p55",
+        "startSec": 573.3,
+        "endSec": 577.74,
+        "cueIds": [
+          145
+        ],
+        "text": "And those simple sugars are what bacteria and wild yeast feed on to create fermentation.",
+        "tiles": [
+          "remains",
+          "carlos",
+          "sugars",
+          "simple",
+          "vital",
+          "bacteria"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p56",
+        "startSec": 610.38,
+        "endSec": 614.86,
+        "cueIds": [
+          151
+        ],
+        "text": "Fahim suspects that sweet potato was a key addition to the recipe because its specific",
+        "tiles": [
+          "sweet",
+          "suspects",
+          "ended",
+          "national",
+          "context",
+          "fahim"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p57",
+        "startSec": 614.86,
+        "endSec": 618.76,
+        "cueIds": [
+          152
+        ],
+        "text": "starch structure ferments very aggressively once introduced to amylase.",
+        "tiles": [
+          "ferments",
+          "simple",
+          "starch",
+          "generally",
+          "travel",
+          "structure"
+        ],
+        "targets": [
+          2,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p58",
+        "startSec": 626.42,
+        "endSec": 630.72,
+        "cueIds": [
+          156
+        ],
+        "text": "They buried it soft so the dough would expand and take the exact shape of the underground",
+        "tiles": [
+          "page",
+          "common",
+          "dough",
+          "soft",
+          "wisdom",
+          "buried"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p59",
+        "startSec": 646.52,
+        "endSec": 650.64,
+        "cueIds": [
+          162
+        ],
+        "text": "It was a long-term preservation method, essentially canning food in the ground.",
+        "tiles": [
+          "preservation",
+          "effective",
+          "essentially",
+          "eating",
+          "atmosphere",
+          "method"
+        ],
+        "targets": [
+          0,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p60",
+        "startSec": 654.94,
+        "endSec": 657.96,
+        "cueIds": [
+          165
+        ],
+        "text": "Did the scientists actually taste an 800-year-old recipe?",
+        "tiles": [
+          "classified",
+          "violence",
+          "taste",
+          "freshly",
+          "scientists",
+          "recipe"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p61",
+        "startSec": 659.84,
+        "endSec": 664.18,
+        "cueIds": [
+          167
+        ],
+        "text": "Frickin actually tasted a small, unprepared piece of a freshly excavated loaf.",
+        "tiles": [
+          "tasted",
+          "frickin",
+          "local",
+          "bury",
+          "providing",
+          "small"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p62",
+        "startSec": 688.28,
+        "endSec": 692.96,
+        "cueIds": [
+          178
+        ],
+        "text": "Many of the 44 loaves were actually found buried directly inside Brazil nut groves.",
+        "tiles": [
+          "saliva",
+          "realized",
+          "loaves",
+          "fats",
+          "found",
+          "buried"
+        ],
+        "targets": [
+          2,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p63",
+        "startSec": 758.4,
+        "endSec": 761.74,
+        "cueIds": [
+          189
+        ],
+        "text": "That really points directly to the historical disruptions of the era.",
+        "tiles": [
+          "highlights",
+          "directly",
+          "methodology",
+          "historical",
+          "palm",
+          "points"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p64",
+        "startSec": 762.48,
+        "endSec": 768.04,
+        "cueIds": [
+          190
+        ],
+        "text": "If this tradition was such a brilliant, scientifically sound method for long-term food storage, why did it vanish?",
+        "tiles": [
+          "brilliant",
+          "scientifically",
+          "figuratively",
+          "tradition",
+          "functions",
+          "scraping"
+        ],
+        "targets": [
+          3,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p65",
+        "startSec": 768.62,
+        "endSec": 773.34,
+        "cueIds": [
+          191
+        ],
+        "text": "And why did Western science completely ignore the locals who still remembered what it was?",
+        "tiles": [
+          "completely",
+          "chewed",
+          "disappeared",
+          "western",
+          "wrong",
+          "science"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p66",
+        "startSec": 792.78,
+        "endSec": 796.48,
+        "cueIds": [
+          195
+        ],
+        "text": "I mean, the local communities literally called the lumps indigenous bread.",
+        "tiles": [
+          "project",
+          "called",
+          "experiment",
+          "local",
+          "communities",
+          "sources"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p67",
+        "startSec": 801.26,
+        "endSec": 804.32,
+        "cueIds": [
+          198
+        ],
+        "text": "But the scientific establishment simply dismissed that lived experience.",
+        "tiles": [
+          "describe",
+          "years",
+          "interrupted",
+          "establishment",
+          "simply",
+          "scientific"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p68",
+        "startSec": 805.28,
+        "endSec": 810.78,
+        "cueIds": [
+          199
+        ],
+        "text": "Because the lumps were mistakenly categorized as fungus, they were not treated as cultural artifacts.",
+        "tiles": [
+          "categorized",
+          "lumps",
+          "communication",
+          "mistakenly",
+          "standing",
+          "rigid"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p69",
+        "startSec": 813.1,
+        "endSec": 817.0,
+        "cueIds": [
+          201
+        ],
+        "text": "Exactly. Some field archaeologists literally threw them in the trash.",
+        "tiles": [
+          "exactly",
+          "field",
+          "archaeologists",
+          "carbonization",
+          "excavated",
+          "wheat"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p70",
+        "startSec": 836.5,
+        "endSec": 841.74,
+        "cueIds": [
+          205
+        ],
+        "text": "You know, people were using ancient 13th century indigenous bread as decorative table ornaments.",
+        "tiles": [
+          "entire",
+          "using",
+          "imaging",
+          "ancient",
+          "century",
+          "networks"
+        ],
+        "targets": [
+          1,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p71",
+        "startSec": 874.16,
+        "endSec": 877.36,
+        "cueIds": [
+          212
+        ],
+        "text": "So the initial mistake is at least procedurally understandable.",
+        "tiles": [
+          "debate",
+          "mistake",
+          "root",
+          "least",
+          "assumed",
+          "initial"
+        ],
+        "targets": [
+          5,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p72",
+        "startSec": 878.16,
+        "endSec": 882.62,
+        "cueIds": [
+          213
+        ],
+        "text": "Do you think mistaking an 800-year-old loaf of bread for a truffle for three decades is understandable?",
+        "tiles": [
+          "bread",
+          "loaf",
+          "mistaking",
+          "happened",
+          "roots",
+          "soft"
+        ],
+        "targets": [
+          2,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p73",
+        "startSec": 898.58,
+        "endSec": 902.34,
+        "cueIds": [
+          216
+        ],
+        "text": "As Ferkum herself admitted, it's hard not to have fungus on things in the Amazon.",
+        "tiles": [
+          "modern",
+          "dismissed",
+          "ferkum",
+          "herself",
+          "charcoal",
+          "admitted"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p74",
+        "startSec": 912.48,
+        "endSec": 917.0,
+        "cueIds": [
+          219
+        ],
+        "text": "That rapid categorization is basically a survival mechanism in salvage archaeology.",
+        "tiles": [
+          "categorization",
+          "aggressively",
+          "rapid",
+          "recognized",
+          "size",
+          "survival"
+        ],
+        "targets": [
+          2,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p75",
+        "startSec": 917.18,
+        "endSec": 922.8,
+        "cueIds": [
+          220
+        ],
+        "text": "I understand the pressure of a pipeline project, but the frustrating part is that they stopped asking questions.",
+        "tiles": [
+          "pipeline",
+          "understand",
+          "important",
+          "pressure",
+          "intimate",
+          "produce"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p76",
+        "startSec": 938.48,
+        "endSec": 942.82,
+        "cueIds": [
+          225
+        ],
+        "text": "In 2019, a new team formulated a different hypothesis.",
+        "tiles": [
+          "stick",
+          "scientist",
+          "different",
+          "formulated",
+          "proteins",
+          "team"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p77",
+        "startSec": 946.18,
+        "endSec": 951.56,
+        "cueIds": [
+          227
+        ],
+        "text": "They identified the starch, used radiocarbon dating, and officially corrected the historical record.",
+        "tiles": [
+          "starch",
+          "tasty",
+          "identified",
+          "used",
+          "realities",
+          "showed"
+        ],
+        "targets": [
+          2,
+          0,
+          3
+        ],
+        "noteIds": [
+          "radiocarbon_dating"
+        ]
+      },
+      {
+        "id": "ep15-p78",
+        "startSec": 978.02,
+        "endSec": 982.78,
+        "cueIds": [
+          231
+        ],
+        "text": "The historical context of that era is pretty brutal.",
+        "tiles": [
+          "context",
+          "testing",
+          "historical",
+          "uncivilized",
+          "brutal",
+          "reason"
+        ],
+        "targets": [
+          2,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p79",
+        "startSec": 983.54,
+        "endSec": 989.24,
+        "cueIds": [
+          232
+        ],
+        "text": "European colonists actively banned many traditional foods, targeting fermented beverages in particular.",
+        "tiles": [
+          "protected",
+          "colonists",
+          "spitting",
+          "specific",
+          "european",
+          "actively"
+        ],
+        "targets": [
+          4,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p80",
+        "startSec": 989.92,
+        "endSec": 994.62,
+        "cueIds": [
+          233
+        ],
+        "text": "They forced the local economy to run almost exclusively on dried maniolk flour,",
+        "tiles": [
+          "economy",
+          "forced",
+          "holding",
+          "test",
+          "consume",
+          "local"
+        ],
+        "targets": [
+          1,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p81",
+        "startSec": 995.12,
+        "endSec": 999.06,
+        "cueIds": [
+          234
+        ],
+        "text": "because flour was easy for the colonizers to store, tax, and sell.",
+        "tiles": [
+          "fahim",
+          "observed",
+          "feels",
+          "colonizers",
+          "flour",
+          "easy"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p82",
+        "startSec": 999.58,
+        "endSec": 1003.02,
+        "cueIds": [
+          235
+        ],
+        "text": "So foods that were designed purely for local community survival,",
+        "tiles": [
+          "designed",
+          "evidence",
+          "paulo",
+          "quartz",
+          "purely",
+          "foods"
+        ],
+        "targets": [
+          5,
+          0,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p83",
+        "startSec": 1003.02,
+        "endSec": 1007.84,
+        "cueIds": [
+          236
+        ],
+        "text": "like these buried emergency breads, were heavily discouraged or outright banned.",
+        "tiles": [
+          "emergency",
+          "leads",
+          "obvious",
+          "breads",
+          "buried",
+          "clay"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p84",
+        "startSec": 1010.76,
+        "endSec": 1015.6,
+        "cueIds": [
+          238
+        ],
+        "text": "And that deliberate disruption created a stigma that had a lasting silencing impact.",
+        "tiles": [
+          "deliberate",
+          "figure",
+          "overlook",
+          "disruption",
+          "created",
+          "preservation"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p85",
+        "startSec": 1015.88,
+        "endSec": 1020.46,
+        "cueIds": [
+          239
+        ],
+        "text": "You mentioned the Myra potato earlier, the massive 200-kilogram tuber.",
+        "tiles": [
+          "ferment",
+          "vercom",
+          "potato",
+          "mentioned",
+          "myra",
+          "supposed"
+        ],
+        "targets": [
+          3,
+          4,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p86",
+        "startSec": 1029.42,
+        "endSec": 1033.88,
+        "cueIds": [
+          242
+        ],
+        "text": "He wrote down that it was an incredibly important food source for the Amazonian people.",
+        "tiles": [
+          "mislabeled",
+          "important",
+          "daniel",
+          "wrote",
+          "incredibly",
+          "unprepared"
+        ],
+        "targets": [
+          3,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p87",
+        "startSec": 1034.52,
+        "endSec": 1038.7,
+        "cueIds": [
+          243
+        ],
+        "text": "And then it just disappeared from the historical and scientific records.",
+        "tiles": [
+          "historical",
+          "practical",
+          "refrigerator",
+          "scientific",
+          "together",
+          "disappeared"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p88",
+        "startSec": 1039.26,
+        "endSec": 1043.56,
+        "cueIds": [
+          244
+        ],
+        "text": "Modern botanists basically assumed the plant, or at least the knowledge of how to eat it, was gone.",
+        "tiles": [
+          "modern",
+          "thickly",
+          "corrected",
+          "botanists",
+          "system",
+          "assumed"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p89",
+        "startSec": 1052.94,
+        "endSec": 1056.3,
+        "cueIds": [
+          247
+        ],
+        "text": "And he witnessed them preparing and eating the Mara potato.",
+        "tiles": [
+          "eating",
+          "treated",
+          "preparing",
+          "canning",
+          "tension",
+          "witnessed"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p90",
+        "startSec": 1056.84,
+        "endSec": 1061.72,
+        "cueIds": [
+          248
+        ],
+        "text": "So the tuber hadn't vanished at all. The people had simply stopped talking to outsiders about it.",
+        "tiles": [
+          "locals",
+          "insects",
+          "vanished",
+          "tuber",
+          "different",
+          "simply"
+        ],
+        "targets": [
+          3,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p91",
+        "startSec": 1061.72,
+        "endSec": 1067.18,
+        "cueIds": [
+          249
+        ],
+        "text": "Exactly. And the interaction he had with them is just heartbreaking. He asked the community,",
+        "tiles": [
+          "heartbreaking",
+          "disruptions",
+          "interaction",
+          "exactly",
+          "ingredient",
+          "directly"
+        ],
+        "targets": [
+          3,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p92",
+        "startSec": 1067.36,
+        "endSec": 1071.74,
+        "cueIds": [
+          250
+        ],
+        "text": "why didn't you tell us about this plant before? And their response to him was simply, well,",
+        "tiles": [
+          "plant",
+          "destroy",
+          "response",
+          "break",
+          "tell",
+          "anymore"
+        ],
+        "targets": [
+          4,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p93",
+        "startSec": 1072.16,
+        "endSec": 1077.04,
+        "cueIds": [
+          251
+        ],
+        "text": "you never asked. Wow. That perfectly captures the massive communication breakdown.",
+        "tiles": [
+          "original",
+          "never",
+          "asked",
+          "perfectly",
+          "correct",
+          "breaks"
+        ],
+        "targets": [
+          1,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p94",
+        "startSec": 1077.7,
+        "endSec": 1081.38,
+        "cueIds": [
+          252
+        ],
+        "text": "Firkin believes that colonial narratives successfully cast these traditional food",
+        "tiles": [
+          "necessary",
+          "ahead",
+          "colonial",
+          "expand",
+          "firkin",
+          "believes"
+        ],
+        "targets": [
+          4,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p95",
+        "startSec": 1081.38,
+        "endSec": 1085.82,
+        "cueIds": [
+          253
+        ],
+        "text": "practices, especially anything involving fermentation by chewing and spitting,",
+        "tiles": [
+          "believes",
+          "potential",
+          "discouraged",
+          "involving",
+          "especially",
+          "practices"
+        ],
+        "targets": [
+          5,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p96",
+        "startSec": 1086.04,
+        "endSec": 1091.44,
+        "cueIds": [
+          254
+        ],
+        "text": "as dirty or uncivilized. So to protect their culture from judgment and regulation,",
+        "tiles": [
+          "dirty",
+          "protect",
+          "force",
+          "questions",
+          "uncivilized",
+          "federal"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p97",
+        "startSec": 1092.3,
+        "endSec": 1096.12,
+        "cueIds": [
+          255
+        ],
+        "text": "Indigenous people took the knowledge underground, both literally and figuratively.",
+        "tiles": [
+          "took",
+          "gaps",
+          "signature",
+          "knowledge",
+          "indigenous",
+          "analysis"
+        ],
+        "targets": [
+          4,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p98",
+        "startSec": 1096.12,
+        "endSec": 1101.74,
+        "cueIds": [
+          256
+        ],
+        "text": "We ended up with a situation where deep local wisdom was hidden due to colonial trauma,",
+        "tiles": [
+          "ended",
+          "situation",
+          "turns",
+          "deep",
+          "quoting",
+          "involving"
+        ],
+        "targets": [
+          0,
+          1,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p99",
+        "startSec": 1115.9,
+        "endSec": 1119.8,
+        "cueIds": [
+          259
+        ],
+        "text": "You need the indigenous archaeologist fighting for the cultural value of the artifacts.",
+        "tiles": [
+          "blind",
+          "indigenous",
+          "vulnerability",
+          "suspects",
+          "archaeologist",
+          "need"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p100",
+        "startSec": 1120.46,
+        "endSec": 1124.54,
+        "cueIds": [
+          260
+        ],
+        "text": "Right. You need the local communities feeling safe enough to share their lived history.",
+        "tiles": [
+          "local",
+          "brazil",
+          "communities",
+          "explore",
+          "migrations",
+          "need"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p101",
+        "startSec": 1125.0,
+        "endSec": 1128.84,
+        "cueIds": [
+          261
+        ],
+        "text": "And you need the advanced microscopy to analyze the starch grain damage.",
+        "tiles": [
+          "need",
+          "confidence",
+          "advanced",
+          "microscopy",
+          "flaw",
+          "confirmed"
+        ],
+        "targets": [
+          0,
+          2,
+          3
+        ],
+        "noteIds": [
+          "starch_grains"
+        ]
+      },
+      {
+        "id": "ep15-p102",
+        "startSec": 1131.62,
+        "endSec": 1136.26,
+        "cueIds": [
+          263
+        ],
+        "text": "And when we finally look at the whole picture objectively, we see pure scientific ingenuity.",
+        "tiles": [
+          "finally",
+          "situation",
+          "strange",
+          "whole",
+          "dating",
+          "look"
+        ],
+        "targets": [
+          0,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p103",
+        "startSec": 1137.02,
+        "endSec": 1140.18,
+        "cueIds": [
+          264
+        ],
+        "text": "Yeah. As Ferkum notes, before the invention of the modern refrigerator,",
+        "tiles": [
+          "notes",
+          "invention",
+          "sourdough",
+          "inside",
+          "ferkum",
+          "blinded"
+        ],
+        "targets": [
+          4,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p104",
+        "startSec": 1140.5,
+        "endSec": 1143.54,
+        "cueIds": [
+          265
+        ],
+        "text": "mastering fermentation was a brilliant method of conservation.",
+        "tiles": [
+          "brilliant",
+          "possible",
+          "mastering",
+          "fermentation",
+          "captures",
+          "breakthrough"
+        ],
+        "targets": [
+          2,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p105",
+        "startSec": 1144.5,
+        "endSec": 1147.76,
+        "cueIds": [
+          266
+        ],
+        "text": "And burying food is actually still a common practice along the Rio Negro today.",
+        "tiles": [
+          "species",
+          "burying",
+          "wars",
+          "common",
+          "highly",
+          "food"
+        ],
+        "targets": [
+          1,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p106",
+        "startSec": 1148.58,
+        "endSec": 1151.74,
+        "cueIds": [
+          267
+        ],
+        "text": "The Baniwa people store fruit pulp in deep pits lined with palm leaves,",
+        "tiles": [
+          "hands",
+          "store",
+          "same",
+          "baniwa",
+          "fruit",
+          "source"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p107",
+        "startSec": 1152.38,
+        "endSec": 1156.24,
+        "cueIds": [
+          268
+        ],
+        "text": "leave it safely submerged for an entire year, and then dig it up to make porridge.",
+        "tiles": [
+          "indigenous",
+          "dirty",
+          "leave",
+          "team",
+          "submerged",
+          "safely"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p108",
+        "startSec": 1159.66,
+        "endSec": 1163.68,
+        "cueIds": [
+          270
+        ],
+        "text": "date back to a highly turbulent period of regional migrations and wars.",
+        "tiles": [
+          "date",
+          "identify",
+          "uniquely",
+          "highly",
+          "keep",
+          "turbulent"
+        ],
+        "targets": [
+          0,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p109",
+        "startSec": 1169.46,
+        "endSec": 1173.36,
+        "cueIds": [
+          273
+        ],
+        "text": "Ferkum says they do not rule out that burying bread was related to food insecurity",
+        "tiles": [
+          "protect",
+          "plant",
+          "turbulent",
+          "rule",
+          "burying",
+          "ferkum"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": [
+          "food_insecurity"
+        ]
+      },
+      {
+        "id": "ep15-p110",
+        "startSec": 1173.36,
+        "endSec": 1177.74,
+        "cueIds": [
+          274
+        ],
+        "text": "and hiding resources, but she insists it wasn't just a desperate famine ration.",
+        "tiles": [
+          "insists",
+          "journey",
+          "answer",
+          "hiding",
+          "witnessed",
+          "resources"
+        ],
+        "targets": [
+          3,
+          5,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep15-p111",
+        "startSec": 1177.76,
+        "endSec": 1181.9,
+        "cueIds": [
+          275
+        ],
+        "text": "She said, quote, it was a cultural choice. It is a cultural recipe.",
+        "tiles": [
+          "based",
+          "choice",
+          "cultural",
+          "look",
+          "quote",
+          "bulldozer"
+        ],
+        "targets": [
+          4,
+          2,
+          1
+        ],
+        "noteIds": [
+          "cultural_recipe"
+        ]
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep15-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 7,
+        "answerCueId": 8,
+        "promptStartSec": 41.78,
+        "promptEndSec": 46.26,
+        "promptText": "It is dark and crested on the outside, but pale on the inside.",
+        "answerStartSec": 46.6,
+        "answerEndSec": 49.0,
+        "answerText": "So the big question is, what do you do with it?",
+        "choices": [
+          "So the big question is, what do you do with it?",
+          "So they just assumed the food was always consumed immediately.",
+          "So bread made from plant roots would just be absolutely packed with it?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 11,
+        "answerCueId": 12,
+        "promptStartSec": 60.54,
+        "promptEndSec": 65.54,
+        "promptText": "But in the Amazon, local communities have been digging up these exact lumps for generations.",
+        "answerStartSec": 66.14,
+        "answerEndSec": 70.96,
+        "answerText": "They actually call them pies de indio, which translates directly to indigenous breads.",
+        "choices": [
+          "They actually call them pies de indio, which translates directly to indigenous breads.",
+          "I mean, I have to push back on the logic of that original experiment.",
+          "Frickin actually tasted a small, unprepared piece of a freshly excavated loaf."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "dig_up"
+        ]
+      },
+      {
+        "id": "ep15-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 42,
+        "answerCueId": 43,
+        "promptStartSec": 197.68,
+        "promptEndSec": 200.1,
+        "promptText": "It just means the environment allowed mold to consume it.",
+        "answerStartSec": 200.22,
+        "answerEndSec": 203.44,
+        "answerText": "That analogy perfectly captures the flaw in their methodology.",
+        "choices": [
+          "That analogy perfectly captures the flaw in their methodology.",
+          "Which brings us back to the impact of colonialism.",
+          "They said it was just an underground fungus."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 43,
+        "answerCueId": 44,
+        "promptStartSec": 200.22,
+        "promptEndSec": 203.44,
+        "promptText": "That analogy perfectly captures the flaw in their methodology.",
+        "answerStartSec": 203.44,
+        "answerEndSec": 206.86,
+        "answerText": "They confuse the decay process with the actual object itself.",
+        "choices": [
+          "They confuse the decay process with the actual object itself.",
+          "That rapid categorization is basically a survival mechanism in salvage archaeology.",
+          "They applied better tools like the microscope."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 56,
+        "answerCueId": 57,
+        "promptStartSec": 246.68,
+        "promptEndSec": 249.32,
+        "promptText": "Plants, on the other hand, store their energy as starch.",
+        "answerStartSec": 250.12,
+        "answerEndSec": 253.24,
+        "answerText": "So bread made from plant roots would just be absolutely packed with it?",
+        "choices": [
+          "So bread made from plant roots would just be absolutely packed with it?",
+          "So the big question is, what do you do with it?",
+          "So they can actually see the physical scars of the baking process on a cellular level."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b06",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 61,
+        "answerCueId": 62,
+        "promptStartSec": 268.34,
+        "promptEndSec": 270.64,
+        "promptText": "Organic survival is extremely rare.",
+        "answerStartSec": 270.64,
+        "answerEndSec": 275.14,
+        "answerText": "Yeah, the Amazon is pretty much the ultimate hostile environment for preservation.",
+        "choices": [
+          "Yeah, the Amazon is pretty much the ultimate hostile environment for preservation.",
+          "Yeah, the archaeological record for soft food was essentially a blank page.",
+          "Yeah, because amylase is an enzyme found in human saliva."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 117,
+        "answerCueId": 118,
+        "promptStartSec": 465.66,
+        "promptEndSec": 467.9,
+        "promptText": "That is incredibly labor-intensive preparation.",
+        "answerStartSec": 468.46,
+        "answerEndSec": 471.9,
+        "answerText": "It sounds a lot like preparing fugu, the Japanese puffer fish.",
+        "choices": [
+          "It sounds a lot like preparing fugu, the Japanese puffer fish.",
+          "The carbonization, basically burning it to pure carbon, prevented bacteria from eating it.",
+          "You need the indigenous archaeologist fighting for the cultural value of the artifacts."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b08",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 120,
+        "answerCueId": 121,
+        "promptStartSec": 479.22,
+        "promptEndSec": 481.82,
+        "promptText": "You definitely have to really know what you were doing.",
+        "answerStartSec": 482.26,
+        "answerEndSec": 485.88,
+        "answerText": "And that deep botanical knowledge extended to their choice of crops, too.",
+        "choices": [
+          "And that deep botanical knowledge extended to their choice of crops, too.",
+          "And he witnessed them preparing and eating the Mara potato.",
+          "And when we finally look at the whole picture objectively, we see pure scientific ingenuity."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 121,
+        "answerCueId": 122,
+        "promptStartSec": 482.26,
+        "promptEndSec": 485.88,
+        "promptText": "And that deep botanical knowledge extended to their choice of crops, too.",
+        "answerStartSec": 486.66,
+        "answerEndSec": 488.82,
+        "answerText": "Did they check for corn or anything like that?",
+        "choices": [
+          "Did they check for corn or anything like that?",
+          "Because different plant species have uniquely shaped starch grains.",
+          "In 2019, a new team formulated a different hypothesis."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b10",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 129,
+        "answerCueId": 130,
+        "promptStartSec": 515.82,
+        "promptEndSec": 518.24,
+        "promptText": "But roots and tubers do not naturally contain gluten.",
+        "answerStartSec": 518.9,
+        "answerEndSec": 523.28,
+        "answerText": "Wheat bread gets its fluffy texture because gluten proteins stretch like balloons to trap gas.",
+        "choices": [
+          "Wheat bread gets its fluffy texture because gluten proteins stretch like balloons to trap gas.",
+          "As Ferkum herself admitted, it's hard not to have fungus on things in the Amazon.",
+          "It is a tuber that can grow up to 200 kilograms."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b11",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 131,
+        "answerCueId": 132,
+        "promptStartSec": 523.62,
+        "promptEndSec": 525.64,
+        "promptText": "Right, so how do they make it stick together?",
+        "answerStartSec": 526.1,
+        "answerEndSec": 528.98,
+        "answerText": "Yeah, how do they bind this root vegetable dough without gluten?",
+        "choices": [
+          "Yeah, how do they bind this root vegetable dough without gluten?",
+          "Yeah, because amylase is an enzyme found in human saliva.",
+          "Yeah, the Amazon is pretty much the ultimate hostile environment for preservation."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b12",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 134,
+        "answerCueId": 135,
+        "promptStartSec": 535.34,
+        "promptEndSec": 539.74,
+        "promptText": "One was dense and fibrous, heavily mixed with charcoal and quartz greens.",
+        "answerStartSec": 539.92,
+        "answerEndSec": 543.1,
+        "answerText": "Probably because they were baked directly in ground ovens, absorbing the earth around them.",
+        "choices": [
+          "Probably because they were baked directly in ground ovens, absorbing the earth around them.",
+          "It sounds a lot like preparing fugu, the Japanese puffer fish.",
+          "Indigenous people took the knowledge underground, both literally and figuratively."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b13",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 141,
+        "answerCueId": 142,
+        "promptStartSec": 559.76,
+        "promptEndSec": 563.36,
+        "promptText": "Which employs a very specific and very intimate preparation method.",
+        "answerStartSec": 563.36,
+        "answerEndSec": 566.78,
+        "answerText": "Yeah, because amylase is an enzyme found in human saliva.",
+        "choices": [
+          "Yeah, because amylase is an enzyme found in human saliva.",
+          "Yeah, how do they bind this root vegetable dough without gluten?",
+          "Yeah, the sources definitely highlight that tension."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b14",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 154,
+        "answerCueId": 155,
+        "promptStartSec": 620.7,
+        "promptEndSec": 622.9,
+        "promptText": "But that brings up a mechanical question.",
+        "answerStartSec": 623.6,
+        "answerEndSec": 625.9,
+        "answerText": "Why bury the dough while it is still soft?",
+        "choices": [
+          "Why bury the dough while it is still soft?",
+          "Did the scientists actually taste an 800-year-old recipe?",
+          "The researchers in Manaus ran an isolation experiment."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b15",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 161,
+        "answerCueId": 162,
+        "promptStartSec": 643.44,
+        "promptEndSec": 646.04,
+        "promptText": "So they were sealing them to create an anaerobic environment.",
+        "answerStartSec": 646.52,
+        "answerEndSec": 650.64,
+        "answerText": "It was a long-term preservation method, essentially canning food in the ground.",
+        "choices": [
+          "It was a long-term preservation method, essentially canning food in the ground.",
+          "They actually call them pies de indio, which translates directly to indigenous breads.",
+          "It's kind of like finding an old sandwich in the back of your refrigerator."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b16",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 173,
+        "answerCueId": 174,
+        "promptStartSec": 674.76,
+        "promptEndSec": 677.42,
+        "promptText": "Not very, very tasty, but with potential.",
+        "answerStartSec": 678.14,
+        "answerEndSec": 680.66,
+        "answerText": "That is the most diplomatic food review possible.",
+        "choices": [
+          "That is the most diplomatic food review possible.",
+          "That analogy perfectly captures the flaw in their methodology.",
+          "It just means the environment allowed mold to consume it."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b17",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 188,
+        "answerCueId": 189,
+        "promptStartSec": 755.9,
+        "promptEndSec": 758.18,
+        "promptText": "It is a snapshot of interrupted life.",
+        "answerStartSec": 758.4,
+        "answerEndSec": 761.74,
+        "answerText": "That really points directly to the historical disruptions of the era.",
+        "choices": [
+          "That really points directly to the historical disruptions of the era.",
+          "Which employs a very specific and very intimate preparation method.",
+          "Archaeologists generally assumed ancient Amazonians only made flatbreads."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b18",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 193,
+        "answerCueId": 194,
+        "promptStartSec": 785.54,
+        "promptEndSec": 788.5,
+        "promptText": "Yeah, the sources definitely highlight that tension.",
+        "answerStartSec": 789.04,
+        "answerEndSec": 791.84,
+        "answerText": "Reading this part of the source material was genuinely frustrating.",
+        "choices": [
+          "Reading this part of the source material was genuinely frustrating.",
+          "Plants, on the other hand, store their energy as starch.",
+          "Were those confirmed in the microscopic recipe?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b19",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 225,
+        "answerCueId": 226,
+        "promptStartSec": 938.48,
+        "promptEndSec": 942.82,
+        "promptText": "In 2019, a new team formulated a different hypothesis.",
+        "answerStartSec": 942.82,
+        "answerEndSec": 945.52,
+        "answerText": "They applied better tools like the microscope.",
+        "choices": [
+          "They applied better tools like the microscope.",
+          "It is basically microscopic forensic science.",
+          "Like something similar to tortillas?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep15-b20",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 242,
+        "answerCueId": 243,
+        "promptStartSec": 1029.42,
+        "promptEndSec": 1033.88,
+        "promptText": "He wrote down that it was an incredibly important food source for the Amazonian people.",
+        "answerStartSec": 1034.52,
+        "answerEndSec": 1038.7,
+        "answerText": "And then it just disappeared from the historical and scientific records.",
+        "choices": [
+          "And then it just disappeared from the historical and scientific records.",
+          "And that deep botanical knowledge extended to their choice of crops, too.",
+          "And predictably, a massive fungus grew all over the samples."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
+  }
+}

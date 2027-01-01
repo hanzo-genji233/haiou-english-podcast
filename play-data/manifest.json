@@ -1,11 +1,57 @@
 {
   "version": "1.0",
-  "generatedAt": "2026-12-31T08:16:08+08:00",
+  "generatedAt": "2027-01-01T08:15:03+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
   },
   "episodes": [
+    {
+      "number": 15,
+      "slug": "ep15",
+      "title": "EP15｜亚马逊原住民面包其实是面包：被误认成真菌几十年，最老的来自 13 世纪",
+      "shortTitle": "亚马逊原住民面包其实是面包：",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep15.mp3",
+      "gameAudio": "audio-game/ep15.mp3",
+      "notesHtml": "notes/ep15.html",
+      "duration_s": 1265.37,
+      "echo_start_s": 1194.4,
+      "phrases": [
+        "dig up",
+        "turn out",
+        "date to"
+      ],
+      "dataFile": "play-data/ep15.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      },
+      "arcadeV2": {
+        "ready": true,
+        "rev": "b3816dfe",
+        "starter": "p_c102_c261_starch",
+        "switch": 14,
+        "court": 14,
+        "stealth": 8,
+        "noteHits": 8,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "ebbbbd63",
+        "press": 111,
+        "bell": 20,
+        "bellDisjoint": 18,
+        "topicHard": 1,
+        "reason": ""
+      }
+    },
     {
       "number": 14,
       "slug": "ep14",

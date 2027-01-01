@@ -8,7 +8,7 @@
     <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     <language>zh-cn</language>
     <copyright>© 2026 海鸥英语 · BGM City Sunshine (CC0 1.0)</copyright>
-    <lastBuildDate>Thu, 31 Dec 2026 00:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:15:03 +0000</lastBuildDate>
     <atom:link href="https://hanzo-genji233.github.io/haiou-english-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>欢迎来到《海鸥英语》！每期挑选一个你本来就想看的热门话题——消费商业、科技隐私、AI 前沿、生活争议——用 14–20 分钟地道美式双人英文对谈聊透背后逻辑，片尾附 3 个高频表达纯人声跟读与完整讲义。不背单词、不装老师，通勤路上轻松磨顺耳朵。片头与片尾配乐：City Sunshine (Kevin MacLeod / FreePD, CC0 1.0 Public Domain)。</description>
     <itunes:subtitle>听热点，磨耳朵，用英文对谈聊透今天的新鲜事</itunes:subtitle>
@@ -30,6 +30,30 @@
       <title>海鸥英语</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/</link>
     </image>
+    <item>
+      <title>EP15｜亚马逊原住民面包其实是面包：被误认成真菌几十年，最老的来自 13 世纪</title>
+      <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep15</link>
+      <guid isPermaLink="false">haiou-ep15</guid>
+      <pubDate>Fri, 01 Jan 2027 08:15:03 +0800</pubDate>
+      <description>亚马逊的 pães-de-índio 被科学家当成地下真菌几十年，圣保罗大学团队分析 44 块样本确认是 13 世纪起制作、故意埋藏储存的面包。当地人一直是对的——殖民史又如何抹掉了一套饮食传统？
+
+⏱ 00:00 开场导读 · 19:54 片尾 3 个短语跟读
+🎯 片尾跟读：dig up / turn out / date to
+📰 参考：Ars Technica: Amazon's indigenous breads, thought to be a fungus, were actually bread (https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/)
+📄 字幕：https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep15.srt
+📝 讲义：https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep15.html</description>
+      <content:encoded><![CDATA[<p>亚马逊的 pães-de-índio 被科学家当成地下真菌几十年，圣保罗大学团队分析 44 块样本确认是 13 世纪起制作、故意埋藏储存的面包。当地人一直是对的——殖民史又如何抹掉了一套饮食传统？</p><p><strong>⏱ 章节时间轴：</strong>00:00 开场导读 · 19:54 片尾 3 个短语跟读</p><p><strong>🎯 片尾跟读：</strong><code>dig up</code> / <code>turn out</code> / <code>date to</code></p><p><strong>📰 原始参考：</strong><a href="https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/">Ars Technica: Amazon&#x27;s indigenous breads, thought to be a fungus, were actually bread</a></p><p><strong>📄 配套材料：</strong><a href="https://hanzo-genji233.github.io/haiou-english-podcast/subtitles/ep15.srt">对齐英文字幕 SRT</a> · <a href="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep15.html">中文学习讲义（网页版）</a></p>]]></content:encoded>
+      <enclosure url="https://hanzo-genji233.github.io/haiou-english-podcast/audio/ep15.mp3" length="20246567" type="audio/mpeg"/>
+      <itunes:title>EP15｜亚马逊原住民面包其实是面包：被误认成真菌几十年，最老的来自 13 世纪</itunes:title>
+      <itunes:author>金金</itunes:author>
+      <itunes:summary>亚马逊的 pães-de-índio 被科学家当成地下真菌几十年，圣保罗大学团队分析 44 块样本确认是 13 世纪起制作、故意埋藏储存的面包。当地人一直是对的——殖民史又如何抹掉了一套饮食传统？</itunes:summary>
+      <itunes:duration>00:21:05</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg"/>
+    </item>
     <item>
       <title>EP14｜Gucci 母公司老板道歉：我们像「挤牛奶」一样榨大客户？</title>
       <link>https://hanzo-genji233.github.io/haiou-english-podcast/#ep14</link>

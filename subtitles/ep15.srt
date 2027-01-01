@@ -1,0 +1,1199 @@
+1
+00:00:00,388 --> 00:00:08,834
+欢迎来到海鸥英语，把你本来就想看的热点，换成英文对谈再听一遍。话不多说，直接开聊。
+
+2
+00:00:08,897 --> 00:00:17,877
+So imagine you are walking along a dense forest trail, or maybe you are just planting some seeds in your backyard garden.
+
+3
+00:00:18,077 --> 00:00:19,417
+Right, just the normal day outside.
+
+4
+00:00:19,717 --> 00:00:29,217
+Yeah, exactly. And suddenly, your shovel hits something unusual. You reach down, and you dig up this strange, dark lump.
+
+5
+00:00:29,457 --> 00:00:34,797
+And it feels surprisingly soft, right? Like when it first comes out of the ground, it definitely is not a rock.
+
+6
+00:00:34,797 --> 00:00:41,277
+No, not a rock at all. It looks a bit like a dirty potato or maybe a forgotten lump of old heavy dough.
+
+7
+00:00:41,777 --> 00:00:46,257
+It is dark and crested on the outside, but pale on the inside.
+
+8
+00:00:46,597 --> 00:00:48,997
+So the big question is, what do you do with it?
+
+9
+00:00:49,297 --> 00:00:54,697
+Right. Do you slice it up and fry it in a pan for breakfast? Or do you call a scientist to investigate?
+
+10
+00:00:55,417 --> 00:01:00,537
+Well, I mean, most people would probably just toss it over the fence or throw it in the compost bin without a second thought.
+
+11
+00:01:00,537 --> 00:01:05,537
+But in the Amazon, local communities have been digging up these exact lumps for generations.
+
+12
+00:01:06,137 --> 00:01:10,957
+They actually call them pies de indio, which translates directly to indigenous breads.
+
+13
+00:01:11,577 --> 00:01:12,797
+And they actually eat them.
+
+14
+00:01:13,277 --> 00:01:16,677
+Which is fascinating because it sets up this massive historical conflict.
+
+15
+00:01:17,217 --> 00:01:23,477
+For decades, the mainstream scientific community insisted that the locals were, well, completely wrong about their own food.
+
+16
+00:01:23,877 --> 00:01:28,097
+Yeah. Scientists looked at these lumps and declared that they were absolutely not bread.
+
+17
+00:01:28,097 --> 00:01:30,177
+They said it was just an underground fungus.
+
+18
+00:01:30,537 --> 00:01:31,817
+Which we now know was incorrect.
+
+19
+00:01:32,177 --> 00:01:32,517
+Exactly.
+
+20
+00:01:32,917 --> 00:01:44,297
+So to figure out how history got this so wrong, we are doing a deep dive today into a really interesting breakdown from Ars Technica alongside the original archaeological study from the University of Sao Paulo.
+
+21
+00:01:44,417 --> 00:01:51,677
+Our mission for this deep dive is to uncover not just the microscopic recipe of this ancient bread, but to understand how it was preserved.
+
+22
+00:01:52,277 --> 00:01:59,617
+And we also want to explore the arguments around why science ignored the locals, who, as it turns out, had the answer all along.
+
+23
+00:01:59,737 --> 00:01:59,857
+Right.
+
+24
+00:02:00,537 --> 00:02:07,057
+So to understand the origin of this massive scientific misunderstanding, we have to look at the Amazonian environment itself.
+
+25
+00:02:07,457 --> 00:02:09,857
+And a very misleading experiment from the 1990s.
+
+26
+00:02:09,917 --> 00:02:11,497
+Yes, that experiment is key.
+
+27
+00:02:12,017 --> 00:02:19,357
+Researchers at Brazil's National Institute of Amazonian Research in Manaus decided to test these lumps to see what they were.
+
+28
+00:02:19,357 --> 00:02:20,617
+So what did they actually do?
+
+29
+00:02:21,017 --> 00:02:28,137
+Well, they took three samples, placed them in a box filled with local soil, and basically just left them in a dark room for a few days to see what would happen.
+
+30
+00:02:28,137 --> 00:02:31,197
+And predictably, a massive fungus grew all over the samples.
+
+31
+00:02:31,617 --> 00:02:39,137
+Right. Because of that rapid fungal growth, the lumps were officially classified in the scientific literature as the mycelium of an edible fungus.
+
+32
+00:02:39,517 --> 00:02:43,637
+Just to clarify, mycelium is essentially the root-like structure of a fungus, right?
+
+33
+00:02:43,837 --> 00:02:56,097
+Exactly. And as Laura Pereira-Ferkum, who is the lead archaeologist from the University of Sao Paulo on this new study, pointed out, the scientific establishment basically thought it was like an Amazonian truffle.
+
+34
+00:02:56,097 --> 00:02:59,177
+I mean, I have to push back on the logic of that original experiment.
+
+35
+00:02:59,297 --> 00:03:00,117
+It seems so flawed.
+
+36
+00:03:00,477 --> 00:03:00,697
+How so?
+
+37
+00:03:01,197 --> 00:03:05,257
+Well, putting a mystery object in dark, damp, tropical soil and waiting for fungus to grow.
+
+38
+00:03:05,577 --> 00:03:08,037
+It's kind of like finding an old sandwich in the back of your refrigerator.
+
+39
+00:03:08,537 --> 00:03:10,137
+Oh, I see where you were going with this.
+
+40
+00:03:10,277 --> 00:03:10,437
+Yeah.
+
+41
+00:03:10,817 --> 00:03:17,057
+Just because the sandwich is completely covered in green fuzz does not mean the object itself is a mold spore.
+
+42
+00:03:17,677 --> 00:03:20,097
+It just means the environment allowed mold to consume it.
+
+43
+00:03:20,217 --> 00:03:23,437
+That analogy perfectly captures the flaw in their methodology.
+
+44
+00:03:23,437 --> 00:03:26,857
+They confuse the decay process with the actual object itself.
+
+45
+00:03:27,377 --> 00:03:32,537
+So if tropical soils are basically these giant compost piles that destroy most organic remains,
+
+46
+00:03:32,697 --> 00:03:36,157
+and these lumps just looked like moldy rocks,
+
+47
+00:03:36,357 --> 00:03:39,977
+how did a modern team finally realize they were actually baking ingredients?
+
+48
+00:03:40,517 --> 00:03:47,497
+The big breakthrough happened fairly recently in 2019 just by utilizing basic microscopy.
+
+49
+00:03:47,997 --> 00:03:48,297
+Really?
+
+50
+00:03:48,537 --> 00:03:48,717
+Yeah.
+
+51
+00:03:48,797 --> 00:03:49,397
+Just a microscope?
+
+52
+00:03:49,397 --> 00:03:49,677
+Yeah.
+
+53
+00:03:49,677 --> 00:03:57,657
+Yeah. Ferkum's team took a tiny scraping from a sample, put it under a microscope, and they found a massive concentration of starch grains.
+
+54
+00:03:57,797 --> 00:04:00,877
+Oh, wow. And fungi do not produce starch, right?
+
+55
+00:04:00,877 --> 00:04:06,397
+Exactly. Fungal cell walls are made of chitin, which is the same stuff you find in crab shells.
+
+56
+00:04:06,677 --> 00:04:09,317
+Plants, on the other hand, store their energy as starch.
+
+57
+00:04:10,117 --> 00:04:13,237
+So bread made from plant roots would just be absolutely packed with it?
+
+58
+00:04:13,377 --> 00:04:19,657
+Right. Quoting Ferkum directly on that moment of discovery, she said they were like, okay, it's not a fungus.
+
+59
+00:04:20,497 --> 00:04:22,177
+It seems so obvious in hindsight.
+
+60
+00:04:23,017 --> 00:04:27,417
+But, you know, tropical soils are absolutely teeming with microbes and hungry insects.
+
+61
+00:04:28,337 --> 00:04:30,637
+Organic survival is extremely rare.
+
+62
+00:04:30,637 --> 00:04:35,137
+Yeah, the Amazon is pretty much the ultimate hostile environment for preservation.
+
+63
+00:04:35,457 --> 00:04:40,397
+To give you a point of comparison, the oldest known bread in the world was found in Jordan.
+
+64
+00:04:40,977 --> 00:04:43,837
+And that dates back about 14,400 years, right?
+
+65
+00:04:44,037 --> 00:04:44,477
+It does.
+
+66
+00:04:44,477 --> 00:04:49,797
+But that ancient bread only survived because it turned into charred crumbs that fell into a fire.
+
+67
+00:04:50,357 --> 00:04:55,617
+The carbonization, basically burning it to pure carbon, prevented bacteria from eating it.
+
+68
+00:04:56,017 --> 00:05:03,477
+Right. But in the Amazon, Vercom noted that they didn't have any record of research that could identify bread pieces in archaeological sites.
+
+69
+00:05:03,717 --> 00:05:07,557
+Yeah, the archaeological record for soft food was essentially a blank page.
+
+70
+00:05:08,037 --> 00:05:12,317
+Archaeologists generally assumed ancient Amazonians only made flatbreads.
+
+71
+00:05:12,317 --> 00:05:14,697
+Like something similar to tortillas?
+
+72
+00:05:15,117 --> 00:05:15,577
+Kind of.
+
+73
+00:05:15,657 --> 00:05:20,177
+They make something called beijoux, which is like a thick tapioca flatbread that is still
+
+74
+00:05:20,177 --> 00:05:21,097
+eaten widely today.
+
+75
+00:05:21,817 --> 00:05:25,877
+The scientists assumed this was the only baking method because they kept finding the large
+
+76
+00:05:25,877 --> 00:05:29,017
+ceramic griddles used to bake beijoux at excavation sites.
+
+77
+00:05:29,157 --> 00:05:29,577
+I see.
+
+78
+00:05:29,937 --> 00:05:33,497
+So they found the heavy kitchen equipment that survives rot, but never the actual food
+
+79
+00:05:33,497 --> 00:05:33,857
+itself.
+
+80
+00:05:34,117 --> 00:05:36,637
+So they just assumed the food was always consumed immediately.
+
+81
+00:05:37,257 --> 00:05:37,737
+Exactly.
+
+82
+00:05:38,097 --> 00:05:41,197
+Until they realized the stored food was staring them right in the face.
+
+83
+00:05:41,197 --> 00:05:43,297
+mislabeled in museum drawers as a truffle.
+
+84
+00:05:43,457 --> 00:05:44,417
+That is wild.
+
+85
+00:05:45,117 --> 00:05:47,957
+So once researchers realized they had actual bread on their hands,
+
+86
+00:05:48,497 --> 00:05:52,397
+specifically 44 of these intact lumps analyzed by Ferquim's team,
+
+87
+00:05:52,757 --> 00:05:53,957
+they had to figure out the recipe.
+
+88
+00:05:54,457 --> 00:05:56,737
+And how old the loaves actually were, yeah.
+
+89
+00:05:57,177 --> 00:05:58,517
+So how did they date them?
+
+90
+00:05:59,017 --> 00:06:00,757
+They turned to radiocarbon dating,
+
+91
+00:06:01,037 --> 00:06:04,657
+but they made sure to take samples from deep inside of the loaves
+
+92
+00:06:04,657 --> 00:06:08,097
+to avoid any contamination from the modern soil on the outside.
+
+93
+00:06:08,537 --> 00:06:10,397
+Smart. And what did the dating show?
+
+94
+00:06:10,397 --> 00:06:15,417
+That testing showed the oldest loaves date back to between the 13th and 15th centuries.
+
+95
+00:06:15,877 --> 00:06:21,277
+Wow. That means people were baking this specific batch of bread over 800 years ago.
+
+96
+00:06:21,457 --> 00:06:29,997
+Yeah. Other loaves date to the colonial period, and there is even historical evidence the practice of burying this kind of bread might have survived well into the 20th century.
+
+97
+00:06:30,397 --> 00:06:36,537
+Okay, so I am incredibly curious about the ingredients. When we think of traditional bread, we automatically think of wheat.
+
+98
+00:06:36,857 --> 00:06:38,737
+Right, but wheat is not native to the Amazon.
+
+99
+00:06:38,737 --> 00:06:40,877
+Exactly. So what was in it?
+
+100
+00:06:41,457 --> 00:06:46,797
+The team identified the ingredients by looking closely at the specific shape of those starch grains under the microscope.
+
+101
+00:06:46,957 --> 00:06:49,697
+It is basically microscopic forensic science.
+
+102
+00:06:49,817 --> 00:06:52,697
+Because different plant species have uniquely shaped starch grains.
+
+103
+00:06:52,957 --> 00:07:04,297
+Yes. And even more fascinating, the way a plant is processed, whether it is heated, ground up with stones or chewed, leaves specific identifiable physical damage on those microscopic grains.
+
+104
+00:07:04,297 --> 00:07:09,137
+So they can actually see the physical scars of the baking process on a cellular level.
+
+105
+00:07:09,597 --> 00:07:13,237
+Like, they can tell if a grain was smashed by a tool versus boiled in a pot.
+
+106
+00:07:13,577 --> 00:07:13,957
+They can.
+
+107
+00:07:14,757 --> 00:07:18,137
+And the forensic evidence revealed a massive variety of ingredients.
+
+108
+00:07:18,637 --> 00:07:25,017
+They found manioc, chili peppers, palm fruit, yams, sweet potato, and something known locally as the Myra potato.
+
+109
+00:07:25,217 --> 00:07:26,977
+Oh, that Myra potato is wild.
+
+110
+00:07:27,397 --> 00:07:29,777
+It is a tuber that can grow up to 200 kilograms.
+
+111
+00:07:30,017 --> 00:07:30,817
+Just huge.
+
+112
+00:07:30,817 --> 00:07:31,097
+Yeah.
+
+113
+00:07:31,097 --> 00:07:34,317
+Yeah. Imagine unearthing a potato the size of a large motorcycle.
+
+114
+00:07:34,797 --> 00:07:37,497
+But it is highly toxic in its raw form, right?
+
+115
+00:07:37,837 --> 00:07:38,517
+Very toxic.
+
+116
+00:07:39,057 --> 00:07:45,517
+It requires days of repeated washing, soaking, and straining to leach out the toxins before it becomes safe to eat.
+
+117
+00:07:45,657 --> 00:07:47,897
+That is incredibly labor-intensive preparation.
+
+118
+00:07:48,457 --> 00:07:51,897
+It sounds a lot like preparing fugu, the Japanese puffer fish.
+
+119
+00:07:52,137 --> 00:07:59,217
+The careful multi-step preparation is the only barrier standing between a nutritious meal and a deadly poison.
+
+120
+00:07:59,217 --> 00:08:01,817
+You definitely have to really know what you were doing.
+
+121
+00:08:02,257 --> 00:08:05,877
+And that deep botanical knowledge extended to their choice of crops, too.
+
+122
+00:08:06,657 --> 00:08:08,817
+Did they check for corn or anything like that?
+
+123
+00:08:09,077 --> 00:08:13,717
+They did. The researchers used chemical isotope analysis to check for other ingredients.
+
+124
+00:08:14,277 --> 00:08:19,637
+Plants absorb different ratios of carbon isotopes from the atmosphere depending on how they photosynthesize.
+
+125
+00:08:19,897 --> 00:08:23,837
+And corn or maize leaves a very distinct carbon-13 signature, right?
+
+126
+00:08:24,197 --> 00:08:28,617
+Exactly. And the analysis showed that maize played almost no role in these breads.
+
+127
+00:08:29,197 --> 00:08:32,257
+As Farkeem said, many breads are related to the story of grains,
+
+128
+00:08:32,457 --> 00:08:35,537
+and our bread is related to the story of roots and tubers.
+
+129
+00:08:35,817 --> 00:08:38,237
+But roots and tubers do not naturally contain gluten.
+
+130
+00:08:38,897 --> 00:08:43,277
+Wheat bread gets its fluffy texture because gluten proteins stretch like balloons to trap gas.
+
+131
+00:08:43,617 --> 00:08:45,637
+Right, so how do they make it stick together?
+
+132
+00:08:46,097 --> 00:08:48,977
+Yeah, how do they bind this root vegetable dough without gluten?
+
+133
+00:08:49,217 --> 00:08:54,837
+Well, the microscopic imaging revealed two distinct kinds of dough holding things together.
+
+134
+00:08:55,337 --> 00:08:59,737
+One was dense and fibrous, heavily mixed with charcoal and quartz greens.
+
+135
+00:08:59,917 --> 00:09:03,097
+Probably because they were baked directly in ground ovens, absorbing the earth around them.
+
+136
+00:09:03,157 --> 00:09:03,697
+Most likely.
+
+137
+00:09:04,297 --> 00:09:11,197
+But the other was a lighter dough filled with a gummy, gelatinous starch, which was very likely tapioca acting as a glue.
+
+138
+00:09:11,337 --> 00:09:12,097
+Oh, that makes sense.
+
+139
+00:09:12,937 --> 00:09:15,537
+The fermentation mechanism is what really caught my eye, though.
+
+140
+00:09:15,737 --> 00:09:19,337
+They found traces of the enzyme amylase in some of the samples.
+
+141
+00:09:19,757 --> 00:09:23,357
+Which employs a very specific and very intimate preparation method.
+
+142
+00:09:23,357 --> 00:09:26,777
+Yeah, because amylase is an enzyme found in human saliva.
+
+143
+00:09:27,137 --> 00:09:27,377
+Yep.
+
+144
+00:09:27,697 --> 00:09:32,677
+It specifically breaks down complex starches, which do not ferment easily on their own, into simple sugars.
+
+145
+00:09:33,297 --> 00:09:37,737
+And those simple sugars are what bacteria and wild yeast feed on to create fermentation.
+
+146
+00:09:38,277 --> 00:09:44,657
+So finding human amylase means the ingredients were chewed up and spat back into a bowl to kickstart the chemical breakdown.
+
+147
+00:09:45,017 --> 00:09:48,437
+Wait, they chewed it? That is wild.
+
+148
+00:09:48,437 --> 00:09:57,397
+It is a highly effective chemical technique. It's actually still used in many parts of the Amazon today, primarily to make traditional fermented beverages like kawim.
+
+149
+00:09:57,837 --> 00:10:07,557
+It basically functions exactly like an ancient sourdough starter. But instead of catching a wild yeast from the air, you're providing the necessary chemical enzymes directly from your own body.
+
+150
+00:10:07,557 --> 00:10:09,397
+It is brilliant chemistry.
+
+151
+00:10:10,377 --> 00:10:14,857
+Fahim suspects that sweet potato was a key addition to the recipe because its specific
+
+152
+00:10:14,857 --> 00:10:18,757
+starch structure ferments very aggressively once introduced to amylase.
+
+153
+00:10:19,317 --> 00:10:20,137
+That is so smart.
+
+154
+00:10:20,697 --> 00:10:22,897
+But that brings up a mechanical question.
+
+155
+00:10:23,597 --> 00:10:25,897
+Why bury the dough while it is still soft?
+
+156
+00:10:26,417 --> 00:10:30,717
+They buried it soft so the dough would expand and take the exact shape of the underground
+
+157
+00:10:30,717 --> 00:10:31,817
+pits they were placed in.
+
+158
+00:10:31,997 --> 00:10:34,537
+That minimizes any air gaps where rot could start.
+
+159
+00:10:34,797 --> 00:10:35,397
+Ah, okay.
+
+160
+00:10:35,397 --> 00:10:42,817
+Some of these loaves were slow-baked or smoked first to form a protective crust, and some were even thickly coated in clay before they went into the earth.
+
+161
+00:10:43,437 --> 00:10:46,037
+So they were sealing them to create an anaerobic environment.
+
+162
+00:10:46,517 --> 00:10:50,637
+It was a long-term preservation method, essentially canning food in the ground.
+
+163
+00:10:51,237 --> 00:10:51,717
+Exactly.
+
+164
+00:10:52,577 --> 00:10:54,217
+Which leads to the obvious question.
+
+165
+00:10:54,937 --> 00:10:57,957
+Did the scientists actually taste an 800-year-old recipe?
+
+166
+00:10:58,257 --> 00:10:59,097
+Please tell me they did.
+
+167
+00:10:59,837 --> 00:11:04,177
+Frickin actually tasted a small, unprepared piece of a freshly excavated loaf.
+
+168
+00:11:04,177 --> 00:11:04,637
+Wow.
+
+169
+00:11:05,397 --> 00:11:07,697
+That takes a lot of confidence in the preservation process.
+
+170
+00:11:07,937 --> 00:11:09,097
+How did she describe it?
+
+171
+00:11:09,717 --> 00:11:11,297
+She said, and I quote,
+
+172
+00:11:11,917 --> 00:11:14,277
+it tasted like Brazil nuts and fermented dough.
+
+173
+00:11:14,757 --> 00:11:17,417
+Not very, very tasty, but with potential.
+
+174
+00:11:18,137 --> 00:11:20,657
+That is the most diplomatic food review possible.
+
+175
+00:11:21,137 --> 00:11:22,937
+Wait, you mentioned Brazil nuts.
+
+176
+00:11:22,937 --> 00:11:25,257
+Were those confirmed in the microscopic recipe?
+
+177
+00:11:26,317 --> 00:11:27,917
+It is highly likely they were included.
+
+178
+00:11:28,277 --> 00:11:32,957
+Many of the 44 loaves were actually found buried directly inside Brazil nut groves.
+
+179
+00:11:33,177 --> 00:11:33,717
+Oh, interesting.
+
+180
+00:11:33,717 --> 00:11:42,977
+But the natural fats and the nuts degrade and break down over centuries, so the forensic team couldn't chemically confirm them as a definite ingredient using current technology.
+
+181
+00:11:43,277 --> 00:11:53,257
+Got it. So we have these dense saliva-fermented root vegetable loaves sealed in clay and buried underground in groves and along common travel trails.
+
+182
+00:11:53,637 --> 00:11:59,477
+And finding them intact brings up a really poignant historical paradox that Ferkum points out in the study.
+
+183
+00:11:59,797 --> 00:12:00,417
+What's the paradox?
+
+184
+00:12:00,417 --> 00:12:09,857
+Well, because nobody makes these specific buried breads anymore, every single loaf discovered by archaeologists is a loaf that by definition failed its primary mission.
+
+185
+00:12:10,317 --> 00:12:23,217
+Wait, I see what you mean. If these were underground pantries meant to get a community through dry season or a long journey, the only reason they are still on the ground 800 years later is because the people who buried them were somehow prevented from returning.
+
+186
+00:12:23,777 --> 00:12:30,017
+Exactly. As Ferkham said, they didn't reach their final goal, which is to be unburied and eaten.
+
+187
+00:12:30,417 --> 00:12:35,457
+These were meant to last a very long time as stored food, but the ones we find are the ones left behind.
+
+188
+00:12:35,897 --> 00:12:38,177
+It is a snapshot of interrupted life.
+
+189
+00:12:38,397 --> 00:12:41,737
+That really points directly to the historical disruptions of the era.
+
+190
+00:12:42,477 --> 00:12:48,037
+If this tradition was such a brilliant, scientifically sound method for long-term food storage, why did it vanish?
+
+191
+00:12:48,617 --> 00:12:53,337
+And why did Western science completely ignore the locals who still remembered what it was?
+
+192
+00:12:53,337 --> 00:13:04,877
+Right. This is where the story shifts from biological archaeology into a much more complex debate about historical context, colonialism, and frankly, who gets to define what counts as valid knowledge.
+
+193
+00:13:05,537 --> 00:13:08,497
+Yeah, the sources definitely highlight that tension.
+
+194
+00:13:09,037 --> 00:13:11,837
+Reading this part of the source material was genuinely frustrating.
+
+195
+00:13:12,777 --> 00:13:16,477
+I mean, the local communities literally called the lumps indigenous bread.
+
+196
+00:13:16,917 --> 00:13:18,977
+They knew to slice it. They knew to fry it.
+
+197
+00:13:19,077 --> 00:13:20,457
+They had the practical knowledge.
+
+198
+00:13:21,257 --> 00:13:24,317
+But the scientific establishment simply dismissed that lived experience.
+
+199
+00:13:25,277 --> 00:13:30,777
+Because the lumps were mistakenly categorized as fungus, they were not treated as cultural artifacts.
+
+200
+00:13:31,377 --> 00:13:32,777
+Which meant they weren't protected.
+
+201
+00:13:33,097 --> 00:13:36,997
+Exactly. Some field archaeologists literally threw them in the trash.
+
+202
+00:13:37,477 --> 00:13:44,457
+The only reason we have these 44 intact samples to study today is because one lab at the Federal University of Amazonas
+
+203
+00:13:44,457 --> 00:13:50,317
+happened to keep a batch that was hastily excavated in the 1990s ahead of a massive gas pipeline project.
+
+204
+00:13:50,457 --> 00:13:56,177
+And to add to that, the article notes that many of the lumps just sat in private homes for decades.
+
+205
+00:13:56,497 --> 00:14:01,737
+You know, people were using ancient 13th century indigenous bread as decorative table ornaments.
+
+206
+00:14:01,917 --> 00:14:02,857
+That is just crazy.
+
+207
+00:14:02,997 --> 00:14:03,737
+That is just crazy.
+
+208
+00:14:04,077 --> 00:14:14,477
+And so it took a local indigenous archaeologist named Carlos Augusto da Silva, actively fighting the establishment to finally get these lumps recognized and protected as legitimate archaeological remains.
+
+209
+00:14:15,297 --> 00:14:24,077
+And the articles argue that science didn't just passively overlook this, but that the structure of how science was conducted actively suppressed the local knowledge.
+
+210
+00:14:24,457 --> 00:14:25,997
+Which is a very valid point.
+
+211
+00:14:25,997 --> 00:14:33,817
+But the source material also provides a deeper context on the realities of field archaeology, especially in the 1990s Amazon.
+
+212
+00:14:34,157 --> 00:14:37,357
+So the initial mistake is at least procedurally understandable.
+
+213
+00:14:38,157 --> 00:14:42,617
+Do you think mistaking an 800-year-old loaf of bread for a truffle for three decades is understandable?
+
+214
+00:14:42,617 --> 00:14:55,377
+Well, in that specific environment, yes. Imagine being a field archaeologist racing ahead of a gas pipeline bulldozer. You have very little time, and you are working in a jungle where literally everything rots.
+
+215
+00:14:55,977 --> 00:14:57,757
+That is true. It is a high-pressure situation.
+
+216
+00:14:58,577 --> 00:15:02,337
+As Ferkum herself admitted, it's hard not to have fungus on things in the Amazon.
+
+217
+00:15:02,977 --> 00:15:05,657
+The researchers in Manaus ran an isolation experiment.
+
+218
+00:15:06,017 --> 00:15:11,957
+A fungus bloomed immediately, and they categorized the object based on the biological evidence they observed in front of them.
+
+219
+00:15:12,477 --> 00:15:16,997
+That rapid categorization is basically a survival mechanism in salvage archaeology.
+
+220
+00:15:17,177 --> 00:15:22,797
+I understand the pressure of a pipeline project, but the frustrating part is that they stopped asking questions.
+
+221
+00:15:23,477 --> 00:15:29,217
+They never once paused to ask the local people why they were successfully cooking and eating a supposed underground fungus.
+
+222
+00:15:29,697 --> 00:15:31,117
+That is definitely the blind spot.
+
+223
+00:15:31,457 --> 00:15:37,857
+But the redeeming quality of the scientific method is its ability to eventually correct its own historical errors.
+
+224
+00:15:37,997 --> 00:15:38,117
+Right.
+
+225
+00:15:38,477 --> 00:15:42,817
+In 2019, a new team formulated a different hypothesis.
+
+226
+00:15:42,817 --> 00:15:45,517
+They applied better tools like the microscope.
+
+227
+00:15:46,177 --> 00:15:51,557
+They identified the starch, used radiocarbon dating, and officially corrected the historical record.
+
+228
+00:15:51,557 --> 00:16:00,377
+That self-correction is vital, definitely. But we also have to look at why the knowledge of how to make this bread had to be rediscovered by a microscope in the first place.
+
+229
+00:16:01,097 --> 00:16:03,257
+Which brings us back to the impact of colonialism.
+
+230
+00:16:03,737 --> 00:16:18,017
+Right. Colonialism systematically dismantled these regional food networks. For Kim argues this beautifully in the article. She said, quote, hunger was part of the colonial strategy. Dismantling networks of food security is a way of creating vulnerability.
+
+231
+00:16:18,017 --> 00:16:22,777
+The historical context of that era is pretty brutal.
+
+232
+00:16:23,537 --> 00:16:29,237
+European colonists actively banned many traditional foods, targeting fermented beverages in particular.
+
+233
+00:16:29,917 --> 00:16:34,617
+They forced the local economy to run almost exclusively on dried maniolk flour,
+
+234
+00:16:35,117 --> 00:16:39,057
+because flour was easy for the colonizers to store, tax, and sell.
+
+235
+00:16:39,577 --> 00:16:43,017
+So foods that were designed purely for local community survival,
+
+236
+00:16:43,017 --> 00:16:47,837
+like these buried emergency breads, were heavily discouraged or outright banned.
+
+237
+00:16:48,017 --> 00:16:50,237
+to force reliance on the colonial system.
+
+238
+00:16:50,757 --> 00:16:55,597
+And that deliberate disruption created a stigma that had a lasting silencing impact.
+
+239
+00:16:55,877 --> 00:17:00,457
+You mentioned the Myra potato earlier, the massive 200-kilogram tuber.
+
+240
+00:17:00,637 --> 00:17:01,737
+Yeah, the really toxic one.
+
+241
+00:17:01,937 --> 00:17:09,417
+Right. Well, a British naturalist named Richard Spruce actually sent a specimen of that tuber to Kew Gardens in London back in the 19th century.
+
+242
+00:17:09,417 --> 00:17:13,877
+He wrote down that it was an incredibly important food source for the Amazonian people.
+
+243
+00:17:14,517 --> 00:17:18,697
+And then it just disappeared from the historical and scientific records.
+
+244
+00:17:19,257 --> 00:17:23,557
+Modern botanists basically assumed the plant, or at least the knowledge of how to eat it, was gone.
+
+245
+00:17:23,557 --> 00:17:25,537
+But the practice never actually disappeared.
+
+246
+00:17:26,257 --> 00:17:32,677
+About five years ago, Ferkham's co-author on this study, Daniel Kangasu, was working with recently contacted indigenous groups.
+
+247
+00:17:32,937 --> 00:17:36,297
+And he witnessed them preparing and eating the Mara potato.
+
+248
+00:17:36,837 --> 00:17:41,717
+So the tuber hadn't vanished at all. The people had simply stopped talking to outsiders about it.
+
+249
+00:17:41,717 --> 00:17:47,177
+Exactly. And the interaction he had with them is just heartbreaking. He asked the community,
+
+250
+00:17:47,357 --> 00:17:51,737
+why didn't you tell us about this plant before? And their response to him was simply, well,
+
+251
+00:17:52,157 --> 00:17:57,037
+you never asked. Wow. That perfectly captures the massive communication breakdown.
+
+252
+00:17:57,697 --> 00:18:01,377
+Firkin believes that colonial narratives successfully cast these traditional food
+
+253
+00:18:01,377 --> 00:18:05,817
+practices, especially anything involving fermentation by chewing and spitting,
+
+254
+00:18:06,037 --> 00:18:11,437
+as dirty or uncivilized. So to protect their culture from judgment and regulation,
+
+255
+00:18:12,297 --> 00:18:16,117
+Indigenous people took the knowledge underground, both literally and figuratively.
+
+256
+00:18:16,117 --> 00:18:21,737
+We ended up with a situation where deep local wisdom was hidden due to colonial trauma,
+
+257
+00:18:22,397 --> 00:18:28,777
+and Western science was too blinded by its own methodological assumptions to see what was resting right in the palm of their hands.
+
+258
+00:18:29,337 --> 00:18:35,357
+It perfectly highlights why synthesizing multiple perspectives is absolutely necessary for real discovery.
+
+259
+00:18:35,897 --> 00:18:39,797
+You need the indigenous archaeologist fighting for the cultural value of the artifacts.
+
+260
+00:18:40,457 --> 00:18:44,537
+Right. You need the local communities feeling safe enough to share their lived history.
+
+261
+00:18:44,997 --> 00:18:48,837
+And you need the advanced microscopy to analyze the starch grain damage.
+
+262
+00:18:49,057 --> 00:18:50,937
+That requires deep collaboration.
+
+263
+00:18:51,617 --> 00:18:56,257
+And when we finally look at the whole picture objectively, we see pure scientific ingenuity.
+
+264
+00:18:57,017 --> 00:19:00,177
+Yeah. As Ferkum notes, before the invention of the modern refrigerator,
+
+265
+00:19:00,497 --> 00:19:03,537
+mastering fermentation was a brilliant method of conservation.
+
+266
+00:19:04,497 --> 00:19:07,757
+And burying food is actually still a common practice along the Rio Negro today.
+
+267
+00:19:08,577 --> 00:19:11,737
+The Baniwa people store fruit pulp in deep pits lined with palm leaves,
+
+268
+00:19:12,377 --> 00:19:16,237
+leave it safely submerged for an entire year, and then dig it up to make porridge.
+
+269
+00:19:16,677 --> 00:19:19,657
+The radiocarbon dating showed the oldest of these breads
+
+270
+00:19:19,657 --> 00:19:23,677
+date back to a highly turbulent period of regional migrations and wars.
+
+271
+00:19:24,237 --> 00:19:26,497
+And the later loaves matched the colonial era,
+
+272
+00:19:26,837 --> 00:19:29,117
+a time when people were constantly fleeing violence.
+
+273
+00:19:29,457 --> 00:19:33,357
+Ferkum says they do not rule out that burying bread was related to food insecurity
+
+274
+00:19:33,357 --> 00:19:37,737
+and hiding resources, but she insists it wasn't just a desperate famine ration.
+
+275
+00:19:37,757 --> 00:19:41,897
+She said, quote, it was a cultural choice. It is a cultural recipe.
+
+276
+00:19:42,917 --> 00:19:51,437
+It is a recipe that survived the jungle rot, survived colonial disruption, and finally survived the rigid assumptions of the scientific method.
+
+277
+00:19:51,877 --> 00:19:53,637
+It really is an amazing story.
+
+278
+00:19:54,357 --> 00:19:58,357
+Before we wrap up, let's practice three short phrases from today's story.
+
+279
+00:19:58,917 --> 00:20:03,977
+We will say the phrase slowly and then give you a moment to echo it back before explaining how it was used.
+
+280
+00:20:04,297 --> 00:20:05,437
+Let's start with number one.
+
+281
+00:20:06,117 --> 00:20:06,737
+Dig up.
+
+282
+00:20:07,257 --> 00:20:08,057
+Dig up.
+
+283
+00:20:08,677 --> 00:20:13,597
+In the story, we talked about how locals in the Amazon would dig up these strange lumps from the ground.
+
+284
+00:20:14,017 --> 00:20:16,677
+It means to remove something from the earth by digging.
+
+285
+00:20:17,177 --> 00:20:19,017
+Number two, turn out.
+
+286
+00:20:19,497 --> 00:20:20,057
+Turn out.
+
+287
+00:20:20,537 --> 00:20:25,357
+We mentioned that for decades, scientists thought the lumps were fungus, but it turns out the locals were right.
+
+288
+00:20:25,777 --> 00:20:28,157
+It means to be discovered or proven to be the case.
+
+289
+00:20:28,797 --> 00:20:29,837
+And number three?
+
+290
+00:20:29,937 --> 00:20:30,317
+Date two.
+
+291
+00:20:30,317 --> 00:20:31,057
+Date two.
+
+292
+00:20:31,057 --> 00:20:37,057
+We discussed how radiocarbon dating showed the oldest loaves date to the 13th to 15th centuries.
+
+293
+00:20:37,397 --> 00:20:40,337
+It means to have originated at a particular time in the past.
+
+294
+00:20:41,237 --> 00:20:41,457
+Excellent.
+
+295
+00:20:41,737 --> 00:20:44,317
+Now, here is a final provocative thought to mull over.
+
+296
+00:20:44,697 --> 00:20:48,537
+Think about the food in your own family or your specific region.
+
+297
+00:20:49,157 --> 00:20:55,757
+What traditional recipes or historical storage methods do you use that outsiders might find completely strange or unusual?
+
+298
+00:20:55,757 --> 00:21:00,937
+And what obvious local knowledge might scientists be missing right now in your own backyard,
+
+299
+00:21:01,357 --> 00:21:03,037
+simply because they haven't thought to ask?
+
+300
+00:21:03,697 --> 00:21:05,097
+Thanks for listening. We'll catch you next time.

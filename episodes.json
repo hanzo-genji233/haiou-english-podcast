@@ -264,5 +264,25 @@
     "audio": "audio/ep14.mp3",
     "srt": "subtitles/ep14.srt",
     "notes": "notes/ep14.md"
+  },
+  {
+    "number": 15,
+    "slug": "ep15",
+    "guid": "haiou-ep15",
+    "title": "EP15｜亚马逊原住民面包其实是面包：被误认成真菌几十年，最老的来自 13 世纪",
+    "summary": "亚马逊的 pães-de-índio 被科学家当成地下真菌几十年，圣保罗大学团队分析 44 块样本确认是 13 世纪起制作、故意埋藏储存的面包。当地人一直是对的——殖民史又如何抹掉了一套饮食传统？",
+    "phrases": [
+      "dig up",
+      "turn out",
+      "date to"
+    ],
+    "source_label": "Ars Technica: Amazon's indigenous breads, thought to be a fungus, were actually bread",
+    "source_url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+    "pub_date": "2027-01-01T08:15:03+08:00",
+    "echo_start_s": 1194.4,
+    "outro_start_s": 1263.3,
+    "audio": "audio/ep15.mp3",
+    "srt": "subtitles/ep15.srt",
+    "notes": "notes/ep15.md"
   }
 ]
