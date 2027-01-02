@@ -1,0 +1,2840 @@
+{
+  "slug": "ep16",
+  "number": 16,
+  "title": "EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了",
+  "shortTitle": "Plaud 承认数据泄露：你",
+  "audio": "audio/ep16.mp3",
+  "gameAudio": "audio-game/ep16.mp3",
+  "notesHtml": "notes/ep16.html",
+  "sourceLabel": "The Verge: Plaud says a hacker may have accessed your private recordings and conversations",
+  "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "sniper": [
+    {
+      "id": "ep16-s1",
+      "clipStart": 505.19,
+      "clipEnd": 510.19,
+      "sentence": "Plot says affected customers will know because the company will ____ to them directly.",
+      "fullSentence": "Plot says affected customers will know because the company will reach out to them directly.",
+      "answer": "reach out",
+      "choices": [
+        {
+          "text": "reach out",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "reahch out",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「reach out」，不是「reahch out」，耳朵该清灰啦。"
+        },
+        {
+          "text": "out reach",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「主动联系（某人）」结果冒出「out reach」，老外当场皱眉。"
+        },
+        {
+          "text": "AI summary",
+          "tag": "context",
+          "roast": "串台啦！「AI summary」意思是「AI 摘要」，语境对不上。"
+        }
+      ],
+      "meaningZh": "主动联系（某人）",
+      "tipZh": "`reach‿out` 连读，重音在 `out`"
+    },
+    {
+      "id": "ep16-s2",
+      "clipStart": 581.03,
+      "clipEnd": 588.25,
+      "sentence": "As The Verge explicitly noted in their reporting, you just can't ____ of being recorded by devices like these.",
+      "fullSentence": "As The Verge explicitly noted in their reporting, you just can't opt out of being recorded by devices like these.",
+      "answer": "opt out",
+      "choices": [
+        {
+          "text": "opt out",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "opt out-ish",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「opt out」，不是「opt out-ish」，耳朵该清灰啦。"
+        },
+        {
+          "text": "out opt",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「选择退出、选择不参与」结果冒出「out opt」，老外当场皱眉。"
+        },
+        {
+          "text": "law enforcement",
+          "tag": "context",
+          "roast": "串台啦！「law enforcement」意思是「执法部门」，语境对不上。"
+        }
+      ],
+      "meaningZh": "选择退出、选择不参与",
+      "tipZh": "`opt‿out` 连读，`opt` 的 `/t/` 轻收"
+    },
+    {
+      "id": "ep16-s3",
+      "clipStart": 458.25,
+      "clipEnd": 465.33,
+      "sentence": "They stated they ____ the unauthorized access, notified law enforcement, and hired independent cybersecurity experts.",
+      "fullSentence": "They stated they shut down the unauthorized access, notified law enforcement, and hired independent cybersecurity experts.",
+      "answer": "shut down",
+      "choices": [
+        {
+          "text": "shut down",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "shuht down",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「shut down」，不是「shuht down」，耳朵该清灰啦。"
+        },
+        {
+          "text": "down shut",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「关闭、切断（服务/访问）」结果冒出「down shut」，老外当场皱眉。"
+        },
+        {
+          "text": "cloud storage",
+          "tag": "context",
+          "roast": "串台啦！「cloud storage」意思是「云存储」，语境对不上。"
+        }
+      ],
+      "meaningZh": "关闭、切断（服务/访问）",
+      "tipZh": "`shut` 的 `/t/` 连读成 `shut‿down`，重音在 `down`"
+    },
+    {
+      "id": "ep16-s4",
+      "clipStart": 245.45,
+      "clipEnd": 250.53,
+      "sentence": "So on December 15th, PLOD says they detected a ____.",
+      "fullSentence": "So on December 15th, PLOD says they detected a cybersecurity incident.",
+      "answer": "cybersecurity incident",
+      "choices": [
+        {
+          "text": "cybersecurity incident",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "sybersekurity incident",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「cybersecurity incident」，不是「sybersekurity incident」，耳朵该清灰啦。"
+        },
+        {
+          "text": "incident cybersecurity",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「网络安全事件」结果冒出「incident cybersecurity」，老外当场皱眉。"
+        },
+        {
+          "text": "AI summary",
+          "tag": "context",
+          "roast": "串台啦！「AI summary」意思是「AI 摘要」，语境对不上。"
+        }
+      ],
+      "meaningZh": "网络安全事件",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep16-s5",
+      "clipStart": 458.25,
+      "clipEnd": 465.33,
+      "sentence": "The speaker said the phrase \"____\" in this episode.",
+      "fullSentence": "The speaker said the phrase \"unauthorized actor\" in this episode.",
+      "answer": "unauthorized actor",
+      "choices": [
+        {
+          "text": "unauthorized actor",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "unahuthorized actor",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「unauthorized actor」，不是「unahuthorized actor」，耳朵该清灰啦。"
+        },
+        {
+          "text": "actor unauthorized",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「未授权者（黑客等）」结果冒出「actor unauthorized」，老外当场皱眉。"
+        },
+        {
+          "text": "law enforcement",
+          "tag": "context",
+          "roast": "串台啦！「law enforcement」意思是「执法部门」，语境对不上。"
+        }
+      ],
+      "meaningZh": "未授权者（黑客等）",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    },
+    {
+      "id": "ep16-s6",
+      "clipStart": 72.47,
+      "clipEnd": 77.47,
+      "sentence": "of the recent December ____ at Plod.",
+      "fullSentence": "of the recent December data breach at Plod.",
+      "answer": "data breach",
+      "choices": [
+        {
+          "text": "data breach",
+          "tag": "exact",
+          "roast": ""
+        },
+        {
+          "text": "data breahch",
+          "tag": "misheard",
+          "roast": "空耳预警！原文说的是「data breach」，不是「data breahch」，耳朵该清灰啦。"
+        },
+        {
+          "text": "breach data",
+          "tag": "chinglish",
+          "roast": "中式直译翻车：想说「数据泄露」结果冒出「breach data」，老外当场皱眉。"
+        },
+        {
+          "text": "cloud storage",
+          "tag": "context",
+          "roast": "串台啦！「cloud storage」意思是「云存储」，语境对不上。"
+        }
+      ],
+      "meaningZh": "数据泄露",
+      "tipZh": "重音落在核心实词上，虚词轻读，跟读时注意节奏。"
+    }
+  ],
+  "court": {
+    "caseTitle": "Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了｜海鸥法庭",
+    "caseIntro": "AI 录音笔品牌 Plaud 12 月 15 日检测到网络安全事件，部分客户的录音、转写和 AI 摘要被未授权者访问；超 300 万用户的设备，却没人能选择不被录。便利、同意与隐私责任该怎么划线？",
+    "opponent": {
+      "name": "圆滑公关机器人",
+      "role": "临时被告发言官",
+      "avatarEmoji": "🤖",
+      "openingLine": "Look, everybody does it — why are you making such a big deal out of this?"
+    },
+    "rounds": [
+      {
+        "id": "ep16-c1",
+        "roundTitle": "第 1 回合｜开庭交锋",
+        "sceneZh": "对方一上来就摆出公关微笑，试图把本期争议说成小事一桩。",
+        "opponentLineEn": "Come on, is this really a big deal? Everybody does it!",
+        "opponentLineZh": "拜托，这算什么大事？大家都这么干！",
+        "evidenceClip": {
+          "start": 458.25,
+          "end": 465.33,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "reach out",
+            "cardEn": "Plot says affected customers will know because the company will reach out to them directly.",
+            "cardZh": "节目原声重点：「reach out」——主动联系（某人）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"reach out\" against me?!",
+            "reactionZh": "等等——你居然用「reach out」反将我一军？！",
+            "explanationZh": "用本期真实表达 reach out（主动联系（某人））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "out opt",
+            "cardEn": "out opt — is that the right wording?",
+            "cardZh": "「out opt」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「out opt」是中式硬拼，地道说法是 opt out。"
+          },
+          {
+            "id": "c",
+            "phrase": "shut down",
+            "cardEn": "Let's talk about \"shut down\" instead — 关闭、切断（服务/访问）!",
+            "cardZh": "不如聊聊「shut down」——关闭、切断（服务/访问）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "shut down 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep16-c2",
+        "roundTitle": "第 2 回合｜证据交锋",
+        "sceneZh": "你把节目里的真实报道和数据甩到桌上，对方开始坐立不安。",
+        "opponentLineEn": "You are blowing this way out of proportion — where is your evidence?",
+        "opponentLineZh": "你太小题大做了——证据呢？",
+        "evidenceClip": {
+          "start": 505.19,
+          "end": 511.19,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "opt out",
+            "cardEn": "As The Verge explicitly noted in their reporting, you just can't opt out of being recorded by devices like these.",
+            "cardZh": "节目原声重点：「opt out」——选择退出、选择不参与。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"opt out\" against me?!",
+            "reactionZh": "等等——你居然用「opt out」反将我一军？！",
+            "explanationZh": "用本期真实表达 opt out（选择退出、选择不参与）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "down shut",
+            "cardEn": "down shut — is that the right wording?",
+            "cardZh": "「down shut」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「down shut」是中式硬拼，地道说法是 shut down。"
+          },
+          {
+            "id": "c",
+            "phrase": "cybersecurity incident",
+            "cardEn": "Let's talk about \"cybersecurity incident\" instead — 网络安全事件!",
+            "cardZh": "不如聊聊「cybersecurity incident」——网络安全事件！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "cybersecurity incident 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep16-c3",
+        "roundTitle": "第 3 回合｜反转追问",
+        "sceneZh": "对方抛出看似有理的辩解，你决定用更锋利的细节反击。",
+        "opponentLineEn": "Fine, but what about the other side of the story?",
+        "opponentLineZh": "行吧，但另一方的说法呢？",
+        "evidenceClip": {
+          "start": 581.03,
+          "end": 588.25,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "shut down",
+            "cardEn": "They stated they shut down the unauthorized access, notified law enforcement, and hired independent cybersecurity experts.",
+            "cardZh": "节目原声重点：「shut down」——关闭、切断（服务/访问）。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"shut down\" against me?!",
+            "reactionZh": "等等——你居然用「shut down」反将我一军？！",
+            "explanationZh": "用本期真实表达 shut down（关闭、切断（服务/访问））精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "incident cybersecurity",
+            "cardEn": "incident cybersecurity — is that the right wording?",
+            "cardZh": "「incident cybersecurity」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「incident cybersecurity」是中式硬拼，地道说法是 cybersecurity incident。"
+          },
+          {
+            "id": "c",
+            "phrase": "unauthorized actor",
+            "cardEn": "Let's talk about \"unauthorized actor\" instead — 未授权者（黑客等）!",
+            "cardZh": "不如聊聊「unauthorized actor」——未授权者（黑客等）！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "unauthorized actor 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      },
+      {
+        "id": "ep16-c4",
+        "roundTitle": "第 4 回合｜终极结案",
+        "sceneZh": "终局结案：双方围绕本期最核心的价值冲突做最后交锋。",
+        "opponentLineEn": "Last chance, counselor: why should the public care about this at all?",
+        "opponentLineZh": "最后一次机会，律师：公众凭什么要关心这件事？",
+        "evidenceClip": {
+          "start": 993.53,
+          "end": 999.53,
+          "label": "原声证词：主播怎么说"
+        },
+        "options": [
+          {
+            "id": "a",
+            "phrase": "cybersecurity incident",
+            "cardEn": "So on December 15th, PLOD says they detected a cybersecurity incident.",
+            "cardZh": "节目原声重点：「cybersecurity incident」——网络安全事件。",
+            "verdict": "hit",
+            "damage": 30,
+            "selfDamage": 0,
+            "reactionEn": "Whoa — you actually used \"cybersecurity incident\" against me?!",
+            "reactionZh": "等等——你居然用「cybersecurity incident」反将我一军？！",
+            "explanationZh": "用本期真实表达 cybersecurity incident（网络安全事件）精准回击。"
+          },
+          {
+            "id": "b",
+            "phrase": "actor unauthorized",
+            "cardEn": "actor unauthorized — is that the right wording?",
+            "cardZh": "「actor unauthorized」——应该就是这么说的吧？（中式硬拼）",
+            "verdict": "cringe",
+            "damage": 0,
+            "selfDamage": 20,
+            "reactionEn": "OBJECTION! That grammar just made the whole courtroom wince.",
+            "reactionZh": "反对！这句语法让整个法庭当场龇牙咧嘴。",
+            "explanationZh": "「actor unauthorized」是中式硬拼，地道说法是 unauthorized actor。"
+          },
+          {
+            "id": "c",
+            "phrase": "data breach",
+            "cardEn": "Let's talk about \"data breach\" instead — 数据泄露!",
+            "cardZh": "不如聊聊「data breach」——数据泄露！",
+            "verdict": "miss",
+            "damage": 0,
+            "selfDamage": 12,
+            "reactionEn": "That is from another part of the episode — stay on topic, counsel!",
+            "reactionZh": "那是节目里另一个话题——请扣住主题，律师！",
+            "explanationZh": "data breach 是本期另一个表达，跟当前辩论焦点不匹配。"
+          }
+        ]
+      }
+    ],
+    "ranks": {
+      "S": {
+        "title": "海鸥大法官",
+        "roast": "法庭当场鸦雀无声，对手连夜注销了发言账号。"
+      },
+      "A": {
+        "title": "金牌嘴替",
+        "roast": "逻辑犀利、英语地道，对面差点把假发气掉。"
+      },
+      "B": {
+        "title": "实习辩手",
+        "roast": "赢了道理，但偶尔被中式直译绊了一脚。"
+      },
+      "C": {
+        "title": "社死旁听生",
+        "roast": "法官建议你先回偷师表达本喝杯咖啡再上庭。"
+      }
+    }
+  },
+  "echo": [
+    {
+      "id": "ep16-e1",
+      "phrase": "reach out",
+      "meaningZh": "主动联系（某人）",
+      "phoneticTip": "`reach‿out` 连读，重音在 `out`",
+      "exampleEn": "The company says it will reach out to affected customers directly.",
+      "clipStart": 505.19,
+      "clipEnd": 509.91,
+      "tiles": [
+        "reach",
+        "out"
+      ]
+    },
+    {
+      "id": "ep16-e2",
+      "phrase": "opt out",
+      "meaningZh": "选择退出、选择不参与",
+      "phoneticTip": "`opt‿out` 连读，`opt` 的 `/t/` 轻收",
+      "exampleEn": "You can't opt out of being recorded by devices like these.",
+      "clipStart": 581.03,
+      "clipEnd": 588.25,
+      "tiles": [
+        "opt",
+        "out"
+      ]
+    },
+    {
+      "id": "ep16-e3",
+      "phrase": "shut down",
+      "meaningZh": "关闭、切断（服务/访问）",
+      "phoneticTip": "`shut` 的 `/t/` 连读成 `shut‿down`，重音在 `down`",
+      "exampleEn": "Plaud says it shut down the unauthorized access and notified law enforcement.",
+      "clipStart": 458.25,
+      "clipEnd": 465.33,
+      "tiles": [
+        "shut",
+        "down"
+      ]
+    },
+    {
+      "id": "ep16-e4",
+      "phrase": "cybersecurity incident",
+      "meaningZh": "网络安全事件",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "So on December 15th, PLOD says they detected a cybersecurity incident.",
+      "clipStart": 245.45,
+      "clipEnd": 250.53,
+      "tiles": [
+        "cybersecurity",
+        "incident"
+      ]
+    },
+    {
+      "id": "ep16-e5",
+      "phrase": "unauthorized actor",
+      "meaningZh": "未授权者（黑客等）",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "The speaker said the phrase \"unauthorized actor\" in this episode.",
+      "clipStart": 458.25,
+      "clipEnd": 465.33,
+      "tiles": [
+        "unauthorized",
+        "actor"
+      ]
+    },
+    {
+      "id": "ep16-e6",
+      "phrase": "data breach",
+      "meaningZh": "数据泄露",
+      "phoneticTip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+      "exampleEn": "of the recent December data breach at Plod.",
+      "clipStart": 72.47,
+      "clipEnd": 76.01,
+      "tiles": [
+        "data",
+        "breach"
+      ]
+    }
+  ],
+  "v2": {
+    "version": 2,
+    "rev": "8b9a4a2a",
+    "clips": {
+      "c101_101": {
+        "startSec": 361.18,
+        "endSec": 364.02,
+        "cueIds": [
+          101
+        ],
+        "text": "No. We aren't just talking about passwords or email addresses."
+      },
+      "c105_105": {
+        "startSec": 378.98,
+        "endSec": 383.5,
+        "cueIds": [
+          105
+        ],
+        "text": "From a hacker's perspective, isn't the AI summary actually the most dangerous part of this whole thing?"
+      },
+      "c110_110": {
+        "startSec": 394.86,
+        "endSec": 398.76,
+        "cueIds": [
+          110
+        ],
+        "text": "Exactly. They have to sit there and listen to find anything valuable. It takes forever."
+      },
+      "c119_119": {
+        "startSec": 424.54,
+        "endSec": 429.5,
+        "cueIds": [
+          119
+        ],
+        "text": "The very feature that makes the device so useful for the user, you know, the instant tech summary,"
+      },
+      "c123_123": {
+        "startSec": 436.12,
+        "endSec": 438.98,
+        "cueIds": [
+          123
+        ],
+        "text": "So the lack of transparency about the sheer scale of this breach"
+      },
+      "c139_139": {
+        "startSec": 505.54,
+        "endSec": 509.46,
+        "cueIds": [
+          139
+        ],
+        "text": "Plot says affected customers will know because the company will reach out to them directly."
+      },
+      "c156_156": {
+        "startSec": 576.14,
+        "endSec": 581.08,
+        "cueIds": [
+          156
+        ],
+        "text": "It perfectly illustrates how this breach exposes a massive loophole in how we handle data privacy today."
+      },
+      "c163_163": {
+        "startSec": 604.04,
+        "endSec": 606.68,
+        "cueIds": [
+          163
+        ],
+        "text": "They only have the email address of the person who bought the device."
+      },
+      "c16_16": {
+        "startSec": 72.82,
+        "endSec": 75.56,
+        "cueIds": [
+          16
+        ],
+        "text": "of the recent December data breach at Plod."
+      },
+      "c188_188": {
+        "startSec": 725.22,
+        "endSec": 729.16,
+        "cueIds": [
+          188
+        ],
+        "text": "precise timelines, and exactly how the compromised data is being used."
+      },
+      "c196_196": {
+        "startSec": 771.42,
+        "endSec": 774.76,
+        "cueIds": [
+          196
+        ],
+        "text": "We don't ban online banking just because a bank's servers got breached once."
+      },
+      "c203_203": {
+        "startSec": 793.56,
+        "endSec": 796.74,
+        "cueIds": [
+          203
+        ],
+        "text": "And they hired outside experts to remediate the AWS servers."
+      },
+      "c235_235": {
+        "startSec": 904.34,
+        "endSec": 908.64,
+        "cueIds": [
+          235
+        ],
+        "text": "This raises an important question for everyone trying to navigate this brave new world of ambient recording."
+      },
+      "c247_247": {
+        "startSec": 941.82,
+        "endSec": 944.58,
+        "cueIds": [
+          247
+        ],
+        "text": "remember that it's no longer just human ears listening."
+      },
+      "c249_249": {
+        "startSec": 945.5,
+        "endSec": 949.24,
+        "cueIds": [
+          249
+        ],
+        "text": "There might be an AI quietly transcribing and summarizing your words,"
+      },
+      "c253_253": {
+        "startSec": 957.44,
+        "endSec": 961.34,
+        "cueIds": [
+          253
+        ],
+        "text": "Are your words still yours once a machine processes them?"
+      },
+      "c28_28": {
+        "startSec": 123.16,
+        "endSec": 126.78,
+        "cueIds": [
+          28
+        ],
+        "text": "I mean, Ploud makes standalone AI voice recorders and note takers."
+      },
+      "c37_37": {
+        "startSec": 146.64,
+        "endSec": 149.66,
+        "cueIds": [
+          37
+        ],
+        "text": "And the scale here is really what makes this breach so significant."
+      },
+      "c49_49": {
+        "startSec": 176.84,
+        "endSec": 181.84,
+        "cueIds": [
+          49
+        ],
+        "text": "But before we get into the actual timeline of the breach, I want to clarify something about the tech itself,"
+      },
+      "c60_60": {
+        "startSec": 233.02,
+        "endSec": 236.2,
+        "cueIds": [
+          60
+        ],
+        "text": "That pipeline is exactly where the vulnerability lies."
+      },
+      "c64_64": {
+        "startSec": 241.6,
+        "endSec": 244.24,
+        "cueIds": [
+          64
+        ],
+        "text": "Which brings us to what actually happened to that pipeline in December."
+      },
+      "c68_68": {
+        "startSec": 245.8,
+        "endSec": 250.08,
+        "cueIds": [
+          68
+        ],
+        "text": "So on December 15th, PLOD says they detected a cybersecurity incident."
+      },
+      "c78_78": {
+        "startSec": 291.54,
+        "endSec": 294.74,
+        "cueIds": [
+          78
+        ],
+        "text": "and they highlighted exactly which pieces of the puzzle are missing."
+      },
+      "c81_81": {
+        "startSec": 298.38,
+        "endSec": 301.96,
+        "cueIds": [
+          81
+        ],
+        "text": "Ploud is outright refusing to say how many customers were affected."
+      },
+      "c83_83": {
+        "startSec": 304.56,
+        "endSec": 307.2,
+        "cueIds": [
+          83
+        ],
+        "text": "And when The Verge reached out directly for clarification,"
+      },
+      "c84_84": {
+        "startSec": 307.42,
+        "endSec": 311.64,
+        "cueIds": [
+          84
+        ],
+        "text": "Ploud's spokesperson, Stella Hall, simply declined to answer the question."
+      },
+      "c91_91": {
+        "startSec": 327.16,
+        "endSec": 330.44,
+        "cueIds": [
+          91
+        ],
+        "text": "It's a standard expectation in cybersecurity to provide those numbers."
+      },
+      "c99_99": {
+        "startSec": 356.74,
+        "endSec": 359.68,
+        "cueIds": [
+          99
+        ],
+        "text": "We really have to remember what kind of data this is."
+      }
+    },
+    "notes": {
+      "ai_summary": {
+        "en": "AI summary",
+        "zh": "AI 摘要",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "That is such a crucial distinction because to get those incredible, highly accurate AI summaries and transcripts, the physical device itself, like the little pin or the card, it can't do the heavy computing locally."
+      },
+      "cybersecurity_incident": {
+        "en": "cybersecurity incident",
+        "zh": "网络安全事件",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "So on December 15th, PLOD says they detected a cybersecurity incident."
+      },
+      "data_breach": {
+        "en": "data breach",
+        "zh": "数据泄露",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "of the recent December data breach at Plod."
+      },
+      "reach_out": {
+        "en": "reach out",
+        "zh": "主动联系（某人）",
+        "tip": "`reach‿out` 连读，重音在 `out`",
+        "example": "The company says it will reach out to affected customers directly."
+      },
+      "remediate": {
+        "en": "remediate",
+        "zh": "补救、修复（漏洞或泄露）",
+        "tip": "重音落在核心实词上，虚词轻读，跟读时注意节奏。",
+        "example": "Plot also stated that their independent experts confirmed the vulnerability in their AWS cloud storage has been remediated."
+      }
+    },
+    "pairs": {
+      "p_c101_c163_email": {
+        "anchor": "email",
+        "clipIds": [
+          "c101_101",
+          "c163_163"
+        ],
+        "windows": [
+          "about passwords or email",
+          "only have the email"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c105_c119_summary": {
+        "anchor": "summary",
+        "clipIds": [
+          "c105_105",
+          "c119_119"
+        ],
+        "windows": [
+          "the ai summary actually",
+          "the instant tech summary"
+        ],
+        "noteIds": [
+          "ai_summary",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c110_c188_exactly": {
+        "anchor": "exactly",
+        "clipIds": [
+          "c110_110",
+          "c188_188"
+        ],
+        "windows": [
+          "exactly they have to sit",
+          "precise timelines and exactly how"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c16_c64_december": {
+        "anchor": "december",
+        "clipIds": [
+          "c16_16",
+          "c64_64"
+        ],
+        "windows": [
+          "recent december data breach",
+          "that pipeline in december"
+        ],
+        "noteIds": [
+          "data_breach",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c196_c203_servers": {
+        "anchor": "servers",
+        "clipIds": [
+          "c196_196",
+          "c203_203"
+        ],
+        "windows": [
+          "a bank's servers got",
+          "remediate the aws servers"
+        ],
+        "noteIds": [
+          null,
+          "remediate"
+        ],
+        "match": [
+          "none",
+          "exact"
+        ]
+      },
+      "p_c249_c253_words": {
+        "anchor": "words",
+        "clipIds": [
+          "c249_249",
+          "c253_253"
+        ],
+        "windows": [
+          "transcribing and summarizing your words",
+          "are your words still yours"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c28_c81_ploud": {
+        "anchor": "ploud",
+        "clipIds": [
+          "c28_28",
+          "c81_81"
+        ],
+        "windows": [
+          "i mean ploud makes",
+          "ploud is outright refusing"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c37_c123_breach": {
+        "anchor": "breach",
+        "clipIds": [
+          "c37_37",
+          "c123_123"
+        ],
+        "windows": [
+          "what makes this breach",
+          "scale of this breach"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c49_c156_breach": {
+        "anchor": "breach",
+        "clipIds": [
+          "c49_49",
+          "c156_156"
+        ],
+        "windows": [
+          "timeline of the breach",
+          "illustrates how this breach"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c60_c78_exactly": {
+        "anchor": "exactly",
+        "clipIds": [
+          "c60_60",
+          "c78_78"
+        ],
+        "windows": [
+          "that pipeline is exactly",
+          "they highlighted exactly which"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c68_c91_cybersecurity": {
+        "anchor": "cybersecurity",
+        "clipIds": [
+          "c68_68",
+          "c91_91"
+        ],
+        "windows": [
+          "detected a cybersecurity incident",
+          "standard expectation in cybersecurity"
+        ],
+        "noteIds": [
+          "cybersecurity_incident",
+          null
+        ],
+        "match": [
+          "exact",
+          "none"
+        ]
+      },
+      "p_c83_c139_directly": {
+        "anchor": "directly",
+        "clipIds": [
+          "c83_83",
+          "c139_139"
+        ],
+        "windows": [
+          "the verge reached out directly",
+          "reach out to them directly"
+        ],
+        "noteIds": [
+          "reach_out",
+          "reach_out"
+        ],
+        "match": [
+          "inflected",
+          "exact"
+        ]
+      },
+      "p_c84_c235_question": {
+        "anchor": "question",
+        "clipIds": [
+          "c84_84",
+          "c235_235"
+        ],
+        "windows": [
+          "declined to answer the question",
+          "this raises an important question"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      },
+      "p_c99_c247_remember": {
+        "anchor": "remember",
+        "clipIds": [
+          "c99_99",
+          "c247_247"
+        ],
+        "windows": [
+          "really have to remember",
+          "remember that it's no"
+        ],
+        "noteIds": [
+          null,
+          null
+        ],
+        "match": [
+          "none",
+          "none"
+        ]
+      }
+    },
+    "switch": [
+      "p_c83_c139_directly",
+      "p_c16_c64_december",
+      "p_c196_c203_servers",
+      "p_c105_c119_summary",
+      "p_c68_c91_cybersecurity",
+      "p_c60_c78_exactly",
+      "p_c28_c81_ploud",
+      "p_c110_c188_exactly",
+      "p_c49_c156_breach",
+      "p_c84_c235_question",
+      "p_c37_c123_breach",
+      "p_c249_c253_words",
+      "p_c99_c247_remember",
+      "p_c101_c163_email"
+    ],
+    "court": [
+      "p_c83_c139_directly",
+      "p_c16_c64_december",
+      "p_c196_c203_servers",
+      "p_c105_c119_summary",
+      "p_c68_c91_cybersecurity",
+      "p_c60_c78_exactly",
+      "p_c28_c81_ploud",
+      "p_c110_c188_exactly",
+      "p_c49_c156_breach",
+      "p_c84_c235_question",
+      "p_c37_c123_breach",
+      "p_c249_c253_words",
+      "p_c99_c247_remember",
+      "p_c101_c163_email"
+    ],
+    "stealth": [
+      "p_c83_c139_directly",
+      "p_c16_c64_december",
+      "p_c196_c203_servers",
+      "p_c105_c119_summary",
+      "p_c68_c91_cybersecurity",
+      "p_c60_c78_exactly",
+      "p_c28_c81_ploud",
+      "p_c110_c188_exactly"
+    ],
+    "starter": "p_c83_c139_directly"
+  },
+  "v3": {
+    "version": 1,
+    "rev": "c9e779ed",
+    "press": [
+      {
+        "id": "ep16-p01",
+        "startSec": 57.36,
+        "endSec": 60.52,
+        "cueIds": [
+          11
+        ],
+        "text": "It completely changes how you view a casual conversation, doesn't it?",
+        "tiles": [
+          "view",
+          "standalone",
+          "find",
+          "changes",
+          "completely",
+          "trove"
+        ],
+        "targets": [
+          4,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p02",
+        "startSec": 62.86,
+        "endSec": 68.2,
+        "cueIds": [
+          13
+        ],
+        "text": "but your words are being processed and stored in a data center thousands of miles away.",
+        "tiles": [
+          "processed",
+          "stored",
+          "words",
+          "lose",
+          "credit",
+          "explicitly"
+        ],
+        "targets": [
+          2,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p03",
+        "startSec": 69.64,
+        "endSec": 72.82,
+        "cueIds": [
+          15
+        ],
+        "text": "So our mission for this deep dive is to unpack the verified facts",
+        "tiles": [
+          "lies",
+          "dive",
+          "mission",
+          "left",
+          "deep",
+          "sometimes"
+        ],
+        "targets": [
+          2,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p04",
+        "startSec": 76.42,
+        "endSec": 80.64,
+        "cueIds": [
+          18
+        ],
+        "text": "Yeah, Plod is a massive player in the AI voice recorder space,",
+        "tiles": [
+          "plod",
+          "massive",
+          "player",
+          "risky",
+          "meeting",
+          "secrets"
+        ],
+        "targets": [
+          0,
+          1,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p05",
+        "startSec": 80.86,
+        "endSec": 83.96,
+        "cueIds": [
+          19
+        ],
+        "text": "and they just announced that hackers actually got into their system.",
+        "tiles": [
+          "human",
+          "inherently",
+          "hackers",
+          "longer",
+          "announced",
+          "system"
+        ],
+        "targets": [
+          4,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p06",
+        "startSec": 123.16,
+        "endSec": 126.78,
+        "cueIds": [
+          28
+        ],
+        "text": "I mean, Ploud makes standalone AI voice recorders and note takers.",
+        "tiles": [
+          "voice",
+          "ploud",
+          "agencies",
+          "picture",
+          "standalone",
+          "realize"
+        ],
+        "targets": [
+          1,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p07",
+        "startSec": 126.92,
+        "endSec": 131.7,
+        "cueIds": [
+          29
+        ],
+        "text": "These are devices specifically designed to capture and process speech all day long.",
+        "tiles": [
+          "devices",
+          "reached",
+          "designed",
+          "specifically",
+          "filming",
+          "incredible"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p08",
+        "startSec": 140.18,
+        "endSec": 143.76,
+        "cueIds": [
+          33
+        ],
+        "text": "And they're even moving into AI recording earbuds.",
+        "tiles": [
+          "become",
+          "education",
+          "moving",
+          "itself",
+          "recording",
+          "earbuds"
+        ],
+        "targets": [
+          2,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p09",
+        "startSec": 146.64,
+        "endSec": 149.66,
+        "cueIds": [
+          37
+        ],
+        "text": "And the scale here is really what makes this breach so significant.",
+        "tiles": [
+          "roughly",
+          "millions",
+          "scale",
+          "breach",
+          "significant",
+          "broadcasting"
+        ],
+        "targets": [
+          2,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p10",
+        "startSec": 150.18,
+        "endSec": 154.22,
+        "cueIds": [
+          38
+        ],
+        "text": "According to the company's own numbers, they have over 3 million users worldwide.",
+        "tiles": [
+          "million",
+          "stored",
+          "recent",
+          "language",
+          "numbers",
+          "according"
+        ],
+        "targets": [
+          5,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p11",
+        "startSec": 157.1,
+        "endSec": 161.2,
+        "cueIds": [
+          41
+        ],
+        "text": "And they've also potentially crossed half a billion dollars in total sales.",
+        "tiles": [
+          "half",
+          "crossed",
+          "ignored",
+          "ears",
+          "exponentially",
+          "potentially"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p12",
+        "startSec": 168.9,
+        "endSec": 172.9,
+        "cueIds": [
+          46
+        ],
+        "text": "They're sitting in college classrooms, corporate boardrooms, coffee shops, living rooms.",
+        "tiles": [
+          "fixing",
+          "classrooms",
+          "sitting",
+          "packaged",
+          "college",
+          "victims"
+        ],
+        "targets": [
+          2,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p13",
+        "startSec": 172.9,
+        "endSec": 175.94,
+        "cueIds": [
+          47
+        ],
+        "text": "This is a totally mainstream tool at this point.",
+        "tiles": [
+          "mainstream",
+          "tool",
+          "plowed",
+          "general",
+          "eliminate",
+          "point"
+        ],
+        "targets": [
+          0,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p14",
+        "startSec": 182.0,
+        "endSec": 186.16,
+        "cueIds": [
+          50
+        ],
+        "text": "because I think people have a major misconception about what these devices actually are.",
+        "tiles": [
+          "hours",
+          "major",
+          "devices",
+          "desperately",
+          "world",
+          "misconception"
+        ],
+        "targets": [
+          1,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p15",
+        "startSec": 197.68,
+        "endSec": 201.48,
+        "cueIds": [
+          55
+        ],
+        "text": "You aren't just recording a conversation onto a physical tape that sits in your pocket, you know.",
+        "tiles": [
+          "surroundings",
+          "conversation",
+          "sleek",
+          "recording",
+          "onto",
+          "immediate"
+        ],
+        "targets": [
+          3,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p16",
+        "startSec": 233.02,
+        "endSec": 236.2,
+        "cueIds": [
+          60
+        ],
+        "text": "That pipeline is exactly where the vulnerability lies.",
+        "tiles": [
+          "already",
+          "noticed",
+          "exactly",
+          "vulnerability",
+          "compromised",
+          "pipeline"
+        ],
+        "targets": [
+          5,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p17",
+        "startSec": 245.8,
+        "endSec": 250.08,
+        "cueIds": [
+          68
+        ],
+        "text": "So on December 15th, PLOD says they detected a cybersecurity incident.",
+        "tiles": [
+          "standpoint",
+          "detected",
+          "december",
+          "plod",
+          "timelines",
+          "items"
+        ],
+        "targets": [
+          2,
+          3,
+          1
+        ],
+        "noteIds": [
+          "cybersecurity_incident"
+        ]
+      },
+      {
+        "id": "ep16-p18",
+        "startSec": 250.46,
+        "endSec": 254.48,
+        "cueIds": [
+          69
+        ],
+        "text": "They confirmed that a hacker accessed a massive treasure trove of data.",
+        "tiles": [
+          "confirmed",
+          "kickstarter",
+          "secret",
+          "device",
+          "accessed",
+          "hacker"
+        ],
+        "targets": [
+          0,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p19",
+        "startSec": 283.4,
+        "endSec": 286.52,
+        "cueIds": [
+          76
+        ],
+        "text": "You are definitely not the only one noticing that missing context.",
+        "tiles": [
+          "downloaded",
+          "noticing",
+          "breach",
+          "banking",
+          "missing",
+          "definitely"
+        ],
+        "targets": [
+          5,
+          1,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p20",
+        "startSec": 287.02,
+        "endSec": 291.32,
+        "cueIds": [
+          77
+        ],
+        "text": "The tech publication The Verge did some really excellent reporting on this breach,",
+        "tiles": [
+          "tech",
+          "verge",
+          "mentioned",
+          "argue",
+          "summary",
+          "publication"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p21",
+        "startSec": 291.54,
+        "endSec": 294.74,
+        "cueIds": [
+          78
+        ],
+        "text": "and they highlighted exactly which pieces of the puzzle are missing.",
+        "tiles": [
+          "practically",
+          "apology",
+          "pieces",
+          "exactly",
+          "room",
+          "highlighted"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p22",
+        "startSec": 298.38,
+        "endSec": 301.96,
+        "cueIds": [
+          81
+        ],
+        "text": "Ploud is outright refusing to say how many customers were affected.",
+        "tiles": [
+          "refusing",
+          "yours",
+          "remediated",
+          "ploud",
+          "outright",
+          "magsafe"
+        ],
+        "targets": [
+          3,
+          4,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p23",
+        "startSec": 307.42,
+        "endSec": 311.64,
+        "cueIds": [
+          84
+        ],
+        "text": "Ploud's spokesperson, Stella Hall, simply declined to answer the question.",
+        "tiles": [
+          "spokesperson",
+          "hall",
+          "journalists",
+          "break",
+          "stella",
+          "pulls"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p24",
+        "startSec": 327.16,
+        "endSec": 330.44,
+        "cueIds": [
+          91
+        ],
+        "text": "It's a standard expectation in cybersecurity to provide those numbers.",
+        "tiles": [
+          "expectation",
+          "everywhere",
+          "capture",
+          "publication",
+          "standard",
+          "cybersecurity"
+        ],
+        "targets": [
+          4,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p25",
+        "startSec": 341.04,
+        "endSec": 345.22,
+        "cueIds": [
+          96
+        ],
+        "text": "Yeah. Did they have access for an hour, a week, six months?",
+        "tiles": [
+          "value",
+          "exposed",
+          "access",
+          "hour",
+          "points",
+          "week"
+        ],
+        "targets": [
+          2,
+          3,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p26",
+        "startSec": 378.98,
+        "endSec": 383.5,
+        "cueIds": [
+          105
+        ],
+        "text": "From a hacker's perspective, isn't the AI summary actually the most dangerous part of this whole thing?",
+        "tiles": [
+          "precisely",
+          "leads",
+          "dangerous",
+          "summary",
+          "loophole",
+          "perspective"
+        ],
+        "targets": [
+          5,
+          3,
+          2
+        ],
+        "noteIds": [
+          "ai_summary"
+        ]
+      },
+      {
+        "id": "ep16-p27",
+        "startSec": 387.8,
+        "endSec": 392.68,
+        "cueIds": [
+          108
+        ],
+        "text": "If a hacker steals 10,000 hours of raw audio recordings, they have a massive problem.",
+        "tiles": [
+          "hours",
+          "high",
+          "steals",
+          "shut",
+          "forever",
+          "hacker"
+        ],
+        "targets": [
+          5,
+          2,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p28",
+        "startSec": 394.86,
+        "endSec": 398.76,
+        "cueIds": [
+          110
+        ],
+        "text": "Exactly. They have to sit there and listen to find anything valuable. It takes forever.",
+        "tiles": [
+          "useful",
+          "perk",
+          "slide",
+          "find",
+          "exactly",
+          "listen"
+        ],
+        "targets": [
+          4,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p29",
+        "startSec": 416.8,
+        "endSec": 420.88,
+        "cueIds": [
+          116
+        ],
+        "text": "The AI already did the hard work of summarizing the most important points of the conversation.",
+        "tiles": [
+          "hard",
+          "already",
+          "company",
+          "extra",
+          "plot",
+          "work"
+        ],
+        "targets": [
+          1,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p30",
+        "startSec": 424.54,
+        "endSec": 429.5,
+        "cueIds": [
+          119
+        ],
+        "text": "The very feature that makes the device so useful for the user, you know, the instant tech summary,",
+        "tiles": [
+          "useful",
+          "device",
+          "feature",
+          "news",
+          "shift",
+          "actions"
+        ],
+        "targets": [
+          2,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p31",
+        "startSec": 438.98,
+        "endSec": 442.66,
+        "cueIds": [
+          124
+        ],
+        "text": "naturally leads us to question how Ploud is actually handling the fallout.",
+        "tiles": [
+          "naturally",
+          "question",
+          "life",
+          "remedy",
+          "colleagues",
+          "leads"
+        ],
+        "targets": [
+          0,
+          5,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p32",
+        "startSec": 444.74,
+        "endSec": 448.46,
+        "cueIds": [
+          126
+        ],
+        "text": "If they won't tell the public how bad it is, how are they treating the victims?",
+        "tiles": [
+          "single",
+          "whether",
+          "tell",
+          "treating",
+          "ensure",
+          "public"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p33",
+        "startSec": 465.34,
+        "endSec": 468.5,
+        "cueIds": [
+          130
+        ],
+        "text": "Right. They are emphasizing that they are fully complying with authorities.",
+        "tiles": [
+          "entirely",
+          "used",
+          "emphasizing",
+          "dangerous",
+          "complying",
+          "fully"
+        ],
+        "targets": [
+          2,
+          5,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p34",
+        "startSec": 505.54,
+        "endSec": 509.46,
+        "cueIds": [
+          139
+        ],
+        "text": "Plot says affected customers will know because the company will reach out to them directly.",
+        "tiles": [
+          "provide",
+          "door",
+          "affected",
+          "asking",
+          "customers",
+          "plot"
+        ],
+        "targets": [
+          5,
+          2,
+          4
+        ],
+        "noteIds": [
+          "reach_out"
+        ]
+      },
+      {
+        "id": "ep16-p35",
+        "startSec": 526.72,
+        "endSec": 530.32,
+        "cueIds": [
+          143
+        ],
+        "text": "OK, here's where it gets really interesting and honestly, incredibly frustrating.",
+        "tiles": [
+          "standards",
+          "gets",
+          "interesting",
+          "included",
+          "ethics",
+          "honestly"
+        ],
+        "targets": [
+          1,
+          2,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p36",
+        "startSec": 530.74,
+        "endSec": 534.1,
+        "cueIds": [
+          144
+        ],
+        "text": "There is a glaring structural flaw with this so-called remedy.",
+        "tiles": [
+          "structural",
+          "guess",
+          "thinking",
+          "flaw",
+          "recorded",
+          "glaring"
+        ],
+        "targets": [
+          5,
+          0,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p37",
+        "startSec": 535.5,
+        "endSec": 538.92,
+        "cueIds": [
+          146
+        ],
+        "text": "Offering 90 free days of service only helps the paying applaud customers.",
+        "tiles": [
+          "offering",
+          "days",
+          "instantly",
+          "owner",
+          "free",
+          "send"
+        ],
+        "targets": [
+          0,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p38",
+        "startSec": 576.14,
+        "endSec": 581.08,
+        "cueIds": [
+          156
+        ],
+        "text": "It perfectly illustrates how this breach exposes a massive loophole in how we handle data privacy today.",
+        "tiles": [
+          "perfectly",
+          "valuable",
+          "mechanics",
+          "navigate",
+          "illustrates",
+          "breach"
+        ],
+        "targets": [
+          0,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p39",
+        "startSec": 595.62,
+        "endSec": 600.58,
+        "cueIds": [
+          161
+        ],
+        "text": "Right. Your voice data is uploaded to a cloud server tied to someone else's account.",
+        "tiles": [
+          "breached",
+          "clear",
+          "uploaded",
+          "data",
+          "voice",
+          "earth"
+        ],
+        "targets": [
+          4,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p40",
+        "startSec": 618.72,
+        "endSec": 622.94,
+        "cueIds": [
+          167
+        ],
+        "text": "How many meetings have you sat in this week where a co-worker had their phone on the table?",
+        "tiles": [
+          "meetings",
+          "massive",
+          "steps",
+          "week",
+          "phone",
+          "friend"
+        ],
+        "targets": [
+          0,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p41",
+        "startSec": 652.34,
+        "endSec": 656.08,
+        "cueIds": [
+          175
+        ],
+        "text": "And I think, well, I mean, there are very strong, valid arguments on both sides.",
+        "tiles": [
+          "arguments",
+          "valid",
+          "explicit",
+          "strong",
+          "instant",
+          "addresses"
+        ],
+        "targets": [
+          3,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p42",
+        "startSec": 690.24,
+        "endSec": 693.84,
+        "cueIds": [
+          182
+        ],
+        "text": "It's the difference between human memory and digital permanence.",
+        "tiles": [
+          "human",
+          "memory",
+          "difference",
+          "missing",
+          "brave",
+          "accessed"
+        ],
+        "targets": [
+          2,
+          0,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p43",
+        "startSec": 705.72,
+        "endSec": 711.18,
+        "cueIds": [
+          185
+        ],
+        "text": "summaries are taken without consent. And when a breach happens, they're the ones left completely",
+        "tiles": [
+          "summaries",
+          "near",
+          "taken",
+          "nothing",
+          "consent",
+          "found"
+        ],
+        "targets": [
+          0,
+          2,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p44",
+        "startSec": 725.22,
+        "endSec": 729.16,
+        "cueIds": [
+          188
+        ],
+        "text": "precise timelines, and exactly how the compromised data is being used.",
+        "tiles": [
+          "frustrating",
+          "seems",
+          "precise",
+          "exactly",
+          "timelines",
+          "remember"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p45",
+        "startSec": 752.06,
+        "endSec": 755.12,
+        "cueIds": [
+          193
+        ],
+        "text": "Right. The reality of how these tools are actually used day to day.",
+        "tiles": [
+          "book",
+          "living",
+          "tools",
+          "used",
+          "reality",
+          "months"
+        ],
+        "targets": [
+          4,
+          2,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p46",
+        "startSec": 771.42,
+        "endSec": 774.76,
+        "cueIds": [
+          196
+        ],
+        "text": "We don't ban online banking just because a bank's servers got breached once.",
+        "tiles": [
+          "online",
+          "servers",
+          "practical",
+          "banking",
+          "versus",
+          "goldmine"
+        ],
+        "targets": [
+          0,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p47",
+        "startSec": 785.16,
+        "endSec": 789.34,
+        "cueIds": [
+          199
+        ],
+        "text": "From this perspective, PLOD actually acted entirely by the book here.",
+        "tiles": [
+          "perspective",
+          "acted",
+          "plod",
+          "pieces",
+          "disruption",
+          "tricky"
+        ],
+        "targets": [
+          0,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p48",
+        "startSec": 793.56,
+        "endSec": 796.74,
+        "cueIds": [
+          203
+        ],
+        "text": "And they hired outside experts to remediate the AWS servers.",
+        "tiles": [
+          "experts",
+          "supposed",
+          "outside",
+          "technical",
+          "hired",
+          "looking"
+        ],
+        "targets": [
+          4,
+          2,
+          0
+        ],
+        "noteIds": [
+          "remediate"
+        ]
+      },
+      {
+        "id": "ep16-p49",
+        "startSec": 804.12,
+        "endSec": 807.3,
+        "cueIds": [
+          207
+        ],
+        "text": "I mean, they offer massive, sometimes life-changing value for people.",
+        "tiles": [
+          "gadget",
+          "cautious",
+          "offer",
+          "sometimes",
+          "subset",
+          "massive"
+        ],
+        "targets": [
+          2,
+          5,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p50",
+        "startSec": 808.86,
+        "endSec": 812.52,
+        "cueIds": [
+          209
+        ],
+        "text": "Think about a college student with ADHD or a learning disability.",
+        "tiles": [
+          "college",
+          "hack",
+          "adhd",
+          "student",
+          "fully",
+          "balance"
+        ],
+        "targets": [
+          0,
+          3,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p51",
+        "startSec": 823.46,
+        "endSec": 826.96,
+        "cueIds": [
+          213
+        ],
+        "text": "For journalists, it ensures complete accuracy when interviewing sources.",
+        "tiles": [
+          "complete",
+          "journalists",
+          "anymore",
+          "ensures",
+          "ploward",
+          "summarizing"
+        ],
+        "targets": [
+          1,
+          3,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p52",
+        "startSec": 827.3,
+        "endSec": 832.62,
+        "cueIds": [
+          214
+        ],
+        "text": "For workers stuck in back-to-back corporate meetings, it prevents crucial action items from falling through the cracks.",
+        "tiles": [
+          "devices",
+          "workers",
+          "completely",
+          "lost",
+          "stuck",
+          "corporate"
+        ],
+        "targets": [
+          1,
+          4,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p53",
+        "startSec": 856.24,
+        "endSec": 859.4,
+        "cueIds": [
+          221
+        ],
+        "text": "It seems like we need better security standards on the back end, sure.",
+        "tiles": [
+          "password",
+          "better",
+          "need",
+          "seems",
+          "entire",
+          "take"
+        ],
+        "targets": [
+          3,
+          2,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p54",
+        "startSec": 859.98,
+        "endSec": 863.92,
+        "cueIds": [
+          222
+        ],
+        "text": "PLOD and AWS obviously need to ensure their servers are like Fort Knox.",
+        "tiles": [
+          "need",
+          "obviously",
+          "independent",
+          "hall",
+          "heavy",
+          "plod"
+        ],
+        "targets": [
+          5,
+          1,
+          0
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p55",
+        "startSec": 864.64,
+        "endSec": 868.38,
+        "cueIds": [
+          223
+        ],
+        "text": "But beyond the tech, we desperately need a new social etiquette.",
+        "tiles": [
+          "center",
+          "desperately",
+          "zero",
+          "tech",
+          "spokesperson",
+          "need"
+        ],
+        "targets": [
+          3,
+          1,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p56",
+        "startSec": 872.72,
+        "endSec": 876.66,
+        "cueIds": [
+          226
+        ],
+        "text": "AI is only going to get smaller, faster, and more integrated into our lives.",
+        "tiles": [
+          "puzzle",
+          "chatting",
+          "smaller",
+          "faster",
+          "integrated",
+          "acted"
+        ],
+        "targets": [
+          2,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p57",
+        "startSec": 893.92,
+        "endSec": 898.44,
+        "cueIds": [
+          232
+        ],
+        "text": "we need to treat these tiny, invisible AI pins with the exact same level of respect.",
+        "tiles": [
+          "debate",
+          "faster",
+          "hard",
+          "treat",
+          "tiny",
+          "need"
+        ],
+        "targets": [
+          5,
+          3,
+          4
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p58",
+        "startSec": 904.34,
+        "endSec": 908.64,
+        "cueIds": [
+          235
+        ],
+        "text": "This raises an important question for everyone trying to navigate this brave new world of ambient recording.",
+        "tiles": [
+          "internet",
+          "billion",
+          "raises",
+          "question",
+          "important",
+          "listen"
+        ],
+        "targets": [
+          2,
+          4,
+          3
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p59",
+        "startSec": 909.04,
+        "endSec": 912.74,
+        "cueIds": [
+          236
+        ],
+        "text": "If a friend or a colleague pulls out an AI recorder before you start chatting,",
+        "tiles": [
+          "realistic",
+          "noted",
+          "pulls",
+          "friend",
+          "archived",
+          "colleague"
+        ],
+        "targets": [
+          3,
+          5,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p60",
+        "startSec": 916.52,
+        "endSec": 920.58,
+        "cueIds": [
+          239
+        ],
+        "text": "Should that be an actual legal requirement or just polite behavior?",
+        "tiles": [
+          "legal",
+          "stated",
+          "thousands",
+          "actual",
+          "adhd",
+          "requirement"
+        ],
+        "targets": [
+          3,
+          0,
+          5
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p61",
+        "startSec": 929.44,
+        "endSec": 933.92,
+        "cueIds": [
+          243
+        ],
+        "text": "would you want to know if your casual conversation was sitting in a compromised cloud server somewhere,",
+        "tiles": [
+          "understand",
+          "sitting",
+          "companies",
+          "conversation",
+          "crossed",
+          "casual"
+        ],
+        "targets": [
+          5,
+          3,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p62",
+        "startSec": 945.5,
+        "endSec": 949.24,
+        "cueIds": [
+          249
+        ],
+        "text": "There might be an AI quietly transcribing and summarizing your words,",
+        "tiles": [
+          "transcribing",
+          "somewhere",
+          "summarizing",
+          "quietly",
+          "essentially",
+          "recordings"
+        ],
+        "targets": [
+          3,
+          0,
+          2
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p63",
+        "startSec": 957.44,
+        "endSec": 961.34,
+        "cueIds": [
+          253
+        ],
+        "text": "Are your words still yours once a machine processes them?",
+        "tiles": [
+          "retailer",
+          "machine",
+          "college",
+          "pocket",
+          "yours",
+          "words"
+        ],
+        "targets": [
+          5,
+          4,
+          1
+        ],
+        "noteIds": []
+      },
+      {
+        "id": "ep16-p64",
+        "startSec": 962.0,
+        "endSec": 965.92,
+        "cueIds": [
+          254
+        ],
+        "text": "That is a question society and the law is going to have to answer very soon.",
+        "tiles": [
+          "society",
+          "summarizes",
+          "answer",
+          "train",
+          "treasure",
+          "question"
+        ],
+        "targets": [
+          5,
+          0,
+          2
+        ],
+        "noteIds": []
+      }
+    ],
+    "bell": [
+      {
+        "id": "ep16-b01",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 28,
+        "answerCueId": 29,
+        "promptStartSec": 123.16,
+        "promptEndSec": 126.78,
+        "promptText": "I mean, Ploud makes standalone AI voice recorders and note takers.",
+        "answerStartSec": 126.92,
+        "answerEndSec": 131.7,
+        "answerText": "These are devices specifically designed to capture and process speech all day long.",
+        "choices": [
+          "These are devices specifically designed to capture and process speech all day long.",
+          "They confirmed that a hacker accessed a massive treasure trove of data.",
+          "It completely changes how you view a casual conversation, doesn't it?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b02",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 37,
+        "answerCueId": 38,
+        "promptStartSec": 146.64,
+        "promptEndSec": 149.66,
+        "promptText": "And the scale here is really what makes this breach so significant.",
+        "answerStartSec": 150.18,
+        "answerEndSec": 154.22,
+        "answerText": "According to the company's own numbers, they have over 3 million users worldwide.",
+        "choices": [
+          "According to the company's own numbers, they have over 3 million users worldwide.",
+          "A hacker doesn't need to listen to a two-hour meeting anymore.",
+          "The AI already did the hard work of summarizing the most important points of the conversation."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b03",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 46,
+        "answerCueId": 47,
+        "promptStartSec": 168.9,
+        "promptEndSec": 172.9,
+        "promptText": "They're sitting in college classrooms, corporate boardrooms, coffee shops, living rooms.",
+        "answerStartSec": 172.9,
+        "answerEndSec": 175.94,
+        "answerText": "This is a totally mainstream tool at this point.",
+        "choices": [
+          "This is a totally mainstream tool at this point.",
+          "Ploud's spokesperson, Stella Hall, simply declined to answer the question.",
+          "You are definitely not the only one noticing that missing context."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b04",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 68,
+        "answerCueId": 69,
+        "promptStartSec": 245.8,
+        "promptEndSec": 250.08,
+        "promptText": "So on December 15th, PLOD says they detected a cybersecurity incident.",
+        "answerStartSec": 250.46,
+        "answerEndSec": 254.48,
+        "answerText": "They confirmed that a hacker accessed a massive treasure trove of data.",
+        "choices": [
+          "They confirmed that a hacker accessed a massive treasure trove of data.",
+          "AI is only going to get smaller, faster, and more integrated into our lives.",
+          "For journalists, it ensures complete accuracy when interviewing sources."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "cybersecurity_incident"
+        ]
+      },
+      {
+        "id": "ep16-b05",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 90,
+        "answerCueId": 91,
+        "promptStartSec": 324.32,
+        "promptEndSec": 326.82,
+        "promptText": "But here we have zero idea of the actual scale.",
+        "answerStartSec": 327.16,
+        "answerEndSec": 330.44,
+        "answerText": "It's a standard expectation in cybersecurity to provide those numbers.",
+        "choices": [
+          "It's a standard expectation in cybersecurity to provide those numbers.",
+          "This is a totally mainstream tool at this point.",
+          "Which, I mean, you probably don't think much of it, right?"
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b06",
+        "tier": 1,
+        "topicHard": true,
+        "promptCueId": 138,
+        "answerCueId": 139,
+        "promptStartSec": 502.64,
+        "promptEndSec": 504.9,
+        "promptText": "I mean, how do I even know if my files were the ones stolen?",
+        "answerStartSec": 505.54,
+        "answerEndSec": 509.46,
+        "answerText": "Plot says affected customers will know because the company will reach out to them directly.",
+        "choices": [
+          "Plot says affected customers will know because the company will reach out to them directly.",
+          "It shouldn't be on the third party to guess if they're being recorded.",
+          "Offering 90 free days of service only helps the paying applaud customers."
+        ],
+        "answer": 0,
+        "noteIds": [
+          "reach_out"
+        ]
+      },
+      {
+        "id": "ep16-b07",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 143,
+        "answerCueId": 144,
+        "promptStartSec": 526.72,
+        "promptEndSec": 530.32,
+        "promptText": "OK, here's where it gets really interesting and honestly, incredibly frustrating.",
+        "answerStartSec": 530.74,
+        "answerEndSec": 534.1,
+        "answerText": "There is a glaring structural flaw with this so-called remedy.",
+        "choices": [
+          "There is a glaring structural flaw with this so-called remedy.",
+          "It's a standard expectation in cybersecurity to provide those numbers.",
+          "Then they are getting structured, searchable text data."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b08",
+        "tier": 2,
+        "topicHard": true,
+        "promptCueId": 162,
+        "answerCueId": 163,
+        "promptStartSec": 601.04,
+        "promptEndSec": 603.98,
+        "promptText": "So when that account is breached, Plod has no way to contact you.",
+        "answerStartSec": 604.04,
+        "answerEndSec": 606.68,
+        "answerText": "They only have the email address of the person who bought the device.",
+        "choices": [
+          "They only have the email address of the person who bought the device.",
+          "I mean, Ploud makes standalone AI voice recorders and note takers.",
+          "No. We aren't just talking about passwords or email addresses."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b09",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 205,
+        "answerCueId": 206,
+        "promptStartSec": 798.2,
+        "promptEndSec": 801.12,
+        "promptText": "That's exactly what a company is supposed to do during a cyber attack.",
+        "answerStartSec": 801.28,
+        "answerEndSec": 803.5,
+        "answerText": "And we really can't ignore the utility of these devices.",
+        "choices": [
+          "And we really can't ignore the utility of these devices.",
+          "And they've also potentially crossed half a billion dollars in total sales.",
+          "And the scale here is really what makes this breach so significant."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b10",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 206,
+        "answerCueId": 207,
+        "promptStartSec": 801.28,
+        "promptEndSec": 803.5,
+        "promptText": "And we really can't ignore the utility of these devices.",
+        "answerStartSec": 804.12,
+        "answerEndSec": 807.3,
+        "answerText": "I mean, they offer massive, sometimes life-changing value for people.",
+        "choices": [
+          "I mean, they offer massive, sometimes life-changing value for people.",
+          "They say, hey, 50,000 credit cards were exposed.",
+          "PLOD and AWS obviously need to ensure their servers are like Fort Knox."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b11",
+        "tier": 2,
+        "topicHard": false,
+        "promptCueId": 221,
+        "answerCueId": 222,
+        "promptStartSec": 856.24,
+        "promptEndSec": 859.4,
+        "promptText": "It seems like we need better security standards on the back end, sure.",
+        "answerStartSec": 859.98,
+        "answerEndSec": 863.92,
+        "answerText": "PLOD and AWS obviously need to ensure their servers are like Fort Knox.",
+        "choices": [
+          "PLOD and AWS obviously need to ensure their servers are like Fort Knox.",
+          "OK, here's where it gets really interesting and honestly, incredibly frustrating.",
+          "I mean, they offer massive, sometimes life-changing value for people."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b12",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 239,
+        "answerCueId": 240,
+        "promptStartSec": 916.52,
+        "promptEndSec": 920.58,
+        "promptText": "Should that be an actual legal requirement or just polite behavior?",
+        "answerStartSec": 921.52,
+        "answerEndSec": 924.32,
+        "answerText": "I think those people would say it's just basic decency at this point.",
+        "choices": [
+          "I think those people would say it's just basic decency at this point.",
+          "That's exactly what a company is supposed to do during a cyber attack.",
+          "They only have the email address of the person who bought the device."
+        ],
+        "answer": 0,
+        "noteIds": []
+      },
+      {
+        "id": "ep16-b13",
+        "tier": 1,
+        "topicHard": false,
+        "promptCueId": 253,
+        "answerCueId": 254,
+        "promptStartSec": 957.44,
+        "promptEndSec": 961.34,
+        "promptText": "Are your words still yours once a machine processes them?",
+        "answerStartSec": 962.0,
+        "answerEndSec": 965.92,
+        "answerText": "That is a question society and the law is going to have to answer very soon.",
+        "choices": [
+          "That is a question society and the law is going to have to answer very soon.",
+          "If a hacker steals 10,000 hours of raw audio recordings, they have a massive problem.",
+          "They don't even get an apology because, well, Ploward doesn't know who they are."
+        ],
+        "answer": 0,
+        "noteIds": []
+      }
+    ]
+  }
+}

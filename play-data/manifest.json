@@ -1,11 +1,57 @@
 {
   "version": "1.0",
-  "generatedAt": "2027-01-01T08:15:03+08:00",
+  "generatedAt": "2027-01-02T08:15:47+08:00",
   "v2": {
     "version": 2,
     "featured": "ep07"
   },
   "episodes": [
+    {
+      "number": 16,
+      "slug": "ep16",
+      "title": "EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了",
+      "shortTitle": "Plaud 承认数据泄露：你",
+      "themeTag": "热点深聊",
+      "difficulty": "B1",
+      "audio": "audio/ep16.mp3",
+      "gameAudio": "audio-game/ep16.mp3",
+      "notesHtml": "notes/ep16.html",
+      "duration_s": 1022.75,
+      "echo_start_s": 966.4,
+      "phrases": [
+        "reach out",
+        "opt out",
+        "shut down"
+      ],
+      "dataFile": "play-data/ep16.json",
+      "curated": false,
+      "counts": {
+        "sniper": 6,
+        "court": 4,
+        "echo": 6
+      },
+      "arcadeV2": {
+        "ready": true,
+        "rev": "8b9a4a2a",
+        "starter": "p_c83_c139_directly",
+        "switch": 14,
+        "court": 14,
+        "stealth": 8,
+        "noteHits": 5,
+        "reason": ""
+      },
+      "arcadeV3": {
+        "ready": true,
+        "pressReady": true,
+        "bellReady": true,
+        "rev": "c9e779ed",
+        "press": 64,
+        "bell": 13,
+        "bellDisjoint": 12,
+        "topicHard": 2,
+        "reason": ""
+      }
+    },
     {
       "number": 15,
       "slug": "ep15",

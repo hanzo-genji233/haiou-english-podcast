@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%230d253f%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2224%22%20fill%3D%22none%22%20stroke%3D%22%23d49a4a%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M8%2036c9-1%2016-6%2021-14%203%206%206%209%2010%2011%205-8%2011-12%2017-13-2%207-7%2013-14%2017-5%203-10%203-15%202%203%204%207%206%2012%207-9%204-19%201-25-10z%22%20fill%3D%22%23d49a4a%22%2F%3E%3Ccircle%20cx%3D%2243%22%20cy%3D%2225%22%20r%3D%222.2%22%20fill%3D%22%230d253f%22%2F%3E%3Cpath%20d%3D%22M45%2025l7%202-7%201.5z%22%20fill%3D%22%23d49a4a%22%2F%3E%3C%2Fsvg%3E">
+  <title>EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了｜学习讲义 · 海鸥英语</title>
+  <meta name="description" content="AI 录音笔品牌 Plaud 12 月 15 日检测到网络安全事件，部分客户的录音、转写和 AI 摘要被未授权者访问；超 300 万用户的设备，却没人能选择不被录。便利、同意与隐私责任该怎么划线？">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了｜学习讲义 · 海鸥英语">
+  <meta property="og:description" content="AI 录音笔品牌 Plaud 12 月 15 日检测到网络安全事件，部分客户的录音、转写和 AI 摘要被未授权者访问；超 300 万用户的设备，却没人能选择不被录。便利、同意与隐私责任该怎么划线？">
+  <meta property="og:image" content="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg">
+  <meta property="og:url" content="https://hanzo-genji233.github.io/haiou-english-podcast/notes/ep16.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了｜学习讲义 · 海鸥英语">
+  <meta name="twitter:description" content="AI 录音笔品牌 Plaud 12 月 15 日检测到网络安全事件，部分客户的录音、转写和 AI 摘要被未授权者访问；超 300 万用户的设备，却没人能选择不被录。便利、同意与隐私责任该怎么划线？">
+  <meta name="twitter:image" content="https://hanzo-genji233.github.io/haiou-english-podcast/cover.jpg">
+  <style>
+
+    :root {
+      --navy: #0d253f;
+      --teal: #184e68;
+      --cream: #faf6ef;
+      --card: #ffffff;
+      --gold: #d49a4a;
+      --ink: #1b2a38;
+      --muted: #5c6b78;
+      --line: #e6dfd3;
+      --soft-blue: #eef4f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--cream);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--teal); }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .chip-label {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .chip {
+      font-size: 12px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--soft-blue);
+      color: var(--navy);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 16px;
+    }
+
+    .topbar {
+      background: linear-gradient(135deg, var(--navy), var(--teal));
+      color: #fff8eb;
+      padding: 20px 20px 24px;
+    }
+    .back-link {
+      display: inline-block;
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .back-link:hover { text-decoration: underline; }
+    .meta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: rgba(255, 248, 235, 0.85);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    .topbar h1 {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.3;
+    }
+    main { padding: 24px 16px 56px; }
+    .player-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 6px 20px rgba(13, 37, 63, 0.04);
+    }
+    .player-card audio {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+    .dl-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+    .dl-links a {
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .dl-links a:hover { text-decoration: underline; }
+    .note-body {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 24px 28px;
+      box-shadow: 0 6px 20px rgba(13, 37, 63, 0.04);
+    }
+    .note-body h1 {
+      display: none;
+    }
+    .note-body h2 {
+      font-size: 19px;
+      color: var(--navy);
+      margin: 26px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #efe7d9;
+    }
+    .note-body h2:first-of-type { margin-top: 0; }
+    .note-body h3 {
+      font-size: 16px;
+      color: var(--teal);
+      margin: 18px 0 8px;
+    }
+    .note-body p, .note-body li {
+      font-size: 15px;
+      color: var(--ink);
+    }
+    .note-body ul, .note-body ol {
+      padding-left: 22px;
+    }
+    .note-body li { margin-bottom: 8px; }
+    .note-body code {
+      background: var(--soft-blue);
+      color: var(--navy);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.92em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .note-body blockquote {
+      margin: 14px 0;
+      padding: 10px 16px;
+      border-left: 4px solid var(--gold);
+      background: #fbf7ef;
+      border-radius: 0 8px 8px 0;
+    }
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+      -webkit-overflow-scrolling: touch;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 540px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+    th {
+      background: #f5efe4;
+      color: var(--navy);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    @media (max-width: 640px) {
+      .topbar h1 { font-size: 20px; }
+      .note-body { padding: 18px 16px; }
+      .note-body h2 { font-size: 17px; }
+      .note-body p, .note-body li { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#ep16">← 返回《海鸥英语》节目列表</a>
+      <div class="meta-row">
+        <span>S1 · EP16</span>
+        <span>2027-01-02</span>
+        <span>17 分 03 秒</span>
+        <span>15.6 MB</span>
+        <span>跟读起点 16:06</span>
+      </div>
+      <h1>EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了</h1>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="player-card">
+      <audio controls preload="none" src="../audio/ep16.mp3"></audio>
+      <div class="chips"><span class="chip-label">片尾跟读</span><span class="chip">reach out</span><span class="chip">opt out</span><span class="chip">shut down</span></div>
+      <div class="dl-links">
+        <a href="../audio/ep16.mp3" download>下载 MP3</a>
+        <a href="../subtitles/ep16.srt" download>下载英文字幕 SRT</a>
+        <a href="../play.html?ep=ep16">🎮 去游乐场玩这期</a>
+        <a href="../notes/ep16.md" download>讲义源码 MD</a>
+        <a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener">原始参考</a>
+      </div>
+    </section>
+
+    <article class="note-body">
+<h1>海鸥英语 EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了 学习讲义</h1>
+<h2>中文导读</h2>
+<p>你有没有在会议、咖啡馆或课堂上见过别人别着一枚小小的 AI 录音胸针，或者掏出一张卡片形状的录音笔？Plaud 是目前最火的独立 AI 录音笔品牌之一，全球用户超 <strong>300 万</strong>。可就在 <strong>12 月 15 日</strong>，公司检测到一次「<strong>网络安全事件</strong>」：一部分客户的<strong>录音、文字转写和 AI 摘要</strong>被「<strong>未授权者</strong>」访问。公司没说有多少人受影响，补偿是给受影响客户 <strong>90 天免费服务</strong>——但这只帮到买设备的人，帮不到<strong>被录进去的人</strong>：正如 The Verge 说的，你<strong>没法选择不被这些设备录下来</strong>。这期节目聊 AI 录音时代的隐私：便利、同意与责任，到底该怎么划线？</p>
+<ul><li><strong>原始参考</strong>：<a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener">The Verge - Plaud says a hacker may have accessed your private recordings and conversations</a></li><li><strong>音频时长</strong>：17 分 3 秒（含 8.9 秒《海鸥英语》真人片头 + 分段动态配乐 + 片尾纯人声跟读）</li><li><strong>字幕</strong>：279 条英文字幕，本地 <code>mlx_whisper</code> 对齐</li></ul>
+<h2>本期事实与核心争议拆解</h2>
+<ol><li><strong>发生了什么</strong>：Plaud 宣布了一起数据泄露，而且<strong>黑客确实访问到了数据</strong>。公司称在 <strong>12 月 15 日</strong>检测到一起「<strong>网络安全事件（cybersecurity incident）</strong>」，其中「<strong>属于一部分客户的某些录音、转写和 AI 摘要</strong>」被「<strong>未授权者（unauthorized actor）</strong>」访问。Plaud 是<strong>独立 AI 录音笔和笔记设备</strong>最受欢迎的品牌之一，可能最近已突破 <strong>5 亿美元</strong>总销售额；它卖 <strong>AI 胸针</strong>、<strong>信用卡形状的录音设备</strong>和一套新的 <strong>AI 录音耳机</strong>，并称全球有<strong>超过 300 万用户</strong>。</li><li><strong>公司没说的那些事</strong>：Plaud <strong>没有说明有多少客户受影响</strong>，发言人 <strong>Stella Hall</strong> 对 The Verge 的追问也拒绝回答。公司说如果你是受影响客户，<strong>会直接联系你</strong>，并会尽量告知黑客可能访问了<strong>哪些具体文件</strong>——「<strong>我们预计不久后能在 Plaud 应用内提供这些信息</strong>」；还会给受影响客户 <strong>90 天免费服务</strong>。The Verge 指出，公司支持页面还缺一些该有的答案：「<strong>我们不知道有多少客户或文件受影响、黑客在 Plaud 发现之前访问了多久、以及这些文件可能被拿去做了什么。</strong>」Plaud 对这些追问同样不作回答。</li><li><strong>最扎心的那句：你没法选择不被录</strong>：90 天免费只对 <strong>Plaud 客户</strong>有用，对<strong>被 Plaud 设备录进去的人</strong>没用。The Verge 写道：正如我们反复讨论过的，「<strong>你无法选择不被这类设备录下来（you can&#x27;t opt-out of being recorded by devices like these）</strong>」。这意味着泄露发生时，那些被录进对话里的同事、朋友、路人，既不知道自己的声音被上传到云端，也不知道它们可能躺在黑客手里。</li><li><strong>公司的回应与「已经修好了」</strong>：Plaud 表示已经「<strong>切断了未授权访问、通知了执法部门并聘请了独立网络安全专家</strong>」，正在全面配合当局，并称服务现在安全：「<strong>Plaud 设备仍然安全，全球业务未受影响。我们的独立网络安全专家也已确认，对 AWS 云存储的未授权访问已被修复（remediated）。</strong>」</li><li><strong>争议焦点</strong>：支持者认为，云服务没有绝对安全，Plaud 反应迅速且态度透明——切断访问、报警、请专家、说云访问已修复；AI 录音笔对学生、记者、职场人是真实的生产力工具。批评者认为，问题恰恰在「被录的人」从来没有同意过：设备戴在别人身上，你的对话就上了云，泄露后连通知都没有；而且公司不肯公开受影响人数、时间线和文件去向。合理的出路可能是更严格的同意机制、更强的安全标准，而不是直接禁用设备。</li></ol>
+<h2>片尾 3 个回声跟读短语</h2>
+<div class="table-wrap"><table><thead><tr><th>短语</th><th>中文含义</th><th>发音 / 连读提示</th><th>生活例句</th></tr></thead><tbody><tr><td><strong>reach out</strong></td><td>主动联系（某人）</td><td><code>reach‿out</code> 连读，重音在 <code>out</code></td><td><em>The company says it will reach out to affected customers directly.</em></td></tr><tr><td><strong>opt out</strong></td><td>选择退出、选择不参与</td><td><code>opt‿out</code> 连读，<code>opt</code> 的 <code>/t/</code> 轻收</td><td><em>You can&#x27;t opt out of being recorded by devices like these.</em></td></tr><tr><td><strong>shut down</strong></td><td>关闭、切断（服务/访问）</td><td><code>shut</code> 的 <code>/t/</code> 连读成 <code>shut‿down</code>，重音在 <code>down</code></td><td><em>Plaud says it shut down the unauthorized access and notified law enforcement.</em></td></tr></tbody></table></div>
+<h2>本期高频地道表达</h2>
+<ol><li><strong>cybersecurity incident</strong> — 网络安全事件</li><li><strong>unauthorized actor</strong> — 未授权者（黑客等）</li><li><strong>data breach</strong> — 数据泄露</li><li><strong>transcription</strong> — 文字转写稿</li><li><strong>AI summary</strong> — AI 摘要</li><li><strong>law enforcement</strong> — 执法部门</li><li><strong>cloud storage</strong> — 云存储</li><li><strong>remediate</strong> — 补救、修复（漏洞或泄露）</li></ol>
+    </article>
+
+    <footer>
+      © 2026 海鸥英语 · 主播：金金 · <a href="../index.html">全部单集</a>
+    </footer>
+  </main>
+</body>
+</html>

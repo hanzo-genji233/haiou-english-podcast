@@ -284,5 +284,25 @@
     "audio": "audio/ep15.mp3",
     "srt": "subtitles/ep15.srt",
     "notes": "notes/ep15.md"
+  },
+  {
+    "number": 16,
+    "slug": "ep16",
+    "guid": "haiou-ep16",
+    "title": "EP16｜Plaud 承认数据泄露：你被 AI 录音笔录下的对话，可能被黑客拿走了",
+    "summary": "AI 录音笔品牌 Plaud 12 月 15 日检测到网络安全事件，部分客户的录音、转写和 AI 摘要被未授权者访问；超 300 万用户的设备，却没人能选择不被录。便利、同意与隐私责任该怎么划线？",
+    "phrases": [
+      "reach out",
+      "opt out",
+      "shut down"
+    ],
+    "source_label": "The Verge: Plaud says a hacker may have accessed your private recordings and conversations",
+    "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "pub_date": "2027-01-02T08:15:47+08:00",
+    "echo_start_s": 966.4,
+    "outro_start_s": 1020.4,
+    "audio": "audio/ep16.mp3",
+    "srt": "subtitles/ep16.srt",
+    "notes": "notes/ep16.md"
   }
 ]
